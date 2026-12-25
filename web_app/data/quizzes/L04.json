@@ -1,0 +1,244 @@
+{
+  "lesson_id": "L04",
+  "lesson_code": "Leçon 4",
+  "title_fr": "Correspondants",
+  "title_zh": "寻找笔友",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "注释与词汇 · photo 缩略形式、词义与阴性词性",
+      "prompt": "Quelle affirmation sur le nom « photo » est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "C'est l'abréviation de « photographie » ; c'est un nom féminin et on dit « J'aime la photo. »",
+        "C'est l'abréviation de « photographe » ; c'est un nom masculin et on dit « J'aime le photo. »",
+        "Il se termine par « o », donc c'est un nom masculin ; on dit « J'aime le photo. »",
+        "Il signifie uniquement « une image » et jamais « l'art photographique » ; on dit « J'aime photographie. »"
+      ],
+      "answer": 0,
+      "explanation": "根据本课 Note 2 与词汇表：photo [foto] 是阴性名词 photographie [fɔtɔɡʁafi] 的缩写，因此保留阴性词性（n.f.），既表示“摄影、拍照”，也表示“照片、相片”。表达“喜爱摄影”时须搭配阴性定冠词 la，写作 J'aime la photo.；注意不要与第 2 课学过的职业名词 photographe [fɔtɔɡʁaf]（摄影师）混淆。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "knowledge_point": "注释 · de ... à ... 表示年龄区间",
+      "prompt": "Complétez l'expression « de ... à ... » : Pauline cherche une correspondante de 30 ___ 40 ans.",
+      "prompt_zh": "",
+      "placeholder": "例如：de",
+      "acceptable_answers": [
+        "à"
+      ],
+      "answer": "à",
+      "explanation": "根据本课 Note 3：de ... à ... 意为“从……到……；……和……之间”，既可表示年龄/时间区间（如 de 30 à 40 ans [də tʁɑ̃t a kaʁɑ̃tɑ̃]），也可表示空间起止两端（如 de Paris à Marseille 从巴黎到马赛）。注意介词 à 上方的重音符不可漏写，以免与动词 avoir 的变位 a 混淆。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释与文化一瞥 · 法语国家和地区（La Francophonie）",
+      "prompt": "Quelle affirmation sur la Francophonie (le français dans le monde) est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "En Europe, seule la Belgique parle français hors de France ; en Amérique, le français est langue officielle au Brésil.",
+        "Au Maroc, le français est l'unique langue officielle ; au Sénégal, on ne parle pas français.",
+        "On parle français en Belgique, en Suisse, au Sénégal, en Guyane et au Québec ; les francophones vivent sur les cinq continents.",
+        "Le français est une langue de travail de l'ONU, mais il n'est parlé qu'en Europe et en Amérique du Nord."
+      ],
+      "answer": 2,
+      "explanation": "结合 Note 1 与《文化一瞥》：法语是联合国六种工作语言之一，也是三十多个国家和地区的官方语言，讲法语的人（les francophones [le fʁɑ̃kɔfɔn]）遍布五大洲。欧洲除法国外还有比利时、瑞士、卢森堡、摩纳哥；非洲的塞内加尔将法语作为唯一官方语言，摩洛哥等国则虽非官方语言但日常生活中普遍使用；美洲有加拿大魁北克省和法属圭亚那等（马尔科所在的巴西讲葡萄牙语）；亚洲（如越南、印度本地治里）与大洋洲（如新喀里多尼亚）也有法语使用者。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "语法 · 本课国名、大洲名与城市名介词搭配（en / au / à）",
+      "prompt": "Choisissez la série où toutes les prépositions devant les villes, pays et continents sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "à Dakar, en Sénégal / à Bruxelles, en Belgique / en Europe / au Brésil",
+        "à Dakar, au Sénégal / à Bruxelles, en Belgique / en Europe / au Brésil",
+        "à Dakar, au Sénégal / à Bruxelles, au Belgique / en Europe / au Brésil",
+        "à Dakar, au Sénégal / à Bruxelles, en Belgique / à l'Europe / en Brésil"
+      ],
+      "answer": 1,
+      "explanation": "1）城市名无冠词，搭配介词 à（à Dakar [a dakaʁ]、à Bruxelles [a bʁysɛl]、à Montréal、à Cayenne、à Lausanne）；2）阴性单数国名/大洲名（la Belgique → en Belgique [ɑ̃ bɛlʒik]、la Suisse → en Suisse、l'Europe → en Europe [ɑ̃nøʁɔp] 须联诵）均用 en 并省略冠词；3）辅音开头的阳性单数国名用缩合冠词 au（le Sénégal → au Sénégal [o senegal]、le Brésil → au Brésil [o bʁezil]、le Maroc → au Maroc）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法与词汇 · 地区/国籍词的阴阳性变化与大小写规则",
+      "prompt": "Quelle phrase respecte correctement l'accord et l'usage des majuscules pour les nationalités et origines ?",
+      "prompt_zh": "",
+      "options": [
+        "Marion est Québécoise, et Pauline est Guyanaise.",
+        "À Dakar, un sénégalais parle français.",
+        "Marion est québécois, et Pauline est guyanais.",
+        "Marion est québécoise, et Pauline est guyanaise."
+      ],
+      "answer": 3,
+      "explanation": "1）在 être 后直接作表语形容词表示某国/某地籍贯时，首字母必须小写且随主语阴阳性变化：Marion 和 Pauline 均为女性，应写作 Marion est québécoise [kebekwaz]、Pauline est guyanaise [gɥijanɛz]；2）只有前面带冠词作专有名词指代“某国/某地人”时，首字母才必须大写（如本课例句 À Dakar, un Sénégalais ou une Sénégalaise parle français.）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 · aimer + 定冠词（表达爱好）与 parler + 语言名称",
+      "prompt": "Quelle phrase utilise correctement « aimer » (avec un article) et « parler » (suivi d'une langue) ?",
+      "prompt_zh": "",
+      "options": [
+        "Pauline aime la danse et elle parle français et espagnol.",
+        "Pauline aime danse et elle parle français et espagnol.",
+        "Pauline aime le danse et elle parle français et espagnol.",
+        "Pauline aime la danse et elle parle française et espagnole."
+      ],
+      "answer": 0,
+      "explanation": "1）用动词 aimer 表达喜爱某项运动或艺术活动（泛指整体概念）时，名词前必须使用定冠词（如 la danse [la dɑ̃s]、la lecture、la musique classique、le sport、le cinéma、la photo），其中 danse 为阴性名词（n.f.），故用 la danse；2）在 parler 后直接接语言名称时，不加冠词，且语言名称固定使用阳性单数形式（parler français, anglais et espagnol [ɛspaɲɔl]），不随说话人的性别变为阴性。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "词汇 · 名词 correspondant 的阴性形式",
+      "prompt": "Complétez avec le féminin de « correspondant » : Diouf cherche un correspondant. Pauline cherche une ___.",
+      "prompt_zh": "",
+      "placeholder": "例如：étudiante",
+      "acceptable_answers": [
+        "correspondante"
+      ],
+      "answer": "correspondante",
+      "explanation": "名词 correspondant [kɔʁɛspɔ̃dɑ̃]（笔友，词末 t 不发音）变为阴性时遵循一般规则在词尾加 -e，写作 correspondante [kɔʁɛspɔ̃dɑ̃t]（词尾清晰发出 [t] 音）。注意与同根阴性名词 correspondance [kɔʁɛspɔ̃dɑ̃s]（通信，书信）区分拼写。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法与词汇 · aller au cinéma 固定搭配与缩合冠词 au",
+      "prompt": "Complétez avec l'article contracté (à + le) : Je vais souvent ___ cinéma.",
+      "prompt_zh": "",
+      "placeholder": "例如：en",
+      "acceptable_answers": [
+        "au"
+      ],
+      "answer": "au",
+      "explanation": "本课迪伍夫的句子 “Je vais souvent au cinéma.” 中，cinéma [sinema] 是阳性单数名词（n.m.）。表示“去电影院”时，动词 aller 搭配介词 à，且 à 遇到阳性定冠词 le 必须缩合为 au（au = à + le），不可拆写作 *à le cinéma。频度副词 souvent [suvɑ̃]（经常，词末 t 不发音）置于变位动词 vais 之后。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "语法与词汇 · 重读人称代词 moi 加强语气与 Moi aussi",
+      "prompt": "Quelle phrase exprime correctement « Moi aussi, je suis étudiant » avec un pronom tonique ?",
+      "prompt_zh": "",
+      "options": [
+        "Je aussi, je suis étudiant.",
+        "Moi aussi, je suis étudiant.",
+        "Moi aussi suis étudiant.",
+        "Moi est étudiant aussi."
+      ],
+      "answer": 1,
+      "explanation": "在句首强调主语或接副词 aussi [osi]（也）表示“我也是”时，不能直接用主语人称代词 je，必须使用重读人称代词 moi [mwa]，构成 Moi aussi, je suis étudiant.（或对话中独立作答 Moi aussi.）；且句子本身的主语代词 je（je suis étudiant）仍须保留，不能省略主语，也不能把 moi 当作动词变位主语。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "词汇与交际 · beaucoup / un peu 与道别语 À bientôt !",
+      "prompt": "Lisez cet extrait du message de Marco : « J'aime beaucoup la lecture... Je parle portugais, espagnol, anglais et français (un peu). À bientôt ! » Quelle explication est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« beaucoup » signifie un peu, et « un peu » signifie très.",
+        "« À bientôt ! » s'utilise au début d'un message pour demander des nouvelles.",
+        "« beaucoup » signifie très/énormément, « un peu » signifie légèrement, et « À bientôt ! » sert à prendre congé.",
+        "« À bientôt ! » s'emploie uniquement le soir avant de dormir, comme « Bonne nuit »."
+      ],
+      "answer": 2,
+      "explanation": "1）beaucoup [boku]（词末 p 不发音）意为“很、非常、很多”（J'aime beaucoup... 我非常喜欢……）；2）un peu [œ̃ pø] 意为“一点儿、稍微”（表示只会说一点儿法语）；3）À bientôt ! [a bjɛ̃to]（bientôt 词末 t 不发音）是常用道别语，意为“回头见 / 不久见！”，邮件与日常口语均可使用。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "语音与词汇 · 高频易错词读音与词义辨析（Bruxelles / lecture / sœur）",
+      "prompt": "Quelle description de la prononciation, du genre et du sens des mots « Bruxelles », « lecture » et « sœur » est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Bruxelles se prononce [bʁysɛl] (x = [s]) ; « lecture » signifie l'action de lire ; « sœur » est féminin (une sœur) et se prononce [sœʁ].",
+        "Bruxelles se prononce [bʁyksɛl] (x = [ks]) ; « lecture » signifie l'action de lire ; « sœur » est féminin (une sœur) et se prononce [sœʁ].",
+        "Bruxelles se prononce [bʁysɛl] (x = [s]) ; « lecture » signifie une conférence ; « sœur » est féminin (une sœur) et se prononce [sœʁ].",
+        "Bruxelles se prononce [bʁysɛl] (x = [s]) ; « lecture » signifie l'action de lire ; « sœur » est masculin (un sœur) et le « r » final est muet."
+      ],
+      "answer": 0,
+      "explanation": "1）比利时首都 Bruxelles 是字母 x 发 [s] 音的典型特例，读作 [bʁysɛl]（不可按常规读成 *[bʁyksɛl]）；2）阴性名词 lecture [lɛktyʁ] 意为“阅读”（注意不要受英语假朋友干扰误解为“演讲”）；3）阴性名词 sœur [sœʁ] 意为“姐妹”（含连字 œ 的字母组合 œu 发 [œ]，词末 r 必须发音）。同时记住本课另一易错读音词 sport [spɔʁ]，其词末 t 不发音。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "阅读理解 · 笔友信息提取与双向匹配（DÉCOUVREZ 2）",
+      "prompt": "Sabine (30 ans, en Suisse, professeure de danse) cherche une correspondante de 25 à 35 ans. Luc (27 ans, à Paris) aime le sport, le rap et le cinéma. Avec qui correspondent-ils le mieux (Pauline : 31 ans, aime la danse, cherche une femme de 30 à 40 ans ; Diouf : aime le cinéma, cherche un ami en France ou au Canada ; Marion : cherche une amie en Europe ; Sandro : aime la photo) ?",
+      "prompt_zh": "",
+      "options": [
+        "Sabine → Marion ; Luc → Sandro",
+        "Sabine → Sandro ; Luc → Pauline",
+        "Sabine → Antoine ; Luc → Marion",
+        "Sabine → Pauline ; Luc → Diouf"
+      ],
+      "answer": 3,
+      "explanation": "逐项比对双方条件：1）波丽娜（Pauline）31 岁，非常喜欢舞蹈（J'aime beaucoup la danse），且寻找 30 至 40 岁的女性笔友（une correspondante de 30 à 40 ans），Sabine 30 岁、教舞蹈、寻 25–35 岁女性，两人双向契合；2）迪伍夫（Diouf）经常去电影院（Je vais souvent au cinéma），且寻找一位在法国或加拿大的男性笔友（un correspondant en France ou au Canada），Luc 住在法国巴黎且热爱电影，两人双向契合。而 Marion 只找欧洲女性朋友（une amie en Europe），Sandro 为男性且兴趣是摄影。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 国籍/地区形容词阴阳性听辨",
+      "prompt": "Écoutez l'audio. La personne qui parle est-elle un homme ou une femme ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 04.mp3",
+        "start": 40.9,
+        "end": 42.85
+      },
+      "transcript": "Je suis québécoise.",
+      "options": [
+        "Un homme (masculin)",
+        "Une femme (féminin)"
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “Je suis québécoise.”（我是魁北克人）。主语 je 与动词 suis 均不体现性别，辨别关键在于形容词词尾：阴性形式 québécoise [kebekwaz] 词尾发出了清晰的 [z] 音，而阳性形式 québécois [kebekwa] 结尾的 s 不发音，因此说话人是女性（阴性）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 波丽娜（Pauline）个人信息与寻友条件",
+      "prompt": "Écoutez la présentation de Pauline. Quelle information est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 04.mp3",
+        "start": 57.15,
+        "end": 76.85
+      },
+      "transcript": "Bonjour, je m'appelle Pauline et j'ai 31 ans. Je suis guyanaise : j'habite à Cayenne. Je suis secrétaire. Je cherche une correspondante de 30 à 40 ans. Je parle français, anglais et espagnol. J'aime beaucoup la danse.",
+      "options": [
+        "Elle a 31 ans, elle habite à Lausanne, elle est boulangère et elle aime beaucoup la photo.",
+        "Elle a 31 ans, elle habite à Cayenne, elle est secrétaire, elle cherche un correspondant de 30 à 40 ans et elle aime beaucoup la danse.",
+        "Elle a 21 ans, elle habite à Cayenne, elle parle français, anglais et portugais et elle aime la musique classique.",
+        "Elle a 31 ans, elle habite à Cayenne, elle est secrétaire, elle cherche une correspondante de 30 à 40 ans et elle aime beaucoup la danse."
+      ],
+      "answer": 3,
+      "explanation": "录音关键信息逐项核对：1）年龄与城市：j'ai 31 ans [ʒe tʁɑ̃teœ̃nɑ̃]（31 岁，注意 trente et un ans 连读与联诵）、Je suis guyanaise [gɥijanɛz] : j'habite à Cayenne [kajɛn]；2）职业：Je suis secrétaire [səkʁetɛʁ]（秘书）；3）寻友要求：une correspondante de 30 à 40 ans（女性笔友，词尾 -te 发 [t] 音）；4）语言与爱好：会讲法语、英语和西班牙语（espagnol [ɛspaɲɔl]），非常喜欢舞蹈（la danse [la dɑ̃s]）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 桑德罗（Sandro）个人信息解码",
+      "prompt": "Écoutez la présentation de Sandro. Quelle information est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 04.mp3",
+        "start": 80.5,
+        "end": 91.45
+      },
+      "transcript": "Je m'appelle Sandro et j'habite en Suisse, à Lausanne. J'ai 22 ans. Je suis boulanger. J'aime la photo.",
+      "options": [
+        "Il habite en Suisse, à Genève, il a 22 ans, il est boulanger et il aime la photo.",
+        "Il habite en Suisse, à Lausanne, il a 32 ans, il est boulanger et il aime la photo.",
+        "Il habite en Suisse, à Lausanne, il a 22 ans, il est boulanger et il aime la photo.",
+        "Il habite en Suisse, à Lausanne, il a 22 ans, il est secrétaire et il aime la danse."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “Je m'appelle Sandro et j'habite en Suisse, à Lausanne. J'ai 22 ans. Je suis boulanger. J'aime la photo.”：他住在瑞士洛桑（en Suisse [ɑ̃ sɥis], à Lausanne [a lozan]），今年 22 岁（vingt-deux ans [vɛ̃tdøzɑ̃]，deux 与 ans 联诵发 [z] 音），职业是面包师（boulanger [bulɑ̃ʒe]，词末 r 不发音），爱好是摄影（J'aime la photo [ʒɛm la foto]）。"
+    }
+  ]
+}

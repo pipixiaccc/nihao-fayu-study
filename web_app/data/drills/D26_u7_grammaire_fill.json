@@ -1,0 +1,314 @@
+{
+  "id": "D26_u7_grammaire_fill",
+  "order": 26,
+  "category": "grammar",
+  "unit": "Unité 7",
+  "title": "易混语法纯填空营 · 副代词 en / 数量副词 / tout / 介词 en 与原因表达",
+  "subtitle": "直击 Unité 7 高频失分点 · 告别数量词后加冠词、tout 性数混淆与 penser à/de 误代",
+  "description": "专攻 Unité 7 核心难点：préférer A à B 与 préféré(e) 形容词配合、数量副词（beaucoup/peu/un peu/trop/assez + de）零冠词规则、副代词 en（含数量词保留与否定句位置）、代词 ça、ne... plus、pourquoi / parce que、tout（泛指形容词与泛指代词性数及读音对比）、penser de + 物 (en) vs 人 (de + 重读代词)、arrêter de、否定命令式直宾代词位置、以及 L28 介词 en 零冠词与度假地点表达。",
+  "lesson_ids": [
+    "L25",
+    "L26",
+    "L27",
+    "L28"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "注释 1 · 过去分词 préféré 用作形容词的性数配合",
+      "prompt": "Le cinéma et la lecture sont mes activités ___ le week-end.",
+      "prompt_zh": "请用第 25 课形容词 préféré（最喜欢的）配合阴性复数名词 activités 填空",
+      "placeholder": "输入带性数配合的形容词",
+      "acceptable_answers": [
+        "préférées"
+      ],
+      "answer": "préférées",
+      "speak_text": "Le cinéma et la lecture sont mes activités préférées le week-end.",
+      "explanation": "根据 Leçon 25 注释 1：préféré 是动词 préférer 的过去分词，用作形容词时意为“最受喜爱的”，必须与被修饰名词保持性、数一致。activité 为阴性名词（une activité），复数 mes activités 为阴性复数，故词尾须加 -es，写作 préférées [pʁefeʁe]（注意两个 e 上均有闭音符 é，后加 -es 不发音）。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "注释 2 · préférer A à B 结构与缩合冠词 au",
+      "prompt": "Après le dîner, je préfère le thé ___ café.",
+      "prompt_zh": "请填入“préférer A à B（喜欢 A 胜过 B）”结构中连接阳性单数名词 café 所需的缩合冠词（1 个词）",
+      "placeholder": "à / au / aux",
+      "acceptable_answers": [
+        "au"
+      ],
+      "answer": "au",
+      "speak_text": "Après le dîner, je préfère le thé au café.",
+      "explanation": "根据 Leçon 25 注释 2，表达“喜欢 A 胜过 B（A、B 均为名词）”固定结构为 préférer A à B。因为 café 是阳性单数名词（le café），介词 à 与定冠词 le 必须缩合为 au [o]：je préfère le thé au café（若接人名则不带冠词，如 Elle préfère Paul à André.）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "语法 1 · 数量副词 un peu de + 不可数名词（零冠词）",
+      "prompt": "Dans mon café noir, je prends toujours un peu ___ sucre, mais pas de lait.",
+      "prompt_zh": "请填入数量副词短语“un peu ... + 不可数名词”中间所需的介词（1 个词）",
+      "placeholder": "de / du / le",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Dans mon café noir, je prends toujours un peu de sucre, mais pas de lait.",
+      "explanation": "根据 Leçon 25 语法 1，表示“一点儿（不可数名词）”用“un peu de + 名词”，其间固定用介词 de（元音或哑音 h 前用 d'），**绝不再加部分冠词** du / de la（切勿误写作 *un peu du sucre）。类似地：beaucoup de、peu de、trop de、assez de 后面名词前一律不带冠词。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "语法 2 · 副代词 en 替代“de + 名词”并保留数量词（可指人）",
+      "prompt": "– Tu as beaucoup d'amis à Albi ? – Oui, j'___ ai beaucoup !",
+      "prompt_zh": "请填入替代上文“d'amis”的副代词，置于变位动词前并保留句尾的数量副词 beaucoup（1 个词）",
+      "placeholder": "en / les / y",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "speak_text": "– Tu as beaucoup d'amis à Albi ? – Oui, j'en ai beaucoup !",
+      "explanation": "根据 Leçon 25 语法 2：当遇到“数量词（基数词、beaucoup、un peu 等）+ (de) + 名词”时，副代词 **en** 代替“(de) + 名词”放在动词之前（此处 je 在元音前省音为 j'en ai），而数量副词 beaucoup **保留在原位**。特别注意：这种带数量词的 en 用法**也可以指代人**（如 j'en ai trois / j'en ai beaucoup）。必考联诵：j'en‿ai 读作 [ʒɑ̃n‿e]！"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "语法 4 · 否定结构 ne... plus（不再……）与副代词 en 连用",
+      "prompt": "J'ai fait beaucoup de tennis avant, mais aujourd'hui, je n'en fais ___.",
+      "prompt_zh": "请填入与 ne 搭配构成“不再……”（ne ... plus）的否定副词，表示“现在不再打了”（1 个词）",
+      "placeholder": "填入表示“不再”的副词",
+      "acceptable_answers": [
+        "plus"
+      ],
+      "answer": "plus",
+      "speak_text": "J'ai fait beaucoup de tennis avant, mais aujourd'hui, je n'en fais plus.",
+      "explanation": "根据 Leçon 25 语法 4，否定结构 ne... plus 表示“不再……”，ne 和 plus 夹住“代词 + 变位动词”（je n'en fais plus）。语音重点：在表示“不再”且位于句末或辅音前时，plus 词尾的字母 s 不发音，整句读作 [ʒə nɑ̃ fɛ ply]。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "语法 3 · 代词 ça 指代动词不定式短语",
+      "prompt": "– Tu aimes aller au cinéma le dimanche ? – Ah oui, j'adore ___ !",
+      "prompt_zh": "请填入第 25 课重点指示代词（cela 的口语缩略形式），指代“周日去看电影”这件事（1 个词）",
+      "placeholder": "ça / le / en",
+      "acceptable_answers": [
+        "ça"
+      ],
+      "answer": "ça",
+      "speak_text": "– Tu aimes aller au cinéma le dimanche ? – Ah oui, j'adore ça !",
+      "explanation": "根据 Leçon 25 语法 3：ça [sa] 是指示代词 cela 的口语缩略词（注意必须带软音符 ç），既可以指代前文的名词，也可以指代整个动词不定式短语（如 aller au cinéma le dimanche）。注意表示喜好某事或某物本身（不带 de）时用 j'adore ça / je déteste ça，而不用副代词 en。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "语法 1 · 原因连词 parce que 回答 pourquoi",
+      "prompt": "– Pourquoi est-ce que tu habites à la campagne ? – ___ la vie en ville est trop bruyante.",
+      "prompt_zh": "请填入回答“pourquoi”原因提问所需的连词（2 个词）",
+      "placeholder": "填入“因为”对应的法语连词",
+      "acceptable_answers": [
+        "Parce que",
+        "parce que"
+      ],
+      "answer": "Parce que",
+      "speak_text": "– Pourquoi est-ce que tu habites à la campagne ? – Parce que la vie en ville est trop bruyante.",
+      "explanation": "根据 Leçon 26 语法 1：提问原因用 pourquoi [puʁkwa]，回答原因必须用连词 **parce que** [paʁs kə]（两个词，遇元音或哑音 h 开头词须省音为 parce qu'）。切勿将提问词 pourquoi 与回答词 parce que 混用，也不可把 parce que 误连写为一词。另外 la vie 阴性，故 bruyant 配合为 bruyante [bʁɥijɑ̃t]。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "语法 2 · pas assez de + 复数名词（否定句中仍不带冠词）",
+      "prompt": "Cet appartement est trop petit et il n'y a pas assez ___ placards.",
+      "prompt_zh": "请填入“pas assez ... + 复数名词”中间所需的介词（注意表数量后名词前不带冠词，1 个词）",
+      "placeholder": "de / des / les",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Cet appartement est trop petit et il n'y a pas assez de placards.",
+      "explanation": "根据 Leçon 26 语法 2《请注意》：无论肯定句还是否定句，在“beaucoup / un peu / peu / trop / assez + de + 名词”结构中，只用介词 **de**（元音前 d'），后面的名词前一律不带冠词（切忌在复数名词 placards 前误写 *pas assez des placards）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "语法 3 · 泛指形容词 tout 的阴性复数配合 (toutes)",
+      "prompt": "___ mes amies sont parties en vacances au bord de la mer.",
+      "prompt_zh": "请用泛指形容词 tout 配合阴性复数名词词组 mes amies 填空（1 个词）",
+      "placeholder": "Tout / Toute / Tous / Toutes",
+      "acceptable_answers": [
+        "Toutes",
+        "toutes"
+      ],
+      "answer": "Toutes",
+      "speak_text": "Toutes mes amies sont parties en vacances au bord de la mer.",
+      "explanation": "根据 Leçon 26 语法 3：tout 用作泛指形容词时置于“限定词 + 名词”前，必须与名词性数一致（tout / toute / tous / toutes）。amies（女性朋友）是阴性复数，故用 Toutes [tut]（切勿忽略阴性 -e- 误写为 *Tous mes amies）。另外 mes‿amies 必须联诵 [mez‿ami]，且 parties 与阴性复数主语配合。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "语法 3 · 泛指代词 tous 作同位语及特殊发音 [tus]",
+      "prompt": "– Tu as invité tes collègues au dîner ? – Oui, ils viennent ___ ce soir !",
+      "prompt_zh": "请用泛指代词 tout 配合阳性复数主语 ils 填空，表示“他们全都来”（1 个词）",
+      "placeholder": "tout / tous / toutes",
+      "acceptable_answers": [
+        "tous"
+      ],
+      "answer": "tous",
+      "speak_text": "– Tu as invité tes collègues au dîner ? – Oui, ils viennent tous ce soir !",
+      "explanation": "根据 Leçon 26 语法 3：tout 用作泛指代词指“所有的人”时，阳性复数写作 **tous**。发音黄金对比：tous 作**泛指形容词**放在名词前（如 tous nos amis）时词尾 s 不发音，读作 [tu]；而作**泛指代词**（如 ils viennent tous / je les connais tous）时，词尾 s **必须读出清音 [s]**，即 [tus]！"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "注释 5 · penser de + 人称代词（不能用 en，须用 de + 重读代词）",
+      "prompt": "Notre nouvelle directrice est arrivée hier : que penses-tu ___ ?",
+      "prompt_zh": "请用“介词 de + 重读人称代词”代替“de notre nouvelle directrice（对她）”填空（注意省音）",
+      "placeholder": "例如：d'...",
+      "acceptable_answers": [
+        "d'elle"
+      ],
+      "answer": "d'elle",
+      "speak_text": "Notre nouvelle directrice est arrivée hier : que penses-tu d'elle ?",
+      "explanation": "Leçon 26 注释 5 超级重点对照！① 当询问对**事物或事件**的看法时（penser de + 物/事），用副代词 **en** 替代，如 Qu'est-ce qu'elle en pense ?；② 但当 de 后面的宾语**指代人**时（penser de + 人），**绝不能用 en**，必须用“**de + 重读人称代词**”（de lui / d'elle / d'eux / d'elles）。此处 directrice 为女性单数，de 在元音前省音，故填 d'elle [dɛl]。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "注释 3 · 动词短语 arrêter de + 动词不定式（停止做某事）",
+      "prompt": "La pause-café est finie : arrêtez ___ parler des vacances et au travail !",
+      "prompt_zh": "请填入“arrêter ... + 动词不定式”（停止做某事）所需的介词（1 个词）",
+      "placeholder": "de / à / pour",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "La pause-café est finie : arrêtez de parler des vacances et au travail !",
+      "explanation": "根据 Leçon 27 注释 3：表示“停止做某事”固定结构为 **arrêter de + 动词不定式**（如 arrêtez de rêver / elle a arrêté d'écrire）。切勿漏掉介词 de，也不可误用介词 *à。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "语法 2 · 否定命令式中的直接宾语人称代词 COD (ne la ... pas)",
+      "prompt": "Cette photo de famille est à Claire : ne ___ laisse pas sur la table du café !",
+      "prompt_zh": "请填入代替阴性单数直宾“cette photo”的直接宾语人称代词 COD，置于否定命令式动词前（1 个词）",
+      "placeholder": "la / le / lui",
+      "acceptable_answers": [
+        "la"
+      ],
+      "answer": "la",
+      "speak_text": "Cette photo de famille est à Claire : ne la laisse pas sur la table du café !",
+      "explanation": "根据 Leçon 27 语法 2：在**否定命令式**中，直接宾语人称代词（COD）位于否定副词 ne 之后、变位动词之前（不加连字符）。photo 是阴性单数名词（une photo），且 laisser 为直接及物动词（laisser quelque chose），因此代替 cette photo 须用阴性单数 COD 代词 **la**，写作 ne la laisse pas [nə la lɛs pa]。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L28",
+      "lesson_code": "Leçon 28",
+      "knowledge_point": "注释 2 · 介词 en + 无冠词名词表示度假方式（en famille）",
+      "prompt": "En juillet, ils partent toujours ___ famille dans le Cantal.",
+      "prompt_zh": "请填入第 28 课重点介词，与无冠词名词 famille 搭配表示“全家一起”（1 个词）",
+      "placeholder": "en / à / avec",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "speak_text": "En juillet, ils partent toujours en famille dans le Cantal.",
+      "explanation": "根据 Leçon 28 注释 2：介词 **en** 可引导表示方式、形式或处境的短语（en famille, en couple, en groupe organisé, en camping, en location, en pourcentages），以及月份（en mai, en juillet, en août）。核心铁律：**介词 en 后的宾语名词无论单复数，一律不带冠词**！"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L28",
+      "lesson_code": "Leçon 28",
+      "knowledge_point": "课文表达 · 度假地点介词搭配 (à la mer / à la montagne)",
+      "prompt": "En août, j'adore me baigner : je pars toujours en vacances ___ mer.",
+      "prompt_zh": "请填入“去海边（à + 定冠词）”所需的介词与定冠词（2 个词）",
+      "placeholder": "à la / en / au",
+      "acceptable_answers": [
+        "à la"
+      ],
+      "answer": "à la",
+      "speak_text": "En août, j'adore me baigner : je pars toujours en vacances à la mer.",
+      "explanation": "Leçon 28 民意调查重点地理搭配对比：用 **à la / à l'** 的地点包括 **à la mer**（去海边）、**à la campagne**（去乡下）、**à la montagne**（去山里）、**à l'hôtel**（住酒店）、**à l'étranger**（去国外）；而用 **en（不加冠词）** 的则是 **en ville**（在城里）、**en France**（在法国）、**en camping**（去露营）。"
+    },
+    {
+      "id": "Q16",
+      "type": "choice",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "语法辨析 · 数量副词零冠词、副代词 en、ne... plus 与 ça 综合",
+      "prompt": "Dans quelle option les expressions de quantité, les pronoms « en » et « ça » ainsi que « ne... plus » sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "– Vous lisez beaucoup des romans ? – Oui, j'en lis beaucoup, mais je n'achète plus des journaux ; et aller au cinéma, j'adore en !",
+        "– Vous lisez beaucoup de romans ? – Oui, j'en lis beaucoup, mais je n'achète plus de journaux ; et aller au cinéma, j'adore ça !",
+        "– Vous lisez beaucoup de romans ? – Oui, je lis en beaucoup, mais je ne plus achète de journaux ; et aller au cinéma, j'adore il !",
+        "– Vous lisez beaucoup du romans ? – Oui, j'ai en beaucoup, mais je n'achète pas plus de journaux ; et aller au cinéma, j'en déteste !"
+      ],
+      "answer": 1,
+      "speak_text": "– Vous lisez beaucoup de romans ? – Oui, j'en lis beaucoup, mais je n'achète plus de journaux ; et aller au cinéma, j'adore ça !",
+      "explanation": "四大考点一次性通关：① 数量副词（beaucoup / un peu / peu / trop / assez）后只接介词 **de**（元音前 d'），后面名词前绝不加冠词（beaucoup de romans，排除 *des romans / *du romans）；② 副代词 **en** 必须放在相关变位动词之前，数量词留在后面（j'en lis beaucoup，非 *je lis en 或 *j'ai en）；③ **ne... plus** 中 ne 和 plus 夹住变位动词（je n'achète plus，非 *je ne plus achète 或 *ne... pas plus），且否定后不定冠词降格为介词 **de**（plus de journaux，非 *plus des）；④ 指代名词或动词不定式短语（如 aller au cinéma）作直接宾语时，必须用指示代词 **ça**（j'adore ça，绝不能用副代词 *en 或主格代词 *il 替代，如 *j'adore en / *j'adore il / *j'en déteste）。"
+    },
+    {
+      "id": "Q17",
+      "type": "choice",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "语法辨析 · tout（形容词 vs 代词）、tout le monde 与 gens 特殊阴阳性综合",
+      "prompt": "Dans quelle option l'accord de « tout », « tout le monde » et « gens » est-il entièrement correct ?",
+      "prompt_zh": "",
+      "options": [
+        "Tout le monde se connaissent ici. Toute sa famille vit en France, tous ses amies sont là et les vieux gens sont sympas.",
+        "Tout le monde connaît les gens sots. Tout sa famille part en voyage, toutes les filles aiment ce film et je les connais tout.",
+        "Tout le monde se connaît ici. Toute sa famille vit à Albi, toutes ses amies aiment le calme, les vieilles gens parlent ensemble, et ses voisins, je les connais tous.",
+        "Tout le monde sont là ! Toutes sa famille aime la mer, tous nos amis viennent ce soir et elles aiment tout ce chanteur."
+      ],
+      "answer": 2,
+      "speak_text": "Tout le monde se connaît ici. Toute sa famille vit à Albi, toutes ses amies aiment le calme, les vieilles gens parlent ensemble, et ses voisins, je les connais tous.",
+      "explanation": "逐一排查三大超高频陷阱：① **tout le monde** 作主语时谓语永远用**第三人称单数**（Tout le monde se connaît / est là，排除 *se connaissent / *sont là）；② **tout** 的性数配合：sa famille（f.sg.）用 **Toute**（非 *Tout / *Toutes），ses amies（f.pl.）用 **toutes**（非 *tous），作代词指代阳性复数邻居 ses voisins 用 **tous**（读 [tus]，非 *tout），指代阴性复数 elles 用 **toutes**（非 *tout）；③ **gens** 的特殊阴阳性（L26 注释 4）：紧靠 gens **前面**的形容词按**阴性复数**配合（les vieilles gens，非 *les vieux gens），而位于 gens 后面或作表语时则按阳性复数（les gens sots / sont sympas）。"
+    },
+    {
+      "id": "Q18",
+      "type": "choice",
+      "lesson_id": "L28",
+      "lesson_code": "Leçon 28",
+      "knowledge_point": "综合辨析 · L28 介词 en 零冠词规则、地点搭配与形容词性数配合",
+      "prompt": "Quelle phrase emploie correctement les prépositions de lieu et de temps ainsi que l'accord des adjectifs ?",
+      "prompt_zh": "",
+      "options": [
+        "En août, nous partons en famille à la mer, mais nos amis dorment à l'hôtel en ville pour les activités culturelles et sportives.",
+        "Dans l'août, nous partons en la famille à la mer, mais nos amis dorment en l'hôtel à ville pour les activités culturels.",
+        "En le juillet, ils vont en camping à la montagne avec des amis, et sa sœur préfère les activités sportifs en France.",
+        "Au mois août, nous partons en groupe organisé chez des amis à la campagne, et ils donnent les chiffres en les pourcentages."
+      ],
+      "answer": 0,
+      "speak_text": "En août, nous partons en famille à la mer, mais nos amis dorment à l'hôtel en ville pour les activités culturelles et sportives.",
+      "explanation": "全面掌握 Leçon 28 核心搭配：① 月份前用介词 **en** 且不加冠词（en août / en juillet，非 *Dans l'août / *En le juillet / *Au mois août）；② 介词 **en** 后的名词不论单复数均不带冠词（en famille、en ville、en pourcentages、en groupe organisé，排除 *en la famille / *en les pourcentages）；③ 地点固定搭配：à la mer / à la campagne / à la montagne / à l'hôtel（非 *en l'hôtel / *à ville）；④ 形容词阴性配合：activités 为阴性复数，故 culturel → culturelles（双写 l 加 -es，非 *culturels），sportif → sportives（f 变 v 加 -es，非 *sportifs）。"
+    }
+  ]
+}

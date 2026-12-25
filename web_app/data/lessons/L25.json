@@ -1,0 +1,873 @@
+{
+  "id": "L25",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 7 · Un peu, beaucoup, passionnément...",
+  "unit_zh": "一点儿，非常，特别……",
+  "code": "Leçon 25",
+  "title_fr": "Enquête",
+  "title_zh": "街头调查",
+  "book_pages": [
+    132,
+    135
+  ],
+  "page_images": [
+    {
+      "book_page": 132,
+      "pdf_page": 140,
+      "label": "P.132"
+    },
+    {
+      "book_page": 133,
+      "pdf_page": 141,
+      "label": "P.133"
+    },
+    {
+      "book_page": 134,
+      "pdf_page": 142,
+      "label": "P.134"
+    },
+    {
+      "book_page": 135,
+      "pdf_page": 143,
+      "label": "P.135"
+    }
+  ],
+  "audio_refs": [
+    "085",
+    "086"
+  ],
+  "pages": [
+    {
+      "book_page": 132,
+      "pdf_page": 140,
+      "label": "P.132 · 调查问卷 / 词汇表 / 注释",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "QUESTIONNAIRE",
+          "title_zh": "调查问卷",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Sexe : ☐ H ☐ F\nÂge : ☐ 18/25  ☐ 36/50\n      ☐ 26/35  ☐ 51 et +",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Faites-vous du sport ?",
+              "zh": "",
+              "subitems": [
+                "☐ oui (☐ un peu ☐ beaucoup)  ☐ non"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Le week-end, vous sortez...",
+              "zh": "",
+              "subitems": [
+                "☐ beaucoup  ☐ un peu  ☐ pas du tout"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Avec qui sortez-vous ?",
+              "zh": "",
+              "subitems": [
+                "☐ avec votre famille  ☐ avec des amis"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Quelles sont vos activités préférées ?",
+              "zh": "",
+              "subitems": [
+                "☐ le cinéma",
+                "☐ le théâtre",
+                "☐ l'opéra",
+                "☐ les musées"
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "Que préférez-vous ?",
+              "zh": "",
+              "subitems": [
+                "☐ lire (un livre, un journal, un magazine)",
+                "☐ regarder la télévision",
+                "☐ aller sur Internet"
+              ]
+            },
+            {
+              "num": "7",
+              "fr": "Avec vos amis, où préférez-vous dîner ?",
+              "zh": "",
+              "subitems": [
+                "☐ chez vous/eux  ☐ au restaurant"
+              ]
+            },
+            {
+              "num": "8",
+              "fr": "Et après, où sortez-vous, en général ?",
+              "zh": "",
+              "subitems": [
+                "☐ dans les bars  ☐ dans les discothèques"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L25_p132_1.jpg",
+              "caption": "街头调查问卷表单"
+            },
+            {
+              "src": "/assets/crops/L25_p132_2.jpg",
+              "caption": "街头问卷调查场景插图"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 25 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L25_V01",
+              "word": "activité",
+              "speak": "activité",
+              "pos": "n.f.",
+              "zh": "活动",
+              "start": 2.86,
+              "end": 3.88
+            },
+            {
+              "id": "L25_V02",
+              "word": "adorer",
+              "speak": "adorer",
+              "pos": "v.t.",
+              "zh": "热爱，爱慕，宠爱；〈俗〉喜爱",
+              "start": 4.8,
+              "end": 5.94
+            },
+            {
+              "id": "L25_V03",
+              "word": "aujourd'hui",
+              "speak": "aujourd'hui",
+              "pos": "adv.",
+              "zh": "今天",
+              "start": 7.42,
+              "end": 8.44
+            },
+            {
+              "id": "L25_V04",
+              "word": "détester",
+              "speak": "détester",
+              "pos": "v.t.",
+              "zh": "厌恶，憎恨",
+              "start": 9.62,
+              "end": 10.64
+            },
+            {
+              "id": "L25_V05",
+              "word": "discothèque",
+              "speak": "discothèque",
+              "pos": "n.f.",
+              "zh": "迪斯科舞厅",
+              "start": 12.16,
+              "end": 13.28
+            },
+            {
+              "id": "L25_V06",
+              "word": "Internet",
+              "speak": "Internet",
+              "pos": "n.m.",
+              "zh": "因特网",
+              "start": 14.64,
+              "end": 15.32
+            },
+            {
+              "id": "L25_V07",
+              "word": "préféré(e)",
+              "speak": "préféré, préférée",
+              "pos": "adj.",
+              "zh": "最受人喜爱的",
+              "start": 16.94,
+              "end": 17.92
+            },
+            {
+              "id": "L25_V08",
+              "word": "préférer",
+              "speak": "préférer",
+              "pos": "v.t.",
+              "zh": "更喜欢，偏爱",
+              "start": 18.48,
+              "end": 20.12
+            },
+            {
+              "id": "L25_V09",
+              "word": "questionnaire",
+              "speak": "questionnaire",
+              "pos": "n.m.",
+              "zh": "调查问卷",
+              "start": 22.12,
+              "end": 23.76
+            },
+            {
+              "id": "L25_V10",
+              "word": "sexe",
+              "speak": "sexe",
+              "pos": "n.m.",
+              "zh": "性别",
+              "start": 25.24,
+              "end": 26.76
+            },
+            {
+              "id": "L25_V11",
+              "word": "théâtre",
+              "speak": "théâtre",
+              "pos": "n.m.",
+              "zh": "剧场；戏剧；戏剧艺术",
+              "start": 27.56,
+              "end": 28.4
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Quelles sont vos activités préférées ? 您最喜欢哪些活动？",
+              "paragraphs": [
+                "préféré是动词préférer的过去分词，在这里用作形容词，意为“最受人喜爱的”，因此它要与被修饰的名词activités 进行性数形式的配合，又如："
+              ],
+              "examples": [
+                {
+                  "fr": "Voici mon roman préféré.",
+                  "zh": "这是我最喜欢的小说。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Que préférez-vous ? 您更喜欢什么？",
+              "paragraphs": [
+                "■ “préférer + 动词不定式”意为“宁愿做某事，更爱做某事”，例如：",
+                "■ “préférer A à B”意为“喜欢A甚于B，宁愿要A而不要B”，例如：",
+                "请注意：这里A 和B都是名词。"
+              ],
+              "examples": [
+                {
+                  "fr": "Le week-end, je préfère aller à la campagne.",
+                  "zh": "周末我更喜欢去乡下。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle préfère Paul à André.",
+                  "zh": "她宁愿要保罗而不要安德烈。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Je préfère le café au thé.",
+                  "zh": "我喜欢咖啡胜过茶。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 133,
+      "pdf_page": 141,
+      "label": "P.133 · 初识 / 语法",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Les loisirs des Français",
+          "title_zh": "法国人的闲暇活动",
+          "audio_files": [
+            "085.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Regardez le dessin (p.132). Dites ce que fait la femme.",
+              "zh": "观察第132页的图。这位女士在做什么？",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Quelles questions est-ce qu'on pose à une personne pour connaître ses goûts ? Comparez avec le questionnaire.",
+              "zh": "为了解一个人的喜好，你会向他提哪些问题？和前面的调查表进行比较。",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Écoutez le dialogue. Trouvez les réponses données. (▶ 85)",
+              "zh": "听对话录音。找出被调查者的回答。",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Lisez les phrases et dites ce que remplacent en et ça.",
+              "zh": "读句子，找出en和ça代替的内容是什么。",
+              "subitems": [
+                "a J'ai fait du sport, mais aujourd'hui, non... je n'en fais plus.",
+                "b J'aime beaucoup le cinéma... (...) Mais l'opéra et les musées, non... Je déteste ça !"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L25_p133_1.jpg",
+              "caption": "男子在吊床中阅读照片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1 La fréquence et la quantité",
+          "title_zh": "频率和数量",
+          "audio_files": [],
+          "paragraphs": [
+            "副词beaucoup 和peu都可以表示频率和数量，其主要用法有两种：",
+            "■ 动词+ beaucoup/peu/un peu，修饰动词，说明程度：",
+            "• beaucoup 表示“很，非常”，如：",
+            "J'aime beaucoup ce livre. 我很喜欢这本书。",
+            "Elle sort beaucoup en ce moment. 现在她经常外出。",
+            "Il mange beaucoup. 他吃得很多。",
+            "• peu表示“不大，不太”，如：",
+            "Il aime peu la musique classique. 他不太喜欢古典音乐。",
+            "Mon père boit peu. 我父亲酒喝得不多。",
+            "Je le vois très peu cette année. 我今年很少见到他。",
+            "• un peu表示“一点儿，有点儿，有些，少许，稍微”，如：",
+            "Elle est un peu fatiguée. 她有点儿累了。",
+            "Attendez un peu. 请稍等片刻。",
+            "Je sors un peu le soir avec mes amis. 我晚上有时和朋友们一起出去。",
+            "■ “beaucoup/peu/un peu + de + 名词”，说明名词的数量：",
+            "• beaucoup de表示“很多的”，如：",
+            "J'ai beaucoup de livres anglais. 我有很多英文书。",
+            "Elle fait beaucoup de sport. 她经常进行体育运动。",
+            "• peu de表示“不多的，少的”，如：",
+            "Elle a peu d'amis. 她朋友不多。",
+            "Je fais peu de ski. 我很少滑雪。",
+            "• un peu de表示“少量的，一点点的”，如：",
+            "Il faut mettre un peu de sucre dans le café. 应该在咖啡里放点糖。",
+            "Tu as besoin d'un peu de patience. 你需要一点点耐心。"
+          ],
+          "items": [],
+          "tips": [
+            "请注意：beaucoup de和peu de后面既可以接可数名词，也可以接不可数名词；而 un peu de后面通常接不可数名词。如：Elle a beaucoup d'amis. 她有很多朋友。 / Elle a beaucoup d'argent. 她有很多钱。 / Il y a peu d'élèves dans cette salle de classe. 这间教室里学生不多。 / Il y a peu d'eau dans cette bouteille. 这个瓶子里的水不多。 / Allons, un peu de courage ! 来吧，勇敢一点！"
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 134,
+      "pdf_page": 142,
+      "label": "P.134 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2 Le pronom en",
+          "title_zh": "副代词en",
+          "audio_files": [],
+          "paragraphs": [
+            "代词en的基本用法是代替“de + 名词”的结构，一般指代物，其位置与间接宾语人称代词相同（参见第21课语法③）。本课主要学习以下两种用法：",
+            "■ 代替“部分冠词+名词”，如：",
+            "– Vous faites de la natation ? 您游泳吗？",
+            "– Non, je n'en fais pas. 不，我不游泳。",
+            "– Tu veux du pain ? 你想要面包吗？",
+            "– Non, je n'en veux pas. 不，我不想要。",
+            "– Vous prenez des légumes ? 您吃蔬菜吗？",
+            "– Oui, j'en prends. 是的，我吃。",
+            "■ 遇到“数量词（基数词、数量副词等）+ (de) +名词”时，en代替“(de)+名词”，数量词保留。这种用法也可以指代人。如：",
+            "– Tu as beaucoup de cours ? 你有很多课吗？",
+            "– Oui, j'en ai beaucoup. 是的，我有很多。",
+            "– Tu vas acheter combien de robes ? 你要买几条裙子？",
+            "– Je vais en acheter deux. 我要买两条。",
+            "– Je prends un kilo de farine ? 我买一公斤面粉吗？",
+            "– Oui, prends-en un kilo. 是的，买一公斤。",
+            "– Est-ce que tu as des frères ? 你有兄弟吗？",
+            "– Oui, j'en ai trois. 是的，我有三个。"
+          ],
+          "items": [],
+          "tips": [
+            "请注意：在回答中，en代替的只是“(de)+名词”，位于相关动词之前（肯定形式的命令式中，由连字符“-”引导，位于动词之后），但是数量词还是在应有的位置上。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "3 Le pronom ça",
+          "title_zh": "代词 ça",
+          "audio_files": [],
+          "paragraphs": [
+            "ça是指示代词cela的缩略词，口语中经常出现，表示“这个，那个”，主要有两种用法：",
+            "■ 代替名词，如：",
+            "Le chocolat ? Oui, j'aime ça. 巧克力吗？我喜欢。",
+            "Donne-moi ça. 给我这个。",
+            "■ 代替一个不定式的句子，如：",
+            "Dîner dans un restaurant italien ? J'adore ça ! 去意大利餐厅吃晚饭？我喜欢！",
+            "Aller jouer au foot ? Non, je n'aime pas beaucoup ça. 去踢足球？这个我不太喜欢。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "4 La négation ne... plus",
+          "title_zh": "否定形式 ne... plus",
+          "audio_files": [],
+          "paragraphs": [
+            "ne... plus表示“不再……”，其用法与ne... pas相同，ne 和 plus 分别位于谓语动词的两边。如：",
+            "Je ne vais plus au restaurant. 我不再去餐馆了。",
+            "J'ai fait du ski, mais maintenant, je n'en fais plus. 我滑过雪，但现在不再滑了。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 25 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Exprimer des goûts et des préférences",
+              "heading_zh": "表达兴趣和喜好",
+              "lines": [
+                {
+                  "fr": "– J'aime bien le théâtre.",
+                  "zh": "",
+                  "start": 7.56,
+                  "end": 9.94
+                },
+                {
+                  "fr": "– Il adore faire la cuisine.",
+                  "zh": "",
+                  "start": 11.42,
+                  "end": 13.32
+                },
+                {
+                  "fr": "– J'aime beaucoup le cinéma mais je préfère le théâtre.",
+                  "zh": "",
+                  "start": 15.13,
+                  "end": 18.93
+                },
+                {
+                  "fr": "– Je déteste ça.",
+                  "zh": "",
+                  "start": 20.42,
+                  "end": 22.24
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer la fréquence",
+              "heading_zh": "表达频率",
+              "lines": [
+                {
+                  "fr": "– Je sors un peu.",
+                  "zh": "",
+                  "start": 27.29,
+                  "end": 28.79
+                },
+                {
+                  "fr": "– Oui, j'en fais beaucoup.",
+                  "zh": "",
+                  "start": 30.03,
+                  "end": 32.27
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer l'intensité",
+              "heading_zh": "表达强度",
+              "lines": [
+                {
+                  "fr": "– J'aime bien.",
+                  "zh": "",
+                  "start": 36.69,
+                  "end": 38.73
+                },
+                {
+                  "fr": "– J'aime beaucoup. Un peu. Pas du tout.",
+                  "zh": "",
+                  "start": 40.38,
+                  "end": 44.48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "2. Un peu, beaucoup...",
+          "title_zh": "一点儿，非常……",
+          "audio_files": [],
+          "paragraphs": [
+            "Répondez à la question avec en. 用en回答问题。",
+            "Exemple : – Vous faites beaucoup de sport ? → – Oui, j'en fais beaucoup."
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "– Il a fait du théâtre ? – Oui, ...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "– Vous avez du travail, en ce moment ? – Oui, ...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "– Elle a un peu de temps pour sortir ? – Oui, ...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "– Tu lis beaucoup de magazines ? – Oui, ...",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "3. Pas du tout !",
+          "title_zh": "根本不是！",
+          "audio_files": [],
+          "paragraphs": [
+            "Imaginez la fin des phrases avec en et ne plus. 使用en和ne plus给句子加一个结尾。",
+            "Exemple : J'aime bien faire du sport mais je n'en fais plus, je n'ai plus le temps."
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "J'aime bien manger des pommes de terre mais...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "J'aime acheter des CDs mais...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "J'adore prendre des photos mais...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "J'aime beaucoup offrir des cadeaux à mes amis mais...",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "4. Question de goût",
+          "title_zh": "喜好问题",
+          "audio_files": [],
+          "paragraphs": [
+            "Associez la question et la réponse. 找出与下列问题相对应的回答。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Tu aimes regarder des films à la télé ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Tu fais de la natation ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Tu aimes aller dans les musées ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Tu sors beaucoup en discothèque ?",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 135,
+      "pdf_page": 143,
+      "label": "P.135 · 练习 / 交际 / 发音",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "4. Question de goût (suite)",
+          "title_zh": "喜好问题（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Tu invites tes amis chez toi, en général ?",
+              "zh": "",
+              "subitems": [
+                "a Ah ! non, je déteste ça ! Tu sais, moi, la peinture...",
+                "b Oui, j'en fais un peu.",
+                "c Oui, mais je préfère aller au cinéma.",
+                "d Ah ! oui, j'adore ça, j'aime bien faire la cuisine.",
+                "e Non, je n'aime pas beaucoup danser."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "5. J'aime... je déteste...",
+          "title_zh": "我喜欢……，我讨厌……",
+          "audio_files": [],
+          "paragraphs": [
+            "Lisez le tableau. Dites, vous aussi, ce que vous aimez et ce que vous détestez. 读表格。说说你喜欢和讨厌的东西。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "J'aime... / Je déteste...",
+          "color": "purple",
+          "headers": [
+            "J'aime...",
+            "Je déteste..."
+          ],
+          "rows": [
+            [
+              "le cinéma",
+              "le poisson"
+            ],
+            [
+              "la musique classique",
+              "la couleur verte"
+            ],
+            [
+              "faire la fête",
+              "travailler"
+            ],
+            [
+              "téléphoner à mes amis",
+              "prendre l'avion"
+            ],
+            [
+              "...",
+              "..."
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "6. À vous !",
+          "title_zh": "到你了！",
+          "audio_files": [],
+          "paragraphs": [
+            "Avec votre voisin(e), utilisez le questionnaire de l'enquête et parlez de vos goûts et de vos préférences. Puis présentez les goûts de votre voisin(e) à la classe. 和邻座同学一起使用本课的调查问卷，谈论你们的兴趣和爱好。然后在班里介绍邻座同学的喜好。",
+            "→ Il/Elle fait un peu de sport. Il/Elle regarde beaucoup la télé mais elle aime bien lire aussi..."
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Le e entre deux consonnes",
+          "title_zh": "在两个辅音间的e",
+          "audio_files": [
+            "086.mp3"
+          ],
+          "paragraphs": [
+            "Soulignez les e qu'on n'entend pas. Prononcez les phrases et écoutez l'enregistrement. 标出哑音的字母e。朗读句子，然后听录音。 (▶ 86)"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "J'aime beaucoup le cinéma.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Je n'aime pas le poisson.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Il fait un peu de sport le dimanche.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Vous avez beaucoup de travail ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "J'adore le théâtre !",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO piste 43 ▶ ACTIVITÉS 37 à 39"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "025.mp3",
+      "label": "025 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "085.mp3",
+      "label": "085 · 法国人的闲暇活动",
+      "kind": "numbered"
+    },
+    {
+      "file": "086.mp3",
+      "label": "086 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 25 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 25 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 25 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "activité": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 2.86,
+      "end": 3.88,
+      "source": "vocab"
+    },
+    "adorer": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 4.8,
+      "end": 5.94,
+      "source": "vocab"
+    },
+    "aujourd'hui": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 7.42,
+      "end": 8.44,
+      "source": "vocab"
+    },
+    "détester": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 9.62,
+      "end": 10.64,
+      "source": "vocab"
+    },
+    "discothèque": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 12.16,
+      "end": 13.28,
+      "source": "vocab"
+    },
+    "internet": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 14.64,
+      "end": 15.32,
+      "source": "vocab"
+    },
+    "préférée": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 16.94,
+      "end": 17.92,
+      "source": "vocab"
+    },
+    "préféré": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 16.94,
+      "end": 17.92,
+      "source": "vocab"
+    },
+    "préférer": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 18.48,
+      "end": 20.12,
+      "source": "vocab"
+    },
+    "questionnaire": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 22.12,
+      "end": 23.76,
+      "source": "vocab"
+    },
+    "sexe": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 25.24,
+      "end": 26.76,
+      "source": "vocab"
+    },
+    "théâtre": {
+      "track": "Lecon 25 Vocabulaire.mp3",
+      "start": 27.56,
+      "end": 28.4,
+      "source": "vocab"
+    }
+  }
+}

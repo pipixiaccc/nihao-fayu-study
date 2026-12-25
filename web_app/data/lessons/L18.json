@@ -1,0 +1,1100 @@
+{
+  "id": "L18",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 5 · La vie de tous les jours",
+  "unit_zh": "日常生活",
+  "code": "Leçon 18",
+  "title_fr": "Il est comment ?",
+  "title_zh": "它是什么样的？",
+  "book_pages": [
+    98,
+    101
+  ],
+  "page_images": [
+    {
+      "book_page": 98,
+      "pdf_page": 106,
+      "label": "P.98"
+    },
+    {
+      "book_page": 99,
+      "pdf_page": 107,
+      "label": "P.99"
+    },
+    {
+      "book_page": 100,
+      "pdf_page": 108,
+      "label": "P.100"
+    },
+    {
+      "book_page": 101,
+      "pdf_page": 109,
+      "label": "P.101"
+    }
+  ],
+  "audio_refs": [
+    "067",
+    "068",
+    "069"
+  ],
+  "pages": [
+    {
+      "book_page": 98,
+      "pdf_page": 106,
+      "label": "P.98 · 对话 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "067.mp3",
+          "lines": [
+            {
+              "id": "L18_D1_1",
+              "fr": "– Alors, Fabien, qu'est-ce que tu as fait hier ?",
+              "zh": "– 法比安，你昨天干什么了？",
+              "start": 10.85,
+              "end": 12.89
+            },
+            {
+              "id": "L18_D1_2",
+              "fr": "– Eh bien, j'ai fait les magasins.",
+              "zh": "– 哦，我逛商店了。",
+              "start": 13.09,
+              "end": 15.09
+            },
+            {
+              "id": "L18_D1_3",
+              "fr": "– Non ! Toi ?",
+              "zh": "– 不会吧！你？",
+              "start": 15.19,
+              "end": 16.11
+            },
+            {
+              "id": "L18_D1_4",
+              "fr": "– Oui, oui. C'est pour le ski. Je pars à Val d'Isère dimanche.",
+              "zh": "– 是啊，我去买滑雪要用的东西了。周日我要去瓦尔迪塞尔。",
+              "start": 16.47,
+              "end": 20.67
+            },
+            {
+              "id": "L18_D1_5",
+              "fr": "– Et qu'est-ce que tu as acheté, alors ?",
+              "zh": "– 你都买了什么？",
+              "start": 20.95,
+              "end": 22.27
+            },
+            {
+              "id": "L18_D1_6",
+              "fr": "– Eh bien, j'ai acheté ces chaussures.",
+              "zh": "– 哦，我买了一双鞋。",
+              "start": 22.49,
+              "end": 25.01
+            },
+            {
+              "id": "L18_D1_7",
+              "fr": "– Waouh ! Elles sont très jolies !",
+              "zh": "– 哇噢！很漂亮啊！",
+              "start": 25.95,
+              "end": 27.05
+            },
+            {
+              "id": "L18_D1_8",
+              "fr": "– Ouais, bon... Ce sont des chaussures de ski, c'est tout !... J'ai aussi pris un pull.",
+              "zh": "– 喔，还好吧。滑雪鞋而已。我还买了件套头衫。",
+              "start": 27.21,
+              "end": 32.47
+            },
+            {
+              "id": "L18_D1_9",
+              "fr": "– Il est comment ton pull ?",
+              "zh": "– 什么样的啊？",
+              "start": 33.01,
+              "end": 34.15
+            },
+            {
+              "id": "L18_D1_10",
+              "fr": "– Tiens, regarde.",
+              "zh": "– 喏，你看。",
+              "start": 34.47,
+              "end": 35.45
+            },
+            {
+              "id": "L18_D1_11",
+              "fr": "– Ah oui, c'est un beau pull !",
+              "zh": "– 啊，很漂亮！",
+              "start": 35.89,
+              "end": 37.93
+            },
+            {
+              "id": "L18_D1_12",
+              "fr": "– Hum, hum... Il est très chaud.",
+              "zh": "– 嗯，嗯，很暖和。",
+              "start": 38.97,
+              "end": 40.35
+            },
+            {
+              "id": "L18_D1_13",
+              "fr": "– Et hier soir, qu'est-ce que tu as fait ?",
+              "zh": "– 昨晚你干什么了？",
+              "start": 40.71,
+              "end": 42.67
+            },
+            {
+              "id": "L18_D1_14",
+              "fr": "– J'ai dîné dans un petit restaurant italien à côté de chez moi, avec ma sœur.",
+              "zh": "– 和我姐姐在我家旁边的一家意大利小餐厅吃饭。",
+              "start": 42.91,
+              "end": 47.37
+            },
+            {
+              "id": "L18_D1_15",
+              "fr": "– Il est bien, ce restaurant ?",
+              "zh": "– 这家餐厅好吗？",
+              "start": 47.43,
+              "end": 48.53
+            },
+            {
+              "id": "L18_D1_16",
+              "fr": "– Très bien. Il est simple, mais la cuisine est bonne. Ma sœur a pris des pâtes et, moi, j'ai mangé une pizza.",
+              "zh": "– 非常好。（虽然）挺简朴的，但菜做得不错。我姐姐选了意大利面，我吃了比萨饼。",
+              "start": 48.63,
+              "end": 55.61
+            },
+            {
+              "id": "L18_D1_17",
+              "fr": "– Et pour le dessert ?",
+              "zh": "– 甜点吃的什么？",
+              "start": 55.93,
+              "end": 56.75
+            },
+            {
+              "id": "L18_D1_18",
+              "fr": "– Nous n'avons pas pris de dessert.",
+              "zh": "– 我们没要甜点。",
+              "start": 57.29,
+              "end": 58.67
+            },
+            {
+              "id": "L18_D1_19",
+              "fr": "– Et bien, moi, j'ai travaillé toute la journée et j'ai dîné seul !",
+              "zh": "– 唉，我啊，我干了一整天活儿，还自己一个人吃的晚饭！",
+              "start": 59.15,
+              "end": 63.21
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L18_p098_1.jpg",
+              "caption": "试穿滑雪靴与夜晚餐厅聚餐双拼实景照片"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "j'ai fait les magasins  我逛商店了。",
+              "paragraphs": [
+                "faire les magasins 表示泛指意义的“逛商店”，如果表示具体的去了哪些商店，定冠词可以用基数词等来代替，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Nous avons fait sept magasins ce matin.",
+                  "zh": "我们今天上午跑了7家商场。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Val d'Isère  瓦尔迪塞尔",
+              "paragraphs": [
+                "国际知名的滑雪度假胜地（station de ski），位于法国罗纳-阿尔卑斯大区的萨瓦省（la Savoie de la région Rhône-Alpes）。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "Ce sont des chaussures de ski, c'est tout.  滑雪鞋而已。",
+              "paragraphs": [
+                "c'est tout 在这里表示“如此而已，没有什么特别的”。这是低调地回应别人对所买物品的夸奖。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "Tiens, regarde.  喏，你看。",
+              "paragraphs": [
+                "tiens 和 tenez 原来是动词 tenir（拿着，执）第二人称的变位形式，可以单独用作语气词："
+              ],
+              "examples": [
+                {
+                  "fr": "Tiens, voilà de l'argent pour acheter des bonbons.",
+                  "zh": "拿着，这是买糖果的钱。",
+                  "mark": "表示“喏，拿着”"
+                },
+                {
+                  "fr": "Tiens, je vais te dire une chose.",
+                  "zh": "噢，我要向你说一件事。",
+                  "mark": "用来引起对方注意，“喂，噢”"
+                },
+                {
+                  "fr": "Tiens ! C'est Paul !",
+                  "zh": "瞧！是保罗！",
+                  "mark": "表示惊讶，“啊，瞧”"
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "title": "à côté de chez moi  在我家旁边",
+              "paragraphs": [],
+              "examples": []
+            },
+            {
+              "num": "6",
+              "title": "toute la journée  一整天",
+              "paragraphs": [
+                "toute是tout用作形容词时的单数阴性形式，用来修饰journée；一般位于定冠词、主有形容词等其他限定词之前（见第26课语法❸）。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 99,
+      "pdf_page": 107,
+      "label": "P.99 · 词汇表 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 18 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L18_V01",
+              "word": "beau",
+              "speak": "beau",
+              "pos": "adj.",
+              "zh": "美丽的，漂亮的；优美的",
+              "start": 1.65,
+              "end": 2.95
+            },
+            {
+              "id": "L18_V02",
+              "word": "cadeau (pl. cadeaux)",
+              "speak": "cadeau, cadeaux",
+              "pos": "n.m.",
+              "zh": "礼物",
+              "start": 4.39,
+              "end": 6.25
+            },
+            {
+              "id": "L18_V03",
+              "word": "chaud(e)",
+              "speak": "chaud, chaude",
+              "pos": "adj.",
+              "zh": "热的，暖的，烫的；暖和的，保暖的",
+              "start": 7.97,
+              "end": 9.11
+            },
+            {
+              "id": "L18_V04",
+              "word": "dessert",
+              "speak": "dessert",
+              "pos": "n.m.",
+              "zh": "甜点",
+              "start": 10.09,
+              "end": 12.07
+            },
+            {
+              "id": "L18_V05",
+              "word": "excellent(e)",
+              "speak": "excellent, excellente",
+              "pos": "adj.",
+              "zh": "特别好的",
+              "start": 13.67,
+              "end": 15.73
+            },
+            {
+              "id": "L18_V06",
+              "word": "hier",
+              "speak": "hier",
+              "pos": "adv.",
+              "zh": "昨天",
+              "start": 16.55,
+              "end": 17.63
+            },
+            {
+              "id": "L18_V07",
+              "word": "inspecteur(trice)",
+              "speak": "inspecteur, inspectrice",
+              "pos": "n.",
+              "zh": "检察员，视察员",
+              "start": 18.61,
+              "end": 21.45
+            },
+            {
+              "id": "L18_V08",
+              "word": "inspecteur de police",
+              "speak": "inspecteur de police",
+              "pos": "",
+              "zh": "便衣警察",
+              "start": 22.63,
+              "end": 24.13
+            },
+            {
+              "id": "L18_V09",
+              "word": "magasin",
+              "speak": "magasin",
+              "pos": "n.m.",
+              "zh": "商店",
+              "start": 23.89,
+              "end": 26.91
+            },
+            {
+              "id": "L18_V10",
+              "word": "maison",
+              "speak": "maison",
+              "pos": "n.f.",
+              "zh": "房子；家",
+              "start": 27.03,
+              "end": 28.39
+            },
+            {
+              "id": "L18_V11",
+              "word": "ouais",
+              "speak": "ouais",
+              "pos": "interj.",
+              "zh": "〈俗〉哦！",
+              "start": 29.41,
+              "end": 30.33
+            },
+            {
+              "id": "L18_V12",
+              "word": "pâtes",
+              "speak": "pâtes",
+              "pos": "n.f.pl.",
+              "zh": "面条",
+              "start": 31.47,
+              "end": 32.49
+            },
+            {
+              "id": "L18_V13",
+              "word": "pizza",
+              "speak": "pizza",
+              "pos": "n.f.",
+              "zh": "比萨饼",
+              "start": 33.45,
+              "end": 34.29
+            },
+            {
+              "id": "L18_V14",
+              "word": "seul(e)",
+              "speak": "seul, seule",
+              "pos": "adj.",
+              "zh": "单独的，独自的；孤单的",
+              "start": 35.83,
+              "end": 36.35
+            },
+            {
+              "id": "L18_V15",
+              "word": "tout(e)",
+              "speak": "tout, toute",
+              "pos": "adj. indéf. sing.",
+              "zh": "整个的，全部的",
+              "start": 38.95,
+              "end": 40.31
+            },
+            {
+              "id": "L18_V16",
+              "word": "tout",
+              "speak": "tout",
+              "pos": "pron. indéf. sing.",
+              "zh": "一切，一切事物",
+              "start": 41.65,
+              "end": 42.13
+            },
+            {
+              "id": "L18_V17",
+              "word": "waouh [wau]",
+              "speak": "waouh",
+              "pos": "interj.",
+              "zh": "哇！（表示惊叹、赞美）",
+              "start": 48.43,
+              "end": 49.37
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [
+            "067.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Message",
+              "zh": "短信",
+              "subitems": [
+                "SMS : « Salut Clara. C'est bon. J'ai acheté des chaussures et un pull pour le ski. À dimanche dans les Alpes. Fabien »",
+                "1 Regardez le document. 看右图。这是什么？ C'est : a un e-mail. / b une carte postale. / c un sms.",
+                "2 Lisez le message. Dites si c'est vrai, faux ou si on ne sait pas. 读信息，判断下列说法是否正确，还是信息中没有涉及。",
+                "a Fabien écrit à une amie.",
+                "b Il a acheté des vêtements.",
+                "c Il a déjeuné dans un bon restaurant.",
+                "d Il part ce week-end pour faire du ski."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez le dialogue et dites ce que Fabien a fait hier.",
+              "zh": "听对话，说说法比安昨天都做了什么。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L18_p099_1.jpg",
+              "caption": "手机短信界面插图（Fabien 发给 Clara 的短信）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Le passé composé (1)",
+              "zh": "复合过去时（1）",
+              "subitems": [
+                "■ 表示在过去某个确定的时间内发生并且已经结束的动作，或者在说话前发生且已经结束的动作，与客观存在或现在有某种联系。",
+                "■ 由助动词（le verbe auxiliaire）avoir或être的直陈式现在时加上谓语动词的过去分词（le participe passé）构成。",
+                "■ 所有的及物动词和大部分不及物动词的复合过去时均以avoir为助动词：avoir（直陈式现在时）＋过去分词",
+                "■ 在否定句式中，否定成分 ne... pas 分别位于助动词的前后。例如：Ils n'ont pas parlé. 他们没有交谈。 / Je n'ai pas pris de dessert. 我没有吃甜点。"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Le participe passé",
+              "zh": "过去分词",
+              "subitems": [
+                "■ 第一组规则动词：去掉词尾er，加é； dîner → dîné    manger → mangé",
+                "请注意：aller → allé"
+              ]
+            }
+          ],
+          "tips": [
+            "请注意：如果动词使用了复合过去时，某些用来修饰动词的副词，如aussi, toujours（一直）, beaucoup, trop（过多地）, bien等，应位于助动词和过去分词之间。例如：J'ai beaucoup travaillé ce week-end. 这周末我做了很多工作。 / Tu as bien mangé ? 你吃得好吗？"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "以 avoir 为助动词的复合过去时变位示例",
+          "color": "orange",
+          "headers": [
+            "时间状语",
+            "主语",
+            "助动词 avoir",
+            "过去分词",
+            "宾语"
+          ],
+          "rows": [
+            [
+              "Hier",
+              "j'",
+              "ai",
+              "acheté",
+              "un livre."
+            ],
+            [
+              "Hier",
+              "tu",
+              "as",
+              "acheté",
+              "un livre."
+            ],
+            [
+              "Hier",
+              "il/elle",
+              "a",
+              "acheté",
+              "un livre."
+            ],
+            [
+              "Hier",
+              "nous",
+              "avons",
+              "acheté",
+              "un livre."
+            ],
+            [
+              "Hier",
+              "vous",
+              "avez",
+              "acheté",
+              "un livre."
+            ],
+            [
+              "Hier",
+              "ils/elles",
+              "ont",
+              "acheté",
+              "un livre."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 100,
+      "pdf_page": 108,
+      "label": "P.100 · 语法（续）/ 学会说 / 练习 / 交际",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE (suite)",
+          "title_zh": "语法（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Le participe passé (suite)",
+              "zh": "过去分词（续）",
+              "subitems": [
+                "■ 第二组规则动词：去掉词尾ir，加i； finir → fini    choisir → choisi",
+                "■ 其他动词变化不规则，需单独记忆。见下表："
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "不规则动词过去分词",
+          "color": "purple",
+          "headers": [
+            "动词不定式",
+            "过去分词",
+            "词尾"
+          ],
+          "rows": [
+            [
+              "avoir",
+              "eu",
+              ""
+            ],
+            [
+              "être",
+              "été",
+              ""
+            ],
+            [
+              "faire",
+              "fait",
+              ""
+            ],
+            [
+              "dormir",
+              "dormi",
+              "i"
+            ],
+            [
+              "sortir",
+              "sorti",
+              "i"
+            ],
+            [
+              "prendre",
+              "pris",
+              "is"
+            ],
+            [
+              "boire",
+              "bu",
+              "u"
+            ],
+            [
+              "lire",
+              "lu",
+              "u"
+            ],
+            [
+              "vendre",
+              "vendu",
+              "u"
+            ],
+            [
+              "voir",
+              "vu",
+              "u"
+            ],
+            [
+              "vivre",
+              "vécu",
+              "u"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "3 L'accord de l'adjectif beau",
+          "title_zh": "形容词beau的配合问题",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "请注意：beau 有两种阳性单数形式：beau和 bel。bel用在以元音或哑音h开头的阳性单数名词前。",
+            "当形容词位于复数名词前时，名词所带的不定冠词des要变为de。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "L'accord de l'adjectif beau 形容词beau的配合",
+          "color": "orange",
+          "headers": [
+            "数",
+            "Masculin 阳性",
+            "Féminin 阴性"
+          ],
+          "rows": [
+            [
+              "Singulier 单数",
+              "un beau pull / un bel ami, un bel homme",
+              "une belle maison / une belle fille"
+            ],
+            [
+              "Pluriel 复数",
+              "de beaux vêtements / de beaux appartements / de beaux hôtels",
+              "de belles fleures / de belles chaussures"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 18 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Rapporter des événements passés",
+              "heading_zh": "复述过去发生的事件",
+              "lines": [
+                {
+                  "fr": "– J'ai fait les magasins.",
+                  "zh": "",
+                  "start": 6.47,
+                  "end": 8.19
+                },
+                {
+                  "fr": "– Qu'est-ce que tu as acheté ?",
+                  "zh": "",
+                  "start": 9.37,
+                  "end": 11.01
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer une opinion",
+              "heading_zh": "表达观点看法",
+              "lines": [
+                {
+                  "fr": "– Ce restaurant est très bien.",
+                  "zh": "",
+                  "start": 15.35,
+                  "end": 17.15
+                },
+                {
+                  "fr": "– La cuisine est bonne.",
+                  "zh": "",
+                  "start": 18.93,
+                  "end": 20.13
+                },
+                {
+                  "fr": "– C'est un beau pull.",
+                  "zh": "",
+                  "start": 21.69,
+                  "end": 23.01
+                },
+                {
+                  "fr": "– Tes chaussures sont très jolies.",
+                  "zh": "",
+                  "start": 24.59,
+                  "end": 26.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Hier...",
+              "zh": "昨天……",
+              "subitems": [
+                "1 Donnez l'infinitif des participes passés. 写出下列过去分词对应的不定式形式。",
+                "a acheté  b dîné  c mangé  d passé  e fait  f pris",
+                "2 Écrivez les phrases suivantes au passé. 用过去的时态改写下面一段话。",
+                "Bon, alors, aujourd'hui, je fais les courses... J'achète un sac pour Mathieu et un tee-shirt pour Alex. Ensuite, je déjeune avec Anne. Je prends le train pour Lyon à 15 heures. Et le soir, je dîne chez ma mère. → Hier, ..."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Qu'est-ce qu'ils ont fait ?",
+              "zh": "他们做什么了？",
+              "subitems": [
+                "Trouvez la question. 找出与以下回答相对应的问题。",
+                "Exemple : J'ai acheté un pantalon noir très joli. → Qu'est-ce que tu as acheté ?",
+                "1 Elle a fait les magasins.",
+                "2 Non, nous avons mangé à la maison.",
+                "3 Oui, ils ont passé une très bonne journée.",
+                "4 Non, j'ai pris le bus.",
+                "5 Il a bu un café au restaurant."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "C'est joli, non ?",
+              "zh": "很漂亮，不是么？",
+              "subitems": [
+                "Proposez une réponse. 回答下列问题。",
+                "Exemple : – La cuisine est comment dans ce restaurant ? → – Elle est excellente.",
+                "1 – Tu aimes mon nouveau pantalon ? – Oui, ...",
+                "2 – Tu n'achètes pas ces chaussures ? – Non, ...",
+                "3 – Alors, comment trouvez-vous mon tiramisu ? – Il...",
+                "4 – Il est joli ton pull ! – Oui, et..."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "068.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "6",
+              "fr": "Qu'est-ce que vous avez fait hier ?",
+              "zh": "您昨天做什么了？",
+              "subitems": [
+                "Écoutez et dites ce que l'homme a fait entre 20 heures et 23 heures. 听录音，说说这个人20点到23点之间做了什么。"
+              ]
+            },
+            {
+              "num": "7",
+              "fr": "L'alibi",
+              "zh": "不在场证明",
+              "subitems": [
+                "Un inspecteur de police vous demande ce que vous avez fait hier entre 17 heures et 21 heures."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 101,
+      "pdf_page": 109,
+      "label": "P.101 · 交际（续）/ 发音 / 课文译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ (suite)",
+          "title_zh": "交际（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "7",
+              "fr": "L'alibi (suite)",
+              "zh": "不在场证明（续）",
+              "subitems": [
+                "Jouez la scène avec votre voisin(e). 一位便衣警察询问你昨天17点到21点之间做了什么。和邻座同学一起表演该场景。",
+                "→ – À 17 heures, j'ai fait des courses.",
+                "– Et qu'est-ce que vous avez acheté ?..."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ",
+          "title_zh": "发音",
+          "audio_files": [
+            "069.mp3"
+          ],
+          "paragraphs": [
+            "La mise en relief : l'accent d'insistance  强调重音",
+            "Ajoutez un accent fort sur le mot important. Écoutez l'enregistrement. Prononcez et accentuez la syllabe soulignée. 在重要的词上标记重音。听录音并重复，注意重读带下划线的音节。"
+          ],
+          "items": [
+            {
+              "num": "Exemple",
+              "fr": "Nous avons passé une excellente journée !",
+              "zh": "",
+              "subitems": [
+                "重读音节：ex (ex-cel-len-te)"
+              ]
+            },
+            {
+              "num": "1",
+              "fr": "C'est une belle robe !",
+              "zh": "",
+              "subitems": [
+                "重读音节：belle"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Le manteau noir est très beau !",
+              "zh": "",
+              "subitems": [
+                "重读音节：très"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Elles ont coûté soixante-douze euros !",
+              "zh": "",
+              "subitems": [
+                "重读音节：soi (soi-xan-te)"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Tu as encore acheté des chaussures !",
+              "zh": "",
+              "subitems": [
+                "重读音节：en (en-core)"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "C'est un restaurant italien !",
+              "zh": "",
+              "subitems": [
+                "重读音节：i (i-ta-lien)"
+              ]
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO piste 36 / ▶ ACTIVITÉ 27"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "018.mp3",
+      "label": "018 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "067.mp3",
+      "label": "067 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "068.mp3",
+      "label": "068 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "069.mp3",
+      "label": "069 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 18 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 18 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "beau": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 1.65,
+      "end": 2.95,
+      "source": "vocab"
+    },
+    "cadeau": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 4.39,
+      "end": 6.25,
+      "source": "vocab"
+    },
+    "cadeaux": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 4.39,
+      "end": 6.25,
+      "source": "vocab"
+    },
+    "chaude": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 7.97,
+      "end": 9.11,
+      "source": "vocab"
+    },
+    "chaud": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 7.97,
+      "end": 9.11,
+      "source": "vocab"
+    },
+    "dessert": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 10.09,
+      "end": 12.07,
+      "source": "vocab"
+    },
+    "excellente": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 13.67,
+      "end": 15.73,
+      "source": "vocab"
+    },
+    "excellent": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 13.67,
+      "end": 15.73,
+      "source": "vocab"
+    },
+    "hier": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 16.55,
+      "end": 17.63,
+      "source": "vocab"
+    },
+    "inspectrice": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 18.61,
+      "end": 21.45,
+      "source": "vocab"
+    },
+    "inspecteurtrice": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 18.61,
+      "end": 21.45,
+      "source": "vocab"
+    },
+    "inspecteur": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 18.61,
+      "end": 21.45,
+      "source": "vocab"
+    },
+    "inspecteur de police": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 22.63,
+      "end": 24.13,
+      "source": "vocab"
+    },
+    "magasin": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 23.89,
+      "end": 26.91,
+      "source": "vocab"
+    },
+    "maison": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 27.03,
+      "end": 28.39,
+      "source": "vocab"
+    },
+    "ouais": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 29.41,
+      "end": 30.33,
+      "source": "vocab"
+    },
+    "pâtes": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 31.47,
+      "end": 32.49,
+      "source": "vocab"
+    },
+    "pizza": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 33.45,
+      "end": 34.29,
+      "source": "vocab"
+    },
+    "seul": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 35.83,
+      "end": 36.35,
+      "source": "vocab"
+    },
+    "seule": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 35.83,
+      "end": 36.35,
+      "source": "vocab"
+    },
+    "tout": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 41.65,
+      "end": 42.13,
+      "source": "vocab"
+    },
+    "toute": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 38.95,
+      "end": 40.31,
+      "source": "vocab"
+    },
+    "waouh [wau]": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 48.43,
+      "end": 49.37,
+      "source": "vocab"
+    },
+    "waouh": {
+      "track": "Lecon 18 Vocabulaire.mp3",
+      "start": 48.43,
+      "end": 49.37,
+      "source": "vocab"
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L35",
+  "lesson_code": "Leçon 35",
+  "title_fr": "Envie de changement",
+  "title_zh": "作出改变的意愿",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.176《Dialogue》情景与 P.177《Découvrez 1》翻修计划先后顺序",
+      "prompt": "À propos de la visite de l'appartement et des travaux envisagés par le couple, quelle affirmation est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "La femme trouve l'appartement grand, clair et calme ; ils pensent d'abord refaire la peinture des chambres et supprimer le mur entre le salon et la salle à manger, puis installer peut-être une cheminée et changer la cuisine plus tard ; à la fin, ils n'ont pas encore décidé s'ils l'achètent.",
+        "Ils visitent un ancien restaurant que la femme trouve petit et bruyant ; ils veulent refaire immédiatement la cuisine et la salle de bains, et attendre un ou deux ans pour peindre les chambres.",
+        "L'homme pense qu'il ne faudra pas faire de travaux et trouve le salon trop grand ; à la fin du dialogue, ils ont déjà signé pour acheter l'appartement.",
+        "La femme refuse de changer la couleur des chambres et de supprimer le mur ; ils décident d'installer dès demain la cheminée, la cuisine et la salle de bains."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.176 对话与 P.177《Découvrez 1》四大问题及工程先后安排：1）**情景与评价**：一对看房者讨论是否买房（`On l'achète ou pas ?`），女方评价 `Il est grand, il est clair... et puis, il est calme`（宽敞、亮堂、安静）；2）**先期处理（en premier）**：重刷卧室墙面（`la couleur des murs dans les chambres` → `un peu de peinture [pɛ̃tyʁ] et puis c'est bon`），以及拆掉客厅和餐厅之间的墙（`supprimer le mur entre ces deux pièces`），合并成一个大客厅以放下所有家具；3）**以后再说（plus tard）**：等以后有钱了也许在角落装个壁炉（`installer une cheminée`），厨房则打算一两年后再翻新（`dans un an ou deux mais pas tout de suite`），因为眼下开销太大（`beaucoup de dépenses`）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 1 · P.176《Notes 1》介词 à 表示用途的固定搭配规则",
+      "prompt": "Choisissez la série où la préposition « à » (pour exprimer l'usage ou la destination) est toujours correcte.",
+      "prompt_zh": "",
+      "options": [
+        "une salle de manger / une machine de laver / un service pour thé / une boîte à les lettres",
+        "une salle à manger / une machine à laver / un service à thé / une boîte aux lettres",
+        "une salle en manger / une machine à laver / un service à du thé / une boîte aux lettres",
+        "une salle à manger / une machine à lave / un service à le thé / une boîte au lettres"
+      ],
+      "answer": 1,
+      "explanation": "落实 P.176 注释 1 核心结构：**介词 `à` 表示用途**，后面可直接接**无冠词名词**或**动词不定式**（若原名词带复数定冠词 `les`，则须缩合为 **`aux`** `[o]`）：1）`une salle à manger` `[yn sal a mɑ̃ʒe]`（一间饭厅 / 餐厅，接不定式 `manger`）；2）`une machine à laver` `[yn maʃin a lave]`（一台洗衣机，接不定式 `laver`，不可用变位动词 `*lave` 或介词 `*de`）；3）`un service à thé` `[œ̃ sɛʁvis a te]`（一套茶具，接无冠词名词 `thé`）；4）`une boîte aux lettres` `[yn bwat o lɛtʁ]`（一个信箱，`à + les = aux`，切勿拆写 `*à les lettres` 或误作单数 `*au lettres`）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 2 与 4 · P.176《Notes 2 & 4》插入语（Tu sais / Écoute）及动词 faire“构成、形成”义",
+      "prompt": "Quelle proposition explique correctement les expressions « Tu sais », « Écoute ! » et le sens du verbe « faire » dans « ça fera un grand salon » ?",
+      "prompt_zh": "",
+      "options": [
+        "« Tu sais » et « Écoute ! » sont invariables et ne deviennent jamais « Vous savez » ou « Écoutez ! » même quand on vouvoie quelqu'un.",
+        "« Écoute ! » sert uniquement à montrer son accord total ; dans « ça fera un grand salon », « fera » signifie « achètera ».",
+        "« Tu sais » (ou « Vous savez ») sert à insister sur son avis ; « Écoute ! » (ou « Écoutez ! ») attire l'attention, souvent pour nuancer ou refuser ; dans « ça fera un grand salon », « faire » signifie « former / constituer », comme dans le proverbe « Les petits ruisseaux font les grandes rivières. ».",
+        "Dans « Les petits ruisseaux font les grandes rivières. », « font » est au futur simple et « ruisseaux » se prononce *[ʁɥisoks]."
+      ],
+      "answer": 2,
+      "explanation": "全面掌握 P.176 注释 2 与注释 4 三大交际及词义考点：1）**强调主张的插入语**：**`tu sais [ty sɛ]` / `vous savez [vu save]`** 依据与对话者的亲疏关系和身份选用，用于强调自己的判断或主张（如 `Tu sais, si on supprime le mur...`）；2）**提请对方注意的插入语**：**`Écoute ! [ekut]` / `Écoutez ! [ekute]`** 同样随对象切换 `tu / vous`，用于提醒注意并常引出拒绝、反对或暂缓意见（如 `Écoute, ça, on verra plus tard !`）；3）**`faire` 表“形成，构成”**：`ça fera un grand salon` `[sa fəʁa œ̃ ɡʁɑ̃ salɔ̃]` 意为“这就成了一个大客厅”；教材谚语 **`Les petits ruisseaux font les grandes rivières.`** `[le p(ə)ti ʁɥiso fɔ̃ le ɡʁɑ̃d ʁivjɛʁ]` 中 `font` 为 `faire` 的直陈式现在时第三人称复数，`-eaux` 发 `[o]`（`[ʁɥiso]`），意为“千百条小溪汇成大河 / 积少成多”。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "注释 3 · P.176《Notes 3》changer + 定冠词 + 名词 vs changer + de + 无限定词名词",
+      "prompt": "Choisissez la série qui distingue correctement « changer + article défini + nom » et « changer de + nom sans article ».",
+      "prompt_zh": "",
+      "options": [
+        "changer de la cuisine / changer les meubles / changer de les pneus / changer appartement",
+        "changer la cuisine / changer de l'ampoule / changer de profession / changer de l'idée",
+        "changer la cuisine / changer les meubles / changer les pneus / changer d'appartement / changer de profession / changer d'idée",
+        "changer l'ampoule / changer du sujet / changer de la profession / changer travail"
+      ],
+      "answer": 2,
+      "explanation": "牢记 P.176 注释 3 黄金对比铁律：1）**`changer` 作直接及物动词（`changer + 定冠词 + 名词`）**：表示“更换、更新、翻新（同类内部设备/物品）”，名词前**带定冠词**（`le / la / l' / les`），如 **`changer la cuisine`**（翻新厨房）、**`changer l'ampoule`** `[ʃɑ̃ʒe lɑ̃pul]`（换灯泡）、**`changer les meubles`** `[ʃɑ̃ʒe le mœbl]`（换家具）、**`changer les pneus`** `[ʃɑ̃ʒe le pnø]`（换轮胎）；2）**`changer` 作间接及物动词（`changer + de + 无限定词名词`）**：表示“整体改换另一个”，宾语由介词 **`de / d'`** 引导且**绝对不可再带任何冠词或限定词**，如 **`changer d'appartement`** `[dapaʁtəmɑ̃]`（换住房）、**`changer de profession`** `[də pʁɔfɛsjɔ̃]`（换职业）、**`changer de sujet`**（转换话题）、**`changer d'idée`**（改变主意）、**`changer de baby-sitter`**（换保姆）及本课交际录音中的 **`changer de travail`**（换工作）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 1 与练习 · P.177《Grammaire 1 · Si》条件从句时态搭配（四种主句）与 P.178 si 省音规律",
+      "prompt": "Choisissez la série où toutes les phrases hypothétiques avec « si » (temps des verbes et élision) sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Si tu voudras, on fait une promenade au bord du lac. / Si on supprimera le mur, ça fera un grand salon. / Si tu n'aimes pas la couleur des murs, je vais la changer. / Si tu es pressé, prends un taxi.",
+        "Si tu veux, on fait une promenade au bord du lac. / Si on supprime le mur, ça fera un grand salon. / Si tu n'aimes pas la couleur des murs, je vais la changer. / Si tu es pressé, prends un taxi.",
+        "Si tu veux, on fait une promenade au bord du lac. / Si on supprime le mur, ça fera un grand salon. / S'elle n'aime pas la couleur des murs, je vais la changer. / Si il est pressé, il prendra un taxi.",
+        "Si on aura un peu d'argent, on fera des travaux. / Si on supprime le mur, ça fera un grand salon. / Si tu n'aimes pas la couleur des murs, je vais la changer. / Si tu es pressé, prendre un taxi."
+      ],
+      "answer": 1,
+      "explanation": "全面掌握 P.177《Grammaire 1 · Si》与 P.178 练习及交际录音的两大铁律：1）**从句与主句时态搭配**：表示现实条件/假设时，**`si` 引导的条件从句必须使用直陈式现在时**（**绝不可使用简单将来时**，排除 `*Si tu voudras / *Si on supprimera / *Si on aura`），而主句可以使用**直陈式现在时**（`on fait une promenade`）、**简单将来时**（`ça fera un grand salon`）、**最近将来时**（`je vais la changer`）或**命令式现在时**（`prends un taxi`，不可误用不定式 `*prendre`）；2）**省音规则（如 P.178《练习 3–4》及《交际 5》中的 `S'il... / Si elle... / Si on...`）**：`si` 仅在与阳性主语 **`il / ils`** 相邻时省音为 **`s'il / s'ils`** `[sil]`（不可不省音写作 `*si il`），而在 **`elle / on`** 前**禁止省音**，仍写作 `si elle`、`si on`（不可写作 `*s'elle`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法 1 主动产出 · P.177–178《Si》条件从句现在时与 acheter 变位",
+      "prompt": "Mettez le verbe au temps qui convient (après « si ») : S'il ___ cet appartement demain, il changera la couleur des murs. (acheter)",
+      "prompt_zh": "",
+      "placeholder": "例如：supprime",
+      "acceptable_answers": [
+        "achète"
+      ],
+      "answer": "achète",
+      "explanation": "本题改编自 P.178《练习 3》第 3 句：`S'il achète cet appartement, il changera la couleur des murs.`。两大核心考点：1）**`si` 从句用现在时**：尽管句中有时间词 `demain` 且主句用了简单将来时 `il changera`，但 `si` 引导的条件从句仍必须用**直陈式现在时**，切勿误填简单将来时 `*achètera`；2）**`acheter` 词干音符变化**：在单数及第三人称复数静音词尾人称中，词干中的 `e` 须变为开音符 **`è`**，写作 `j'achète, tu achètes, il/elle achète [il aʃɛt], ils/elles achètent [ilz‿aʃɛt]`（而 `nous achetons, vous achetez` 保留 `e`）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 2 · P.178《Grammaire 2 · Quand》时间/条件从句时态与 si 条件句对比",
+      "prompt": "Choisissez la série où tous les temps utilisés après « quand » et « si » sont corrects.",
+      "prompt_zh": "",
+      "options": [
+        "Quand on a un peu d'argent, on pourra installer une cheminée. / Quand tu finis ce travail, tu pourras prendre des vacances. / Si on l'achète, il faudra faire des travaux.",
+        "Quand on aura un peu d'argent, on pourra peut-être installer une cheminée. / Quand tu finiras ce travail, tu pourras prendre des vacances. / Quand j'étais petite, on habitait à la campagne. / Si on l'achète, il faudra faire des travaux.",
+        "Quand on aura un peu d'argent, on pourra installer une cheminée. / Si on l'achètera, il faudra faire des travaux. / Quand j'étais petite, on habitera à la campagne.",
+        "Quand on auras un peu d'argent, on pourra installer une cheminée. / Quand tu finisseras ce travail, tu pourras prendre des vacances. / Si on aura de l'argent, on installera une cheminée."
+      ],
+      "answer": 1,
+      "explanation": "对比攻克本课最易混淆的 **`si` vs `quand` 时态黄金法则**：1）**`quand` 表将来时间/条件**：当主句指向将来时，**`quand` 引导的从句必须同样使用简单将来时**（切忌受英语或 `si` 从句影响误用现在时 `*Quand on a... / *Quand tu finis...`），如 **`Quand on aura [kɑ̃t‿ɔ̃n‿oʁa] un peu d'argent, on pourra peut-être installer une cheminée.`**、`Quand tu finiras [finiʁa] ce travail, tu pourras prendre des vacances.`（`finir` 将来时不插 `-iss-`）；2）**`quand` 表过去经常性背景**：与未完成过去时搭配，如 `Quand j'étais petite, on habitait à la campagne.`；3）**`si` 表条件**：与 `quand` 相反，**`si` 从句用直陈式现在时**（`Si on l'achète, il faudra...`，绝不可写作 `*Si on l'achètera`）。联诵提醒：`quand` 结尾字母 `d` 在元音前联诵发 **`[t]`** 音（`quand on [kɑ̃t‿ɔ̃]`）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法 2 与学会说主动产出 · P.178《Quand》未来条件句不规则动词 avoir 将来时",
+      "prompt": "Mettez le verbe au temps qui convient (après « quand ») : Quand on ___ un peu d'argent, on pourra peut-être installer une cheminée. (avoir)",
+      "prompt_zh": "",
+      "placeholder": "例如：sera",
+      "acceptable_answers": [
+        "aura"
+      ],
+      "answer": "aura",
+      "explanation": "本题出自 P.178《Grammaire 2》与《Savoir dire》原句。在 `quand` 引导的未来条件从句中，主句为简单将来时 `on pourra`，从句**必须也使用简单将来时**。动词 `avoir` 的简单将来时不规则词干为 `aur-`，配合泛指人称代词 `on`（按第三人称单数变位）加词尾 `-a`，写作 **`aura`** `[oʁa]`（切勿误填现在时 `a` 或误加 `-s` 写作 `*auras`）。发音联诵：`Quand on aura` 读作 **`[kɑ̃t‿ɔ̃n‿oʁa]`**（`quand` 的 `d` 联诵发 `[t]`，`on` 与 `aura` 联诵发 `[n]`）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "动词变位 · `Lecon 35 Conjugaison.mp3` 动词 mettre 直陈式现在时拼写与 IPA 读音",
+      "prompt": "Choisissez la série où toute la conjugaison au présent et la prononciation du verbe « mettre » sont exactes.",
+      "prompt_zh": "",
+      "options": [
+        "je met / tu mets / il mets / nous metons / vous metez / ils metent",
+        "je mets [ʒə mɛ] / tu mets [ty mɛ] / il met [il mɛ] / nous mettons [nu mɛtɔ̃] / vous mettez [vu mɛte] / ils mettent [il mɛt]",
+        "je mets [ʒə mɛ] / tu mets [ty mɛ] / il met [il mɛt] / nous mettons [nu mɛtɔ̃] / vous mettez [vu mɛte] / ils mettent [il mɛ]",
+        "je metts / tu metts / il mett / nous mettons / vous mettez / ils mettent"
+      ],
+      "answer": 1,
+      "explanation": "彻底掌握配套变位原声《Lecon 35 Conjugaison.mp3》核心动词 **`mettre`** `[mɛtʁ]` 的直陈式现在时规律：1）**单数三个人称（单 `t`）**：`je mets [ʒə mɛ]`、`tu mets [ty mɛ]`、`il/elle met [il/ɛl mɛ]`——注意词干**只写一个 `t`**，第一、二人称带 `-s`，**第三人称单数 `il/elle met` 结尾无 `-s`**，且词尾 `t / ts` 均**静音**，三者同音均读 `[mɛ]`；2）**复数三个人称（双写 `tt`）**：`nous mettons [nu mɛtɔ̃]`、`vous mettez [vu mɛte]`、`ils/elles mettent [il/ɛl mɛt]`——复数词干**全部双写 `tt`**，且第三人称复数 `-ent` 静音使得前面的 **`t` 清晰发音 `[mɛt]`**（与单数 `[mɛ]` 形成听觉区分）。回顾第 33 课：`mettre` 简单将来时去词尾 `e` 为 `je mettrai`。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "动词变位主动产出 · 动词 mettre 第三人称复数直陈式现在时（Lecon 35 Conjugaison.mp3）",
+      "prompt": "Mettez le verbe au présent : Les deux amis ___ tous leurs meubles dans le grand salon. (mettre)",
+      "prompt_zh": "",
+      "placeholder": "例如：mettons",
+      "acceptable_answers": [
+        "mettent"
+      ],
+      "answer": "mettent",
+      "explanation": "主语 `Les deux amis` 为第三人称复数（相当于 `ils`）。根据 `Lecon 35 Conjugaison.mp3`，`mettre` 的第三人称复数直陈式现在时必须双写 `t` 并加静音词尾 `-ent`，写作 **`mettent`** `[mɛt]`（切勿少写 `t` 作 `*metent`，或误用单数 `*met`）。发音细节：`tous leurs meubles` 读作 `[tu lœʁ mœbl]`（`tous` 置于限定词+名词前表示“所有的”，词尾 `s` 不发音；`meuble [mœbl]` 发半开前圆唇音 `[œ]`）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · P.178《Savoir dire》功能分类与《Entraînez-vous 4 / Communiquez 6》句型规范",
+      "prompt": "Quelle proposition associe correctement les phrases à leur fonction (condition, projet) et respecte les règles de grammaire ?",
+      "prompt_zh": "",
+      "options": [
+        "« Si on l'achète, il faudra faire des travaux. » exprime une condition ; « Quand on aura un peu d'argent, on pourra peut-être installer une cheminée. » parle d'un projet ; pour répondre négativement à « tu changeras la salle de bains ? », on dit « Non, je ne la changerai pas. » ; « Si je peux, plus tard, j'achèterai une maison au bord de la mer. » est correct.",
+        "« Si on l'achète, il faudra faire des travaux. » évoque un souvenir ; à la forme négative, le pronom se place après « pas » (*Non, je ne changerai pas la.) ; le futur de « acheter » s'écrit sans accent (*j'acheterai).",
+        "« Quand on aura un peu d'argent... » exprime une hypothèse négative ; le futur simple de « emmener » s'écrit sans accent grave (*vous emmenerez).",
+        "Dans « Si je peux, plus tard, j'achèterai une maison au bord de la mer. », il faut mettre le verbe principal au présent (*j'achète) ; dans « Non, je ne la changerai pas. », « la » remplace « cet appartement »."
+      ],
+      "answer": 0,
+      "explanation": "全面梳理 P.178《Savoir dire》及交际训练两大核心技能：1）**两大交际功能**：**`Exprimer une condition`**（提出条件：`Si on l'achète, il faudra faire des travaux.`）与 **`Parler de ses intentions et de ses projets`**（谈论意向和计划：`Quand on aura un peu d'argent, on pourra peut-être installer une cheminée.`）；2）**找借口与否定代词位置（练习 4）**：`Non, je ne la changerai pas.` 中阴性直宾代词 `la`（指代 `la salle de bains`）必须紧贴在变位动词 `changerai` 前并同受 `ne ... pas` 包夹（绝不可置于 `pas` 后）；另注意 `emmener` 变简单将来时同样须将 `e` 变为 `è`，写作 **`vous emmènerez`** `[vuz‿ɑ̃mɛnʁe]`；3）**梦想家园（交际 6）**：`Si je peux, plus tard, j'achèterai [ʒaʃɛtʁe] une maison au bord de la mer, une maison avec une piscine...`（`acheter` 简单将来时保留开音符 `è`）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇与词法 · P.177《Vocabulaire》核心词性、阴阳性、单复数（travaux）及固定搭配",
+      "prompt": "Quelle proposition présente correctement le genre, le pluriel et les constructions de ces mots ?",
+      "prompt_zh": "",
+      "options": [
+        "« changement » et « salon » sont féminins (*une changement, *une salon) ; le pluriel de « travail » est *des travails ; « dépense » est masculin (*un dépense).",
+        "« cheminée », « peinture » et « pièce » sont masculins (*un cheminée, *un peinture, *un pièce) ; on dit *avoir envie à faire quelque chose.",
+        "Sont masculins : changement, meuble, salon, travaux (m.pl., singulier : travail ; faire des travaux) ; sont féminins : bouche, cheminée, dépense, envie (avoir envie de qch. / de faire qch.), peinture, pièce ; autres mots : facilement, installer, supprimer.",
+        "« bouche » est masculin (*un bouche) ; « supprimer » signifie « ajouter » ; après « envie de », il faut toujours un article (*envie du changement)."
+      ],
+      "answer": 2,
+      "explanation": "全面核对 P.177《Vocabulaire》全部生词词性、词义与易错点：1）**阳性名词（`n.m.`）**：`changement [ʃɑ̃ʒmɑ̃]`（`-ment` 结尾名词多为阳性）、`meuble [mœbl]`、`salon [salɔ̃]`、`travaux [tʁavo]`（不规则复数，单数 `travail [tʁavaj]`，不可写作 `*travails`；短语 **`faire des travaux`** 意为“装修，翻修”）；2）**阴性名词（`n.f.`）**：`bouche [buʃ]`、`cheminée [ʃəmine]`、`dépense [depɑ̃s]`（常复数使用：`beaucoup de dépenses`）、`envie [ɑ̃vi]`（**`avoir envie de qch. / faire qch.`** 后接泛指名词不加冠词，如本课标题 **`Envie de changement`**）、`peinture [pɛ̃tyʁ]`、`pièce [pjɛs]`（泛指“房间”，区别于专指“卧室”的 `chambre`）；3）**动词与副词**：`installer [ɛ̃stale]`（安置，放置）、`supprimer [sypʁime]`（除去，除掉）、`facilement [fasilmɑ̃]`（容易地，轻易地）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音与语音 · P.179《Prononcez · Les voyelles arrondies》七个圆唇元音与联诵规律（115.mp3）",
+      "prompt": "Écoutez la phrase. Quelle proposition identifie correctement la phrase, les voyelles arrondies et la liaison ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "115.mp3",
+        "start": 14.35,
+        "end": 17.55
+      },
+      "transcript": "On peut se retrouver au port à deux heures.",
+      "options": [
+        "« On peut se retrouver au port à deux heures. » : « peut » et « deux » ont le son [ø], « heures » a [œ], « au » a [o], « port » a [ɔ], et on fait la liaison [z] dans « à deux heures ».",
+        "« On peut se retrouver au port à deux heures. » : « peut » et « heures » se prononcent tous les deux [œ], « au » et « port » se prononcent [o], et il n'y a pas de liaison dans « deux heures ».",
+        "« Tu es venu au bureau pour me voir ? » : la phrase travaille les voyelles [y], [o], [u] et [ə].",
+        "« Il faut d'abord trouver un jour et une heure pour le rendez-vous. » : la phrase travaille les voyelles [o], [ɔ], [u], [y], [œ] et [ə]."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.179《Prononcez》第 2 句：`On peut se retrouver au port à deux heures.` `[ɔ̃ pø s(ə) ʁətʁuve o pɔʁ a døz‿œʁ]`。全面落实本课语音核心规则：1）**法语 7 个圆唇元音（les voyelles arrondies）**：发音时双唇须向前突出收圆（`avec la bouche arrondie`），共 7 个：**`[y], [u], [ø], [œ], [o], [ɔ], [ə]`**；2）**关键音位开闭对立**：**`[ø]`** 多出现在词尾开音节或 `[z]` 前（`peut [pø]`、`deux [dø]`、`eux [ø]`、`heureux [øʁø]`、`pneus [pnø]`），而 **`[œ]`** 多出现在闭音节尤其 `[ʁ] / [l]` 前（`heures [œʁ]`、`meuble [mœbl]`、`couleur [kulœʁ]`）；**`[o]`**（`au [o]`、`bureau [byʁo]`、`travaux [tʁavo]`）对比 **`[ɔ]`**（`port [pɔʁ]`、`d'abord [dabɔʁ]`）；**`[u]`**（`retrouver`、`tout`、`bouche`）对比 **`[y]`**（`tu [ty]`、`venu [vəny]`、`bureau`、`murs`）；3）**强制联诵**：数字 `deux` 与元音/哑音 `h` 开头的 `heures` 之间**强制联诵 `[z]`**，读作 `[døz‿œʁ]`（同理第 3 句 `chez eux [ʃez‿ø]` 强制联诵 `[z]`）。P.179 配套拓展练习见 `DVD-Rom : AUDIO piste 51 / ACTIVITÉS 53 et 54`。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.178《Communiquez 5 · Dialogue 1》日程冲突与赴约条件解码（112.mp3）",
+      "prompt": "Écoutez le dialogue. Quand iront-ils au cinéma et à quelle condition ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "112.mp3",
+        "start": 11.0,
+        "end": 25.6
+      },
+      "transcript": "– Tu veux aller au cinéma ce soir ? – Ah, j'ai du travail à terminer. On ira demain si tu veux. – Non, demain j'ai rendez-vous avec une amie. Et je ne sais pas du tout à quelle heure je rentrerai. – Bon, alors on ira samedi, s'il n'y a pas trop de monde.",
+      "options": [
+        "L'homme est libre ce soir mais la femme doit finir son travail, alors ils iront au cinéma demain.",
+        "La femme a du travail demain et l'homme voit un ami, donc ils annulent leur sortie au cinéma.",
+        "L'homme a du travail ce soir et la femme a rendez-vous avec une amie demain ; ils iront donc au cinéma samedi s'il n'y a pas trop de monde.",
+        "Ils iront au théâtre samedi à condition que l'homme termine tout son travail à l'avance."
+      ],
+      "answer": 2,
+      "explanation": "逐句精听解码 P.178《Communiquez 5 · Dialogue 1》（`112.mp3`）：1）**今晚落空**：女方询问 `Tu veux aller au cinéma ce soir ?`，男方答 `Ah, j'ai du travail à terminer.`（有工作要完成），提议 `On ira demain si tu veux.`（`aller` 简单将来时 `on ira [ɔ̃n‿iʁa]`）；2）**明天落空**：女方拒绝 `Non, demain j'ai rendez-vous avec une amie.`（明天与一位女性朋友有约），并补充 `Et je ne sais pas du tout à quelle heure je rentrerai.`（完全不知道几点回家；`rentrer` 简单将来时 `rentrerai`）；3）**最终时间与条件**：男方拍板 `Bon, alors on ira samedi, s'il n'y a pas trop de monde.` `[sil nja pa tʁo də mɔ̃d]`（周六去，**如果人不是太多的话**）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.176《Dialogue》公寓改造细节、预算考量与最终决定（111.mp3）",
+      "prompt": "Écoutez le dialogue sur les travaux dans l'appartement. Quelle proposition résume correctement leurs idées ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "111.mp3",
+        "start": 31.1,
+        "end": 59.2
+      },
+      "transcript": "– Tu sais, si on supprime le mur entre ces deux pièces, ça fera un grand salon... On pourra facilement mettre tous nos meubles. – C'est vrai, tu as raison. Et quand on aura un peu d'argent, on pourra peut-être installer une cheminée, là dans le coin ? – Et pour la cuisine et la salle de bains ? – Écoute, ça, on verra plus tard ! On changera peut-être la cuisine dans un an ou deux mais pas tout de suite ! Ça va faire beaucoup de dépenses. – Bon, alors, qu'est-ce qu'on fait ? On l'achète ou pas ?",
+      "options": [
+        "L'homme propose de supprimer un mur pour faire un grand salon, la femme aimerait installer une cheminée quand ils auront un peu d'argent, elle préfère attendre un ou deux ans pour changer la cuisine à cause des dépenses, et l'homme demande s'ils achètent l'appartement.",
+        "La femme refuse de supprimer le mur et veut installer immédiatement une cheminée ainsi qu'une nouvelle cuisine et une nouvelle salle de bains cette année.",
+        "L'homme veut attendre un ou deux ans pour supprimer le mur mais refaire la cuisine tout de suite ; la femme trouve que ce n'est pas cher et ils décident aussitôt d'acheter.",
+        "La femme dit qu'elle pourra payer la cheminée et la cuisine dès le mois prochain sans se soucier des dépenses."
+      ],
+      "answer": 0,
+      "explanation": "逐句精听解码（`111.mp3` 后半段）：1）**拆墙方案（男方）**：`Tu sais, si on supprime le mur entre ces deux pièces, ça fera un grand salon... On pourra facilement mettre tous nos meubles.`（拆掉两室之间的墙以构成大客厅、轻松放入所有家具）；2）**壁炉计划（女方）**：`C'est vrai, tu as raison. Et quand on aura un peu d'argent, on pourra peut-être installer une cheminée, là dans le coin ?`（等以后宽裕些时，也许能在角落装个壁炉）；3）**厨房与浴室及开销考量（男方问、女方答）**：男方问 `Et pour la cuisine et la salle de bains ?`，女方用插入语 `Écoute` 引出暂缓意见：`ça, on verra plus tard ! On changera peut-être la cuisine dans un an ou deux mais pas tout de suite ! Ça va faire beaucoup de dépenses.`（以后再说，或许一两年后翻新厨房但绝不马上弄，因为那样花销太大）；4）**结尾悬念（男方）**：`Bon, alors, qu'est-ce qu'on fait ? On l'achète ou pas ?`（那怎么办？买还是不买？）。"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L17",
+  "lesson_code": "Leçon 17",
+  "title_fr": "On fait des crêpes ?",
+  "title_zh": "咱们做可丽饼吧？",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与文化 · 《On fait des crêpes ?》对话分工、购物清单与圣蜡节（Dialogue, Découvrez 1 & Note 1）",
+      "prompt": "D'après le dialogue sur la Chandeleur et la liste de courses, quelle proposition résume exactement cette fête, la répartition des tâches et les achats prévus ?",
+      "prompt_zh": "",
+      "options": [
+        "La Chandeleur marque le début de Noël ; les deux amis invitent seulement Max ; ils achètent des céréales pour faire la pâte à crêpes, ainsi que du pain et des légumes.",
+        "La Chandeleur est une fête catholique qui clôt la période de Noël (on range la crèche) et où l'on mange des crêpes (œufs, lait, farine) ; l'un fait les courses pendant que l'autre fait les crêpes et téléphone à Max et Sarah ; la liste comprend 1 kg de farine, 6 œufs, 1 L de lait, 250 g de beurre, du sucre, de la confiture, 2 bouteilles de cidre, plus de l'eau minérale, du Coca et des céréales pour le petit déjeuner (sans pain ni légumes).",
+        "Le premier reste préparer les crêpes et appelle Max et Sarah, tandis que le second fait les courses ; il faut 250 g de farine, 1 kg de beurre et 1 bouteille de cidre ; l'eau minérale et le Coca seront achetés après le repas.",
+        "La Chandeleur est un jour férié non religieux en France ; il faut 12 œufs, 2 L de lait et des céréales comme ingrédient obligatoire des crêpes."
+      ],
+      "answer": 1,
+      "explanation": "逐一核对 P.94 对话、Note 1 与 P.95《初识 1》：1）圣蜡节（la Chandeleur [la ʃɑ̃dlœʁ]）：圣母马利亚行洁净礼及初生耶稣被带到主堂瞻礼的节日，教堂点燃所有蜡烛，圣诞节传统活动至此结束（收起马槽），特色美食是用鸡蛋、牛奶和面粉做的可丽饼（crêpe [kʁɛp]）；2）分工：乙说 “tu fais les courses”（甲去购物，“Bon. J'y vais.”），甲说 “Et toi, tu fais les crêpes, alors.”（乙做饼），且乙答应 “Tu téléphones à Max et Sarah ? – D'accord.”；3）清单：un kilo de farine、six œufs [sizø]、un litre de lait、250 grammes de beurre、du sucre、de la confiture、deux bouteilles de cidre；另加 de l'eau minérale、du Coca 和 des céréales（明确说明 “pour le petit déjeuner”，并非做可丽饼用）；P.95 便签里的 pain 和 légumes 属于听力辨析干扰词，对话未买。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · il faut、combien de、C'est tout ? 与感叹词 Bon（Notes 2–5）",
+      "prompt": "Concernant « il faut », « combien de », « C'est tout ? » et l'interjection « Bon », quelle affirmation est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Il faut » se conjugue à toutes les personnes (*tu faut de la farine) ; après « combien de », on garde l'article (*Combien des kilos de farine ?) ; « tout » dans « C'est tout ? » désigne « tout le monde » ; « Bon » dans « Bon. J'y vais. » est un adjectif.",
+        "L'infinitif de « il faut » est « faire » ; on dit *Combien de les kilos de farine ? ; « C'est tout ? » signifie « Tout le monde est là ? » ; « Bon ! » signifie « Au revoir ».",
+        "« Il faut » (verbe impersonnel « falloir ») peut être suivi directement d'un nom (Il faut de la farine et des œufs) ; « Combien de kilos de farine ? » abrège « Combien de kilos de farine faut-il ? » et « combien de » est suivi d'un nom sans article ; dans « C'est tout ? », « tout » est un pronom indéfini (« rien d'autre ? ») ; « Bon. J'y vais. » emploie « bon » comme interjection d'accord.",
+        "« Il faut » ne peut jamais être suivi d'un nom ; on ne peut pas ajouter « faut-il » après « Combien de kilos de farine ? » ; dans « Bon. J'y vais. », le pronom « y » remplace « les crêpes »."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.94 Notes 2–5：1）Note 2：il faut [il fo]（原形动词 falloir [falwaʁ]）为无人称动词短语（只有 il 人称），本课可直接接名词表达需求（Il faut de la farine et des œufs.）；2）Note 3：Combien de kilos de farine ? 省略了 faut-il，提问“多少的……”须用 combien de [kɔ̃bjɛ̃ də] + 不含冠词的名词（切忌误作 *combien des）；3）Note 4：C'est tout ? [sɛ tu]（tout 词末 t 不发音）中的 tout 作泛指代词，指“这一切的东西”；4）Note 5：Bon. [bɔ̃] 在句首作感叹词表示赞成或确认（如 Bon ! Passons à autre chose.），随后接已学的副代词 y 构成 J'y vais.（我去了）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 · 部分冠词形式（du / de la / de l' / des）与食材阴阳性配合（Grammaire 1 & Entraînez-vous 2）",
+      "prompt": "Quelle série de phrases emploie correctement les articles partitifs (« du », « de la », « de l' », « des ») et les verbes avec les aliments ?",
+      "prompt_zh": "",
+      "options": [
+        "Prends du poisson et du beurre. / Achète de la confiture et de la farine. / Prends aussi de l'eau minérale. / Donnez-moi des céréales et des pommes de terre. / Tu bois du lait ou du cidre ?",
+        "Prends du viande et du fromage. / Achète de la riz et de la salade. / Prends aussi de la eau minérale. / Donnez-moi des vin et des céréales.",
+        "Prends de le poisson et de la beurre. / Achète du confiture et de la farine. / Prends aussi du eau. / Donnez-moi des salade et des pommes de terre.",
+        "Prends du pain et des fromage. / Achète de la sucre et du confiture. / Tu bois du beurre ou du lait ? / Donnez-moi du céréales et de la viande."
+      ],
+      "answer": 0,
+      "explanation": "全面核对部分冠词四大形式及食材词性：1）单数阳性用 du（由 de + le 缩合）：du poisson [dy pwasɔ̃]、du beurre [dy bœʁ]、du fromage、du riz、du sucre、du pain、du lait、du cidre；2）单数阴性用 de la：de la confiture [də la kɔ̃fityʁ]、de la farine、de la viande、de la salade；3）元音或哑音 h 开头的单数名词无论阴阳性均须省音作 de l'：de l'eau minérale [də lo mineʁal]（切勿写 *de la eau 或 *du eau）；4）多种或复数形式用 des：des céréales [de seʁeal]、des pommes de terre [de pɔm də tɛʁ]。同时注意 P.96 练习 2 第 5 题语义搭配：boire（喝）只能搭配液体饮品（du lait / du cidre），不可说 *Tu bois du beurre。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法 · 否定句中的部分冠词替代规则（Grammaire 1 & Entraînez-vous 4）",
+      "prompt": "– Tu bois du Coca au déjeuner ? – Non, je ne bois pas ___ Coca, je bois de l'eau.",
+      "prompt_zh": "",
+      "placeholder": "例如：du",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "explanation": "根据 P.95 语法 1 与 P.97 练习 4《Non...》示例：在否定句（ne ... pas）中，不可数名词作直接宾语表示“零数量”时，介词 de（在元音或哑音 h 前省音为 d'）必须代替原有的部分冠词 du、de la、de l' 或 des。因此肯定句 du Coca 在否定句中变为 je ne bois pas de Coca（如：Je bois du café, je ne bois pas de thé. / Il ne prend pas de fromage le matin.）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 · 部分冠词 vs 定冠词、不定冠词、主有/指示形容词及数量单位后 de（Grammaire 1 suite & TIPS）",
+      "prompt": "Quelle série de phrases emploie correctement les articles, les déterminants et la préposition « de » devant les aliments ?",
+      "prompt_zh": "",
+      "options": [
+        "Elle aime bien du café. / Il ne prend pas du fromage le matin. / Achète un kilo de la farine et 250 grammes du beurre.",
+        "Elle aime bien le café. / Le bordeaux est un vin excellent. / Prends une bouteille de l'eau minérale et un litre du lait.",
+        "Je prends de le petit déjeuner à 7 heures du matin. / Voulez-vous du pain ? – Oui, mais je ne veux pas de ce pain-là ! / Le bordeaux est un excellent du vin.",
+        "Elle aime bien le café. / Le bordeaux est un vin excellent. / Je prends mon petit déjeuner à 7 heures du matin. / – Voulez-vous du pain ? – Oui, mais je ne veux pas ce pain-là ! / Il ne prend pas de fromage le matin. / Achète un kilo de farine et une bouteille d'eau minérale."
+      ],
+      "answer": 3,
+      "explanation": "逐条核对不可数名词限定规则（P.95–96《请注意》与数量结构）：1）表示总体概念（尤其是好恶动词 aimer 等之后）须用定冠词，不可用部分冠词：Elle aime bien le café.（切忌 *aime bien du café）；2）分类列举/定义用不定冠词：Le bordeaux est un vin excellent.；3）确指时可用主有或指示形容词：Je prends mon petit déjeuner... / je ne veux pas ce pain-là !；4）否定零数量用 de：Il ne prend pas de fromage le matin.；5）明确计量单位或容器名词后只用介词 de / d'，绝不再加部分冠词：un kilo de farine、une bouteille d'eau minérale、un litre de lait、250 grammes de beurre。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "动词变位 · acheter 词干重音交替规律（e → è）（Grammaire 2 & Conjugaison）",
+      "prompt": "Pour faire des crêpes, ils ___ (acheter) un kilo de farine et six œufs.",
+      "prompt_zh": "",
+      "placeholder": "例如：achetez",
+      "acceptable_answers": [
+        "achètent"
+      ],
+      "answer": "achètent",
+      "explanation": "动词 acheter [aʃte]（买）在直陈式现在时中，词干倒数第二个音节的字母 e 会随重音位置交替变化：j'achète [ʒaʃɛt]、tu achètes [ty aʃɛt]、il/elle achète [il/ɛl aʃɛt]、nous achetons [nuzaʃtɔ̃]、vous achetez [vuzaʃte]、ils/elles achètent [ilzaʃɛt / ɛlzaʃɛt]。核心规律（同第 15 课 se lever、第 16 课 promener）：仅 nous 和 vous 保持不带重音符号的 e，其余四个人称均须改写为带开音符的 è（发开音 [ɛ]）。语音提醒：主语代词 nous、vous、ils、elles 后接 acheter 均须强制联诵读出 [z] 音。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "动词变位 · boire、acheter 与 manger 现在时全变位及拼读规则（Grammaire 2 & Conjugaison）",
+      "prompt": "Quelle série présente correctement la conjugaison au présent et la prononciation des verbes « boire », « acheter » et « manger » ?",
+      "prompt_zh": "",
+      "options": [
+        "Je bois du lait, nous boivons [bwavɔ̃] du café et ils buvent de l'eau. / J'achète du sucre et nous achètons [aʃɛtɔ̃] du beurre. / Nous mangons [mɑ̃ɡɔ̃] des légumes.",
+        "Je bois [bwa] du lait, il boit [bwa] du cidre, nous buvons [byvɔ̃] du vin et ils boivent [bwav] de l'eau. / J'achète [ʒaʃɛt] du pain, nous achetons [nuzaʃtɔ̃] du beurre et elles achètent [ɛlzaʃɛt] de la confiture. / Je mange [mɑ̃ʒ] du poisson et nous mangeons [mɑ̃ʒɔ̃] des légumes.",
+        "Tu bois du thé, il boit [bwat] du vin (avec [t] prononcé) et elles boivent [bwa] (avec [v] muet). / Tu achètes du riz et vous achètez des œufs. / Il mange [mɑ̃ʒ] vite et ils mangent [mɑ̃ʒɑ̃] beaucoup.",
+        "Je bois du lait, il bois du cidre et vous buvez de l'eau. / J'achete sans accent et nous achetons des crêpes. / Je mange et vous mangeons du fromage."
+      ],
+      "answer": 1,
+      "explanation": "全面核对本课三大动词现在时变位与语音规律：1）boire [bwaʁ]（喝）：je bois, tu bois, il/elle boit [bwa]（单数末尾 s/t 不发音，同音）、nous buvons [nu byvɔ̃]、vous buvez [vu byve]（一二人称复数词干变为 buv-，切勿误写 *boivons）、ils/elles boivent [il/ɛl bwav]（词尾 -ent 不发音，但须清晰读出 [v]）；2）acheter [aʃte]（买）：仅 nous achetons、vous achetez 不带 è，j'achète、tu achètes、il/elle achète、ils/elles achètent 均写 è；3）manger [mɑ̃ʒe]（吃）：以 -ger 结尾的动词在 nous 变位词尾 -ons 前须保留字母 e，写作 nous mangeons [nu mɑ̃ʒɔ̃]，防止 g 在 o 前发成硬音 [ɡ]（*mangons）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "动词变位 · boire 的复数词干变化（buv-）（Grammaire 2 & Conjugaison）",
+      "prompt": "Le matin, nous ___ (boire) du café au lait et du jus d'orange.",
+      "prompt_zh": "",
+      "placeholder": "例如：bois",
+      "acceptable_answers": [
+        "buvons"
+      ],
+      "answer": "buvons",
+      "explanation": "不规则动词 boire [bwaʁ]（喝）在第一、二人称复数时词干由 boi- 变为 buv-：nous buvons [nu byvɔ̃]（我们喝）、vous buvez [vu byve]（您/你们喝）；而第三人称复数又恢复词干 boiv-：ils/elles boivent [il/ɛl bwav]。注意单数词干 bois / boit，切忌将“我们喝”误写作 *nous boivons。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "学会说与 TIPS · 需求、习惯与数量问答句型（Savoir dire）及法国三餐时段（Communiquez 6 & P.97 TIPS）",
+      "prompt": "Concernant les échanges sur les besoins, les habitudes alimentaires, les quantités et les horaires des repas en France, quelle proposition est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Besoins : « – Qu'est-ce qu'il faut ? – Il faut de confiture. » ; habitudes : « – Qu'est-ce que tu prends à le petit déjeuner ? – Je prends café au lait. » ; en France, on prend le petit déjeuner vers 10-11 h et le dîner vers 15-16 h.",
+        "Quantités : « – Combien des kilos de farine ? – Un kilo. / Prends une bouteille de l'eau minérale et un litre du lait. » ; en France, on prend le petit déjeuner à 5-6 h et le dîner à 22-23 h.",
+        "Besoins : « – Qu'est-ce qu'il faut ? – Il faut de la confiture. » ; habitudes : « – Qu'est-ce que tu prends au petit déjeuner ? – Je prends du café au lait. / – Qu'est-ce que tu bois ? – De l'eau, s'il te plaît. » ; quantités : « – Combien de kilos de farine ? – Un kilo. / Prends une bouteille d'eau minérale et un litre de lait. » ; horaires en France : petit déjeuner (7-9 h), déjeuner (12-14 h), dîner (19-21 h).",
+        "Boissons : « – Qu'est-ce que tu manges comme eau ? – De l'eau, s'il te plaît. » ; en France, on prend le déjeuner entre 19 h et 21 h et le dîner entre 12 h et 14 h."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.96《Savoir dire》与 P.97《TIPS》：1）询问与表述需求：Qu'est-ce qu'il faut ? [kɛskil fo] – Il faut de la confiture.（需要用部分冠词 de la）；2）询问饮食习惯：Qu'est-ce que tu prends au petit déjeuner ?（注意 à + le 缩合为 au，即 au petit déjeuner / au déjeuner / au dîner）– Je prends du café au lait. / Qu'est-ce que tu bois ? – De l'eau, s'il te plaît.；3）表述数量：Combien de kilos de farine ? – Un kilo. / Prends une bouteille d'eau minérale et un litre de lait.（数量单位后用 de / d'）；4）P.97 TIPS 法国日常三餐时间：le petit déjeuner（7–9h）、le déjeuner（entre midi et deux heures，即 12–14h）、le dîner（entre 7 heures et 9 heures du soir，即 19–21h）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "词汇与 TIPS · 重量单位换算（gramme / livre / kilo）与本课动词固定搭配（Vocabulaire & P.96 TIPS）",
+      "prompt": "Concernant les unités de poids, le genre des noms et la construction des verbes suivants, quelle affirmation est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Poids : « une livre » (féminin) = 500 grammes (à ne pas confondre avec « un livre ») et « un kilo » (kilogramme) = 1 000 grammes ; on dit « téléphoner à quelqu'un » (Tu téléphones à Max et Sarah ?) et « inviter quelqu'un » (On invite Max et Sarah ?) ; « dîner » est à la fois nom masculin et verbe ; « eau » est féminin, donc on écrit « eau minérale ».",
+        "« Une livre » = 1 000 grammes et « un kilo » = 500 grammes ; « téléphoner » est transitif direct (*Tu téléphones Max et Sarah ?) ; « eau » est masculin (*eau minéral).",
+        "Le poids de 500 g et le livre sont tous les deux masculins (*un livre de beurre) ; « dîner » est uniquement un nom ; « inviter » se construit avec « à » (*On invite à Max).",
+        "« Kilo » est l'abréviation de « kilomètre » ; « gramme » et « litre » sont féminins (*une gramme, *une litre) ; « faire les courses » s'emploie surtout au singulier (*faire la course)."
+      ],
+      "answer": 0,
+      "explanation": "逐条核对 P.95《词汇表》与 P.96《TIPS》高频实用考点：1）重量（Poids）：un gramme [œ̃ ɡʁam]（阳性）、une livre [yn livʁ]（阴性，500 克/半公斤，切勿与阳性名词 un livre“一本书”混淆）、un kilo [œ̃ kilo]（阳性，kilogramme [kilɔɡʁam] 的缩写，1 000 克），同理 un litre（升）也为阳性；2）téléphoner [telefɔne] 为不及物动词（v.i.），引出通话对象必须加介词 à（téléphoner à qn，如 Tu téléphones à Max et Sarah ?）；3）inviter [ɛ̃vite] 为直接及物动词（v.t.），直接接人（On invite Max et Sarah ?）；4）dîner [dine] 兼具 n.m.（晚餐）和 v.i.（吃晚餐）两种词性；5）eau [o] 为阴性名词（n.f.），故修饰它的形容词 minéral(e) [mineʁal] 须取阴性形式，即 eau minérale。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · 食材名词阴阳性、œuf / œufs 单复数读音对立与词末哑音字母（Vocabulaire）",
+      "prompt": "Concernant le genre des noms d'aliments et la prononciation (notamment « œuf / œufs » et les consonnes finales), quelle proposition est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Beurre », « fromage » et « légumes » sont féminins (*la fromage, *de la beurre) ; au pluriel, « œufs » se prononce encore *[œf] ; « -ill- » dans « bouteille » se prononce [l].",
+        "« Confiture », « farine » et « viande » sont masculins (*du confiture) ; on prononce le « t » de « lait » (*[lɛt]) et le « z » de « riz » (*[ʁiz]).",
+        "« Eau » et « salade » sont masculins (*du salade, *un eau) ; « poisson » se prononce *[pwazɔ̃] ; dans « C'est tout ? », le « t » final de « tout » se prononce *[tut].",
+        "Masculins : beurre, cidre, fromage, lait, légumes (pl.), pain, poisson [pwasɔ̃], repas, riz, sucre, vin ; féminins : bouteille [butɛj], Chandeleur, confiture, crêpe, eau, farine, liste, pomme de terre, salade, viande ; au singulier « un œuf » se prononce [œ̃nœf], au pluriel « des œufs / six œufs » se prononce [dezø / sizø] (« f » et « s » muets) ; les consonnes finales de « lait », « riz », « repas », « assez » et « tout » sont muettes."
+      ],
+      "answer": 3,
+      "explanation": "本课《词汇表》阴阳性与拼读五大必考陷阱：1）高频易错阳性名词（n.m.）：beurre [bœʁ]、cidre [sidʁ]、fromage [fʁɔmaʒ]（以 -age 结尾通常阳性）、lait [lɛ]（末 t 不发音）、légumes [leɡym]（n.m.pl.）、pain [pɛ̃]、poisson [pwasɔ̃]（双写 ss 发清音 [s]）、repas [ʁəpa]（末 s 不发音）、riz [ʁi]（末 z 不发音）、sucre [sykʁ]、vin [vɛ̃]；2）阴性名词（n.f.）：bouteille [butɛj]（-ill- 发半元音 [j]）、Chandeleur [ʃɑ̃dlœʁ]、confiture [kɔ̃fityʁ]、crêpe [kʁɛp]、eau [o]、farine [faʁin]、liste [list]、pomme de terre [pɔm də tɛʁ]、salade [salad]、viande [vjɑ̃d]；3）超级高频单复数变音词：œuf 单数读 [œf]（un œuf [œ̃nœf] 联诵 [n] 且发 [f]），复数 œufs 读 [ø]（f 与 s 均不发音，des œufs [dezø]、six œufs [sizø] 联诵 [z]）；4）assez [ase]（末 z 不发音）、tout [tu]（末 t 不发音）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音 · 两组元音对比 [œ - ɔ] 与 [œ - ø] 的音节发音条件（Prononcez）",
+      "prompt": "Concernant la prononciation des voyelles [œ], [ø] et [ɔ] dans les mots suivants, quelle règle est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "On prononce « beurre » *[bøʁ] et « vendeur » *[vɑ̃døʁ] avec [ø], « sœur » *[søʁ] et « peur » *[pøʁ] avec [ø], mais « veut » *[vœ] et « feu » *[fœ] avec [œ].",
+        "En syllabe fermée (terminée par une consonne prononcée), « eu / œu » se prononce généralement [œ] (beurre [bœʁ], vendeur [vɑ̃dœʁ], acteur, sœur [sœʁ], leur, peur, veulent, déjeune, œuf [œf]) ; en syllabe ouverte (terminée par une voyelle prononcée), il se prononce [ø] (veut [vø], peut [pø], jeudi, jeux, feu [fø], œufs [ø]) ; en syllabe fermée, « o » se prononce souvent [ɔ] (encore [ɑ̃kɔʁ], porte [pɔʁt], sport, téléphone).",
+        "« Sœur », « leur » et « peur » se prononcent avec [ø] à cause du « r » final, tandis que « veut », « peut », « feu » et « jeudi » se prononcent avec [œ].",
+        "Dans « porte » et « sport », le « o » se prononce [o] (*[poʁt], *[spoʁ]) ; dans « encore », il se prononce [ɔ̃] ; dans « beurre » et « veulent », « eu » se prononce [ø]."
+      ],
+      "answer": 1,
+      "explanation": "牢记 P.97《Prononcez》[œ] / [ɔ] / [ø] 拼读核心规律：1）eu / œu 在闭音节（末尾为发音辅音，如 -r、-l、-n、-f）中发较开的前圆唇元音 [œ]：beurre [bœʁ]、vendeur [vɑ̃dœʁ]、acteur [aktœʁ]、chauffeur [ʃofœʁ]、veulent [vœl]、sœur [sœʁ]、leur [lœʁ]、déjeune [deʒœn]、peur [pœʁ]、œuf [œf]；2）eu / œu 在开音节（末尾为元音，或词尾字母 t/x/f/s 不发音）中发较闭的前圆唇元音 [ø]：veut [vø]、peut [pø]、jeudi [ʒødi]、jeux [ʒø]、feu [fø]、œufs [ø]；3）字母 o 在闭音节中（后接发音辅音如 r、n 等）发后开元音 [ɔ]：encore [ɑ̃kɔʁ]、porte [pɔʁt]、sport [spɔʁ]、téléphone [telefɔn]。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · [œ] 与 [ø] 元音对立听辨（066.mp3 · Prononcez）",
+      "prompt": "Écoutez l'audio. Quelle phrase entendez-vous et quelle analyse des voyelles [œ] et [ø] est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "066.mp3",
+        "start": 42.25,
+        "end": 44.1
+      },
+      "transcript": "Sa sœur ne veut pas.",
+      "options": [
+        "Sa sœur ne veut pas. — sœur se prononce avec [œ] ([sœʁ]) et veut avec [ø] ([vø]).",
+        "Sa sœur ne veut pas. — sœur se prononce avec [ø] (*[søʁ]) et veut avec [œ] (*[vœ]).",
+        "Il peut leur montrer. — peut se prononce avec [ø] ([pø]) et leur avec [œ] ([lœʁ]).",
+        "Elle a peur du feu. — peur se prononce avec [œ] ([pœʁ]) et feu avec [ø] ([fø])."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.97《Prononcez》第 2 组 a 句：“Sa sœur ne veut pas.” [sa sœʁ nə vø pa]（她妹妹/姐姐不愿意）。音素定位：1）sœur [sœʁ] 末尾发出小舌音 [ʁ]，属闭音节，因此 œu 发较开的 [œ]；2）veut [vø] 词尾 t 不发音，属开音节，因此 eu 发较闭的 [ø]。听辨时可明显感到 sœur 口腔更开、重心略低，而 veut 唇形更聚拢、音色更集中。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 动词 boire 第三人称单复数听辨（Lecon 17 Conjugaison.mp3）",
+      "prompt": "Écoutez l'audio. Quelle forme du verbe « boire » au présent entendez-vous ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 17 Conjugaison.mp3",
+        "start": 12.68,
+        "end": 14.12
+      },
+      "transcript": "ils boivent",
+      "options": [
+        "Au singulier (il boit) : on entend le [t] final (*[il bwat]).",
+        "Au singulier (il boit) : le « t » final est muet ([il bwa]).",
+        "Au pluriel (ils boivent) : « il » et « ils » se prononcent pareil devant « b », mais on entend clairement le [v] final ([il bwav]).",
+        "Au pluriel (elles boivent) : on entend « elles » ([ɛl]) avec une liaison [z]."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “ils boivent” [il bwav]（他们喝）。这是 TCF 听力中最经典的单复数辨音题型：因为辅音 b 开头的 boit / boivent 前，单数主语 il 与复数主语 ils 读音完全一样（均为 [il]，不存在联诵 [z]），听辨“他喝”还是“他们喝”的唯一语音标志在于动词结尾：第三人称单数 il boit 末尾 t 不发音，停在 [il bwa]；第三人称复数 ils boivent 虽不读 -ent，但词干中的字母 v 必须清晰发音，读作 [il bwav]。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 《Qu'est-ce qu'on mange ?》午餐决定与购物清单（065.mp3 · Communiquez 5）",
+      "prompt": "Écoutez le dialogue. Que décident-ils d'acheter finalement pour le déjeuner ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "065.mp3",
+        "start": 10.45,
+        "end": 32.3
+      },
+      "transcript": "– Qu'est-ce qu'on mange à midi, Antoine ? – Je ne sais pas, moi. De la viande ? – Oh non, non, pas de viande. – Ah. Du poisson, alors ? – Oui, d'accord. Et avec ça ? – Ah, des pommes de terre. – Bon, alors j'achète du poisson et des pommes de terre ? – Oui, mais prends aussi du fromage. – Et c'est tout ? – Non, il faut aussi une bouteille d'eau minérale. – Bon, alors j'y vais.",
+      "options": [
+        "De la viande, du poisson, de la salade et une bouteille de cidre.",
+        "Du poisson, du riz, du beurre et deux bouteilles d'eau minérale.",
+        "Pas de poisson, seulement de la viande, des pommes de terre et du fromage.",
+        "Pas de viande : du poisson, des pommes de terre, du fromage et une bouteille d'eau minérale."
+      ],
+      "answer": 3,
+      "explanation": "逐句解码对话关键信息：1）提议买肉被否定：“De la viande ? – Oh non, non, pas de viande.”（明确拒绝肉类，注意否定表达 pas de viande）；2）主菜与配菜：“Du poisson, alors ? – Oui, d'accord. Et avec ça ? – Ah, des pommes de terre.”（买鱼 [du poisson] 和土豆 [des pommes de terre]）；3）补充食物与饮品：“Oui, mais prends aussi du fromage. – Et c'est tout ? – Non, il faut aussi une bouteille d'eau minérale.”（还要奶酪 [du fromage] 和一瓶矿泉水 [une bouteille d'eau minérale]）；4）结尾：“Bon, alors j'y vais.”（好，那我去买啦）。"
+    }
+  ]
+}

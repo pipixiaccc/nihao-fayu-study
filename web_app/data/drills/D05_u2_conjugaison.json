@@ -1,0 +1,342 @@
+{
+  "id": "D05_u2_conjugaison",
+  "order": 5,
+  "category": "grammar",
+  "unit": "Unité 2",
+  "title": "动词变位闪击营 · Unité 2 核心动词与实用句型",
+  "subtitle": "专攻第一组动词 (-er) / faire / il y a / 否定与复数结尾",
+  "description": "围绕 Unité 2 核心动词 trouver、porter、coûter、chercher、aimer、faire 与 il y a，在全新短句中打乱人称盲填训练，强化静音词尾 -ent、省音 n' 与倒装增音 -t-。",
+  "lesson_ids": [
+    "L05",
+    "L06",
+    "L07",
+    "L08"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "动词变位 · trouver (je)",
+      "prompt": "Je ___ mon livre sous la chaise.",
+      "prompt_zh": "请用动词 trouver（找到）配合主语 je 的直陈式现在时填空",
+      "placeholder": "输入 trouver 的 je 变位",
+      "acceptable_answers": [
+        "trouve"
+      ],
+      "answer": "trouve",
+      "speak_text": "Je trouve mon livre sous la chaise.",
+      "explanation": "trouver（找到；觉得）属于第一组规则动词（以 -er 结尾），去掉 -er 后配合 je 加词尾 -e，写作 trouve：Je trouve [ʒə tʁuv]（词尾 -e 不发音）。全人称速记：je trouve, tu trouves, il/elle trouve, nous trouvons, vous trouvez, ils/elles trouvent。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "动词变位 · trouver (tu)",
+      "prompt": "Comment est-ce que tu ___ ce blouson rouge ?",
+      "prompt_zh": "请用动词 trouver（觉得）配合主语 tu 的现在时填空",
+      "placeholder": "输入 trouver 的 tu 变位",
+      "acceptable_answers": [
+        "trouves"
+      ],
+      "answer": "trouves",
+      "speak_text": "Comment est-ce que tu trouves ce blouson rouge ?",
+      "explanation": "trouver 配合第二人称单数 tu 加词尾 -es，写作 trouves：tu trouves [ty tʁuv]（注意词尾 -es 不发音，拼写不能漏掉 s）。结构「trouver + 人/物 + 形容词」表示“觉得某人/某物……”，且 est-ce que 后保持陈述句语序。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "动词变位 · trouver (vous)",
+      "prompt": "Vous ___ cette chemise jolie, madame ?",
+      "prompt_zh": "请用动词 trouver 配合主语 vous 的现在时填空",
+      "placeholder": "输入 trouver 的 vous 变位",
+      "acceptable_answers": [
+        "trouvez"
+      ],
+      "answer": "trouvez",
+      "speak_text": "Vous trouvez cette chemise jolie, madame ?",
+      "explanation": "trouver 配合 vous 加词尾 -ez，写作 trouvez：Vous trouvez [vu tʁuve]（-ez 读作 [e]）。同时注意 chemise [ʃəmiz]（男式衬衫）为阴性名词，因此表评价的形容词 joli 配合写作阴性 jolie [ʒɔli]。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "动词变位 · porter (il/elle)",
+      "prompt": "L'homme blond ___ un pantalon gris et des baskets.",
+      "prompt_zh": "请用动词 porter（穿戴）配合主语 l'homme blond（第三人称单数）填空",
+      "placeholder": "输入 porter 的 il/elle 变位",
+      "acceptable_answers": [
+        "porte"
+      ],
+      "answer": "porte",
+      "speak_text": "L'homme blond porte un pantalon gris et des baskets.",
+      "explanation": "porter（穿戴，佩戴）是第一组规则动词，第三人称单数词尾为 -e，写作 porte [pɔʁt]。发音提醒：un pantalon gris [œ̃ pɑ̃talɔ̃ ɡʁi]（s 不发音）、des baskets [de baskɛt]，连词 et [e] 后面绝不与任何词联诵。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "动词变位 · porter (nous)",
+      "prompt": "Maintenant, nous ___ des vêtements noirs.",
+      "prompt_zh": "请用动词 porter 配合主语 nous 的现在时填空",
+      "placeholder": "输入 porter 的 nous 变位",
+      "acceptable_answers": [
+        "portons"
+      ],
+      "answer": "portons",
+      "speak_text": "Maintenant, nous portons des vêtements noirs.",
+      "explanation": "porter 配合 nous 加词尾 -ons，写作 portons：nous portons [nu pɔʁtɔ̃]（-ons 读作鼻化元音 [ɔ̃]）。注意 vêtements noirs [vɛtmɑ̃ nwaʁ] 词末 s 均不发音。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "动词变位 · porter (ils/elles)",
+      "prompt": "Sophie et Claire ___ des robes vertes.",
+      "prompt_zh": "请用动词 porter 配合复数主语 Sophie et Claire（elles）填空",
+      "placeholder": "输入 porter 的 ils/elles 变位",
+      "acceptable_answers": [
+        "portent"
+      ],
+      "answer": "portent",
+      "speak_text": "Sophie et Claire portent des robes vertes.",
+      "explanation": "第一组动词第三人称复数 ils / elles 词尾为 -ent，写作 portent [pɔʁt]。铁律：动词词尾 -ent 永远完全不发音！因此 elle porte 与 elles portent 读音完全相同，均读 [pɔʁt]。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "动词变位 · coûter (il/elle)",
+      "prompt": "Combien ___ cette robe bleue ?",
+      "prompt_zh": "请用动词 coûter（值多少钱）配合单数主语 cette robe bleue 填空（注意长音符）",
+      "placeholder": "输入 coûter 的第三人称单数变位",
+      "acceptable_answers": [
+        "coûte"
+      ],
+      "answer": "coûte",
+      "speak_text": "Combien coûte cette robe bleue ?",
+      "explanation": "coûter（价值多少钱）配合第三人称单数主语 cette robe bleue 变位为 coûte [kut]（注意字母 u 上方必须有长音符 ^）。疑问副词 Combien [kɔ̃bjɛ̃] 就价格、数量提问。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "动词变位 · coûter (ils/elles)",
+      "prompt": "Ces chaussures noires ___ quatre-vingts euros.",
+      "prompt_zh": "请用动词 coûter 配合复数主语 ces chaussures noires（elles）填空（注意复数词尾）",
+      "placeholder": "输入 coûter 的第三人称复数变位",
+      "acceptable_answers": [
+        "coûtent"
+      ],
+      "answer": "coûtent",
+      "speak_text": "Ces chaussures noires coûtent quatre-vingts euros.",
+      "explanation": "主语 Ces chaussures noires 为第三人称复数（elles），动词 coûter 须加复数词尾 -ent 写作 coûtent [kut]（-ent 不发音，读音与单数 coûte 相同）。复习连音与联诵：quatre-vingts euros 中 quatre-vingts 词末 s 与 euros 联诵读作 [katʁəvɛ̃zøʁo]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "动词变位 · chercher (vous)",
+      "prompt": "Bonjour, monsieur ! Qu'est-ce que vous ___ ?",
+      "prompt_zh": "请用动词 chercher（寻找/选购）配合主语 vous 的现在时填空",
+      "placeholder": "输入 chercher 的 vous 变位",
+      "acceptable_answers": [
+        "cherchez"
+      ],
+      "answer": "cherchez",
+      "speak_text": "Bonjour, monsieur ! Qu'est-ce que vous cherchez ?",
+      "explanation": "chercher 配合 vous 变位为 cherchez：vous cherchez [vu ʃɛʁʃe]。在商店询问顾客“您想找/买什么？”固定用 Qu'est-ce que vous cherchez ?。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "动词变位 · chercher (ils/elles)",
+      "prompt": "Paul et Marc ___ un tee-shirt blanc en taille 40.",
+      "prompt_zh": "请用动词 chercher 配合复数主语 Paul et Marc（ils）填空",
+      "placeholder": "输入 chercher 的 ils/elles 变位",
+      "acceptable_answers": [
+        "cherchent"
+      ],
+      "answer": "cherchent",
+      "speak_text": "Paul et Marc cherchent un tee-shirt blanc en taille 40.",
+      "explanation": "主语 Paul et Marc 相当于 ils，第一组动词 chercher 须加 -ent 写作 cherchent [ʃɛʁʃ]（词尾 -ent 不发音）。发音提醒：un tee-shirt blanc [œ̃ tiʃœʁt blɑ̃]、taille [taj]（aill 发 [aj]）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "动词变位与否定 · aimer (je n'aime pas)",
+      "prompt": "Je n'___ pas ce pantalon jaune.",
+      "prompt_zh": "请填入动词 aimer（喜欢）配合主语 je 的现在时变位部分（无需重复 n'）",
+      "placeholder": "只需填 n' 后的动词变位",
+      "acceptable_answers": [
+        "aime"
+      ],
+      "answer": "aime",
+      "speak_text": "Je n'aime pas ce pantalon jaune.",
+      "explanation": "aimer 配合 je 变位为 aime [ɛm]。由于 aime 以元音字母 a 开头，否定词 ne 必须省音为 n'，整句读作 [ʒə nɛm pa sə pɑ̃talɔ̃ ʒon]。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L08",
+      "lesson_code": "Leçon 8",
+      "knowledge_point": "动词变位与联诵 · aimer (nous)",
+      "prompt": "Nous ___ beaucoup ce tableau et ce poème.",
+      "prompt_zh": "请用动词 aimer 配合主语 nous 的现在时填空",
+      "placeholder": "输入 aimer 的 nous 变位",
+      "acceptable_answers": [
+        "aimons"
+      ],
+      "answer": "aimons",
+      "speak_text": "Nous aimons beaucoup ce tableau et ce poème.",
+      "explanation": "aimer 配合 nous 变位为 aimons。必考联诵：主语 nous 遇元音开头的 aimons 必须联诵读作 [nuzɛmɔ̃]！修饰动词 aimer 的“很/非常”用 beaucoup [boku]（或 bien），不能用 très。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "动词变位 · faire (vous)",
+      "prompt": "Qu'est-ce que vous ___ dans la vie ? – Je suis sculpteur.",
+      "prompt_zh": "请用不规则动词 faire（做）配合主语 vous 的现在时填空（注意特殊词尾！）",
+      "placeholder": "输入 faire 的 vous 变位",
+      "acceptable_answers": [
+        "faites"
+      ],
+      "answer": "faites",
+      "speak_text": "Qu'est-ce que vous faites dans la vie ? – Je suis sculpteur.",
+      "explanation": "高频不规则动词 faire 配合 vous 时绝不能按规则写成 *faisez，而必须写作 faites：vous faites [vu fɛt]（同属特殊 -tes 结尾的还有 vous êtes [vuzɛt]）。同时提醒：sculpteur [skyltœʁ] 中的字母 p 不发音。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "动词变位 · faire (ça fait + 价格)",
+      "prompt": "Un pull à 40 euros et un jean à 55 euros, ça ___ 95 euros.",
+      "prompt_zh": "请用动词 faire 配合单数主语 ça 表示“总共是/合人民币（欧元）……”填空",
+      "placeholder": "输入 faire 的第三人称单数变位",
+      "acceptable_answers": [
+        "fait"
+      ],
+      "answer": "fait",
+      "speak_text": "Un pull à 40 euros et un jean à 55 euros, ça fait 95 euros.",
+      "explanation": "指示代词 ça 相当于第三人称单数，因此 faire 变位为 fait [fɛ]（词尾 -t 不发音），写作 ça fait [sa fɛ]。95 euros 读作 quatre-vingt-quinze euros [katʁəvɛ̃kɛ̃zøʁo]（quatre-vingt-quinze 词末 [z] 与 euros 连读）。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "动词变位 · faire (加法相等 font)",
+      "prompt": "Trente et quarante ___ soixante-dix.",
+      "prompt_zh": "请用动词 faire 表示数学加法“等于”填空（注意主语 Trente et quarante 为复数概念）",
+      "placeholder": "输入 faire 的第三人称复数变位",
+      "acceptable_answers": [
+        "font"
+      ],
+      "answer": "font",
+      "speak_text": "Trente et quarante font soixante-dix.",
+      "explanation": "根据 Leçon 7 Note 5：在「数词 + et + 数词 + faire + 数词」的加法公式中，主语为复数概念，faire 必须用第三人称复数 font [fɔ̃]（对比总计用 ça fait）。70 读作 soixante-dix [swasɑ̃tdis]。"
+    },
+    {
+      "id": "Q16",
+      "type": "fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "存在结构与倒装 · Qu'y a-t-il ... ?",
+      "prompt": "Qu'y ___-t-il sur l'étagère à droite de la fenêtre ?",
+      "prompt_zh": "请填入构成存在句倒装结构 Qu'y ___-t-il 的核心动词变位",
+      "placeholder": "输入 1 个字母的动词变位",
+      "acceptable_answers": [
+        "a"
+      ],
+      "answer": "a",
+      "speak_text": "Qu'y a-t-il sur l'étagère à droite de la fenêtre ?",
+      "explanation": "无人称存在结构 il y a（由 avoir 第三人称单数 a 构成）在倒装疑问句中变为 y a-t-il（Qu'y a-t-il [kjatil]），中间的 -t- 为元音结尾动词 a 与代词 il 之间的增音字母。注意 il y a 永远不随后面名词变复数而变成 *y ont。"
+    },
+    {
+      "id": "Q17",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "动词变位与否定 · avoir (ils n'ont pas)",
+      "prompt": "Lucas et Thomas n'___ pas de lunettes noires.",
+      "prompt_zh": "请填入动词 avoir 配合复数主语 Lucas et Thomas（ils）的现在时变位部分",
+      "placeholder": "只需填 n' 后的动词变位",
+      "acceptable_answers": [
+        "ont"
+      ],
+      "answer": "ont",
+      "speak_text": "Lucas et Thomas n'ont pas de lunettes noires.",
+      "explanation": "avoir 配合第三人称复数 ils 变位为 ont [ɔ̃]；在否定句中 ne 遇元音省音为 n'，写作 n'ont pas [nɔ̃ pa]。同时注意否定句零概念规则：des lunettes 变为 de lunettes。"
+    },
+    {
+      "id": "Q18",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "动词变位与否定 · être (Ce ne sont pas)",
+      "prompt": "Non, ce ne ___ pas les livres du professeur.",
+      "prompt_zh": "请用动词 être 配合复数对象 les livres 填空，构成“这些不是……”",
+      "placeholder": "输入 être 的第三人称复数变位",
+      "acceptable_answers": [
+        "sont"
+      ],
+      "answer": "sont",
+      "speak_text": "Non, ce ne sont pas les livres du professeur.",
+      "explanation": "复数指代句 Ce sont ... 的否定形式为 Ce ne sont pas ... [sə nə sɔ̃ pa]（因 sont 以辅音 s 开头，ne 不可省音）。注意“老师的书”用缩合冠词 du（de + le）。"
+    },
+    {
+      "id": "Q19",
+      "type": "choice",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "易混辨析 · coûter 单复数与 faire 计价/加法",
+      "prompt": "Dans quelle série la conjugaison des verbes (prix et additions) est-elle entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Ces deux pulls coûte 70 euros. / Trente et cinquante font quatre-vingts.",
+        "Ces deux pulls coûtent 70 euros. / 30 et 45, ça font 75 euros.",
+        "Ces deux pulls coûtent 70 euros. / Vingt et soixante font quatre-vingts.",
+        "Ce pull coûtent 35 euros. / Vingt et soixante fait quatre-vingts."
+      ],
+      "answer": 2,
+      "speak_text": "Ces deux pulls coûtent 70 euros. Vingt et soixante font quatre-vingts.",
+      "explanation": "① 主语 Ces deux pulls 是复数，动词 coûter 必须用第三人称复数 coûtent [kut]（词尾 -ent 不发音）；② 加法算式 Vingt et soixante（20 加 60）为复数主语，用 font [fɔ̃]；而用 ça 总结总价时，ça 是单数代词，必须用 ça fait [sa fɛ]（绝不能用 *ça font）。"
+    },
+    {
+      "id": "Q20",
+      "type": "choice",
+      "lesson_id": "L08",
+      "lesson_code": "Leçon 8",
+      "knowledge_point": "易混辨析 · il y a 不变性与 -er 动词变位综合",
+      "prompt": "Quelle phrase est grammaticalement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Il y ont deux tableaux sur le mur et le peintre cherche son sac.",
+        "Il y a deux tableaux sur le mur et Camille ne porte pas de lunettes.",
+        "Il y a deux tableaux sur le mur et vous faites quoi ? Vous cherchezs un chapeau ?",
+        "Il y a deux tableaux sur le mur et les deux écrivains porte des chemises blanches."
+      ],
+      "answer": 1,
+      "speak_text": "Il y a deux tableaux sur le mur et Camille ne porte pas de lunettes.",
+      "explanation": "① 无人称存在结构 il y a [il j a] 无论后面是单数还是复数物品，永远保持 il y a 不变，绝不能写作 *il y ont；② 第三人称单数 Camille 搭配 porter 写作 porte [pɔʁt]，否定句中 des lunettes 改作 de lunettes；③ vous 变位只能为 cherchez（不能加 s），复数 les deux écrivains 须搭配 portent。"
+    }
+  ]
+}

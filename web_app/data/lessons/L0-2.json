@@ -1,0 +1,527 @@
+{
+  "id": "L0-2",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 0 · Phonétique",
+  "unit_zh": "语音",
+  "code": "Leçon 0-2",
+  "title_fr": "Phonétique 0-2",
+  "title_zh": "语音 0-2",
+  "book_pages": [
+    10,
+    12
+  ],
+  "page_images": [
+    {
+      "book_page": 10,
+      "pdf_page": 18,
+      "label": "P.10"
+    },
+    {
+      "book_page": 11,
+      "pdf_page": 19,
+      "label": "P.11"
+    },
+    {
+      "book_page": 12,
+      "pdf_page": 20,
+      "label": "P.12"
+    }
+  ],
+  "audio_refs": [
+    "003",
+    "004"
+  ],
+  "pages": [
+    {
+      "book_page": 10,
+      "pdf_page": 18,
+      "label": "P.10 · 语音知识 / 语音规则",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "NOTIONS À SAVOIR",
+          "title_zh": "语音知识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "清辅音与浊辅音：法语的辅音有清浊之分，相对应的两个清浊辅音从发音部位和口型上看均相同；区别在于，发清辅音时声带不振动，发浊辅音时声带要振动。法语共有6对清浊辅音组合：[p-b]、[t-d]、[k-g]、[f-v]、[s-z]、[ʃ-ʒ]。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "重音：法语的重音一般落在单词或节奏组的最后一个音节。",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "",
+              "zh": "辅音在词末：大多数的法语辅音字母在词末不发音，在词末可以发音的辅音字母是 c, f, l和r。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "RÈGLES À SAVOIR",
+          "title_zh": "语音规则",
+          "audio_files": [
+            "003.mp3"
+          ],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "5 个元音",
+          "color": "orange",
+          "headers": [
+            "音素",
+            "拼写规则",
+            "例词"
+          ],
+          "rows": [
+            [
+              "[o]",
+              "字母组合au, eau",
+              "animaux, seau"
+            ],
+            [
+              "[o]",
+              "字母o在词末开音节中",
+              "stylo, canot"
+            ],
+            [
+              "[o]",
+              "字母o在 [z] 音前",
+              "rose, oser"
+            ],
+            [
+              "[o]",
+              "字母ô",
+              "tôt, hôtel"
+            ],
+            [
+              "[ɔ]",
+              "字母o",
+              "comme, normaux"
+            ],
+            [
+              "[ɔ]",
+              "字母组合um在词末有时读 [ɔm]",
+              "minimum"
+            ],
+            [
+              "[ə]",
+              "字母e在单音节词末",
+              "le, ne"
+            ],
+            [
+              "[ə]",
+              "字母e在词首开音节中",
+              "petit, semaine"
+            ],
+            [
+              "[ə]",
+              "字母e在“辅辅e辅元”组合中",
+              "mercredi"
+            ],
+            [
+              "[ø]",
+              "字母组合eu, œu在词末开音节中",
+              "pleut, fameux, nœud"
+            ],
+            [
+              "[ø]",
+              "字母组合eu在[z]音前",
+              "fameuse, creuser"
+            ],
+            [
+              "[ø]",
+              "字母组合eu在词首开音节中",
+              "euro, Europe"
+            ],
+            [
+              "[œ]",
+              "字母组合eu, œu, œ",
+              "seul, sœur, œil"
+            ],
+            [
+              "[œ]",
+              "字母组合ue在字母c或g后",
+              "accueil, orgueil"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "7 个辅音",
+          "color": "orange",
+          "headers": [
+            "音素",
+            "拼写规则",
+            "例词"
+          ],
+          "rows": [
+            [
+              "[b]",
+              "字母b, bb",
+              "beauté, aube, abbé"
+            ],
+            [
+              "[d]",
+              "字母d",
+              "dos, chaude"
+            ],
+            [
+              "[g]",
+              "字母g在字母a, o, u前",
+              "égal, goût, légume"
+            ],
+            [
+              "[g]",
+              "字母g在辅音前",
+              "glisser, énigmatique"
+            ],
+            [
+              "[g]",
+              "字母组合gu在元音字母e, i, y前",
+              "guerre, digue"
+            ],
+            [
+              "[v]",
+              "字母v",
+              "vive, vœux"
+            ],
+            [
+              "[z]",
+              "字母s在两个元音之间",
+              "rose, isoler"
+            ],
+            [
+              "[z]",
+              "字母z",
+              "zèle, nazi"
+            ],
+            [
+              "[ʒ]",
+              "字母g在字母e, i, y前",
+              "âge, gèle, argile, gymnase"
+            ],
+            [
+              "[ʒ]",
+              "字母j",
+              "jour, jeune, déjà"
+            ],
+            [
+              "[ɲ]",
+              "字母组合gn",
+              "ligne, signal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 11,
+      "pdf_page": 19,
+      "label": "P.11 · 语音练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "EXERCICES DE PHONÉTIQUE · Comment ça se prononce ?",
+          "title_zh": "语音练习 · 这个读什么？",
+          "audio_files": [
+            "004.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Lisez horizontalement, puis verticalement, les mots dans ce tableau.",
+              "zh": "请分别按横向和纵向朗读下表中的单词。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "语音朗读表 1",
+          "color": "teal",
+          "headers": [
+            "",
+            "[o]",
+            "[ɔ]",
+            "[ə]",
+            "[ø]",
+            "[œ]"
+          ],
+          "rows": [
+            [
+              "[p]-[b]",
+              "peau – beau",
+              "port – bord",
+              "petit – besace",
+              "peu – bœufs",
+              "peur – beurre"
+            ],
+            [
+              "[t]-[d]",
+              "tôt – dos",
+              "tort – dort",
+              "te – de",
+              "miteux – hideux",
+              "acteur – ardeur"
+            ],
+            [
+              "[k]-[g]",
+              "cause – Gaule",
+              "corps – gorge",
+              "que – guenipe",
+              "queue – gueux",
+              "cœur – gueule"
+            ],
+            [
+              "[f]-[v]",
+              "faux – veau",
+              "fort – vol",
+              "fenêtre – velour",
+              "feu – vœux",
+              "feurre – veuf"
+            ],
+            [
+              "[s]-[z]",
+              "seau – zoo",
+              "sotte",
+              "se – ciseler",
+              "ceux – Zeus / lœss – Deleuze",
+              "des sœurs – des heures"
+            ],
+            [
+              "[ʃ]-[ʒ]",
+              "chaude – jaune",
+              "choc – joc",
+              "chemise – je mise",
+              "facheux – courageux",
+              "macheur – majeur"
+            ],
+            [
+              "[ɲ]",
+              "agneau",
+              "espagnol",
+              "--",
+              "Bagneux",
+              "seigneur"
+            ],
+            [
+              "[r]",
+              "rose",
+              "roche",
+              "recette",
+              "heureux",
+              "horreur"
+            ],
+            [
+              "[l]",
+              "le lot",
+              "le lord",
+              "le lever",
+              "le lœss",
+              "le leur"
+            ],
+            [
+              "[m]",
+              "maux",
+              "mort",
+              "me",
+              "émeute",
+              "immeuble"
+            ],
+            [
+              "[n]",
+              "nos",
+              "nord",
+              "ne",
+              "nœud",
+              "mineur"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "Comment ça se prononce ?",
+          "title_zh": "这个读什么？",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Lisez horizontalement, puis verticalement, les mots dans ce tableau.",
+              "zh": "请分别按横向和纵向朗读下表中的单词。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "语音朗读表 2",
+          "color": "orange",
+          "headers": [
+            "",
+            "[a]",
+            "[e]",
+            "[ɛ]",
+            "[i]",
+            "[y]",
+            "[u]"
+          ],
+          "rows": [
+            [
+              "[p]-[b]",
+              "passe – basse",
+              "pétale – bétail",
+              "pelle – belle",
+              "pipe – Bible",
+              "puce – bus",
+              "poutre – boude"
+            ],
+            [
+              "[t]-[d]",
+              "tate – dâte",
+              "thé – dé",
+              "Athènes – Éden",
+              "tisser – d'ici",
+              "thune – dune",
+              "tousse – douce"
+            ],
+            [
+              "[k]-[g]",
+              "car – gare",
+              "quai – gai",
+              "quel – guerre",
+              "qui – Guy",
+              "écu – aigu",
+              "coûte – goûte"
+            ],
+            [
+              "[f]-[v]",
+              "face – vase",
+              "café – rêver",
+              "faire – vers",
+              "fil – ville",
+              "fut – vu",
+              "fou – vous"
+            ],
+            [
+              "[s]-[z]",
+              "salle – Zaïre",
+              "hausser – oser",
+              "sel – zèle",
+              "assis – Asie",
+              "assure – azur",
+              "sous – zoom"
+            ],
+            [
+              "[ʃ]-[ʒ]",
+              "achat – déjà",
+              "haché – âgé",
+              "cher – gère",
+              "Chine – Gille",
+              "chute – juge",
+              "chouchou – joujou"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 12,
+      "pdf_page": 20,
+      "label": "P.12 · 语音练习 / 我来说法语",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "Qu'est-ce que c'est ?",
+          "title_zh": "这是什么？",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Regardez les images, lisez les mots et écrivez leur prononciation.",
+              "zh": "看图，读单词并写出音标。",
+              "subitems": [
+                "une pomme [ ]",
+                "taureau [ ]",
+                "ordinateur [ ]",
+                "gâteau au chocolat [ ]",
+                "une fleur [ ]",
+                "le feu d'artifice [ ]",
+                "une bicyclette [ ]",
+                "cheval [ ]",
+                "une coccinelle [ ]",
+                "une girafe [ ]"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L0-2_p012_1.jpg",
+              "caption": "看图读单词（10张插图）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Je parle français.",
+          "title_zh": "我来说法语。",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Écoutez et répétez les phrases suivantes.",
+              "zh": "听录音并重复下列短句。",
+              "subitems": [
+                "– C'est une petite pomme. 这是一个小苹果。",
+                "– C'est une petite fleur. 这是一朵小花。",
+                "– J'aime le gâteau au chocolat. 我喜欢（吃）巧克力蛋糕。",
+                "– Bonjour, monsieur. 先生，您好。",
+                "– Qui vole un œuf, vole un bœuf. 〈谚〉会偷蛋就会偷牛。（幼时偷针，长大偷金。）"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "003.mp3",
+      "label": "003 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "004.mp3",
+      "label": "004 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

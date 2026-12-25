@@ -1,0 +1,1145 @@
+{
+  "id": "L07",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 2 · Portraits",
+  "unit_zh": "画像",
+  "code": "Leçon 7",
+  "title_fr": "Shopping",
+  "title_zh": "购物",
+  "book_pages": [
+    46,
+    49
+  ],
+  "page_images": [
+    {
+      "book_page": 46,
+      "pdf_page": 54,
+      "label": "P.46"
+    },
+    {
+      "book_page": 47,
+      "pdf_page": 55,
+      "label": "P.47"
+    },
+    {
+      "book_page": 48,
+      "pdf_page": 56,
+      "label": "P.48"
+    },
+    {
+      "book_page": 49,
+      "pdf_page": 57,
+      "label": "P.49"
+    }
+  ],
+  "audio_refs": [
+    "035",
+    "036",
+    "037",
+    "038"
+  ],
+  "pages": [
+    {
+      "book_page": 46,
+      "pdf_page": 54,
+      "label": "P.46 · 对话 / 词汇表 / 初识",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "035.mp3",
+          "lines": [
+            {
+              "id": "L07_D1_1",
+              "fr": "– Bonjour, mesdames, qu'est-ce que vous cherchez ?",
+              "zh": "– 早上好，女士们。你们想选什么衣服？",
+              "start": 12.28,
+              "end": 14.9
+            },
+            {
+              "id": "L07_D1_2",
+              "fr": "– Des vêtements pour ma fille et mon fils.",
+              "zh": "– 适合我女儿和儿子穿的衣服。",
+              "start": 15.44,
+              "end": 17.3
+            },
+            {
+              "id": "L07_D1_3",
+              "fr": "– Quel âge ont-ils ?",
+              "zh": "– 他们多大了？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L07_D1_4",
+              "fr": "– Ma fille a 16 ans et mon fils 14.",
+              "zh": "– 我女儿16岁，儿子14岁。",
+              "start": 19.24,
+              "end": 21.5
+            },
+            {
+              "id": "L07_D1_5",
+              "fr": "– Pour les filles, c'est sur les étagères à gauche et pour les garçons, à droite.",
+              "zh": "– 女孩的衣服在左边的架子上，男孩的衣服在右边的架子上。",
+              "start": 21.96,
+              "end": 26.48
+            },
+            {
+              "id": "L07_D1_6",
+              "fr": "(...)",
+              "zh": "(……)",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L07_D1_7",
+              "fr": "– Comment est-ce que tu trouves ce pantalon ?",
+              "zh": "– 你觉得这条裤子怎么样？",
+              "start": 28.6,
+              "end": 30.14
+            },
+            {
+              "id": "L07_D1_8",
+              "fr": "– J'aime bien ce type de pantalon, c'est très joli !",
+              "zh": "– 我很喜欢这种款式的裤子，很漂亮！",
+              "start": 30.34,
+              "end": 32.98
+            },
+            {
+              "id": "L07_D1_9",
+              "fr": "– Vous avez quelles couleurs, s'il vous plaît ?",
+              "zh": "– 请问，（这款裤子）有哪些颜色？",
+              "start": 33.8,
+              "end": 35.72
+            },
+            {
+              "id": "L07_D1_10",
+              "fr": "– Ce pantalon ? Il y a bleu, gris ou noir.",
+              "zh": "– 这款裤子？有蓝色、灰色和黑色。",
+              "start": 36.04,
+              "end": 39.82
+            },
+            {
+              "id": "L07_D1_11",
+              "fr": "– Il coûte combien ?",
+              "zh": "– 多少钱？",
+              "start": 40.22,
+              "end": 41.04
+            },
+            {
+              "id": "L07_D1_12",
+              "fr": "– 59 euros.",
+              "zh": "– 59 欧元。",
+              "start": 41.34,
+              "end": 42.52
+            },
+            {
+              "id": "L07_D1_13",
+              "fr": "– Ce n'est pas très cher !",
+              "zh": "– 不算太贵！",
+              "start": 42.72,
+              "end": 43.82
+            },
+            {
+              "id": "L07_D1_14",
+              "fr": "– Hum, hum. Pas très cher...",
+              "zh": "– 嗯，嗯。不太贵……",
+              "start": 44.12,
+              "end": 45.68
+            },
+            {
+              "id": "L07_D1_15",
+              "fr": "– Vous avez le gris en taille 38 ?",
+              "zh": "– 灰色的有38号的吗？",
+              "start": 46.0,
+              "end": 47.66
+            },
+            {
+              "id": "L07_D1_16",
+              "fr": "– Oui, oui.",
+              "zh": "– 有，有。",
+              "start": 48.22,
+              "end": 48.92
+            },
+            {
+              "id": "L07_D1_17",
+              "fr": "– Cette robe verte, tu aimes ?",
+              "zh": "– 这条绿色的裙子，你喜欢吗？",
+              "start": 50.69,
+              "end": 52.15
+            },
+            {
+              "id": "L07_D1_18",
+              "fr": "– Oh, non ! Pas du tout.",
+              "zh": "– 噢，不！一点儿也不。",
+              "start": 52.43,
+              "end": 53.67
+            },
+            {
+              "id": "L07_D1_19",
+              "fr": "– Ah bon ! Et ce pull ? Il est joli, non ?",
+              "zh": "– 哦，好吧！那这件羊毛套衫呢？挺漂亮的，不是吗？",
+              "start": 54.15,
+              "end": 57.93
+            },
+            {
+              "id": "L07_D1_20",
+              "fr": "– Oui, le bleu et blanc, j'aime bien.",
+              "zh": "– 漂亮，蓝白相间，我很喜欢。",
+              "start": 58.11,
+              "end": 60.23
+            },
+            {
+              "id": "L07_D1_21",
+              "fr": "– Combien ça coûte ?",
+              "zh": "– 多少钱？",
+              "start": 61.17,
+              "end": 62.41
+            },
+            {
+              "id": "L07_D1_22",
+              "fr": "– 35 euros.",
+              "zh": "– 35欧元。",
+              "start": 62.55,
+              "end": 63.45
+            },
+            {
+              "id": "L07_D1_23",
+              "fr": "– Bon, alors ... Ce pull et ce pantalon, ça fait combien, s'il vous plaît ?",
+              "zh": "– 好的，那么…… 这件羊毛套衫和这条裤子，请问总共多少钱？",
+              "start": 64.05,
+              "end": 69.19
+            },
+            {
+              "id": "L07_D1_24",
+              "fr": "– 35 et 59... ça fait 94 euros, madame.",
+              "zh": "– 35加59…… 总共94欧元，夫人。",
+              "start": 69.37,
+              "end": 74.17
+            },
+            {
+              "id": "L07_D1_25",
+              "fr": "– Voilà.",
+              "zh": "– 给您。",
+              "start": 75.07,
+              "end": 75.57
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L07_p046_1.jpg",
+              "caption": "服装店购物场景照片（货架与折叠衣物展示台）"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 07 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L07_V01",
+              "word": "bien",
+              "speak": "bien",
+              "pos": "adv.",
+              "zh": "许多，很，非常，完全，十分",
+              "start": 1.92,
+              "end": 3.3
+            },
+            {
+              "id": "L07_V02",
+              "word": "bon(ne)",
+              "speak": "bon, bonne",
+              "pos": "adj.",
+              "zh": "[用作感叹词，表示赞成或不满、惊奇、厌恶等]",
+              "start": 4.08,
+              "end": 5.34
+            },
+            {
+              "id": "L07_V03",
+              "word": "cher(ère)",
+              "speak": "cher, chère",
+              "pos": "adj.",
+              "zh": "高价的，昂贵的",
+              "start": 7.8,
+              "end": 10.88
+            },
+            {
+              "id": "L07_V04",
+              "word": "combien",
+              "speak": "combien",
+              "pos": "adv.interr.",
+              "zh": "多少（用于疑问句中）",
+              "start": 11.2,
+              "end": 12.7
+            },
+            {
+              "id": "L07_V05",
+              "word": "coûter",
+              "speak": "coûter",
+              "pos": "v.i.",
+              "zh": "价值(多少钱)；花费，花钱",
+              "start": 14.26,
+              "end": 15.24
+            },
+            {
+              "id": "L07_V06",
+              "word": "et",
+              "speak": "et",
+              "pos": "conj.",
+              "zh": "（表示数量的相加）加，又",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L07_V07",
+              "word": "euro",
+              "speak": "euro",
+              "pos": "n.m.",
+              "zh": "欧元",
+              "start": 17.92,
+              "end": 18.98
+            },
+            {
+              "id": "L07_V08",
+              "word": "faire",
+              "speak": "faire",
+              "pos": "v.t.",
+              "zh": "〈俗〉价值（价格）为……；尺寸为……；容量为……",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L07_V09",
+              "word": "gris(e)",
+              "speak": "gris, grise",
+              "pos": "adj.",
+              "zh": "灰色的",
+              "start": 22.84,
+              "end": 24.8
+            },
+            {
+              "id": "L07_V10",
+              "word": "*hum",
+              "speak": "hum",
+              "pos": "interj.",
+              "zh": "嗯！（表示怀疑、不耐烦或持保留意见）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L07_V11",
+              "word": "joli(e)",
+              "speak": "joli, jolie",
+              "pos": "adj.",
+              "zh": "漂亮的，好看的",
+              "start": 28.0,
+              "end": 29.64
+            },
+            {
+              "id": "L07_V12",
+              "word": "pour",
+              "speak": "pour",
+              "pos": "prép.",
+              "zh": "对于，适合于（表示对象、用途）",
+              "start": 30.8,
+              "end": 32.82
+            },
+            {
+              "id": "L07_V13",
+              "word": "pull",
+              "speak": "pull",
+              "pos": "n.m.",
+              "zh": "〈俗〉羊毛套衫（pull-over的缩写）",
+              "start": 35.66,
+              "end": 36.64
+            },
+            {
+              "id": "L07_V14",
+              "word": "robe",
+              "speak": "robe",
+              "pos": "n.f.",
+              "zh": "（女用）长外衣，连衣裙",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L07_V15",
+              "word": "shopping",
+              "speak": "shopping",
+              "pos": "n.m.",
+              "zh": "在商店购物",
+              "start": 39.66,
+              "end": 40.78
+            },
+            {
+              "id": "L07_V16",
+              "word": "taille",
+              "speak": "taille",
+              "pos": "n.f.",
+              "zh": "（成衣的）尺码，号码",
+              "start": 42.06,
+              "end": 43.1
+            },
+            {
+              "id": "L07_V17",
+              "word": "très",
+              "speak": "très",
+              "pos": "adv.",
+              "zh": "很，极，非常",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L07_V18",
+              "word": "trouver",
+              "speak": "trouver",
+              "pos": "v.t.",
+              "zh": "感到，觉得，认为，以为",
+              "start": 46.46,
+              "end": 47.26
+            },
+            {
+              "id": "L07_V19",
+              "word": "type",
+              "speak": "type",
+              "pos": "n.m.",
+              "zh": "类型，型；种",
+              "start": 49.12,
+              "end": 49.36
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Qu'est-ce qu'elles cherchent ?",
+          "title_zh": "初识 · 她们在找什么？",
+          "audio_files": [
+            "035.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez le dialogue et choisissez la ou les bonne(s) réponse(s). 听对话，选择一个或多个正确答案。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Dans la boutique, la femme cherche des vêtements...",
+              "zh": "",
+              "subitems": [
+                "a pour elle.",
+                "b pour sa fille.",
+                "c pour son fils.",
+                "d pour son mari."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "La taille du pantalon est...",
+              "zh": "",
+              "subitems": [
+                "a 38.",
+                "b 36.",
+                "c 34."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 47,
+      "pdf_page": 55,
+      "label": "P.47 · 初识（续）/ 注释",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Qu'est-ce qu'elles cherchent ? (suite)",
+          "title_zh": "初识 · 她们在找什么？（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Il y a des pantalons...",
+              "zh": "",
+              "subitems": [
+                "a gris.",
+                "b noirs.",
+                "c bleus.",
+                "d blancs."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Un pantalon coûte...",
+              "zh": "",
+              "subitems": [
+                "a 35 euros.",
+                "b 59 euros.",
+                "c 94 euros."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "L'amie de la femme aime bien...",
+              "zh": "",
+              "subitems": [
+                "a le pantalon.",
+                "b la robe verte.",
+                "c le pull bleu et blanc."
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "Elle trouve que le pantalon...",
+              "zh": "",
+              "subitems": [
+                "a est cher.",
+                "b est joli.",
+                "c n'est pas très cher."
+              ]
+            },
+            {
+              "num": "7",
+              "fr": "Le prix des deux vêtements est de...",
+              "zh": "",
+              "subitems": [
+                "a 94 euros.",
+                "b 59 euros.",
+                "c 84 euros."
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L07_p047_1.jpg",
+              "caption": "服装店挂架衣物照片"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "– Quel âge ont-ils ? 他们多大了？ / – Ma fille a 16 ans et mon fils 14. 我女儿16岁，儿子14岁。",
+              "paragraphs": [
+                "法语表达年龄时用动词avoir：“avoir+年龄数+ans”；如果问年龄，疑问词用quel âge，动词仍然用avoir。请注意与英语的区别："
+              ],
+              "examples": [
+                {
+                  "fr": "– Quel âge as-tu ? (–How old are you ?)",
+                  "zh": "你多大了？",
+                  "mark": ""
+                },
+                {
+                  "fr": "– J'ai 10 ans. (–I'm ten.)",
+                  "zh": "我10岁了。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Comment est-ce que tu trouves ce pantalon ? 你觉得这条裤子怎么样？",
+              "paragraphs": [
+                "■ “trouver +人/事物+形容词（组）”表示“觉得某人或某物……”，例如：",
+                "■ 请注意这个疑问句的结构：疑问词+est-ce que+主语+谓语。"
+              ],
+              "examples": [
+                {
+                  "fr": "– Comment est-ce qu'il trouve Marie ?",
+                  "zh": "他觉得玛丽怎么样？",
+                  "mark": ""
+                },
+                {
+                  "fr": "– Il trouve Marie très belle et très intelligente.",
+                  "zh": "他觉得玛丽很漂亮，也很聪明。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "J'aime bien ce type de pantalon. 我喜欢这种款式的裤子。",
+              "paragraphs": [
+                "ce type de... 意为“这种……，这类……”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Elle adore ce type de sport.",
+                  "zh": "她很喜欢这类运动。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "title": "Vous avez quelles couleurs, s'il vous plaît ? 请问，（这款裤子）有哪些颜色？",
+              "paragraphs": [
+                "■ s'il vous plaît 是个礼貌用语，表示“请（您），劳驾（您）”，与英语中的please类似。",
+                "■ vous avez... 这个句式在购物时很常用，用来询问商品的款式、颜色、规格、尺寸等，例如下文中的 Vous avez le gris en taille 38 ?（灰色的有38号的吗？）。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "5",
+              "title": "Il coûte combien ? （这条裤子）多少钱？",
+              "paragraphs": [
+                "■ 表示“价值……”用动词coûter，后面接价格，询问价格用疑问词combien，例如：",
+                "■ “cela / ça + fait + 价格”也可以用来表述价钱，疑问词也是combien，例如：",
+                "■ “faire + 数词”表示“等于”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "– Combien coûte cette robe ?",
+                  "zh": "这条裙子多少钱？",
+                  "mark": ""
+                },
+                {
+                  "fr": "– Elle coûte 55 euros.",
+                  "zh": "55欧元。",
+                  "mark": ""
+                },
+                {
+                  "fr": "– Ça fait combien, s'il vous plaît ?",
+                  "zh": "请问总共多少钱？",
+                  "mark": ""
+                },
+                {
+                  "fr": "– 35 et 59... ça fait 94 euros.",
+                  "zh": "35加59…… 总共94欧元。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Deux et deux font quatre.",
+                  "zh": "2加2等于4。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "6",
+              "title": "Ce n'est pas très cher ! 不算太贵！",
+              "paragraphs": [
+                "形容词cher表示“昂贵的，珍贵的”，注意下面三个句子中cher的词形："
+              ],
+              "examples": [
+                {
+                  "fr": "100 euros pour un tee-shirt ! C'est cher !",
+                  "zh": "（cher为主语ce的表语，ce为单数阳性形式的指示代词。）",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle n'est pas très chère !",
+                  "zh": "（chère为主语elle的表语，要与之进行性数形式的配合。）",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle ne coûte pas très cher !",
+                  "zh": "（cher为副词，修饰动词coûter，因此没有性数变化。）",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "title": "Pas du tout. 一点儿也不（喜欢）。",
+              "paragraphs": [
+                "pas du tout表示“完全不，一点儿也不”，其省略形式为du tout。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "–Tu n'aimes pas ce film ?",
+                  "zh": "你不喜欢这部电影吗？",
+                  "mark": ""
+                },
+                {
+                  "fr": "–Pas du tout. / Du tout.",
+                  "zh": "一点儿也不。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "8",
+              "title": "Ah bon ! 哦，好吧！",
+              "paragraphs": [
+                "ah bon是一个表示语气的词组。",
+                "■ 用在感叹句中表示明白过来了，例如：",
+                "■ 用在疑问句中则表示追问、惊讶或感叹，可译为“啊？”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Ah bon ! très bien, je comprends.",
+                  "zh": "哦！好！很好！我懂了。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Ah bon ? il n'aime pas la musique classique ?",
+                  "zh": "啊？他不喜欢古典音乐？",
+                  "mark": ""
+                },
+                {
+                  "fr": "Ah bon ? tu n'as pas mon numéro de téléphone ?",
+                  "zh": "啊？你没有我的电话号码？",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "9",
+              "title": "Voilà. 给您。",
+              "paragraphs": [
+                "这句话伴随着递钱这个动作。把对方需要或等待的东西递给对方时，都可以用voilà。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 48,
+      "pdf_page": 56,
+      "label": "P.48 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "L'interrogatif quel au pluriel",
+              "zh": "疑问形容词quel的复数形式",
+              "subitems": [
+                "第3课介绍了疑问形容词quel的四种词形：quel, quelle, quels, quelles。",
+                "无论哪种词形，其功能都是相同的，都是在疑问句中做表语或名词的限定语，例如：",
+                "Quels vêtements est-ce qu'il porte ? 他穿着什么衣服？",
+                "Vous avez quelles couleurs ? 您有哪些颜色（的）？",
+                "Quels sont vos romans ? 哪些是您的小说？"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Les interrogatifs comment et combien",
+              "zh": "疑问词comment 和combien",
+              "subitems": [
+                "■ 疑问副词comment就动作的方式、方法，所处的状态等提问，意思是“如何，怎么，怎样”。如：",
+                "– Comment est-ce que tu trouves ce pantalon ? 你觉得这条裤子怎么样？",
+                "–Très joli ! 很漂亮！",
+                "– Elle est comment, ton amie Christine ? 你的朋友克莉斯蒂娜怎么样？",
+                "– Elle est belle et intelligente. 她美丽又聪明。",
+                "■ 疑问副词combien就数量、价格等提问，意思是“多少”。如：",
+                "Elle coûte combien, cette robe ? 这条裙子多少钱？",
+                "Combien ça coûte ? 这个多少钱？"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "L'adjectif démonstratif",
+              "zh": "指示形容词",
+              "subitems": [
+                "请注意：在以元音或哑音h开始的阳性单数名词前，ce要变成cet，如：cet objet, cet hôtel。",
+                "■ 指示形容词位于名词前，如果名词又有其他品质形容词、数量词等限定成分时，指示形容词位于这些限定成分之前，与名词保持性、数一致，表示“这个，那个，这些，那些”。如：Je n'aime pas ces deux livres. 我不喜欢这（那）两本书。",
+                "请注意：法语的ce (cet), cette中不太强调“这”与“那”之间的区别，均可表示英语中的this或that的概念；ces相当于英语中的these或those。",
+                "■ 指示形容词复指上文已经出现过的人或物，如：Elle achète une voiture. Cette voiture coûte très chère. 她买了一辆车。这（那）辆车很昂贵。",
+                "还可用来标明离说话时刻最近的时间，如：ce matin 今天早晨 / cette année 今年"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "L'adjectif démonstratif 指示形容词",
+          "color": "purple",
+          "headers": [
+            "",
+            "Masculin 阳性",
+            "Féminin 阴性"
+          ],
+          "rows": [
+            [
+              "Singulier 单数",
+              "ce garçon / cet étudiant",
+              "cette fille"
+            ],
+            [
+              "Pluriel 复数",
+              "ces garçons / ces étudiants",
+              "ces filles"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 07 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Caractériser un objet",
+              "heading_zh": "描绘物品的特征",
+              "lines": [
+                {
+                  "fr": "– C'est un pull bleu. Il est très joli.",
+                  "zh": "",
+                  "start": 7.88,
+                  "end": 11.06
+                },
+                {
+                  "fr": "– Ce sac est très grand.",
+                  "zh": "",
+                  "start": 12.34,
+                  "end": 14.92
+                },
+                {
+                  "fr": "– Ce n'est pas cher.",
+                  "zh": "",
+                  "start": 16.12,
+                  "end": 18.08
+                }
+              ]
+            },
+            {
+              "heading_fr": "Demander et indiquer le prix",
+              "heading_zh": "询问以及表述价格",
+              "lines": [
+                {
+                  "fr": "– Il coûte combien ? – Ça fait 59 euros.",
+                  "zh": "",
+                  "start": 23.24,
+                  "end": 28.81
+                },
+                {
+                  "fr": "– Quel est le prix de ce pull ? – Il coûte 30 euros.",
+                  "zh": "",
+                  "start": 28.59,
+                  "end": 36.1
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer des goûts",
+              "heading_zh": "表述喜好",
+              "lines": [
+                {
+                  "fr": "– J'aime beaucoup.",
+                  "zh": "",
+                  "start": 40.88,
+                  "end": 41.98
+                },
+                {
+                  "fr": "– Tu aimes cette robe ?",
+                  "zh": "",
+                  "start": 41.76,
+                  "end": 45.03
+                },
+                {
+                  "fr": "– Pas du tout.",
+                  "zh": "",
+                  "start": 46.53,
+                  "end": 47.65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [
+            "036.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Chacun ses goûts — Complétez avec ce, cette ou ces.",
+              "zh": "各有所好 — 用ce, cette或ces补充下列句子。",
+              "subitems": [
+                "1 J'aime bien la couleur de ... chaussures.",
+                "2 Et ... pantalon bleu ? Il est cher, non ?",
+                "3 ... sacs sont très grands.",
+                "4 ... robe est très jolie, j'aime beaucoup !",
+                "5 Comment est-ce que vous trouvez ... lunettes ?"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Ils sont comment ? — Trouvez la question.",
+              "zh": "它们是什么样的？ — 找出对应的问句。",
+              "subitems": [
+                "Exemple : 42. → Quelle est la taille de ce pantalon, s'il vous plaît ?",
+                "1 Elle est rouge.",
+                "2 125 euros.",
+                "3 J'aime beaucoup.",
+                "4 Gris, noir et blanc.",
+                "5 Il est grand."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "De 70 à 1 000 — Écoutez et répétez les nombres.",
+              "zh": "从70到1 000 — 听录音，复述数字。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 49,
+      "pdf_page": 57,
+      "label": "P.49 · 交际 / 发音 / 对话译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "037.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Quel est le prix ? — Écoutez et indiquez le prix des objets du site Boutique.net.",
+              "zh": "价格是多少？ — 听录音，指出Boutique.net网站上的物品价格。",
+              "subitems": [
+                "www.boutique.net",
+                "Maison : réf. M 958 – ... €",
+                "Téléphonie : Gris réf. T 751 – ... €",
+                "Maroquinerie : Noir réf. S 162 – ... € / Rouge réf. S 162 – ... €",
+                "Bricolage"
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "Jeu de rôles — Vous entrez dans une boutique de vêtements. Vous demandez un pantalon, puis un pull. Jouez la scène avec votre voisin(e).",
+              "zh": "角色扮演 — 你走进一家服装店。你想买一条裤子和一件羊毛套衫。请和邻座同学表演该场景。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L07_p049_1.jpg",
+              "caption": "Boutique.net 购物网站商品目录示意图（家具、手机、皮具）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Les liens entre les mots",
+          "title_zh": "发音 · 词与词之间的连音",
+          "audio_files": [
+            "038.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez l'enregistrement et marquez les liens entre les mots. Puis répétez les phrases. 听录音，标出词与词之间的连音。然后复述句子。",
+            "Exemple : C'est_un_objet ?"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Tu as un ami français ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Cet objet est très beau !",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Son amie a une affiche.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Cette étagère est grande.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Elle a un petit ami.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom : ▶ AUDIO pistes 22 et 23 / ▶ ACTIVITÉS 11 et 12"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "007.mp3",
+      "label": "007 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "035.mp3",
+      "label": "035 · 初识 · 她们在找什么？",
+      "kind": "numbered"
+    },
+    {
+      "file": "036.mp3",
+      "label": "036 · 练习",
+      "kind": "numbered"
+    },
+    {
+      "file": "037.mp3",
+      "label": "037 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "038.mp3",
+      "label": "038 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 07 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 07 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "bien": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 1.92,
+      "end": 3.3,
+      "source": "vocab"
+    },
+    "bonne": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 4.08,
+      "end": 5.34,
+      "source": "vocab"
+    },
+    "bon": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 4.08,
+      "end": 5.34,
+      "source": "vocab"
+    },
+    "cher": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 7.8,
+      "end": 10.88,
+      "source": "vocab"
+    },
+    "chère": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 7.8,
+      "end": 10.88,
+      "source": "vocab"
+    },
+    "combien": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 11.2,
+      "end": 12.7,
+      "source": "vocab"
+    },
+    "coûter": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 14.26,
+      "end": 15.24,
+      "source": "vocab"
+    },
+    "euro": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 17.92,
+      "end": 18.98,
+      "source": "vocab"
+    },
+    "gris": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 22.84,
+      "end": 24.8,
+      "source": "vocab"
+    },
+    "grise": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 22.84,
+      "end": 24.8,
+      "source": "vocab"
+    },
+    "joli": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 28.0,
+      "end": 29.64,
+      "source": "vocab"
+    },
+    "jolie": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 28.0,
+      "end": 29.64,
+      "source": "vocab"
+    },
+    "pour": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 30.8,
+      "end": 32.82,
+      "source": "vocab"
+    },
+    "pull": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 35.66,
+      "end": 36.64,
+      "source": "vocab"
+    },
+    "shopping": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 39.66,
+      "end": 40.78,
+      "source": "vocab"
+    },
+    "taille": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 42.06,
+      "end": 43.1,
+      "source": "vocab"
+    },
+    "trouver": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 46.46,
+      "end": 47.26,
+      "source": "vocab"
+    },
+    "type": {
+      "track": "Lecon 07 Vocabulaire.mp3",
+      "start": 49.12,
+      "end": 49.36,
+      "source": "vocab"
+    }
+  }
+}

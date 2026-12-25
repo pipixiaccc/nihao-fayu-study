@@ -1,0 +1,100 @@
+{
+  "id": "SF8",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 8 · Tout le monde en parle...",
+  "unit_zh": "大家都在说这事儿",
+  "code": "Savoir-faire",
+  "title_fr": "Savoir-faire 8",
+  "title_zh": "学以致用",
+  "book_pages": [
+    166,
+    166
+  ],
+  "page_images": [
+    {
+      "book_page": 166,
+      "pdf_page": 174,
+      "label": "P.166"
+    }
+  ],
+  "audio_refs": [
+    "104"
+  ],
+  "pages": [
+    {
+      "book_page": 166,
+      "pdf_page": 174,
+      "label": "P.166 · Savoir-faire 8 学以致用",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Savoir-faire",
+          "title_zh": "学以致用",
+          "audio_files": [
+            "104.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Blog : Vous venez de créer un blog sur votre famille. Racontez sur ce blog le jour de votre mariage : où et comment s'est passée la journée ? Quelles personnes participaient au mariage ? Quel temps faisait-il ce jour-là ?...",
+              "zh": "博客：你刚刚开了一个关于自己家庭的博客。请在博客上讲述你结婚当天的情形：婚礼在哪里举行的，仪式是什么样的，参加的客人都有谁，那天的天气怎么样。",
+              "subitems": [
+                "Mon mariage",
+                "Je me souviens, c'était en 2003...",
+                "Grenoble, le 6 septembre 2003."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Amis d'enfance : Vous avez retrouvé un(e) ami(e) d'enfance sur trombi.com. Vous vous êtes donné rendez-vous dans un café pour parler de votre vie actuelle et raconter ce que vous avez fait entre le lycée et aujourd'hui. Jouez la scène avec votre voisin(e).",
+              "zh": "儿时的伙伴：你在trombi.com上遇到了儿时的伙伴。你们约好在一家咖啡厅见面，谈谈近况，讲述从高中毕业到现在都做了些什么。和邻座同学一起表演该场景。",
+              "subitems": [
+                "TROMBI.COM — Retrouvez vos amis anciens élèves — Que sont devenus vos amis d'enfance ?"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Faits divers (▶ 104) : Écoutez le reportage radio. Racontez à votre voisin(e) ce qui s'est passé.",
+              "zh": "社会杂闻：听广播录音。向邻座同学讲述发生的事。",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Fête du cinéma : Lisez le document et envoyez votre texte au magazine. Racontez où, quand, avec qui cela s'est passé et quel était le film.",
+              "zh": "电影节：读广告，把你的文章发给杂志社。讲述在何时何地，和谁一起看的电影，是哪一部电影。",
+              "subitems": [
+                "Ciné Cinéma : Vous voulez gagner des places de cinéma ? Alors, pour la Fête du cinéma, racontez-nous* votre premier souvenir de film au cinéma. * en 150 mots maximum"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF8_p166_1.jpg",
+              "caption": "家庭博客网页截图（Mon mariage 婚礼照片）"
+            },
+            {
+              "src": "/assets/crops/SF8_p166_2.jpg",
+              "caption": "老同学聚会网站 TROMBI.COM 网页截图与班级合影"
+            },
+            {
+              "src": "/assets/crops/SF8_p166_3.jpg",
+              "caption": "Ciné Cinéma 电影节征文广告胶片宣传单"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "104.mp3",
+      "label": "104 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

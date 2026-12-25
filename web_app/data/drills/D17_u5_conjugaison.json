@@ -1,0 +1,342 @@
+{
+  "id": "D17_u5_conjugaison",
+  "order": 17,
+  "category": "grammar",
+  "unit": "Unité 5",
+  "title": "动词变位闪击营 · 饮食新词与复合过去时双助动词",
+  "subtitle": "专治 boire / acheter / manger / venir 变位与 avoir / être 复合过去时",
+  "description": "打乱六大人称与时态，在 Unité 5 购物备餐、昨日行程、旅行明信片与节日回忆短句中高频盲填 boire、acheter、manger、venir、il faut 及 avoir / être 为助动词的复合过去时（含不规则过去分词与性数配合），提交后可一键听标准发音。",
+  "lesson_ids": [
+    "L17",
+    "L18",
+    "L19",
+    "L20"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "动词变位 · boire (nous，词干变为 buv-)",
+      "prompt": "Au dîner, nous ___ du vin rouge avec la viande.",
+      "prompt_zh": "请用动词 boire（喝）配合主语 nous 的直陈式现在时填空（注意词干变化）",
+      "placeholder": "输入 boire 的 nous 变位",
+      "acceptable_answers": [
+        "buvons"
+      ],
+      "answer": "buvons",
+      "speak_text": "Au dîner, nous buvons du vin rouge avec la viande.",
+      "explanation": "不规则动词 boire [bwaʁ]（喝）在第一、二人称复数时词干由 boi- 变为 buv-：nous buvons [nu byvɔ̃]、vous buvez [vu byve]，切勿误写为 *boivons。全人称速记：je bois, tu bois, il/elle boit, nous buvons, vous buvez, ils/elles boivent。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "动词变位 · boire (ils/elles，词尾读出 [v])",
+      "prompt": "Les enfants ne ___ pas de Coca le soir.",
+      "prompt_zh": "请用动词 boire（喝）配合复数主语 les enfants（ils）的直陈式现在时填空",
+      "placeholder": "输入 boire 的 ils/elles 变位",
+      "acceptable_answers": [
+        "boivent"
+      ],
+      "answer": "boivent",
+      "speak_text": "Les enfants ne boivent pas de Coca le soir.",
+      "explanation": "boire 第三人称复数 ils / elles 恢复词干 boiv- 并加不发音词尾 -ent，写作 boivent [bwav]。听辨核心：单数 il boit [bwa] 词末 t 不发音，而复数 ils boivent [il bwav] 必须清晰读出浊擦音 [v]；另外主语 les enfants 须联诵读作 [lez‿ɑ̃fɑ̃]。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "动词变位 · acheter (je/j'，变音符 è)",
+      "prompt": "Pour la Chandeleur, j'___ un kilo de farine et six œufs.",
+      "prompt_zh": "请用动词 acheter（买）配合主语 j' 的直陈式现在时填空（注意变音符 è）",
+      "placeholder": "输入 acheter 的 j' 变位",
+      "acceptable_answers": [
+        "achète"
+      ],
+      "answer": "achète",
+      "speak_text": "Pour la Chandeleur, j'achète un kilo de farine et six œufs.",
+      "explanation": "动词 acheter [aʃte] 在“靴子人称”（je, tu, il/elle, ils/elles）中将词干字母 e 改为带抑音符的 è（发开音 [ɛ]）：j'achète [ʒaʃɛt], tu achètes [ty aʃɛt], il/elle achète, ils/elles achètent。注意 je 在元音开头的 achète 前必须省音写作 j'achète（而 tu 后不发生省音，绝不可缩写作 *t'achètes，读作 [ty aʃɛt]）；句末 six œufs 必须联诵读作 [siz‿ø]。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "动词变位 · acheter (vous，不加 è)",
+      "prompt": "Vous ___ des légumes et du fromage au supermarché ?",
+      "prompt_zh": "请用动词 acheter 配合主语 vous 的直陈式现在时填空（注意是否加变音符）",
+      "placeholder": "输入 acheter 的 vous 变位",
+      "acceptable_answers": [
+        "achetez"
+      ],
+      "answer": "achetez",
+      "speak_text": "Vous achetez des légumes et du fromage au supermarché ?",
+      "explanation": "与 nous achetons [nuzaʃtɔ̃] 一样，vous achetez [vuzaʃte] 中字母 e 不重读，因此**绝不能**加变音符 è（切勿误写作 *achètez）。必考联诵：vous 与 achetez 之间必须联诵读出 [z]，即 [vuzaʃte]。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "动词变位 · manger (nous，保留不发音的 e)",
+      "prompt": "À midi, ma sœur et moi, nous ___ du poisson et du riz.",
+      "prompt_zh": "请用动词 manger（吃）配合主语 nous 的直陈式现在时填空（注意字母 g 拼写规则）",
+      "placeholder": "输入 manger 的 nous 变位",
+      "acceptable_answers": [
+        "mangeons"
+      ],
+      "answer": "mangeons",
+      "speak_text": "À midi, ma sœur et moi, nous mangeons du poisson et du riz.",
+      "explanation": "以 -ger 结尾的第一组动词 manger [mɑ̃ʒe] 在配合 nous 变位时，为了防止字母 g 在元音 o 前读成硬音 [ɡ]，必须在 g 与词尾 -ons 之间保留不发音的字母 e，写作 mangeons [mɑ̃ʒɔ̃]（绝不能写作 *mangons）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "无人称动词 · il faut (falloir 现在时)",
+      "prompt": "Pour faire des crêpes ce soir, il ___ du lait et du beurre.",
+      "prompt_zh": "请填入无人称动词 falloir（需要）的直陈式现在时固定变位（1 个词）",
+      "placeholder": "输入 il 后的动词变位",
+      "acceptable_answers": [
+        "faut"
+      ],
+      "answer": "faut",
+      "speak_text": "Pour faire des crêpes ce soir, il faut du lait et du beurre.",
+      "explanation": "无人称动词 falloir [falwaʁ] 只有第三人称单数 il 的形式，直陈式现在时固定为 il faut [il fo]（需要，必须；词末 t 不发音），本课中直接接名词（搭配部分冠词或不定冠词）表示所需物品。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "动词变位 · venir (vous，词干变为 ven-)",
+      "prompt": "J'habite à Bordeaux et, tous les ans, vous ___ chez moi en juin.",
+      "prompt_zh": "请用动词 venir（来）配合主语 vous 的直陈式现在时填空（注意词干是否含字母 i）",
+      "placeholder": "输入 venir 的 vous 变位",
+      "acceptable_answers": [
+        "venez"
+      ],
+      "answer": "venez",
+      "speak_text": "J'habite à Bordeaux et, tous les ans, vous venez chez moi en juin.",
+      "explanation": "不规则动词 venir [vəniʁ]（同家族 revenir、devenir 相同）全人称速记：je viens, tu viens, il/elle vient, nous venons, vous venez, ils/elles viennent。第一、二人称复数词干去掉字母 i，写作 nous venons [nu vənɔ̃] 与 vous venez [vu vəne]（切勿误作 *vienez）。语境锚点：“我住在波尔多……到我家来（chez moi）”，故用 venir（来）而非 aller（去）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "动词变位 · venir (ils/elles，双写 n 去鼻化)",
+      "prompt": "Mes amis ___ chez moi ce week-end pour fêter Noël.",
+      "prompt_zh": "请用动词 venir（来）配合复数主语 mes amis（ils）的直陈式现在时填空（注意双写 n）",
+      "placeholder": "输入 venir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "viennent"
+      ],
+      "answer": "viennent",
+      "speak_text": "Mes amis viennent chez moi ce week-end pour fêter Noël.",
+      "explanation": "venir 第三人称复数 ils / elles 必须双写字母 n 并加 -ent，写作 viennent [vjɛn]。辨音关键：单数 il vient 读鼻化元音 [il vjɛ̃]，而复数 ils viennent 去鼻化为开元音 [ɛ] 并清晰读出 [n] 音（[il vjɛn]）。注意 mes amis 须联诵读作 [mez‿ami]，Noël 读作 [nɔɛl]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "复合过去时 · avoir 的不规则过去分词 (eu)",
+      "prompt": "Hier soir, tu as ___ une bonne surprise ?",
+      "prompt_zh": "请用动词 avoir（有，得到）的过去分词填空，构成复合过去时",
+      "placeholder": "输入 avoir 的过去分词",
+      "acceptable_answers": [
+        "eu"
+      ],
+      "answer": "eu",
+      "speak_text": "Hier soir, tu as eu une bonne surprise ?",
+      "explanation": "不规则动词 avoir [avwaʁ] 的过去分词写作 eu，但读作前圆唇高元音 [y]（绝不读 *[ø] 或 *[œ]）：tu as eu [ty a y]。注意 hier [jɛʁ] 末 r 必须发音，surprise 为阴性名词，故形容词配合为 bonne [bɔn]。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "复合过去时 · prendre 的不规则过去分词 (pris)",
+      "prompt": "À midi, ma femme a ___ des pâtes et une salade.",
+      "prompt_zh": "请用动词 prendre（点餐/吃喝）的过去分词填空（注意词尾字母 s）",
+      "placeholder": "输入 prendre 的过去分词",
+      "acceptable_answers": [
+        "pris"
+      ],
+      "answer": "pris",
+      "speak_text": "À midi, ma femme a pris des pâtes et une salade.",
+      "explanation": "不规则动词 prendre [pʁɑ̃dʁ] 的过去分词为 pris [pʁi]（词尾为不发音的 -s，绝非 *prendu）。因为助动词是 avoir，过去分词 pris 不与主语 ma femme 发生阴性配合（绝不加 e）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "复合过去时 · être 的不规则过去分词 (été)",
+      "prompt": "En 2019, j'ai ___ professeur de français à Montréal.",
+      "prompt_zh": "请用动词 être（是，担任）的过去分词填空，构成复合过去时",
+      "placeholder": "输入 être 的过去分词",
+      "acceptable_answers": [
+        "été"
+      ],
+      "answer": "été",
+      "speak_text": "En 2019, j'ai été professeur de français à Montréal.",
+      "explanation": "动词 être [ɛtʁ] 的复合过去时使用 **avoir** 作助动词，其过去分词为 été [ete]（两个 e 上方均带闭音符 é，且永不随主语进行性数配合）：j'ai été [ʒe ete]。另注意：表职业直接接在 être 后不加冠词（professeur de français）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "复合过去时 · vivre 的不规则过去分词 (vécu)",
+      "prompt": "Ses parents ont ___ dix ans à Montréal.",
+      "prompt_zh": "请用动词 vivre（生活，居住）的过去分词填空（注意词干特殊变化与闭音符 é）",
+      "placeholder": "输入 vivre 的过去分词",
+      "acceptable_answers": [
+        "vécu"
+      ],
+      "answer": "vécu",
+      "speak_text": "Ses parents ont vécu dix ans à Montréal.",
+      "explanation": "不规则动词 vivre [vivʁ] 的过去分词词干发生特殊变化，必须写作 vécu [veky]（带闭音符 é，绝不可误作 *vivu）。语音提醒：parents 末 ts 不发音，但 dix ans 须联诵读作 [diz‿ɑ̃]。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "复合过去时 · 第二组规则动词 choisir (choisi)",
+      "prompt": "Au magasin, elle a ___ une jolie robe noire.",
+      "prompt_zh": "请用第二组规则动词 choisir（选择）的过去分词填空（注意词尾及是否配合）",
+      "placeholder": "输入 choisir 的过去分词",
+      "acceptable_answers": [
+        "choisi"
+      ],
+      "answer": "choisi",
+      "speak_text": "Au magasin, elle a choisi une jolie robe noire.",
+      "explanation": "第二组规则动词（-ir 结尾，如 finir、choisir）构成过去分词时，直接去掉词尾 -ir 加 -i：choisir → choisi [ʃwazi]、finir → fini [fini]（词尾不加 -t）。助动词为 avoir，因此 choisi 不与主语 elle 进行阴性配合。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "复合过去时 · voir 的不规则过去分词 (vu)",
+      "prompt": "Le 14 juillet, on a ___ le feu d'artifice à Paris.",
+      "prompt_zh": "请用动词 voir（看见，观看）的过去分词填空，构成复合过去时",
+      "placeholder": "输入 voir 的过去分词",
+      "acceptable_answers": [
+        "vu"
+      ],
+      "answer": "vu",
+      "speak_text": "Le 14 juillet, on a vu le feu d'artifice à Paris.",
+      "explanation": "不规则动词 voir [vwaʁ] 的过去分词仅两个字母：vu [vy]（切勿误写成 *voyé）。必考联诵：on 与 a 之间必须联诵读作 [ɔ̃n‿a]，juillet [ʒɥijɛ] 末 t 不发音，feu [fø] 为开音节闭元音。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "复合过去时 (être) · 阴性复数主语配合 (allées)",
+      "prompt": "Samedi matin, Claire et Sophie sont ___ au marché à pied.",
+      "prompt_zh": "请用动词 aller（去）的过去分词填空（注意助动词 être 与纯女性复数主语 Claire et Sophie 的配合）",
+      "placeholder": "输入带性数配合的过去分词",
+      "acceptable_answers": [
+        "allées"
+      ],
+      "answer": "allées",
+      "speak_text": "Samedi matin, Claire et Sophie sont allées au marché à pied.",
+      "explanation": "aller 构成复合过去时必须用 être 作助动词，且过去分词需与主语性数保持一致：Claire et Sophie 为纯女性复数，故 aller 的过去分词须加 -es，写作 allées [ale]。注意 sont 与 allées 之间在仔细朗读时常联诵读出 [t]（[sɔ̃t‿ale]，属可选联诵）；à pied [a pje] 末 d 不发音。"
+    },
+    {
+      "id": "Q16",
+      "type": "fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "复合过去时 (être) · naître 不规则过去分词与男女混合复数配合 (nés)",
+      "prompt": "Lucas et Alice sont ___ en France en 1995.",
+      "prompt_zh": "请用动词 naître（出生）的过去分词填空（注意极不规则词形及男女混合复数主语的配合）",
+      "placeholder": "输入带性数配合的过去分词",
+      "acceptable_answers": [
+        "nés"
+      ],
+      "answer": "nés",
+      "speak_text": "Lucas et Alice sont nés en France en 1995.",
+      "explanation": "Leçon 19 重点不规则 être 动词 naître（出生）的过去分词为 né（绝非 *naîtu）。只要复数主语中包含至少一位男性（Lucas 与 Alice 为男女混合），过去分词一律按**阳性复数**配合（加 -s），写作 nés [ne]。注意 sont 与 nés 之间不存在联诵，直接拼读为 [sɔ̃ ne]。"
+    },
+    {
+      "id": "Q17",
+      "type": "fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "复合过去时 (être) · mourir 不规则过去分词 (mort)",
+      "prompt": "Cet écrivain espagnol est ___ à Paris en 1980.",
+      "prompt_zh": "请用动词 mourir（去世）的过去分词填空（注意极不规则词形）",
+      "placeholder": "输入 mourir 的过去分词",
+      "acceptable_answers": [
+        "mort"
+      ],
+      "answer": "mort",
+      "speak_text": "Cet écrivain espagnol est mort à Paris en 1980.",
+      "explanation": "Leçon 19 重点不规则 être 动词 mourir（死亡，去世）的过去分词为 mort [mɔʁ]（词末 t 不发音，绝非 *mouri）。主语 cet écrivain espagnol 为阳性单数，故保持基本形式 mort（若是阴性单数则变为 morte [mɔʁt] 并发出 [t] 音）。"
+    },
+    {
+      "id": "Q18",
+      "type": "fill",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "复合过去时助动词辨析 · passer 表“度过（时光）”用 avoir (avons)",
+      "prompt": "Hier soir, nous ___ passé une excellente soirée avec nos amis.",
+      "prompt_zh": "请填入构成动词 passer（度过）复合过去时所需的助动词（注意区分 passer 接直接宾语时用 avoir 还是 être）",
+      "placeholder": "输入助动词变位",
+      "acceptable_answers": [
+        "avons"
+      ],
+      "answer": "avons",
+      "speak_text": "Hier soir, nous avons passé une excellente soirée avec nos amis.",
+      "explanation": "超高频易错点！表示“度过（一段时光，如 une soirée, un moment）”时，passer 是直接及物动词，必须用 **avoir** 作助动词（nous avons passé [nuz‿avɔ̃ pase]），因此 passé 也不随主语加 -s！注意 nous‿avons [nuz‿avɔ̃] 与 nos‿amis [noz‿ami] 均须联诵 [z]。"
+    },
+    {
+      "id": "Q19",
+      "type": "choice",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "易混辨析 · boire / acheter / manger / venir 现在时复数与变音符综合",
+      "prompt": "Quelle phrase conjugue correctement « boire », « acheter », « manger » et « venir » au présent ?",
+      "prompt_zh": "",
+      "options": [
+        "Nous boivons du thé, vous achètez du beurre, nous mangons du poisson et mes amis venent à huit heures.",
+        "Nous buvons du thé, vous achetez du beurre, nous mangeons du poisson et mes amis viennent à huit heures.",
+        "Tu boit du lait, j'achete du sucre, vous mangeons des crêpes et nous vienons à midi.",
+        "Ils buvent de l'eau, nous achètons de la farine, il mangeons de la viande et vous venez seul."
+      ],
+      "answer": 1,
+      "speak_text": "Nous buvons du thé, vous achetez du beurre, nous mangeons du poisson et mes amis viennent à huit heures.",
+      "explanation": "逐一排查四大动词变位坑：① boire：nous buvons [nu byvɔ̃]（非 *boivons）、tu bois（非 *boit）、ils boivent [il bwav]（非 *buvent）；② acheter：nous achetons / vous achetez 不加变音符 è（非 *achètez / *achètons），而 j'achète 须加 è（非 *achete）；③ manger：仅 nous 保留 e 写作 mangeons [mɑ̃ʒɔ̃]（非 *mangons，且不可配 vous/il）；④ venir：mes amis（ils）双写 n 写作 viennent [vjɛn]（非 *venent），而 nous 去掉 i 写作 venons（非 *vienons）。注意 mes‿amis [mez‿ami] 与 huit‿heures [ɥit‿œʁ] 须读出联诵/连音。"
+    },
+    {
+      "id": "Q20",
+      "type": "choice",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "易混辨析 · 复合过去时助动词选用、过去分词配合与副代词 y 语序",
+      "prompt": "Quelle phrase emploie correctement le passé composé (auxiliaire, accord et place du pronom « y ») ?",
+      "prompt_zh": "",
+      "options": [
+        "Elle est revenu vendredi, Sophie et Marc sont allées au parc, elles ont faites des courses et on n'est y pas allé.",
+        "Elle est revenue vendredi, Sophie et Marc sont allés au parc, elles ont fait des courses et on n'y est pas allé.",
+        "Elle a revenue vendredi, Sophie et Marc sont allé au parc, nous avons mangé beaucoup et on y n'est pas allé.",
+        "Elle est revenue vendredi, Sophie et Marc ont allés au parc, j'ai boivu du cidre et nous n'avons pas pris de dessert."
+      ],
+      "answer": 1,
+      "speak_text": "Elle est revenue vendredi, Sophie et Marc sont allés au parc, elles ont fait des courses et on n'y est pas allé.",
+      "explanation": "四大考点一次性检验：① être 助动词与主语性数配合：Elle est revenue（revenir 过去分词 revenu 配合阴性单数加 -e，非 *revenu 或 *a revenue），Sophie et Marc（男女混合）按阳性复数配合写作 sont allés（非 *allées 或 *ont allés）；② avoir 助动词不与主语配合：elles ont fait des courses（非 *faites）；③ 副词位置：beaucoup 须置于助动词与过去分词之间（avoir beaucoup mangé，非 *mangé beaucoup）；④ 否定句中 y 的位置：y 必须紧贴助动词之前，写作 on n'y est pas allé [ɔ̃ ni ɛ pa ale]（非 *on n'est y pas allé 或 *on y n'est pas allé）。"
+    }
+  ]
+}

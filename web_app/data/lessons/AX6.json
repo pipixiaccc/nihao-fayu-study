@@ -1,0 +1,685 @@
+{
+  "id": "AX6",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Annexes",
+  "unit_zh": "附录",
+  "code": "Tableau des contenus",
+  "title_fr": "Tableau des contenus",
+  "title_zh": "学习内容提要",
+  "book_pages": [
+    225,
+    230
+  ],
+  "page_images": [
+    {
+      "book_page": 225,
+      "pdf_page": 233,
+      "label": "P.225"
+    },
+    {
+      "book_page": 226,
+      "pdf_page": 234,
+      "label": "P.226"
+    },
+    {
+      "book_page": 227,
+      "pdf_page": 235,
+      "label": "P.227"
+    },
+    {
+      "book_page": 228,
+      "pdf_page": 236,
+      "label": "P.228"
+    },
+    {
+      "book_page": 229,
+      "pdf_page": 237,
+      "label": "P.229"
+    },
+    {
+      "book_page": 230,
+      "pdf_page": 238,
+      "label": "P.230"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 225,
+      "pdf_page": 233,
+      "label": "P.225 · 学习内容提要（Unité 0–1）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Tableau des contenus 学习内容提要",
+          "color": "purple",
+          "headers": [
+            "Unité 单元",
+            "Contenus socioculturels 社会文化内容",
+            "Leçons 课目",
+            "Objectifs communicatifs 交际目标",
+            "Objectifs linguistiques 语言教学目标 · Grammaire 语法",
+            "Objectifs linguistiques 语言教学目标 · Phonétique 语音",
+            "Objectifs linguistiques 语言教学目标 · Lexique 词汇",
+            "Savoir-faire 学以致用"
+          ],
+          "rows": [
+            [
+              "Unité 0",
+              "",
+              "Leçon 0-1",
+              "",
+              "",
+              "[a-ɛ-e-i-y-u]\n[p-t-k-f-s-ʃ-l-m-n-r]",
+              "",
+              ""
+            ],
+            [
+              "Unité 0",
+              "",
+              "Leçon 0-2",
+              "",
+              "",
+              "[o-ɔ-ə-ø-œ]\n[b-d-g-v-z-ʒ-ŋ]",
+              "",
+              ""
+            ],
+            [
+              "Unité 0",
+              "",
+              "Leçon 0-3",
+              "",
+              "",
+              "[ɑ̃-ɔ̃-ɛ̃-œ̃]\n[j-ɥ-w]",
+              "",
+              ""
+            ],
+            [
+              "Unité 0",
+              "",
+              "Leçon 0-4",
+              "",
+              "Chiffres 1~99",
+              "字母x",
+              "",
+              ""
+            ],
+            [
+              "Unité 1",
+              "• Le savoir-vivre 社交礼节\n• La francophonie dans le monde 法语国家和地区",
+              "Leçon 1",
+              "• Saluer 打招呼\n• Demander et dire le prénom et le nom 询问和给出姓名",
+              "• La conjugaison des verbes 动词变位\n• Le genre : le masculin et le féminin 阳性和阴性\n• L'interrogation 疑问句\n• L'interrogatif qui 疑问词qui",
+              "• L'intonation montante et descendante 升调和降调",
+              "• Les nombres 数字\n• Les nationalités 国籍\n• La politesse 礼貌用语",
+              "• Se présenter et présenter quelqu'un 自我介绍和介绍他人"
+            ],
+            [
+              "Unité 1",
+              "",
+              "Leçon 2",
+              "• Identifier une personne 说出某人的身份",
+              "• L'article défini au singulier 单数形式的定冠词\n• La forme féminine des noms 名词的阴性形式\n• La forme féminine des adjectifs 形容词的阴性形式\n• Préposition + nom de pays 介词 + 国别名词\n• Préposition + nom de ville 介词 + 城市名",
+              "• La syllabation 音节",
+              "",
+              "• Faire connaissance avec quelqu'un 结识他人"
+            ],
+            [
+              "Unité 1",
+              "",
+              "Leçon 3",
+              "• Aborder quelqu'un 与人搭讪\n• Demander l'âge, l'adresse, le numéro de téléphone 询问年龄、住址和电话号码",
+              "• Les verbes aller et avoir au présent 动词aller与avoir的现在时变位\n• L'adjectif possessif au singulier 单数人称的主有形容词\n• L'article indéfini au singulier 单数形式的不定冠词\n• L'interrogatif quel 疑问形容词quel",
+              "• L'accent tonique 重音",
+              "",
+              "• Demander des nouvelles d'une personne 打听某人的近况"
+            ],
+            [
+              "Unité 1",
+              "",
+              "Leçon 4",
+              "• Parler de ses goûts 谈论自己的喜好",
+              "",
+              "",
+              "",
+              "• Chercher un(e) correspondant(e) 寻找笔友"
+            ],
+            [
+              "DVD-ROM",
+              "Reportage 录像片– Paris 巴黎",
+              "",
+              "",
+              "Activités 1~6",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 226,
+      "pdf_page": 234,
+      "label": "P.226 · 学习内容提要续表（Unité 2–3）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "续表",
+          "color": "purple",
+          "headers": [
+            "Unité 单元",
+            "Contenus socioculturels 社会文化内容",
+            "Leçons 课目",
+            "Objectifs communicatifs 交际目标",
+            "Objectifs linguistiques 语言教学目标 · Grammaire 语法",
+            "Objectifs linguistiques 语言教学目标 · Phonétique 语音",
+            "Objectifs linguistiques 语言教学目标 · Lexique 词汇",
+            "Savoir-faire 学以致用"
+          ],
+          "rows": [
+            [
+              "Unité 2",
+              "• L'habitat 居住环境\n• Les achats 购物\n• L'art et le cinéma : quelques artistes français 艺术和电影：几位法国艺术家",
+              "Leçon 5",
+              "• Nommer, montrer et situer des objets 说出物品的名字、指出物品并确定其位置",
+              "• L'article défini au pluriel 复数形式的定冠词\n• L'article indéfini au pluriel 复数形式的不定冠词\n• Le pluriel des noms 名词的复数形式\n• Il y a\n• L'interrogatif que et qu'est-ce que 疑问词que和疑问句式 qu'est-ce que",
+              "• Les marques orales du pluriel 复数形式在语音上的体现",
+              "• Les couleurs 颜色\n• Les objets et les meubles 日常用品和家具\n• Les vêtements 服装",
+              "• Décrire et localiser des objets 描述和定位物品"
+            ],
+            [
+              "Unité 2",
+              "",
+              "Leçon 6",
+              "• Exprimer la possession 表达所属关系\n• Indiquer les couleurs 表述颜色",
+              "• Les pronoms toniques au singulier 单数人称的重读人称代词\n• La négation ne...pas 否定结构ne...pas\n• L'accord en genre et en nombre 性数配合\n• Le pluriel des adjectifs 形容词的复数形式\n• L'adjectif possessif au pluriel 复数人称的主有形容词",
+              "• La liaison en [z] 联诵中的[z]",
+              "",
+              "• Identifier quelqu'un 确定人物身份"
+            ],
+            [
+              "Unité 2",
+              "",
+              "Leçon 7",
+              "• Caractériser un objet 描绘一件物品的特征\n• Demander et indiquer le prix 询问以及表述价格\n• Exprimer des goûts 表达喜好",
+              "• L'interrogatif quel au pluriel 疑问形容词quel的复数形式\n• Les interrogatifs comment et combien 疑问词comment 和 combien\n• L'adjectif démonstratif 指示形容词",
+              "• Les liens entre les mots 词与词之间的连读",
+              "",
+              "• Faire des achats 购物"
+            ],
+            [
+              "Unité 2",
+              "",
+              "Leçon 8",
+              "• Montrer et situer des personnes 指出人物和他们所处的位置",
+              "",
+              "",
+              "",
+              "• Comprendre un texte court 看懂简短的文章"
+            ],
+            [
+              "DVD-ROM",
+              "Reportage 录像片 – Les fleurs 鲜花",
+              "",
+              "",
+              "Activités 7~12",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Unité 3",
+              "• L'environnement des Français 法国人的生活环境\n• Découverte touristique d'une ville française (Marseille) et d'un département d'outre-mer (la Martinique) 游览法国城市（马赛）和海外省（马提尼克）",
+              "Leçon 9",
+              "• Situer un lieu sur un plan 在平面图上定位\n• S'informer sur un lieu 询问某一地点的信息\n• Décrire un appartement 描述一间公寓",
+              "• Les pronoms toniques au pluriel 复数人称的重读人称代词\n• La préposition 介词\n• L'interrogatif où 疑问副词où",
+              "• L'articulation tirée et arrondie 扁唇元音与圆唇元音的拼读",
+              "• La ville 城市\n• La localisation 定位\n• Les moyens de transport 交通方式",
+              "• Comprendre une annonce immobilière 看懂租房广告"
+            ],
+            [
+              "Unité 3",
+              "",
+              "Leçon 10",
+              "• Demander son chemin 问路\n• Indiquer une direction 指示方向\n• Indiquer un moyen de transport 表述交通方式",
+              "• L'impératif 命令式\n• Le verbe prendre au présent 动词prendre的现在时变位\n• Prépositions et articles contractés 介词与缩合冠词\n• J'y vais comment ? 我怎么去？\n• Pronom adverbial y 副代词y",
+              "• Les liaisons et les enchaînements 联诵和连音",
+              "",
+              "• Demander et indiquer un chemin 问路和指路"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 227,
+      "pdf_page": 235,
+      "label": "P.227 · 学习内容提要续表（Unité 3–4）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "续表",
+          "color": "purple",
+          "headers": [
+            "Unité 单元",
+            "Contenus socioculturels 社会文化内容",
+            "Leçons 课目",
+            "Objectifs communicatifs 交际目标",
+            "Objectifs linguistiques 语言教学目标 · Grammaire 语法",
+            "Objectifs linguistiques 语言教学目标 · Phonétique 语音",
+            "Objectifs linguistiques 语言教学目标 · Lexique 词汇",
+            "Savoir-faire 学以致用"
+          ],
+          "rows": [
+            [
+              "Unité 3",
+              "",
+              "Leçon 11",
+              "• Situer un lieu sur une carte 在地图确定某地的方位\n• Donner un conseil 提出建议",
+              "• C'est\n• On\n• Les prépositions de lieu – le nord, le sud, l'ouest et l'est 表示方位的介词",
+              "• Les liaisons interdites 禁止联诵的情况",
+              "",
+              "• Présenter des informations touristiques 介绍旅游信息"
+            ],
+            [
+              "Unité 3",
+              "",
+              "Leçon 12",
+              "• Décrire un lieu 描述地点",
+              "",
+              "",
+              "",
+              "• Comprendre des informations touristiques 看懂旅游信息"
+            ],
+            [
+              "DVD-ROM",
+              "Reportage 录像片 – L'île de la Réunion 留尼汪岛",
+              "",
+              "",
+              "Activités 13~19",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Unité 4",
+              "• La vie quotidienne 日常生活\n• Le sport 体育运动",
+              "Leçon 13",
+              "• Demander et donner l'heure 询问及表述时间\n• Indiquer une date 表述日期\n• Demander poliment 礼貌的询问方式",
+              "• Donner l'heure 表述时间\n• Le verbe partir au présent 动词partir的现在时变位",
+              "• La prononciation des chiffres 数字的读音\n• L'opposition [s] et [z] 区分[s]和[z]",
+              "• Les professions 职业\n• Les activités quotidiennes 日常活动",
+              "• Réserver un billet de train 预订火车票"
+            ],
+            [
+              "Unité 4",
+              "",
+              "Leçon 14",
+              "• Demander la profession de quelqu'un 询问他人的职业\n• Situer dans le temps 在时间中定位",
+              "• Le verbe faire au présent 动词faire的现在时变位\n• L'interrogation avec est-ce que 含有est-ce que的疑问句",
+              "• Les trois voyelles nasales 三个鼻腔元音",
+              "",
+              "• S'informer sur les activités des autres 询问他人的活动"
+            ],
+            [
+              "Unité 4",
+              "",
+              "Leçon 15",
+              "• S'informer sur une activité en cours, habituelle 询问正在进行的活动和习惯性活动\n• Dire quel sport on fait 表述从事的运动",
+              "• Les verbes lire et écrire au présent 动词lire与écrire的现在时变位\n• Le verbe pronominal (1) 代词式动词（1）\n• Le verbe jouer 动词jouer",
+              "• La prononciation du [r] [r]的发音",
+              "",
+              "• Parler de ses habitudes 谈论习惯"
+            ],
+            [
+              "Unité 4",
+              "",
+              "Leçon 16",
+              "• Parler des activités quotidiennes 谈论日常活动",
+              "",
+              "",
+              "",
+              "• Comprendre un article de journal simple 读懂简单的报刊文章"
+            ],
+            [
+              "DVD-ROM",
+              "Reportage 录像片 – L'Aveyron 阿韦龙省",
+              "",
+              "",
+              "Activités 20~24",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 228,
+      "pdf_page": 236,
+      "label": "P.228 · 学习内容提要续表（Unité 5–6）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "续表",
+          "color": "purple",
+          "headers": [
+            "Unité 单元",
+            "Contenus socioculturels 社会文化内容",
+            "Leçons 课目",
+            "Objectifs communicatifs 交际目标",
+            "Objectifs linguistiques 语言教学目标 · Grammaire 语法",
+            "Objectifs linguistiques 语言教学目标 · Phonétique 语音",
+            "Objectifs linguistiques 语言教学目标 · Lexique 词汇",
+            "Savoir-faire 学以致用"
+          ],
+          "rows": [
+            [
+              "Unité 5",
+              "• Les achats de nourriture, de boissons et de vêtements 购买食物、饮品和服装\n• Les fêtes en France 法国的节日",
+              "Leçon 17",
+              "• Demander et exprimer des besoins 询问、表达需要\n• S'informer sur des habitudes 询问他人的习惯\n• Indiquer des quantités 表达数量",
+              "• L'article partitif 部分冠词\n• Les verbes boire, acheter et manger au présent 动词boire, acheter 和manger的现在时变位",
+              "• Les voyelles [œ], [ɔ] et [o] 元音[œ], [ɔ]和[ø]",
+              "• La nourriture 食物\n• Les fêtes 节日",
+              "• Parler de ses habitudes alimentaires 谈论饮食习惯\n• Faire une liste de courses 写购物单"
+            ],
+            [
+              "Unité 5",
+              "",
+              "Leçon 18",
+              "• Rapporter des événements passés 复述过去的事件\n• Exprimer une opinion 表达观点看法",
+              "• Le passé composé avec avoir 以avoir为助动词的复合过去时\n• Le participe passé 过去分词\n• L'accord de l'adjectif beau 形容词beau的配合问题",
+              "• L'accent d'insistance 强调重音",
+              "",
+              "• Parler de sa journée 讲述一天的活动"
+            ],
+            [
+              "Unité 5",
+              "",
+              "Leçon 19",
+              "• Parler d'événements passés 谈论过去的事件\n• Interroger sur le moment et la durée 询问时点和时长",
+              "• Le passé compose avec être 以être为助动词的复合过去时\n• Pour ou dans + une durée du temps pour 或 dans + 一段时间",
+              "• Rythmes, liaisons et enchaînements 节奏组、联诵和连音",
+              "",
+              "• écrire une carte postale 写明信片"
+            ],
+            [
+              "Unité 5",
+              "",
+              "Leçon 20",
+              "• Comprendre des souvenirs 读懂对往事的回忆",
+              "",
+              "",
+              "",
+              "• évoquer des fêtes traditionnelles 讲述传统节日"
+            ],
+            [
+              "DVD-ROM",
+              "Reportage 录像片 – Décorations de fête 节日装饰",
+              "",
+              "",
+              "Activités 25~30",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Unité 6",
+              "• Les comportements rituels 行为礼仪\n• Le monde du travail 职场",
+              "Leçon 21",
+              "• Demander, donner et refuser une permission 申请、给予许可或拒绝\n• Exprimer des interdictions 表达禁令",
+              "• Le verbe pouvoir au présent 动词pouvoir的现在时变位\n• La négation de l'impératif 命令式的否定形式\n• Les pronoms compléments d'objet indirect (pronom COI) 间接宾语人称代词",
+              "• L'opposition [ʃ] et [ʒ] 区别[ʃ] 和 [ʒ]",
+              "• La communication professionnelle 工作通信\n• Les compétences 技能",
+              "• Demander et donner une permission 请求和给予许可"
+            ],
+            [
+              "Unité 6",
+              "",
+              "Leçon 22",
+              "• Exprimer la possibilité, le savoir-faire, la volonté 表达可能性、能力才干和意愿\n• Exprimer l'obligation 表达要求",
+              "• Les verbes vouloir et savoir au présent 动词vouloir和savoir的现在时变位\n• Il faut\n• Le futur proche 最近将来时",
+              "• Les semi-voyelles [ɥ] et [w] 半元音[ɥ]和[w]",
+              "",
+              "• Conseiller quelqu'un 向某人提建议"
+            ],
+            [
+              "Unité 6",
+              "",
+              "Leçon 23",
+              "• Faire des propositions 给出提议\n• Accepter et refuser une proposition 接受和拒绝提议",
+              "• Le verbe connaître au présent 动词connaître的现在时变位\n• Les pronoms compléments d'objet direct (COD) 直接宾语人称代词",
+              "• Le e caduc 哑音e",
+              "",
+              "• Organiser une réunion ou une soirée 组织会议或晚会"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 229,
+      "pdf_page": 237,
+      "label": "P.229 · 学习内容提要续表（Unité 6–8）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "续表",
+          "color": "purple",
+          "headers": [
+            "Unité 单元",
+            "Contenus socioculturels 社会文化内容",
+            "Leçons 课目",
+            "Objectifs communicatifs 交际目标",
+            "Objectifs linguistiques 语言教学目标 · Grammaire 语法",
+            "Objectifs linguistiques 语言教学目标 · Phonétique 语音",
+            "Objectifs linguistiques 语言教学目标 · Lexique 词汇",
+            "Savoir-faire 学以致用"
+          ],
+          "rows": [
+            [
+              "Unité 6",
+              "",
+              "Leçon 24",
+              "• Comprendre des conseils 读懂建议",
+              "",
+              "",
+              "",
+              "• Se présenter dans un cadre professionnel 在职场中进行自我介绍"
+            ],
+            [
+              "DVD-ROM",
+              "Reportage 录像片 – La recherche d'emploi 求职",
+              "",
+              "",
+              "Activités 31~36",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Unité 7",
+              "• Le cadre de vie 生活环境\n• Les loisirs et les vacances 休闲和假期",
+              "Leçon 25",
+              "• Exprimer des goûts et des préférences 表达兴趣和喜好\n• Exprimer la fréquence et l'intensité 表达频率和强度",
+              "• La fréquence et la quantité 频率和数量\n• Le pronom en 副代词en\n• Le pronom ça 代词ça\n• La négation ne...plus 否定形式ne...plus",
+              "• Le e entre deux consonnes 位于两个辅音间的字母e的发音",
+              "• Les loisirs 休闲娱乐\n• Les vacances 假期",
+              "• Parler de ses loisirs 介绍自己闲暇时的活动"
+            ],
+            [
+              "Unité 7",
+              "",
+              "Leçon 26",
+              "• Demander et exprimer une opinion 询问和表达意见\n• Exprimer une contestation 表达异议",
+              "• L'expression de la cause 表达原因\n• Trop et assez trop 和 assez\n• Tout",
+              "• L'opposition par l'intonation 使用不同的语调凸显意义相对的词语。",
+              "",
+              "• Parler des avantages et des inconvenient de différents styles de vie 谈论不同生活方式的利弊"
+            ],
+            [
+              "Unité 7",
+              "",
+              "Leçon 27",
+              "• Exprimer des goûts 表达兴趣和喜好\n• Donner des conseils 给出建议",
+              "• Le verbe pronominal (2) 代词式动词（2）\n• Les pronoms compléments d'objet direct (COD) à l'impératif 命令式中的直接宾语人称代词",
+              "• L'alternance [ɛ] et [ə] [ɛ]和[ə]的交替",
+              "",
+              "• Comparer des goûts et des habitudes 比较品味与习惯"
+            ],
+            [
+              "Unité 7",
+              "",
+              "Leçon 28",
+              "• Exprimer des préférences 表达偏好",
+              "",
+              "",
+              "",
+              "• Parler des vacances 谈论假期"
+            ],
+            [
+              "DVD-ROM",
+              "Reportage 录像片 – La région, Languedoc-Roussillon 朗格多克-鲁西永大区",
+              "",
+              "",
+              "Activités 37~43",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Unité 8",
+              "• Les rapports socioculturels 社会文化报道\n• Les symboles de la France 法国的象征",
+              "Leçon 29",
+              "• Rapporter un événement récent 讲述一件最近发生的事\n• Rapporter des états et des habitudes passés 讲述过去的状态和习惯",
+              "• l'imparfait 未完成过去时\n• Le passé récent 最近过去时",
+              "• Consonnes sourdes et sonores 区别清浊辅音",
+              "• Les medias 媒体报道\n• L'expression du temps 时间表达法",
+              "• Raconter des souvenirs 讲述回忆"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 230,
+      "pdf_page": 238,
+      "label": "P.230 · 学习内容提要续表（Unité 8–9）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "续表",
+          "color": "purple",
+          "headers": [
+            "Unité 单元",
+            "Contenus socioculturels 社会文化内容",
+            "Leçons 课目",
+            "Objectifs communicatifs 交际目标",
+            "Objectifs linguistiques 语言教学目标 · Grammaire 语法",
+            "Objectifs linguistiques 语言教学目标 · Phonétique 语音",
+            "Objectifs linguistiques 语言教学目标 · Lexique 词汇",
+            "Savoir-faire 学以致用"
+          ],
+          "rows": [
+            [
+              "Unité 8",
+              "",
+              "Leçon 30",
+              "• Rapporter des événements passés 讲述过去发生的事件\n• Décrire les circonstances d'une action 描述行为的背景情况",
+              "• Les emplois de l'imparfait 未完成过去时的用法\n• Le passé composé et l'imparfait 复合过去时与未完成过去时",
+              "• L'opposition [f]/[v] et [ʃ]/[ʒ] 区分[f]和[v]，[ʃ]和[ʒ]",
+              "",
+              "• Raconter un fait divers 讲述社会新闻"
+            ],
+            [
+              "Unité 8",
+              "",
+              "Leçon 31",
+              "• Situer des événements dans le temps 在时间中定位事件\n• Exprimer le but 表达目的",
+              "• Situer dans le temps 在时间中定位\n• Exprimer le but 表示目的",
+              "• L'opposition [i], [y] et [u] 区分[i], [y]和[u]",
+              "",
+              "• Raconter une première expérience 讲述首次经历"
+            ],
+            [
+              "Unité 8",
+              "",
+              "Leçon 32",
+              "• Situer des événements dans le temps 在时间中定位事件",
+              "",
+              "",
+              "",
+              "• écrire une courte biographie 写简短的人物生平介绍"
+            ],
+            [
+              "DVD-ROM",
+              "Reportage 录像片 – Dans les années 50 二十世纪五十年代",
+              "",
+              "",
+              "Activités 44~49",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Unité 9",
+              "• L'avenir 未来\n• Les projets 计划",
+              "Leçon 33",
+              "• Faire une prévision 进行预测\n• Exprimer une probabilité ou une certitude 表达可能性和确定性",
+              "• Le futur simple 简单将来时\n• Quel temps fait-il ? 天气怎么样？",
+              "• Les consonnes doubles 双元音",
+              "• La météo 天气预报\n• Le logement 住房",
+              "• Parler du temps qu'il fera 谈论未来的天气"
+            ],
+            [
+              "Unité 9",
+              "",
+              "Leçon 34",
+              "• Parler de ses intentions 谈论自己的意愿计划\n• Situer dans le temps 在时间中定位",
+              "• L'expression du futur 有关“将来”的表达",
+              "• Consonne + [r] 辅音+[r]",
+              "",
+              "• Prendre un rendez-vous 约会"
+            ],
+            [
+              "Unité 9",
+              "",
+              "Leçon 35",
+              "• Exprimer une condition 表述条件",
+              "• Si\n• Quand",
+              "• Les voyelles arrondies 圆唇元音",
+              "",
+              "• évoquer des projets 谈论计划"
+            ],
+            [
+              "Unité 9",
+              "",
+              "Leçon 36",
+              "• Exprimer des hypothèses 表述假设",
+              "",
+              "",
+              "",
+              "• Parler de l'avenir 谈论未来"
+            ],
+            [
+              "DVD-ROM",
+              "Reportage 录像片 – Les petits boulots 打零工",
+              "",
+              "",
+              "Activités 50~54",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [],
+  "word_audio_map": {}
+}

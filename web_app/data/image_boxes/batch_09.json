@@ -1,0 +1,74 @@
+[
+  {
+    "lesson_id": "L13",
+    "book_page": 76,
+    "pdf_page": 84,
+    "anchor": "Un aller simple",
+    "caption": "火车站售票窗口场景照片",
+    "box": {"ymin": 98, "xmin": 482, "ymax": 445, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L13",
+    "book_page": 76,
+    "pdf_page": 84,
+    "anchor": "Un aller simple",
+    "caption": "手写日程周历卡片（14日至20日）",
+    "box": {"ymin": 400, "xmin": 428, "ymax": 574, "xmax": 998}
+  },
+  {
+    "lesson_id": "L13",
+    "book_page": 77,
+    "pdf_page": 85,
+    "anchor": "Quelle heure est-il ?",
+    "caption": "巴黎里昂火车站夜景照片",
+    "box": {"ymin": 100, "xmin": 0, "ymax": 394, "xmax": 485}
+  },
+  {
+    "lesson_id": "L13",
+    "book_page": 77,
+    "pdf_page": 85,
+    "anchor": "1. Quelle heure est-il ?",
+    "caption": "SNCF 法国国家铁路公司车票图",
+    "box": {"ymin": 172, "xmin": 488, "ymax": 360, "xmax": 995}
+  },
+  {
+    "lesson_id": "L13",
+    "book_page": 78,
+    "pdf_page": 86,
+    "anchor": "官方时间表示法",
+    "caption": "钟面时间与官方/口语时间对照图表（7个钟面）",
+    "box": {"ymin": 85, "xmin": 65, "ymax": 678, "xmax": 458}
+  },
+  {
+    "lesson_id": "L13",
+    "book_page": 78,
+    "pdf_page": 86,
+    "anchor": "Les pendules sont à l'heure ?",
+    "caption": "看时钟连线练习插图（5个时钟）",
+    "box": {"ymin": 605, "xmin": 525, "ymax": 715, "xmax": 942}
+  },
+  {
+    "lesson_id": "L13",
+    "book_page": 79,
+    "pdf_page": 87,
+    "anchor": "Horaires des trains Paris-Nantes",
+    "caption": "巴黎至南特高铁时刻表卡片",
+    "box": {"ymin": 76, "xmin": 512, "ymax": 282, "xmax": 972}
+  },
+  {
+    "lesson_id": "L14",
+    "book_page": 80,
+    "pdf_page": 88,
+    "anchor": "À Londres",
+    "caption": "伦敦塔桥夜景照片",
+    "box": {"ymin": 138, "xmin": 472, "ymax": 400, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L14",
+    "book_page": 83,
+    "pdf_page": 91,
+    "anchor": "6. Rendez-vous",
+    "caption": "三月手写日程安排记事本插图",
+    "box": {"ymin": 146, "xmin": 65, "ymax": 425, "xmax": 484}
+  }
+]

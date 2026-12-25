@@ -1,0 +1,270 @@
+{
+  "id": "D15_u4_listening_dictation",
+  "order": 15,
+  "category": "listening",
+  "unit": "Unité 4",
+  "title": "课外精听微听写 · 钟点联诵 / 复数动词尾音与代词式动词",
+  "subtitle": "100% 课文外全新法语句 · 盲听抓关键词填空，打通耳脑拼写",
+  "description": "12 句完全脱离课本原句的全新法语音频（男女双声线交替），专攻 neuf heures [v] 浊化、informaticienne 鼻腔元音去鼻化、partent / lisent / écrivent / sortent 复数尾音辨听、nous nous habillons 联诵与 nous mangeons 拼写。",
+  "lesson_ids": [
+    "L13",
+    "L14",
+    "L15",
+    "L16"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening_fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "课外精听 · 钟点数字与 f→[v] 联诵 (neuf heures)",
+      "tts_voice": "F",
+      "prompt": "Le premier train pour Lyon part à ___ heures.",
+      "prompt_zh": "听录音，填入你听到的钟点数字的法语拼写（非阿拉伯数字；提示：词末 f 在 heures 前浊化读 [v]）",
+      "placeholder": "听录音后输入法语数字单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q01.mp3"
+      },
+      "transcript": "Le premier train pour Lyon part à neuf heures.",
+      "acceptable_answers": [
+        "neuf"
+      ],
+      "answer": "neuf",
+      "explanation": "录音为 “Le premier train pour Lyon part à neuf heures.”。在 Leçon 13 发音规则中，数字 neuf [nœf] 后紧接元音/哑音 h 开头的 heures 或 ans 时，词末清辅音 f 必须浊化联诵读作 [v]，整组读作 neuf heures [nœvœʁ]。"
+    },
+    {
+      "id": "Q02",
+      "type": "listening_fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "课外精听 · 口语钟点名词听写 (moins le quart)",
+      "tts_voice": "M",
+      "prompt": "Il est huit heures moins le ___, la réunion commence à neuf heures.",
+      "prompt_zh": "听录音，填入表示“一刻（15 分钟）”的法语名词（注意词末不发音的字母 t）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q02.mp3"
+      },
+      "transcript": "Il est huit heures moins le quart, la réunion commence à neuf heures.",
+      "acceptable_answers": [
+        "quart"
+      ],
+      "answer": "quart",
+      "explanation": "录音为 “Il est huit heures moins le quart, la réunion commence à neuf heures.”。quart [kaʁ] 意为“一刻钟”，qu 发 [k] 且词末 t 不发音；“七点四十五”说 huit heures moins le quart。"
+    },
+    {
+      "id": "Q03",
+      "type": "listening_fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "课外精听 · partir 单复数尾音辨听 (partent)",
+      "tts_voice": "F",
+      "prompt": "Mes voisins ___ à Marseille en deuxième classe.",
+      "prompt_zh": "听录音，填入你听到的动词 partir 的复数变位（注意听出恢复的 [t] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q03.mp3"
+      },
+      "transcript": "Mes voisins partent à Marseille en deuxième classe.",
+      "acceptable_answers": [
+        "partent"
+      ],
+      "answer": "partent",
+      "explanation": "录音为 “Mes voisins partent à Marseille en deuxième classe.”。单数 il part [paʁ] 词末 t 不发音，而复数 ils partent [paʁt] 恢复词干 t 并清晰读出 [t] 音（并与后面的 à 连音），故拼作 partent。"
+    },
+    {
+      "id": "Q04",
+      "type": "listening_fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "课外精听 · faire 特殊变位听写 (vous faites)",
+      "tts_voice": "M",
+      "prompt": "Le week-end, vous ___ souvent du sport avec vos amis ?",
+      "prompt_zh": "听录音，填入你听到的动词 faire 的变位形式",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q04.mp3"
+      },
+      "transcript": "Le week-end, vous faites souvent du sport avec vos amis ?",
+      "acceptable_answers": [
+        "faites"
+      ],
+      "answer": "faites",
+      "explanation": "录音为 “Le week-end, vous faites souvent du sport avec vos amis ?”。听到清晰的 [fɛt]，对应 faire 配合 vous 的特殊变位 faites（切勿误拼作 *faisez）。同时注意 vos amis 联诵 [vozami]。"
+    },
+    {
+      "id": "Q05",
+      "type": "listening_fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "课外精听 · 鼻腔元音去鼻化与职业阴性听写 (informaticienne)",
+      "tts_voice": "F",
+      "prompt": "Ma sœur Claire est ___ dans une grande société à Paris.",
+      "prompt_zh": "听录音，填入你听到的阴性职业名词（注意听出鼻化元音去鼻化并双写 n 加 e）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q05.mp3"
+      },
+      "transcript": "Ma sœur Claire est informaticienne dans une grande société à Paris.",
+      "acceptable_answers": [
+        "informaticienne"
+      ],
+      "answer": "informaticienne",
+      "explanation": "录音为 “Ma sœur Claire est informaticienne dans une grande société à Paris.”。根据 Leçon 14 发音（Les trois voyelles nasales）规则，阳性 informaticien [ɛ̃fɔʁmatisjɛ̃] 结尾为鼻腔元音 [ɛ̃]，变为阴性时去鼻化并双写 n 加 e，清晰发出 [ɛn] 音，拼作 informaticienne [ɛ̃fɔʁmatisjɛn]。"
+    },
+    {
+      "id": "Q06",
+      "type": "listening_fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "课外精听 · 时间副词听写 (tôt)",
+      "tts_voice": "M",
+      "prompt": "Tous les matins, je pars très ___ pour aller à la gare.",
+      "prompt_zh": "听录音，填入你听到的时间副词（注意字母 o 上方的长音符 ^ 与静音 t）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q06.mp3"
+      },
+      "transcript": "Tous les matins, je pars très tôt pour aller à la gare.",
+      "acceptable_answers": [
+        "tôt"
+      ],
+      "answer": "tôt",
+      "explanation": "录音为 “Tous les matins, je pars très tôt pour aller à la gare.”。tôt [to] 意为“早”（反义词 tard [taʁ] 意为“晚”），注意 ô 带长音符 ^ 且词末 t 不发音。"
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "课外精听 · lire 复数词尾浊音辨听 (lisent)",
+      "tts_voice": "F",
+      "prompt": "Le dimanche matin, mes amis ___ le journal au café.",
+      "prompt_zh": "听录音，填入你听到的动词 lire 的复数变位（注意听出词干浊音 [z] 并单写 s）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q07.mp3"
+      },
+      "transcript": "Le dimanche matin, mes amis lisent le journal au café.",
+      "acceptable_answers": [
+        "lisent"
+      ],
+      "answer": "lisent",
+      "explanation": "录音为 “Le dimanche matin, mes amis lisent le journal au café.”。听到清晰的 [liz]（区别于单数 lit [li]），对应 lire 的复数变位 lisent（单写 s，在元音间发 [z]）。"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "课外精听 · écrire 复数词尾 [v] 辨听 (écrivent)",
+      "tts_voice": "M",
+      "prompt": "Sophie et Emma ___ souvent des cartes postales à leur famille.",
+      "prompt_zh": "听录音，填入你听到的动词 écrire 的复数变位（注意听清恢复的 [v] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q08.mp3"
+      },
+      "transcript": "Sophie et Emma écrivent souvent des cartes postales à leur famille.",
+      "acceptable_answers": [
+        "écrivent"
+      ],
+      "answer": "écrivent",
+      "explanation": "录音为 “Sophie et Emma écrivent souvent des cartes postales à leur famille.”。听到 [ekʁiv] 中的清晰辅音 [v]（区别于单数 écrit [ekʁi]），拼写须插入 v 并加 -ent 写作 écrivent。"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "课外精听 · 代词式动词与联诵辨词 (nous nous habillons)",
+      "tts_voice": "F",
+      "prompt": "Le matin, nous nous ___ à sept heures et demie.",
+      "prompt_zh": "听录音，填入代词式动词 s'habiller 配合 nous 的动词部分（注意联诵音 [z] 后的原词与哑音 h）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q09.mp3"
+      },
+      "transcript": "Le matin, nous nous habillons à sept heures et demie.",
+      "acceptable_answers": [
+        "habillons"
+      ],
+      "answer": "habillons",
+      "explanation": "录音为 “Le matin, nous nous habillons à sept heures et demie.”。听到 [nu nuzabijɔ̃] 时，[z] 是自反代词 nous 词尾 s 与哑音 h 开头的 habillons 之间的强制联诵，动词本身拼作 habillons（-ill- 读 [j]）。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "课外精听 · 乐器名词听写 (guitare)",
+      "tts_voice": "M",
+      "prompt": "Le samedi soir, mon frère joue de la ___ chez des amis.",
+      "prompt_zh": "听录音，填入你听到的乐器名词（注意字母组合 gu 在 i 前读 [ɡ]）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q10.mp3"
+      },
+      "transcript": "Le samedi soir, mon frère joue de la guitare chez des amis.",
+      "acceptable_answers": [
+        "guitare"
+      ],
+      "answer": "guitare",
+      "explanation": "录音为 “Le samedi soir, mon frère joue de la guitare chez des amis.”。guitare [ɡitaʁ]（吉他）为阴性名词，其中字母 u 不发音，仅用于使 g 在 i 前保持读硬音 [ɡ]。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening_fill",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "课外精听 · manger 的 nous 变位听写 (mangeons)",
+      "tts_voice": "F",
+      "prompt": "À midi, nous ___ dans un bon restaurant près du port.",
+      "prompt_zh": "听录音，填入动词 manger 配合 nous 的变位（注意保留不发音的字母 e）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q11.mp3"
+      },
+      "transcript": "À midi, nous mangeons dans un bon restaurant près du port.",
+      "acceptable_answers": [
+        "mangeons"
+      ],
+      "answer": "mangeons",
+      "explanation": "录音为 “À midi, nous mangeons dans un bon restaurant près du port.”。听到 [mɑ̃ʒɔ̃]，manger 配合 nous 时必须保留字母 e 使 g 读作 [ʒ]，拼作 mangeons。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening_fill",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "课外精听 · sortir 单复数尾音辨听 (sortent)",
+      "tts_voice": "M",
+      "prompt": "Le samedi soir, Paul et Thomas ___ souvent au cinéma.",
+      "prompt_zh": "听录音，填入你听到的动词 sortir 的复数变位（注意听出词干恢复的 [t] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D15_Q12.mp3"
+      },
+      "transcript": "Le samedi soir, Paul et Thomas sortent souvent au cinéma.",
+      "acceptable_answers": [
+        "sortent"
+      ],
+      "answer": "sortent",
+      "explanation": "录音为 “Le samedi soir, Paul et Thomas sortent souvent au cinéma.”。sortir 与 partir 变位相同：单数 il sort [sɔʁ] 词末 t 不发音，而复数 ils sortent [sɔʁt] 恢复词干 t 并发出清晰的 [t] 音，拼作 sortent。"
+    }
+  ]
+}

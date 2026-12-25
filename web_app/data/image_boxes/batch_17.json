@@ -1,0 +1,90 @@
+[
+  {
+    "lesson_id": "L27",
+    "book_page": 143,
+    "pdf_page": 151,
+    "anchor": "PRONONCEZ",
+    "caption": "沙滩遮阳伞、沙滩巾与太阳镜插图",
+    "box": {"ymin": 308, "xmin": 505, "ymax": 450, "xmax": 958}
+  },
+  {
+    "lesson_id": "L28",
+    "book_page": 144,
+    "pdf_page": 152,
+    "anchor": "ENQUÊTE",
+    "caption": "海滨度假风景照片（à la mer）",
+    "box": {"ymin": 330, "xmin": 20, "ymax": 574, "xmax": 592}
+  },
+  {
+    "lesson_id": "L28",
+    "book_page": 145,
+    "pdf_page": 153,
+    "anchor": "ENQUÊTE 5",
+    "caption": "雪山滑雪照片（à la montagne）",
+    "box": {"ymin": 58, "xmin": 450, "ymax": 326, "xmax": 992}
+  },
+  {
+    "lesson_id": "L28",
+    "book_page": 145,
+    "pdf_page": 153,
+    "anchor": "ENQUÊTE 6",
+    "caption": "运河游船照片（en famille）",
+    "box": {"ymin": 290, "xmin": 0, "ymax": 552, "xmax": 546}
+  },
+  {
+    "lesson_id": "L28",
+    "book_page": 146,
+    "pdf_page": 154,
+    "anchor": "POINT DE VUE",
+    "caption": "夏日海滩人群与遮阳伞照片",
+    "box": {"ymin": 632, "xmin": 74, "ymax": 846, "xmax": 462}
+  },
+  {
+    "lesson_id": "L28",
+    "book_page": 147,
+    "pdf_page": 155,
+    "anchor": "APERÇU CULTUREL",
+    "caption": "圣米歇尔山风景照片（Le mont Saint-Michel）",
+    "box": {"ymin": 562, "xmin": 520, "ymax": 800, "xmax": 934}
+  },
+  {
+    "lesson_id": "SF7",
+    "book_page": 148,
+    "pdf_page": 156,
+    "anchor": "1. Enquête téléphonique",
+    "caption": "VBA 电话调查问卷卡（Fiche réponse）",
+    "box": {"ymin": 265, "xmin": 50, "ymax": 682, "xmax": 462}
+  },
+  {
+    "lesson_id": "SF7",
+    "book_page": 148,
+    "pdf_page": 156,
+    "anchor": "2. Ça ne va pas !",
+    "caption": "租房不满情景照片",
+    "box": {"ymin": 868, "xmin": 258, "ymax": 974, "xmax": 474}
+  },
+  {
+    "lesson_id": "SF7",
+    "book_page": 148,
+    "pdf_page": 156,
+    "anchor": "3. Le temps des vacances",
+    "caption": "Adriana 的电子邮件界面截图",
+    "box": {"ymin": 205, "xmin": 546, "ymax": 684, "xmax": 952}
+  },
+  {
+    "lesson_id": "L29",
+    "book_page": 150,
+    "pdf_page": 158,
+    "anchor": "Enfant de la ville",
+    "caption": "跨页阳台男孩风景照片（左半部分）",
+    "box": {"ymin": 8, "xmin": 836, "ymax": 412, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L29",
+    "book_page": 151,
+    "pdf_page": 159,
+    "anchor": "Enfant de la ville",
+    "caption": "跨页阳台男孩照片与 Grand Corps Malade 专辑封面（Enfant de la ville）",
+    "box": {"ymin": 8, "xmin": 0, "ymax": 520, "xmax": 526}
+  }
+]

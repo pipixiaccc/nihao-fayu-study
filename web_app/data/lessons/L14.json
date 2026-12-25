@@ -1,0 +1,1381 @@
+{
+  "id": "L14",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 4 · Au rythme du temps",
+  "unit_zh": "跟随时间的节奏",
+  "code": "Leçon 14",
+  "title_fr": "À Londres",
+  "title_zh": "在伦敦",
+  "book_pages": [
+    80,
+    83
+  ],
+  "page_images": [
+    {
+      "book_page": 80,
+      "pdf_page": 88,
+      "label": "P.80"
+    },
+    {
+      "book_page": 81,
+      "pdf_page": 89,
+      "label": "P.81"
+    },
+    {
+      "book_page": 82,
+      "pdf_page": 90,
+      "label": "P.82"
+    },
+    {
+      "book_page": 83,
+      "pdf_page": 91,
+      "label": "P.83"
+    }
+  ],
+  "audio_refs": [
+    "057",
+    "058",
+    "059",
+    "060"
+  ],
+  "pages": [
+    {
+      "book_page": 80,
+      "pdf_page": 88,
+      "label": "P.80 · 对话 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "057.mp3",
+          "lines": [
+            {
+              "id": "L14_D1_1",
+              "fr": "– Mais c'est Isabelle !... Isabelle, Isabelle !",
+              "zh": "– 啊，是伊莎贝尔！伊莎贝尔，伊莎贝尔！",
+              "start": 11.28,
+              "end": 15.48
+            },
+            {
+              "id": "L14_D1_2",
+              "fr": "– Farid ! Oh ! mais quelle surprise ! Comment vas-tu ?",
+              "zh": "– 法里德！哦！真没想到（在这儿能碰到你）！你怎么样？",
+              "start": 15.84,
+              "end": 19.26
+            },
+            {
+              "id": "L14_D1_3",
+              "fr": "– Bien. Et toi ? Mais qu'est-ce que tu fais là ?",
+              "zh": "– 挺好。你呢？你在这儿做什么呢？",
+              "start": 19.9,
+              "end": 22.14
+            },
+            {
+              "id": "L14_D1_4",
+              "fr": "– Ben, tu vois, je travaille. Je suis secrétaire à l'Institut français... Et toi, alors, qu'est-ce que tu fais dans la vie, maintenant ?",
+              "zh": "– 嗯，你瞧，我工作呢。我在法国文化中心做秘书。你呢，你现在做什么工作？",
+              "start": 22.26,
+              "end": 29.3
+            },
+            {
+              "id": "L14_D1_5",
+              "fr": "– Je suis informaticien.",
+              "zh": "– 我是计算机工程师。",
+              "start": 29.44,
+              "end": 30.66
+            },
+            {
+              "id": "L14_D1_6",
+              "fr": "– Ah ! oui, et où est-ce que tu travailles ? À Londres ?",
+              "zh": "– 哦！那你在哪儿工作？在伦敦吗？",
+              "start": 30.44,
+              "end": 34.86
+            },
+            {
+              "id": "L14_D1_7",
+              "fr": "– Non, non. Je travaille à Paris, mais j'habite à Vendôme. Je prends le TGV pour aller travailler.",
+              "zh": "– 不不，我在巴黎工作，但是我住在旺多姆。我坐高铁上班。",
+              "start": 34.86,
+              "end": 41.04
+            },
+            {
+              "id": "L14_D1_8",
+              "fr": "– Ah ? Tous les jours ?",
+              "zh": "– 啊？每天吗？",
+              "start": 40.82,
+              "end": 42.58
+            },
+            {
+              "id": "L14_D1_9",
+              "fr": "– Non, je vais à Paris du lundi au mercredi seulement. Le reste de la semaine, je travaille à la maison.",
+              "zh": "– 不，我每周只有周一到周三去巴黎，其余时间我在家里工作。",
+              "start": 42.8,
+              "end": 48.58
+            },
+            {
+              "id": "L14_D1_10",
+              "fr": "– Et tu pars à quelle heure le matin ?",
+              "zh": "– 那你早上几点出门？",
+              "start": 49.16,
+              "end": 50.46
+            },
+            {
+              "id": "L14_D1_11",
+              "fr": "– Très tôt. À 6 h 30. Et je rentre tard le soir, vers 21 h, 21 h 30. Mais c'est seulement trois jours par semaine, ça va.",
+              "zh": "– 很早，6点半。我回家也很晚，晚上9点、9点半左右吧。不过一周也就三天，所以还行。",
+              "start": 50.56,
+              "end": 60.12
+            },
+            {
+              "id": "L14_D1_12",
+              "fr": "– Qu'est-ce que tu fais à Londres, alors ?",
+              "zh": "– 那你来伦敦做什么呢？",
+              "start": 59.9,
+              "end": 61.1
+            },
+            {
+              "id": "L14_D1_13",
+              "fr": "– Ah ! là, je suis en vacances.",
+              "zh": "– 啊，这会儿，我度假呢。",
+              "start": 61.26,
+              "end": 63.24
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L14_p080_1.jpg",
+              "caption": "伦敦塔桥夜景照片"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Mais quelle surprise ! 真没想到（在这儿能碰到你）！",
+              "paragraphs": [
+                "■ mais除了用于表示转折关系（“但是”），还常常位于句首，起承上启下和加强语气的作用，如本文中的Mais c'est Isabelle! / Mais qu'est-ce que tu fais là?",
+                "■ quel(le)在这里做感叹形容词，直接加强名词surprise的感叹语气。需要注意的是，quel要与后面的名词保持性数形式的一致。如："
+              ],
+              "examples": [
+                {
+                  "fr": "Quelle jolie maison !",
+                  "zh": "多么漂亮的房子啊！",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Ben, tu vois, je travaille. 嗯，你瞧，我工作呢。",
+              "paragraphs": [
+                "tu vois这个句式在口语中很常用，用来强调某一显而易见的事实。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "Institut français 法国文化中心",
+              "paragraphs": [
+                "根据法国政府2010年12月30日颁布的法令，Institut français成为法国外交与欧洲事务部（ministère des Affaires étrangères et européennes）设在法国本土以外的文化执行机构，总部设在巴黎（官方网站：www.institutfrancais.com）。从2011年1月1日起，各法国文化海外推广机构均使用Institut français的名称和标识，但目前没有专门的中文命名。Institut français的历史可以追溯到二十世纪初，二战后法国政府在海外设立的centre culturel français也根据2010年的法令更名为Institut français。",
+                "北京法国文化中心成立于2004年10月10日，是在中国落户的第一个外国文化中心。（来源：人民网·国际频道）"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "Qu'est-ce que tu fais dans la vie, maintenant ? 你现在做什么工作？",
+              "paragraphs": [],
+              "examples": []
+            },
+            {
+              "num": "5",
+              "title": "tous les jours 每天",
+              "paragraphs": [
+                "tous是泛指形容词，表示“全部的，所有的”，位于名词及其限定词的前面（见第26课语法❸）。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "6",
+              "title": "je vais à Paris du lundi au mercredi seulement 我每周只有周一到周三去巴黎。",
+              "paragraphs": [
+                "matin, après-midi以及lundi, mardi, mercredi等的前面加定冠词le，表示“每天上午，每天下午，每个礼拜一（礼拜二，礼拜三……）”，如："
+              ],
+              "examples": [
+                {
+                  "fr": "Nous avons deux heures de français le vendredi après-midi.",
+                  "zh": "我们每周五下午有两个小时的法语课。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Tu pars à quelle heure le matin ?",
+                  "zh": "你每天早上几点出门？",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "7",
+              "title": "je suis en vacances 我在度假。",
+              "paragraphs": [
+                "■ 复数形式的vacances 意为“假期”；单数形式的vacance意为“空额；空缺，空职”。"
+              ],
+              "examples": [
+                {
+                  "fr": "être en vacances",
+                  "zh": "在假期中，在度假，在休假",
+                  "mark": ""
+                },
+                {
+                  "fr": "prendre ses vacances",
+                  "zh": "休假",
+                  "mark": ""
+                },
+                {
+                  "fr": "partir (aller) en vacances",
+                  "zh": "动身去度假",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 81,
+      "pdf_page": 89,
+      "label": "P.81 · 词汇表 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 14 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L14_V01",
+              "word": "acteur(trice)",
+              "speak": "acteur, actrice",
+              "pos": "n.",
+              "zh": "演员",
+              "start": 1.5,
+              "end": 3.78
+            },
+            {
+              "id": "L14_V02",
+              "word": "agenda[aʒɛ̃da]",
+              "speak": "agenda",
+              "pos": "n.m.",
+              "zh": "日程；记事表",
+              "start": 4.66,
+              "end": 5.76
+            },
+            {
+              "id": "L14_V03",
+              "word": "cabinet",
+              "speak": "cabinet",
+              "pos": "n.m.",
+              "zh": "事务所",
+              "start": 6.82,
+              "end": 7.8
+            },
+            {
+              "id": "L14_V04",
+              "word": "ben",
+              "speak": "ben",
+              "pos": "interj.",
+              "zh": "[回答时表示犹豫的语气词]",
+              "start": 9.16,
+              "end": 9.76
+            },
+            {
+              "id": "L14_V05",
+              "word": "coiffure",
+              "speak": "coiffure",
+              "pos": "n.f.",
+              "zh": "发型",
+              "start": 10.66,
+              "end": 11.96
+            },
+            {
+              "id": "L14_V06",
+              "word": "commencer",
+              "speak": "commencer",
+              "pos": "v.",
+              "zh": "开始",
+              "start": 13.18,
+              "end": 13.94
+            },
+            {
+              "id": "L14_V07",
+              "word": "docteur",
+              "speak": "docteur",
+              "pos": "n.m.",
+              "zh": "医生",
+              "start": 15.4,
+              "end": 16.14
+            },
+            {
+              "id": "L14_V08",
+              "word": "donc",
+              "speak": "donc",
+              "pos": "conj.",
+              "zh": "嗯，好吧（用来引出被岔开的话题）；因此，所以",
+              "start": 17.36,
+              "end": 17.94
+            },
+            {
+              "id": "L14_V09",
+              "word": "faire",
+              "speak": "faire",
+              "pos": "v.t.",
+              "zh": "做，从事",
+              "start": 17.7,
+              "end": 20.08
+            },
+            {
+              "id": "L14_V10",
+              "word": "guitare",
+              "speak": "guitare",
+              "pos": "n.f.",
+              "zh": "吉他",
+              "start": 20.76,
+              "end": 22.26
+            },
+            {
+              "id": "L14_V11",
+              "word": "informaticien(ienne)",
+              "speak": "informaticien, informaticienne",
+              "pos": "n.",
+              "zh": "计算机工程师",
+              "start": 23.4,
+              "end": 26.14
+            },
+            {
+              "id": "L14_V12",
+              "word": "institut",
+              "speak": "institut",
+              "pos": "n.m.",
+              "zh": "机构；学院",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L14_V13",
+              "word": "journal",
+              "speak": "journal",
+              "pos": "n.m.",
+              "zh": "报纸",
+              "start": 26.92,
+              "end": 28.0
+            },
+            {
+              "id": "L14_V14",
+              "word": "là",
+              "speak": "là",
+              "pos": "adv.",
+              "zh": "这儿，这里",
+              "start": 29.32,
+              "end": 30.02
+            },
+            {
+              "id": "L14_V15",
+              "word": "Londres",
+              "speak": "Londres",
+              "pos": "",
+              "zh": "伦敦（英国）",
+              "start": 31.26,
+              "end": 32.06
+            },
+            {
+              "id": "L14_V16",
+              "word": "mais",
+              "speak": "mais",
+              "pos": "conj.",
+              "zh": "可是，但是，然而；[在某些惊叹句或疑问句中，表示惊讶、怀疑、愤慨等情绪]",
+              "start": 33.3,
+              "end": 33.9
+            },
+            {
+              "id": "L14_V17",
+              "word": "possible",
+              "speak": "possible",
+              "pos": "adj.",
+              "zh": "可能的",
+              "start": 37.0,
+              "end": 38.08
+            },
+            {
+              "id": "L14_V18",
+              "word": "quel(le)",
+              "speak": "quel, quelle",
+              "pos": "adj.exclam.",
+              "zh": "多么，何等",
+              "start": 37.84,
+              "end": 40.06
+            },
+            {
+              "id": "L14_V19",
+              "word": "rentrer",
+              "speak": "rentrer",
+              "pos": "v.i.",
+              "zh": "回来，回到；回家",
+              "start": 40.58,
+              "end": 42.68
+            },
+            {
+              "id": "L14_V20",
+              "word": "reste",
+              "speak": "reste",
+              "pos": "n.m.",
+              "zh": "其余部分，其余的人；剩余部分",
+              "start": 43.54,
+              "end": 44.74
+            },
+            {
+              "id": "L14_V21",
+              "word": "réunion",
+              "speak": "réunion",
+              "pos": "n.f.",
+              "zh": "会议",
+              "start": 46.12,
+              "end": 46.76
+            },
+            {
+              "id": "L14_V22",
+              "word": "semaine",
+              "speak": "semaine",
+              "pos": "n.f.",
+              "zh": "星期，周",
+              "start": 48.06,
+              "end": 48.8
+            },
+            {
+              "id": "L14_V23",
+              "word": "seulement",
+              "speak": "seulement",
+              "pos": "adv.",
+              "zh": "只，仅仅",
+              "start": 50.18,
+              "end": 51.04
+            },
+            {
+              "id": "L14_V24",
+              "word": "société",
+              "speak": "société",
+              "pos": "n.f.",
+              "zh": "公司",
+              "start": 52.02,
+              "end": 53.18
+            },
+            {
+              "id": "L14_V25",
+              "word": "soir",
+              "speak": "soir",
+              "pos": "n.m.",
+              "zh": "晚上",
+              "start": 54.54,
+              "end": 55.18
+            },
+            {
+              "id": "L14_V26",
+              "word": "surprise",
+              "speak": "surprise",
+              "pos": "n.f.",
+              "zh": "惊喜",
+              "start": 56.68,
+              "end": 57.44
+            },
+            {
+              "id": "L14_V27",
+              "word": "tard",
+              "speak": "tard",
+              "pos": "adv.",
+              "zh": "晚",
+              "start": 57.2,
+              "end": 59.54
+            },
+            {
+              "id": "L14_V28",
+              "word": "tôt",
+              "speak": "tôt",
+              "pos": "adv.",
+              "zh": "早",
+              "start": 60.38,
+              "end": 61.38
+            },
+            {
+              "id": "L14_V29",
+              "word": "tous, toutes",
+              "speak": "tous, toutes",
+              "pos": "adj. indéf. pl.",
+              "zh": "全部的，所有的",
+              "start": 62.28,
+              "end": 64.2
+            },
+            {
+              "id": "L14_V30",
+              "word": "travailler",
+              "speak": "travailler",
+              "pos": "v.i.",
+              "zh": "工作",
+              "start": 64.08,
+              "end": 66.26
+            },
+            {
+              "id": "L14_V31",
+              "word": "vacances",
+              "speak": "vacances",
+              "pos": "n.f.pl.",
+              "zh": "假期",
+              "start": 67.6,
+              "end": 68.6
+            },
+            {
+              "id": "L14_V32",
+              "word": "Vendôme",
+              "speak": "Vendôme",
+              "pos": "",
+              "zh": "旺多姆（法国）",
+              "start": 69.92,
+              "end": 70.74
+            },
+            {
+              "id": "L14_V33",
+              "word": "vers",
+              "speak": "vers",
+              "pos": "prép.",
+              "zh": "将近，接近（指时间）；朝，向……（指具体方向）",
+              "start": 72.0,
+              "end": 73.06
+            },
+            {
+              "id": "L14_V34",
+              "word": "vie",
+              "speak": "vie",
+              "pos": "n.f.",
+              "zh": "人生；生活，生活方式",
+              "start": 73.84,
+              "end": 74.64
+            },
+            {
+              "id": "L14_V35",
+              "word": "voir",
+              "speak": "voir",
+              "pos": "v.t.",
+              "zh": "看见",
+              "start": 75.92,
+              "end": 76.64
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Par hasard...",
+          "title_zh": "偶遇……",
+          "audio_files": [
+            "057.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez le dialogue et répondez. 听录音，回答问题。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Quelle est la profession d'Isabelle ?",
+              "zh": "",
+              "subitems": [
+                "a Secrétaire.",
+                "b Informaticienne.",
+                "c Professeur de français."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Où est-ce que Farid habite ?",
+              "zh": "",
+              "subitems": [
+                "a À Paris.",
+                "b À Vendôme.",
+                "c À Londres."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Le jeudi, Farid travaille :",
+              "zh": "",
+              "subitems": [
+                "a À Londres.",
+                "b À Paris.",
+                "c À la maison."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "À quelle heure est-ce qu'il rentre, le soir, du lundi au mercredi ?",
+              "zh": "",
+              "subitems": [
+                "a À 18 heures trente.",
+                "b Vers 21 heures, 21 heures 30.",
+                "c Vers 22 heures."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "❶ Le verbe faire au présent",
+          "title_zh": "动词 faire 的现在时变位",
+          "audio_files": [
+            "Lecon 14 Conjugaison.mp3"
+          ],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "❶ Le verbe faire au présent 动词 faire 的现在时变位",
+          "color": "purple",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re",
+              "je fais",
+              "nous faisons [fəzɔ̃]"
+            ],
+            [
+              "2e",
+              "tu fais",
+              "vous faites"
+            ],
+            [
+              "3e",
+              "il/elle fait",
+              "ils/elles font"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "❷ L'interrogation avec est-ce que",
+          "title_zh": "含有est-ce que的疑问句",
+          "audio_files": [],
+          "paragraphs": [
+            "est-ce que用来引导疑问句，其后的句子为陈述句语序，即“主语+谓语”。换句话说，est-ce que是疑问句的标志。因此：",
+            "■ 在一般疑问句中，est-ce que位于句首，如：",
+            "■ 在特殊疑问句中，est-ce que 位于疑问词后面，如："
+          ],
+          "items": [
+            {
+              "num": "•",
+              "fr": "Est-ce que vous êtes français ?",
+              "zh": "您是法国人吗？",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Est-ce que tu travailles à Londres ?",
+              "zh": "你是在伦敦工作吗？",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Où est-ce que vous habitez ?",
+              "zh": "您住在哪里？",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 82,
+      "pdf_page": 90,
+      "label": "P.82 · 语法（续） / 学会说 / 练习 / 交际",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "L'interrogation avec est-ce que (suite)",
+          "title_zh": "含有est-ce que的疑问句（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "请注意：",
+            "■ est-ce que 在元音或哑音h前变为est-ce qu'，如：",
+            "■ 疑问句三种句式之间的转化"
+          ],
+          "items": [
+            {
+              "num": "•",
+              "fr": "Quand est-ce que tu pars ?",
+              "zh": "你什么时候出发？",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Comment est-ce qu'elle trouve cet appartement ?",
+              "zh": "她觉得这间公寓怎么样？",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Combien est-ce qu'il coûte, ce jean ?",
+              "zh": "这条牛仔裤多少钱？",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "疑问句三种句式之间的转化",
+          "color": "orange",
+          "headers": [
+            "",
+            "陈述句语序，口语中常用",
+            "+est-ce que",
+            "主谓倒装，书面语中常用"
+          ],
+          "rows": [
+            [
+              "你在伦敦工作吗？",
+              "Tu travailles à Londres ?",
+              "Est-ce que tu travailles à Londres ?",
+              "Travailles-tu à Londres ?"
+            ],
+            [
+              "你在伦敦干什么？",
+              "Tu fais quoi à Londres ?",
+              "Qu'est-ce que tu fais à Londres ?",
+              "Que fais-tu à Londres ?"
+            ],
+            [
+              "你在哪里工作？",
+              "Tu travailles où ?",
+              "Où est-ce que tu travailles ?",
+              "Où travailles-tu ?"
+            ],
+            [
+              "你什么时候出发？",
+              "Tu pars quand ?",
+              "Quand est-ce que tu pars ?",
+              "Quand pars-tu ?"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 14 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Demander et dire la profession",
+              "heading_zh": "询问和描述某个职业",
+              "lines": [
+                {
+                  "fr": "– Qu'est-ce que tu fais/vous faites dans la vie ?",
+                  "zh": "",
+                  "start": 7.29,
+                  "end": 8.93
+                },
+                {
+                  "fr": "– Quelle est ta/votre profession ?",
+                  "zh": "",
+                  "start": 12.91,
+                  "end": 14.33
+                },
+                {
+                  "fr": "– Je suis acteur.",
+                  "zh": "",
+                  "start": 18.15,
+                  "end": 19.57
+                }
+              ]
+            },
+            {
+              "heading_fr": "Situer dans le temps",
+              "heading_zh": "时间定位",
+              "lines": [
+                {
+                  "fr": "– Je prends le TGV tous les jours.",
+                  "zh": "",
+                  "start": 23.99,
+                  "end": 26.19
+                },
+                {
+                  "fr": "– Je vais au bureau le mardi et le jeudi, deux jours par semaine.",
+                  "zh": "",
+                  "start": 27.65,
+                  "end": 31.23
+                },
+                {
+                  "fr": "– Je travaille du lundi au mercredi.",
+                  "zh": "",
+                  "start": 32.59,
+                  "end": 34.83
+                },
+                {
+                  "fr": "– Le soir, je rentre tard, vers 22 heures.",
+                  "zh": "",
+                  "start": 36.46,
+                  "end": 38.7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "2. Curiosité",
+          "title_zh": "好奇",
+          "audio_files": [],
+          "paragraphs": [
+            "Transformez la question avec est-ce que. 用est-ce que 重组问句。",
+            "Exemple : Tu commences à quelle heure ?, → À quelle heure est-ce que tu commences ?"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Tu habites où ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Vous arrivez quand ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Vous faites quoi, maintenant ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Comment tu vas ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Ils partent à quelle heure ?",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "3. Qu'est-ce qu'ils font ?",
+          "title_zh": "他们在做什么？",
+          "audio_files": [],
+          "paragraphs": [
+            "Imaginez la question. 根据回答编出问题。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "À six heures.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Le vendredi soir.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Dans ma chambre.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "En train.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Ils travaillent.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "4. Qu'est-ce que vous faites dans la vie ?",
+          "title_zh": "您是做什么工作的？",
+          "audio_files": [],
+          "paragraphs": [
+            "Trouvez la profession correspondant à la définition. 找到与以下描述相符的职业名称。",
+            "Exemple : Je travaille dans un grand magasin. → Un vendeur/Une vendeuse."
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Je travaille dans un bar.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Je joue de la guitare dans un groupe de rock.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Je travaille avec des ordinateurs.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Je fais des photos pour un journal.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Je fais du cinéma.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "5. À quelle heure ?",
+          "title_zh": "几点见？",
+          "audio_files": [
+            "058.mp3",
+            "059.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et indiquez le jour et l'heure des deux rendez-vous. 听录音，记下两个预约的日期和时间。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "6. Rendez-vous",
+          "title_zh": "预约",
+          "audio_files": [],
+          "paragraphs": [
+            "Indiquez à votre directeur/directrice ses rendez-vous. Jouez la scène avec votre voisin(e) : il/elle note les rendez-vous. Ensuite, comparez vos notes.",
+            "告诉你的老板他今天的日程安排。和邻座同学一起表演该场景：让他也记下预约的信息（时间、地点、对象），然后比较你们两人的记录。"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 83,
+      "pdf_page": 91,
+      "label": "P.83 · 交际（续） / 发音 / 对话译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "6. Rendez-vous (Agenda)",
+          "title_zh": "预约（日程表）",
+          "audio_files": [],
+          "paragraphs": [
+            "MARS"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "LUNDI 18",
+              "zh": "",
+              "subitems": [
+                "15 h 00 Réunion avec le directeur commercial"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "MARDI 19",
+              "zh": "",
+              "subitems": [
+                "10 h 30 Rendez-vous à la banque avec M. Henry",
+                "13 h 00 Déjeuner avec M. Yamada (société Nikon)"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "MERCREDI 20",
+              "zh": "",
+              "subitems": [
+                "8 h 30 Départ pour Lille, en TGV",
+                "10 h 30 Rendez-vous avec M. Mauzé (société BTB)",
+                "18 h 30 Départ de Lille pour Paris",
+                "20 h 00 Arrivée à Paris"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L14_p083_1.jpg",
+              "caption": "三月手写日程安排记事本插图"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Les trois voyelles nasales",
+          "title_zh": "三个鼻腔元音",
+          "audio_files": [
+            "060.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez et dites où est la voyelle nasale : dans le premier ou dans le deuxième mot ?",
+              "zh": "听录音，指出鼻腔元音是在每组的第一个词中还是第二个词中。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez et dites quel est le féminin du nom ou de l'adjectif : le premier ou le deuxième mot ?",
+              "zh": "听录音，指出名词或形容词的阴性形式是在每组的第一个词中还是第二个词中。",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO piste 33 · ACTIVITÉS 21 et 22"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "014.mp3",
+      "label": "014 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "057.mp3",
+      "label": "057 · 偶遇……",
+      "kind": "numbered"
+    },
+    {
+      "file": "058.mp3",
+      "label": "058 · 几点见？",
+      "kind": "numbered"
+    },
+    {
+      "file": "059.mp3",
+      "label": "059 · 几点见？",
+      "kind": "numbered"
+    },
+    {
+      "file": "060.mp3",
+      "label": "060 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 14 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 14 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 14 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "acteurtrice": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 1.5,
+      "end": 3.78,
+      "source": "vocab"
+    },
+    "acteur": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 1.5,
+      "end": 3.78,
+      "source": "vocab"
+    },
+    "actrice": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 1.5,
+      "end": 3.78,
+      "source": "vocab"
+    },
+    "agenda": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 4.66,
+      "end": 5.76,
+      "source": "vocab"
+    },
+    "agenda[aʒɛ̃da]": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 4.66,
+      "end": 5.76,
+      "source": "vocab"
+    },
+    "cabinet": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 6.82,
+      "end": 7.8,
+      "source": "vocab"
+    },
+    "ben": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 9.16,
+      "end": 9.76,
+      "source": "vocab"
+    },
+    "coiffure": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 10.66,
+      "end": 11.96,
+      "source": "vocab"
+    },
+    "commencer": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 13.18,
+      "end": 13.94,
+      "source": "vocab"
+    },
+    "docteur": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 15.4,
+      "end": 16.14,
+      "source": "vocab"
+    },
+    "donc": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 17.36,
+      "end": 17.94,
+      "source": "vocab"
+    },
+    "faire": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 17.7,
+      "end": 20.08,
+      "source": "vocab"
+    },
+    "guitare": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 20.76,
+      "end": 22.26,
+      "source": "vocab"
+    },
+    "informaticienienne": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 23.4,
+      "end": 26.14,
+      "source": "vocab"
+    },
+    "informaticienne": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 23.4,
+      "end": 26.14,
+      "source": "vocab"
+    },
+    "informaticien": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 23.4,
+      "end": 26.14,
+      "source": "vocab"
+    },
+    "journal": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 26.92,
+      "end": 28.0,
+      "source": "vocab"
+    },
+    "là": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 29.32,
+      "end": 30.02,
+      "source": "vocab"
+    },
+    "londres": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 31.26,
+      "end": 32.06,
+      "source": "vocab"
+    },
+    "mais": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 33.3,
+      "end": 33.9,
+      "source": "vocab"
+    },
+    "possible": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 37.0,
+      "end": 38.08,
+      "source": "vocab"
+    },
+    "quel": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 37.84,
+      "end": 40.06,
+      "source": "vocab"
+    },
+    "quelle": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 37.84,
+      "end": 40.06,
+      "source": "vocab"
+    },
+    "rentrer": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 40.58,
+      "end": 42.68,
+      "source": "vocab"
+    },
+    "reste": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 43.54,
+      "end": 44.74,
+      "source": "vocab"
+    },
+    "réunion": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 46.12,
+      "end": 46.76,
+      "source": "vocab"
+    },
+    "semaine": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 48.06,
+      "end": 48.8,
+      "source": "vocab"
+    },
+    "seulement": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 50.18,
+      "end": 51.04,
+      "source": "vocab"
+    },
+    "société": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 52.02,
+      "end": 53.18,
+      "source": "vocab"
+    },
+    "soir": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 54.54,
+      "end": 55.18,
+      "source": "vocab"
+    },
+    "surprise": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 56.68,
+      "end": 57.44,
+      "source": "vocab"
+    },
+    "tard": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 57.2,
+      "end": 59.54,
+      "source": "vocab"
+    },
+    "tôt": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 60.38,
+      "end": 61.38,
+      "source": "vocab"
+    },
+    "tous, toutes": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 62.28,
+      "end": 64.2,
+      "source": "vocab"
+    },
+    "toutes": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 62.28,
+      "end": 64.2,
+      "source": "vocab"
+    },
+    "tous": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 62.28,
+      "end": 64.2,
+      "source": "vocab"
+    },
+    "travailler": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 64.08,
+      "end": 66.26,
+      "source": "vocab"
+    },
+    "vacances": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 67.6,
+      "end": 68.6,
+      "source": "vocab"
+    },
+    "vendôme": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 69.92,
+      "end": 70.74,
+      "source": "vocab"
+    },
+    "vers": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 72.0,
+      "end": 73.06,
+      "source": "vocab"
+    },
+    "vie": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 73.84,
+      "end": 74.64,
+      "source": "vocab"
+    },
+    "voir": {
+      "track": "Lecon 14 Vocabulaire.mp3",
+      "start": 75.92,
+      "end": 76.64,
+      "source": "vocab"
+    }
+  }
+}

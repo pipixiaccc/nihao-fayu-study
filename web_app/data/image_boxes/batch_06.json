@@ -1,0 +1,162 @@
+[
+  {
+    "lesson_id": "L08",
+    "book_page": 50,
+    "pdf_page": 58,
+    "anchor": "La Môme",
+    "caption": "电影《小姑娘》(La Môme) 海报",
+    "box": {"ymin": 142, "xmin": 130, "ymax": 392, "xmax": 472}
+  },
+  {
+    "lesson_id": "L08",
+    "book_page": 50,
+    "pdf_page": 58,
+    "anchor": "La Môme",
+    "caption": "电影《小姑娘》剧照 a",
+    "box": {"ymin": 380, "xmin": 68, "ymax": 618, "xmax": 558}
+  },
+  {
+    "lesson_id": "L08",
+    "book_page": 50,
+    "pdf_page": 58,
+    "anchor": "La Môme",
+    "caption": "电影《小姑娘》剧照 b",
+    "box": {"ymin": 214, "xmin": 486, "ymax": 452, "xmax": 890}
+  },
+  {
+    "lesson_id": "L08",
+    "book_page": 50,
+    "pdf_page": 58,
+    "anchor": "La Môme",
+    "caption": "电影《小姑娘》剧照 c",
+    "box": {"ymin": 436, "xmin": 570, "ymax": 604, "xmax": 902}
+  },
+  {
+    "lesson_id": "L08",
+    "book_page": 51,
+    "pdf_page": 59,
+    "anchor": "Photo d",
+    "caption": "电影《小姑娘》剧照 d",
+    "box": {"ymin": 112, "xmin": 162, "ymax": 505, "xmax": 463}
+  },
+  {
+    "lesson_id": "L08",
+    "book_page": 51,
+    "pdf_page": 59,
+    "anchor": "Édith Piaf",
+    "caption": "Édith Piaf (1915-1963) 肖像",
+    "box": {"ymin": 362, "xmin": 62, "ymax": 526, "xmax": 238}
+  },
+  {
+    "lesson_id": "L08",
+    "book_page": 51,
+    "pdf_page": 59,
+    "anchor": "Photo e",
+    "caption": "电影《小姑娘》剧照 e",
+    "box": {"ymin": 101, "xmin": 484, "ymax": 318, "xmax": 912}
+  },
+  {
+    "lesson_id": "L08",
+    "book_page": 51,
+    "pdf_page": 59,
+    "anchor": "Camille Claudel",
+    "caption": "Camille Claudel (1864-1943) 肖像",
+    "box": {"ymin": 513, "xmin": 577, "ymax": 648, "xmax": 834}
+  },
+  {
+    "lesson_id": "L08",
+    "book_page": 52,
+    "pdf_page": 60,
+    "anchor": "5. Poème",
+    "caption": "雅克·普雷韦《Une orange sur la table》手写诗卡",
+    "box": {"ymin": 356, "xmin": 575, "ymax": 514, "xmax": 896}
+  },
+  {
+    "lesson_id": "L08",
+    "book_page": 53,
+    "pdf_page": 61,
+    "anchor": "APERÇU CULTUREL",
+    "caption": "法国名牌香水展示图",
+    "box": {"ymin": 261, "xmin": 109, "ymax": 429, "xmax": 436}
+  },
+  {
+    "lesson_id": "SF2",
+    "book_page": 54,
+    "pdf_page": 62,
+    "anchor": "2. Ma chambre",
+    "caption": "梵高《阿尔勒的卧室》画作",
+    "box": {"ymin": 150, "xmin": 608, "ymax": 360, "xmax": 1000}
+  },
+  {
+    "lesson_id": "SF2",
+    "book_page": 54,
+    "pdf_page": 62,
+    "anchor": "3. Photo de classe",
+    "caption": "手写线索纸条（班级合影位置描述）",
+    "box": {"ymin": 460, "xmin": 128, "ymax": 614, "xmax": 562}
+  },
+  {
+    "lesson_id": "SF2",
+    "book_page": 54,
+    "pdf_page": 62,
+    "anchor": "3. Photo de classe",
+    "caption": "CE2 C 班级合影照片",
+    "box": {"ymin": 378, "xmin": 590, "ymax": 602, "xmax": 1000}
+  },
+  {
+    "lesson_id": "SF2",
+    "book_page": 54,
+    "pdf_page": 62,
+    "anchor": "4. Commandez en ligne",
+    "caption": "网购订单页面截图（BON DE COMMANDE）",
+    "box": {"ymin": 635, "xmin": 586, "ymax": 742, "xmax": 1000}
+  },
+  {
+    "lesson_id": "SF2",
+    "book_page": 54,
+    "pdf_page": 62,
+    "anchor": "4. Commandez en ligne",
+    "caption": "网购服装展示网页截图（女装与男装）",
+    "box": {"ymin": 748, "xmin": 65, "ymax": 960, "xmax": 932}
+  },
+  {
+    "lesson_id": "L09",
+    "book_page": 56,
+    "pdf_page": 64,
+    "anchor": "Appartement à louer",
+    "caption": "房产中介待租公寓回复电子邮件界面",
+    "box": {"ymin": 120, "xmin": 0, "ymax": 568, "xmax": 468}
+  },
+  {
+    "lesson_id": "L09",
+    "book_page": 56,
+    "pdf_page": 64,
+    "anchor": "Appartement à louer",
+    "caption": "待租公寓分类广告卡片 a",
+    "box": {"ymin": 112, "xmin": 528, "ymax": 245, "xmax": 968}
+  },
+  {
+    "lesson_id": "L09",
+    "book_page": 56,
+    "pdf_page": 64,
+    "anchor": "Appartement à louer",
+    "caption": "待租公寓户型平面图 b",
+    "box": {"ymin": 238, "xmin": 497, "ymax": 494, "xmax": 902}
+  },
+  {
+    "lesson_id": "L09",
+    "book_page": 56,
+    "pdf_page": 64,
+    "anchor": "Appartement à louer",
+    "caption": "公寓客厅实景照片",
+    "box": {"ymin": 480, "xmin": 540, "ymax": 618, "xmax": 902}
+  },
+  {
+    "lesson_id": "L09",
+    "book_page": 57,
+    "pdf_page": 65,
+    "anchor": "1. Petite annonce",
+    "caption": "方位介词配对示意图（1-4）",
+    "box": {"ymin": 836, "xmin": 92, "ymax": 990, "xmax": 416}
+  }
+]

@@ -1,0 +1,2669 @@
+{
+  "updated_at": "2026-12-23",
+  "lessons": {
+    "L02": [
+      {
+        "fr": "sur rendez-vous",
+        "zh": "凭预约；按预约"
+      },
+      {
+        "fr": "s'il vous plaît",
+        "zh": "请，请您，请问"
+      }
+    ],
+    "L03": [
+      {
+        "fr": "Vous avez quel âge ?",
+        "zh": "您多大了？"
+      },
+      {
+        "fr": "avoir faim",
+        "zh": "饿"
+      },
+      {
+        "fr": "avoir soif",
+        "zh": "渴"
+      },
+      {
+        "fr": "avoir chaud",
+        "zh": "觉得热"
+      },
+      {
+        "fr": "avoir froid",
+        "zh": "觉得冷"
+      },
+      {
+        "fr": "avoir peur",
+        "zh": "害怕"
+      },
+      {
+        "fr": "avoir raison",
+        "zh": "有理；说得对"
+      },
+      {
+        "fr": "avoir tort",
+        "zh": "错了；没道理"
+      },
+      {
+        "fr": "avoir besoin de",
+        "zh": "需要"
+      },
+      {
+        "fr": "avoir les yeux bleus",
+        "zh": "有一双蓝眼睛"
+      },
+      {
+        "fr": "Je vais manger.",
+        "zh": "我打算吃东西 / 我要吃了。"
+      },
+      {
+        "fr": "J'ai un livre.",
+        "zh": "我有一本书。"
+      },
+      {
+        "fr": "Elle a les yeux bleus.",
+        "zh": "她有一双蓝眼睛。"
+      },
+      {
+        "fr": "J'ai vingt ans.",
+        "zh": "我二十岁。"
+      },
+      {
+        "fr": "Il y a un chat.",
+        "zh": "有一只猫。"
+      },
+      {
+        "fr": "J'ai mangé.",
+        "zh": "我吃过了。"
+      }
+    ],
+    "L04": [
+      {
+        "fr": "un peu",
+        "zh": "一点儿，一下，少许，稍微"
+      }
+    ],
+    "L05": [
+      {
+        "fr": "sur le bureau",
+        "zh": "在书桌上"
+      },
+      {
+        "fr": "Qu'est-ce que c'est ?",
+        "zh": "这是什么？"
+      },
+      {
+        "fr": "il y a",
+        "zh": "有；存在"
+      },
+      {
+        "fr": "au-dessus de",
+        "zh": "在……上方"
+      },
+      {
+        "fr": "au-dessous de",
+        "zh": "在……下方"
+      },
+      {
+        "fr": "à côté de",
+        "zh": "在……旁边"
+      },
+      {
+        "fr": "à gauche de",
+        "zh": "在……左边"
+      },
+      {
+        "fr": "à droite de",
+        "zh": "在……右边"
+      },
+      {
+        "fr": "contre le mur",
+        "zh": "靠着墙"
+      },
+      {
+        "fr": "sous le lit",
+        "zh": "在床下"
+      }
+    ],
+    "L06": [
+      {
+        "fr": "avoir les cheveux noirs",
+        "zh": "留着黑发"
+      },
+      {
+        "fr": "avoir les cheveux bruns",
+        "zh": "留着棕发"
+      },
+      {
+        "fr": "Il est de quelle couleur ?",
+        "zh": "它是什么颜色的？"
+      },
+      {
+        "fr": "quelque chose",
+        "zh": "某事；某物"
+      },
+      {
+        "fr": "quelque chose de bon",
+        "zh": "好吃的东西 / 好事"
+      },
+      {
+        "fr": "quelque chose d'intéressant",
+        "zh": "有趣的东西"
+      },
+      {
+        "fr": "Il veut sortir, mais il doit travailler.",
+        "zh": "他想出去，但他得工作。"
+      },
+      {
+        "fr": "Ce film est intéressant, mais un peu long.",
+        "zh": "这部电影很有趣，但有点长。"
+      },
+      {
+        "fr": "Ce n'est pas un problème, mais une opportunité.",
+        "zh": "这不是问题，而是机会。"
+      },
+      {
+        "fr": "Mais revenons à notre sujet.",
+        "zh": "不过我们言归正传。"
+      }
+    ],
+    "L07": [
+      {
+        "fr": "Je suis pour.",
+        "zh": "我赞成。"
+      },
+      {
+        "fr": "Je suis contre.",
+        "zh": "我反对。"
+      },
+      {
+        "fr": "faire du sport",
+        "zh": "做运动"
+      },
+      {
+        "fr": "faire du vélo",
+        "zh": "骑车"
+      },
+      {
+        "fr": "faire du ski",
+        "zh": "滑雪"
+      },
+      {
+        "fr": "faire du tennis",
+        "zh": "打网球"
+      },
+      {
+        "fr": "faire les courses",
+        "zh": "买菜、日常采购"
+      },
+      {
+        "fr": "Ça fait combien ?",
+        "zh": "一共多少钱？"
+      },
+      {
+        "fr": "1 et 2 font 3.",
+        "zh": "1 加 2 等于 3。"
+      },
+      {
+        "fr": "Qu'est-ce que tu fais dans la vie ?",
+        "zh": "你是做什么工作的？"
+      },
+      {
+        "fr": "Il fait beau.",
+        "zh": "天气好。"
+      },
+      {
+        "fr": "Il fait chaud.",
+        "zh": "天气热。"
+      },
+      {
+        "fr": "Il fait froid.",
+        "zh": "天气冷。"
+      },
+      {
+        "fr": "Il fait du vent.",
+        "zh": "刮风。"
+      },
+      {
+        "fr": "Il coûte combien ?",
+        "zh": "它多少钱？"
+      },
+      {
+        "fr": "Quelle est ta nationalité ?",
+        "zh": "你是什么国籍？"
+      },
+      {
+        "fr": "Quelle est ta profession ?",
+        "zh": "你的职业是什么？"
+      },
+      {
+        "fr": "Comment est-ce que tu trouves ça ?",
+        "zh": "你觉得这个怎么样？"
+      },
+      {
+        "fr": "Comment est-ce que tu trouves ce pull ?",
+        "zh": "你觉得这件毛衣怎么样？"
+      },
+      {
+        "fr": "Quelles sont les couleurs du blouson ?",
+        "zh": "这件夹克是什么颜色的？"
+      },
+      {
+        "fr": "Je fais du sport.",
+        "zh": "我做运动。"
+      },
+      {
+        "fr": "Elle fait les courses.",
+        "zh": "她去买菜、采购。"
+      },
+      {
+        "fr": "Pour moi, ce pantalon est trop cher.",
+        "zh": "对我来说，这条裤子太贵了。"
+      },
+      {
+        "fr": "Combien coûte ce blouson ?",
+        "zh": "这件夹克多少钱？"
+      }
+    ],
+    "L09": [
+      {
+        "fr": "boire avec une paille",
+        "zh": "用吸管喝"
+      },
+      {
+        "fr": "Il allume la bougie avec un briquet.",
+        "zh": "他用打火机点蜡烛。"
+      },
+      {
+        "fr": "Avec plaisir !",
+        "zh": "很乐意！"
+      },
+      {
+        "fr": "Meilleures salutations.",
+        "zh": "此致敬礼。"
+      },
+      {
+        "fr": "L'immeuble est dans une rue calme.",
+        "zh": "这栋楼位于一条安静的街道上。"
+      },
+      {
+        "fr": "L'immeuble est situé dans une rue calme.",
+        "zh": "这栋楼坐落于一条安静的街道上。"
+      },
+      {
+        "fr": "L'immeuble donne sur une rue calme.",
+        "zh": "这栋楼面向一条安静的街道。"
+      },
+      {
+        "fr": "au bout de",
+        "zh": "在……的尽头"
+      },
+      {
+        "fr": "au fond de",
+        "zh": "在……的深处"
+      },
+      {
+        "fr": "au coin de",
+        "zh": "在……的角落；在……的拐角"
+      },
+      {
+        "fr": "en face de",
+        "zh": "在……的对面"
+      },
+      {
+        "fr": "près de",
+        "zh": "在……附近"
+      },
+      {
+        "fr": "chez moi",
+        "zh": "在我家 / 回我家"
+      },
+      {
+        "fr": "chez toi",
+        "zh": "在你家"
+      },
+      {
+        "fr": "chez lui",
+        "zh": "在他家"
+      },
+      {
+        "fr": "chez elle",
+        "zh": "在她家"
+      },
+      {
+        "fr": "Je vais chez Paul.",
+        "zh": "我去保罗家。"
+      },
+      {
+        "fr": "chez le médecin",
+        "zh": "在医生诊所 / 看医生"
+      },
+      {
+        "fr": "chez le coiffeur",
+        "zh": "在理发店"
+      },
+      {
+        "fr": "chez le boulanger",
+        "zh": "在面包店"
+      },
+      {
+        "fr": "Je travaille chez Google.",
+        "zh": "我在谷歌工作。"
+      },
+      {
+        "fr": "C'est pour toi.",
+        "zh": "这是给你的。"
+      },
+      {
+        "fr": "Une table pour deux.",
+        "zh": "一张两人桌。"
+      },
+      {
+        "fr": "J'étudie le français pour voyager.",
+        "zh": "我学法语是为了去旅游。"
+      },
+      {
+        "fr": "Je pars à Paris pour trois jours.",
+        "zh": "我去巴黎待三天。"
+      },
+      {
+        "fr": "Le train part pour Lyon.",
+        "zh": "火车开往里昂。"
+      },
+      {
+        "fr": "Pour moi, c'est facile.",
+        "zh": "对我来说，这很简单。"
+      },
+      {
+        "fr": "Je suis pour.",
+        "zh": "我赞成。"
+      },
+      {
+        "fr": "Je vais au cinéma avec mes amis.",
+        "zh": "我和朋友们去看电影。"
+      },
+      {
+        "fr": "J'écris avec un stylo.",
+        "zh": "我用钢笔写字。"
+      },
+      {
+        "fr": "Je paie avec ma carte.",
+        "zh": "我用卡支付。"
+      },
+      {
+        "fr": "Un café avec du lait.",
+        "zh": "一杯加奶的咖啡。"
+      },
+      {
+        "fr": "Un appartement avec un balcon.",
+        "zh": "一套带阳台的公寓。"
+      },
+      {
+        "fr": "Il travaille avec soin.",
+        "zh": "他工作很仔细。"
+      },
+      {
+        "fr": "Un café sans sucre.",
+        "zh": "一杯不加糖的咖啡。"
+      },
+      {
+        "fr": "C'est la ville où j'habite.",
+        "zh": "这是我住的城市。"
+      },
+      {
+        "fr": "Le jour où il est arrivé.",
+        "zh": "他到达的那天。"
+      },
+      {
+        "fr": "avec ascenseur",
+        "zh": "带电梯"
+      },
+      {
+        "fr": "sans ascenseur",
+        "zh": "无电梯"
+      },
+      {
+        "fr": "avec balcon",
+        "zh": "带阳台"
+      },
+      {
+        "fr": "avec parking",
+        "zh": "带车位"
+      },
+      {
+        "fr": "avec vue sur la mer",
+        "zh": "带海景"
+      }
+    ],
+    "L10": [
+      {
+        "fr": "aller tout droit",
+        "zh": "直走"
+      },
+      {
+        "fr": "aller à la mer",
+        "zh": "去海边"
+      },
+      {
+        "fr": "aller à la plage",
+        "zh": "去海滩"
+      },
+      {
+        "fr": "aller à la montagne",
+        "zh": "去山区"
+      },
+      {
+        "fr": "aller à la campagne",
+        "zh": "去乡下"
+      },
+      {
+        "fr": "traverser la rue",
+        "zh": "过马路；穿过街道"
+      },
+      {
+        "fr": "penser à",
+        "zh": "想到；考虑"
+      },
+      {
+        "fr": "réfléchir à",
+        "zh": "思考"
+      },
+      {
+        "fr": "s'intéresser à",
+        "zh": "对……感兴趣"
+      },
+      {
+        "fr": "participer à",
+        "zh": "参加"
+      }
+    ],
+    "L11": [
+      {
+        "fr": "aller en boîte",
+        "zh": "去夜店"
+      },
+      {
+        "fr": "le nord-est",
+        "zh": "东北"
+      },
+      {
+        "fr": "le nord-ouest",
+        "zh": "西北"
+      },
+      {
+        "fr": "le sud-est",
+        "zh": "东南"
+      },
+      {
+        "fr": "le sud-ouest",
+        "zh": "西南"
+      },
+      {
+        "fr": "aller au marché",
+        "zh": "去市场"
+      },
+      {
+        "fr": "On y va !",
+        "zh": "我们走吧！"
+      },
+      {
+        "fr": "partir en vacances",
+        "zh": "去度假"
+      },
+      {
+        "fr": "partir à l'étranger",
+        "zh": "出国"
+      },
+      {
+        "fr": "partir en train",
+        "zh": "坐火车走"
+      },
+      {
+        "fr": "partir de Paris",
+        "zh": "离开巴黎"
+      },
+      {
+        "fr": "partir pour Lyon",
+        "zh": "动身去里昂"
+      },
+      {
+        "fr": "au bord du fleuve",
+        "zh": "在河边"
+      },
+      {
+        "fr": "à l'est",
+        "zh": "在东边"
+      },
+      {
+        "fr": "au sud",
+        "zh": "在南边"
+      },
+      {
+        "fr": "à l'ouest",
+        "zh": "在西边"
+      },
+      {
+        "fr": "au nord",
+        "zh": "在北边"
+      },
+      {
+        "fr": "au nord de Paris",
+        "zh": "在巴黎北部"
+      },
+      {
+        "fr": "à l'ouest du Canada",
+        "zh": "在加拿大西部"
+      },
+      {
+        "fr": "être dans l'est",
+        "zh": "在东部地区"
+      },
+      {
+        "fr": "au bord de la mer",
+        "zh": "在海边"
+      },
+      {
+        "fr": "Je pars de Paris.",
+        "zh": "我离开巴黎。"
+      },
+      {
+        "fr": "Il part pour Lyon.",
+        "zh": "他动身去里昂。"
+      },
+      {
+        "fr": "partir en France",
+        "zh": "去法国"
+      },
+      {
+        "fr": "Je suis parti.",
+        "zh": "我出发了 / 我走了。"
+      },
+      {
+        "fr": "C'est un livre.",
+        "zh": "这是一本书。"
+      },
+      {
+        "fr": "C'est mon ami.",
+        "zh": "这是我的朋友。"
+      },
+      {
+        "fr": "Ce sont mes amis.",
+        "zh": "这是我的朋友们。"
+      },
+      {
+        "fr": "C'est facile.",
+        "zh": "这很简单。"
+      },
+      {
+        "fr": "C'est lundi.",
+        "zh": "今天是周一。"
+      },
+      {
+        "fr": "Elle est gentille.",
+        "zh": "她很友善。"
+      },
+      {
+        "fr": "Nous, on habite à Vancouver.",
+        "zh": "我们住在温哥华。"
+      },
+      {
+        "fr": "En France, on parle français.",
+        "zh": "在法国，人们说法语。"
+      },
+      {
+        "fr": "On ne sait jamais.",
+        "zh": "谁也说不准 / 永远不知道。"
+      },
+      {
+        "fr": "On a frappé à la porte.",
+        "zh": "有人敲门。"
+      },
+      {
+        "fr": "On a volé mon vélo.",
+        "zh": "有人偷了我的自行车 / 我的车被偷了。"
+      }
+    ],
+    "L12": [
+      {
+        "fr": "autour de",
+        "zh": "在……四周，在……周围"
+      },
+      {
+        "fr": "hôtel de ville",
+        "zh": "市政府大楼"
+      },
+      {
+        "fr": "carte postale",
+        "zh": "明信片"
+      }
+    ],
+    "L13": [
+      {
+        "fr": "du matin",
+        "zh": "（钟点后）早上，上午"
+      },
+      {
+        "fr": "de l'après-midi",
+        "zh": "（钟点后）下午"
+      },
+      {
+        "fr": "du soir",
+        "zh": "（钟点后）晚上"
+      },
+      {
+        "fr": "un billet de train",
+        "zh": "火车票"
+      },
+      {
+        "fr": "un aller simple",
+        "zh": "单程票"
+      },
+      {
+        "fr": "un aller-retour",
+        "zh": "往返票"
+      },
+      {
+        "fr": "deuxième classe",
+        "zh": "二等座"
+      },
+      {
+        "fr": "l'horaire de train",
+        "zh": "火车时刻表"
+      },
+      {
+        "fr": "Il est midi et demi.",
+        "zh": "现在是中午十二点半。"
+      },
+      {
+        "fr": "mardi prochain",
+        "zh": "下周二"
+      },
+      {
+        "fr": "la semaine prochaine",
+        "zh": "下周"
+      }
+    ],
+    "L14": [
+      {
+        "fr": "vers 8 h",
+        "zh": "大约 8 点"
+      },
+      {
+        "fr": "vers la France",
+        "zh": "朝向法国"
+      },
+      {
+        "fr": "un grand magasin",
+        "zh": "百货商场"
+      },
+      {
+        "fr": "un magasin de vêtements",
+        "zh": "服装店"
+      },
+      {
+        "fr": "un magasin de sport",
+        "zh": "运动品店"
+      },
+      {
+        "fr": "un magasin branché",
+        "zh": "潮店"
+      },
+      {
+        "fr": "le reste de la semaine",
+        "zh": "一周余下时间"
+      },
+      {
+        "fr": "le reste des gens",
+        "zh": "其余的人"
+      },
+      {
+        "fr": "faire les magasins",
+        "zh": "逛街、购物"
+      },
+      {
+        "fr": "rentrer tard",
+        "zh": "晚回家；回家晚"
+      },
+      {
+        "fr": "rentrer tôt",
+        "zh": "早回家；回家早"
+      },
+      {
+        "fr": "tout le monde",
+        "zh": "所有人；大家"
+      }
+    ],
+    "L15": [
+      {
+        "fr": "se laver",
+        "zh": "洗漱"
+      },
+      {
+        "fr": "Ils se sont connus en Chine.",
+        "zh": "他们是在中国相识的。"
+      },
+      {
+        "fr": "Il ne se connaît pas très bien.",
+        "zh": "他不太了解自己。"
+      },
+      {
+        "fr": "faire de la natation",
+        "zh": "游泳"
+      },
+      {
+        "fr": "faire de la marche",
+        "zh": "徒步散步"
+      },
+      {
+        "fr": "faire du judo",
+        "zh": "练柔道"
+      },
+      {
+        "fr": "faire du karaté",
+        "zh": "练空手道"
+      },
+      {
+        "fr": "faire du surf",
+        "zh": "冲浪"
+      },
+      {
+        "fr": "faire du catch",
+        "zh": "摔跤"
+      },
+      {
+        "fr": "faire un footing",
+        "zh": "慢跑"
+      },
+      {
+        "fr": "faire le ménage",
+        "zh": "做家务"
+      },
+      {
+        "fr": "faire du ménage dans ...",
+        "zh": "清理整顿（某物）"
+      },
+      {
+        "fr": "se lever",
+        "zh": "起床"
+      },
+      {
+        "fr": "se reposer",
+        "zh": "休息"
+      },
+      {
+        "fr": "écouter de la musique",
+        "zh": "听音乐"
+      },
+      {
+        "fr": "prendre le petit-déjeuner",
+        "zh": "吃早餐"
+      },
+      {
+        "fr": "prendre le déjeuner",
+        "zh": "吃午餐"
+      },
+      {
+        "fr": "prendre le dîner",
+        "zh": "吃晚餐"
+      },
+      {
+        "fr": "préparer la table",
+        "zh": "准备开饭"
+      },
+      {
+        "fr": "préparer le thé",
+        "zh": "沏茶"
+      },
+      {
+        "fr": "savoir lire et écrire",
+        "zh": "能读会写"
+      },
+      {
+        "fr": "lire une lettre",
+        "zh": "看信"
+      },
+      {
+        "fr": "lire plusieurs fois",
+        "zh": "读几遍"
+      },
+      {
+        "fr": "lire l'anglais",
+        "zh": "读英语"
+      },
+      {
+        "fr": "lire les contes de fées",
+        "zh": "读童话"
+      },
+      {
+        "fr": "écrire son nom",
+        "zh": "写名字"
+      },
+      {
+        "fr": "écrire au crayon",
+        "zh": "用铅笔写"
+      },
+      {
+        "fr": "écrire une adresse sur un carnet",
+        "zh": "在笔记本上记地址"
+      },
+      {
+        "fr": "écrire un roman",
+        "zh": "写小说"
+      },
+      {
+        "fr": "écrire un morceau de musique",
+        "zh": "谱曲"
+      },
+      {
+        "fr": "préparer un plan",
+        "zh": "制订计划"
+      },
+      {
+        "fr": "préparer un élève à un examen",
+        "zh": "帮学生备考"
+      },
+      {
+        "fr": "Écoutez !",
+        "zh": "注意听！"
+      },
+      {
+        "fr": "une maison de campagne",
+        "zh": "乡间住宅"
+      },
+      {
+        "fr": "le marché aux fleurs",
+        "zh": "花市"
+      },
+      {
+        "fr": "un faux témoignage",
+        "zh": "伪证"
+      },
+      {
+        "fr": "un témoignage d'amitié",
+        "zh": "友好表示"
+      },
+      {
+        "fr": "jouer aux échecs",
+        "zh": "下国际象棋"
+      },
+      {
+        "fr": "jouer aux cartes",
+        "zh": "打扑克"
+      },
+      {
+        "fr": "Nous faisons du vélo, de la natation et du ski.",
+        "zh": "我们骑车、游泳还有滑雪。"
+      },
+      {
+        "fr": "faire les courses",
+        "zh": "购物"
+      },
+      {
+        "fr": "Je me lave.",
+        "zh": "我洗漱。"
+      },
+      {
+        "fr": "Nous nous aimons.",
+        "zh": "我们相爱。"
+      },
+      {
+        "fr": "On se voit demain.",
+        "zh": "我们明天见。"
+      },
+      {
+        "fr": "Ce livre se vend bien.",
+        "zh": "这本书卖得很好。"
+      },
+      {
+        "fr": "Ça se dit.",
+        "zh": "可以这么说。"
+      },
+      {
+        "fr": "se souvenir",
+        "zh": "记得"
+      },
+      {
+        "fr": "se moquer de qn.",
+        "zh": "嘲笑某人"
+      },
+      {
+        "fr": "J'appelle Paul.",
+        "zh": "我给保罗打电话。"
+      },
+      {
+        "fr": "Je m'appelle Paul.",
+        "zh": "我叫保罗。"
+      },
+      {
+        "fr": "On s'appelle demain.",
+        "zh": "我们明天互相打电话。"
+      },
+      {
+        "fr": "Le soleil se lève.",
+        "zh": "太阳升起来了。"
+      },
+      {
+        "fr": "aller en boîte",
+        "zh": "去夜总会"
+      },
+      {
+        "fr": "aller à la campagne",
+        "zh": "到农村去"
+      },
+      {
+        "fr": "aller au marché",
+        "zh": "去市场"
+      },
+      {
+        "fr": "les samedis soir",
+        "zh": "每个周六晚上"
+      },
+      {
+        "fr": "être en train de faire qch.",
+        "zh": "正在做某事"
+      }
+    ],
+    "L16": [
+      {
+        "fr": "un peu",
+        "zh": "一点儿，稍微"
+      },
+      {
+        "fr": "faire la cuisine",
+        "zh": "做饭"
+      },
+      {
+        "fr": "faire sa toilette",
+        "zh": "洗漱梳洗"
+      },
+      {
+        "fr": "revenir du travail",
+        "zh": "下班回来"
+      },
+      {
+        "fr": "sortir de chez soi",
+        "zh": "从家里出来"
+      },
+      {
+        "fr": "se détendre",
+        "zh": "放松"
+      },
+      {
+        "fr": "pour se détendre",
+        "zh": "为了放松"
+      },
+      {
+        "fr": "regarder la télévision",
+        "zh": "看电视"
+      },
+      {
+        "fr": "entraîner une équipe de football",
+        "zh": "训练足球队"
+      },
+      {
+        "fr": "entraîner qn. à la natation",
+        "zh": "训练某人游泳"
+      },
+      {
+        "fr": "éviter un obstacle",
+        "zh": "避开障碍"
+      },
+      {
+        "fr": "éviter le regard de qn.",
+        "zh": "避开某人的视线"
+      },
+      {
+        "fr": "reprendre du courage",
+        "zh": "重新鼓起勇气"
+      },
+      {
+        "fr": "l'actualité politique",
+        "zh": "时政"
+      },
+      {
+        "fr": "les actualités télévisées",
+        "zh": "电视新闻"
+      },
+      {
+        "fr": "des gestes habituels",
+        "zh": "习惯动作"
+      },
+      {
+        "fr": "tous les jours",
+        "zh": "每天"
+      },
+      {
+        "fr": "retourner dans son pays",
+        "zh": "回乡，回国"
+      },
+      {
+        "fr": "retourner à son poste",
+        "zh": "返任，回到岗位"
+      },
+      {
+        "fr": "retourner chez soi",
+        "zh": "回家"
+      }
+    ],
+    "L17": [
+      {
+        "fr": "avoir du courage",
+        "zh": "有勇气"
+      },
+      {
+        "fr": "avoir de la chance",
+        "zh": "有运气"
+      },
+      {
+        "fr": "Je veux de l'eau.",
+        "zh": "我要喝水。"
+      },
+      {
+        "fr": "manger du fromage",
+        "zh": "吃奶酪"
+      },
+      {
+        "fr": "boire du café",
+        "zh": "喝咖啡"
+      },
+      {
+        "fr": "Il fait du vent.",
+        "zh": "刮风了。"
+      },
+      {
+        "fr": "faire du sport",
+        "zh": "做运动"
+      },
+      {
+        "fr": "Je ne bois pas d'eau.",
+        "zh": "我不喝水。"
+      },
+      {
+        "fr": "acheter du beurre",
+        "zh": "买黄油"
+      },
+      {
+        "fr": "boire du lait",
+        "zh": "喝牛奶"
+      },
+      {
+        "fr": "acheter de la farine",
+        "zh": "买面粉"
+      },
+      {
+        "fr": "manger de la confiture",
+        "zh": "吃果酱"
+      }
+    ],
+    "L18": [
+      {
+        "fr": "Ils ont bien parlé.",
+        "zh": "他们聊得很尽兴。"
+      },
+      {
+        "fr": "J'ai beaucoup travaillé hier.",
+        "zh": "我昨天做了很多工作。"
+      },
+      {
+        "fr": "mettre un pull",
+        "zh": "穿毛衣"
+      },
+      {
+        "fr": "mettre un vêtement chaud",
+        "zh": "穿暖和的衣服"
+      },
+      {
+        "fr": "la cuisine chinoise",
+        "zh": "中餐"
+      },
+      {
+        "fr": "la cuisine italienne",
+        "zh": "意餐"
+      },
+      {
+        "fr": "la cuisine orientale",
+        "zh": "东方菜"
+      },
+      {
+        "fr": "risquer le tout pour le tout",
+        "zh": "孤注一掷"
+      },
+      {
+        "fr": "Les petits cadeaux entretiennent l'amitié.",
+        "zh": "礼轻情意重。"
+      },
+      {
+        "fr": "Excellente idée !",
+        "zh": "好主意！"
+      },
+      {
+        "fr": "une station de ski",
+        "zh": "滑雪场"
+      },
+      {
+        "fr": "une belle voix",
+        "zh": "好嗓子"
+      },
+      {
+        "fr": "Je t'offre un cadeau.",
+        "zh": "我给你送礼物。"
+      },
+      {
+        "fr": "faire la cuisine",
+        "zh": "做饭"
+      },
+      {
+        "fr": "faire les magasins",
+        "zh": "逛商店"
+      },
+      {
+        "fr": "un grand magasin",
+        "zh": "百货商场"
+      },
+      {
+        "fr": "un magasin de sport",
+        "zh": "运动品商店"
+      },
+      {
+        "fr": "un magasin branché",
+        "zh": "时尚的商店"
+      },
+      {
+        "fr": "Nous avons mangé chez nous.",
+        "zh": "我们在家吃了饭。"
+      },
+      {
+        "fr": "Ils ont passé une journée heureuse.",
+        "zh": "他们度过了愉快的一天。"
+      },
+      {
+        "fr": "J'ai pris le bus.",
+        "zh": "我坐了公交车。"
+      }
+    ],
+    "L19": [
+      {
+        "fr": "descendre de voiture",
+        "zh": "下车"
+      },
+      {
+        "fr": "descendre par l'ascenseur",
+        "zh": "坐电梯下来"
+      },
+      {
+        "fr": "descendre à l'hôtel",
+        "zh": "投宿旅馆"
+      },
+      {
+        "fr": "monter dans un train",
+        "zh": "上火车"
+      },
+      {
+        "fr": "monter dans un taxi",
+        "zh": "上出租车"
+      },
+      {
+        "fr": "monter en avion",
+        "zh": "登机"
+      },
+      {
+        "fr": "monter au sommet de la gloire",
+        "zh": "登上荣誉顶峰"
+      },
+      {
+        "fr": "tomber par terre",
+        "zh": "跌倒在地"
+      },
+      {
+        "fr": "tomber d'un arbre",
+        "zh": "从树上掉下"
+      },
+      {
+        "fr": "tomber dans un piège",
+        "zh": "中圈套"
+      },
+      {
+        "fr": "tomber malade",
+        "zh": "生病"
+      },
+      {
+        "fr": "tomber enceinte",
+        "zh": "怀孕"
+      },
+      {
+        "fr": "tomber amoureux de qn.",
+        "zh": "爱上某人"
+      },
+      {
+        "fr": "lire des œuvres littéraires",
+        "zh": "读文学作品"
+      },
+      {
+        "fr": "Bonne année !",
+        "zh": "新年快乐！"
+      },
+      {
+        "fr": "la République populaire de Chine",
+        "zh": "中华人民共和国"
+      },
+      {
+        "fr": "cette année",
+        "zh": "今年"
+      },
+      {
+        "fr": "l'année dernière",
+        "zh": "去年"
+      },
+      {
+        "fr": "Nous marchons au bord de la mer.",
+        "zh": "我们沿着海边走。"
+      },
+      {
+        "fr": "rester au lit",
+        "zh": "待在床上"
+      },
+      {
+        "fr": "revenir du travail",
+        "zh": "下班回来"
+      }
+    ],
+    "L20": [
+      {
+        "fr": "un dîner à deux",
+        "zh": "两人晚餐"
+      },
+      {
+        "fr": "faire la fête",
+        "zh": "庆祝"
+      },
+      {
+        "fr": "faire une enquête sur qch.",
+        "zh": "对某事进行调查"
+      },
+      {
+        "fr": "mener une enquête",
+        "zh": "展开一项调查"
+      },
+      {
+        "fr": "faire une enquête sur les opinions des lecteurs",
+        "zh": "对读者的意见进行调查"
+      },
+      {
+        "fr": "un gâteau d'anniversaire",
+        "zh": "生日蛋糕"
+      },
+      {
+        "fr": "un gâteau au chocolat",
+        "zh": "巧克力蛋糕"
+      },
+      {
+        "fr": "partager un gâteau",
+        "zh": "分蛋糕"
+      },
+      {
+        "fr": "un moule à gâteau",
+        "zh": "糕点模子"
+      },
+      {
+        "fr": "feuilleter un magazine",
+        "zh": "翻阅杂志"
+      },
+      {
+        "fr": "la couverture d'un magazine",
+        "zh": "杂志封面"
+      },
+      {
+        "fr": "la Une d'un magazine",
+        "zh": "杂志头版封面"
+      },
+      {
+        "fr": "des magazines sur papier glacé",
+        "zh": "铜版纸杂志"
+      },
+      {
+        "fr": "un magazine féminin",
+        "zh": "女性杂志"
+      },
+      {
+        "fr": "s'inscrire en faculté",
+        "zh": "大学注册"
+      },
+      {
+        "fr": "la faculté de droit",
+        "zh": "法学院"
+      },
+      {
+        "fr": "la faculté de lettres",
+        "zh": "文学院"
+      },
+      {
+        "fr": "la faculté de médecine",
+        "zh": "医学院"
+      },
+      {
+        "fr": "le doyen de la faculté",
+        "zh": "学院院长"
+      },
+      {
+        "fr": "le doyen de la faculté de médecine",
+        "zh": "医学院院长"
+      },
+      {
+        "fr": "Bon anniversaire !",
+        "zh": "生日快乐！"
+      },
+      {
+        "fr": "Joyeux anniversaire !",
+        "zh": "祝生日快乐！"
+      },
+      {
+        "fr": "Bon week-end !",
+        "zh": "周末愉快！"
+      },
+      {
+        "fr": "Bonne fête !",
+        "zh": "节日快乐！"
+      },
+      {
+        "fr": "Bon appétit !",
+        "zh": "祝好胃口！"
+      },
+      {
+        "fr": "Cela mérite une fête.",
+        "zh": "这事值得庆祝。"
+      },
+      {
+        "fr": "la fête des travailleurs",
+        "zh": "劳动节"
+      },
+      {
+        "fr": "la fête internationale des enfants",
+        "zh": "国际儿童节"
+      },
+      {
+        "fr": "la fête nationale de la France",
+        "zh": "法国国庆节"
+      },
+      {
+        "fr": "un souvenir vague",
+        "zh": "模糊的记忆"
+      },
+      {
+        "fr": "un souvenir précis",
+        "zh": "清晰的记忆"
+      },
+      {
+        "fr": "un souvenir d'enfance",
+        "zh": "童年记忆"
+      },
+      {
+        "fr": "un petit ami",
+        "zh": "男朋友"
+      },
+      {
+        "fr": "une petite amie",
+        "zh": "女朋友"
+      },
+      {
+        "fr": "Il est déjà quatre heures.",
+        "zh": "现在已经四点钟了。"
+      },
+      {
+        "fr": "Il est jeune mais il est déjà père de famille.",
+        "zh": "他很年轻，但已经是一家之主了。"
+      },
+      {
+        "fr": "Elle a déjà vu ce film hier.",
+        "zh": "她昨天就已经看过这部电影了。"
+      },
+      {
+        "fr": "Le fromage est indispensable pour les Français.",
+        "zh": "奶酪对法国人不可或缺。"
+      },
+      {
+        "fr": "Le courage est indispensable dans la vie.",
+        "zh": "勇气在生活中不可或缺。"
+      },
+      {
+        "fr": "Dans l'optique du gouvernement, cette réforme est indispensable.",
+        "zh": "在政府看来，这项改革是不可或缺的。"
+      },
+      {
+        "fr": "avoir de solides connaissances en économie",
+        "zh": "具有扎实的经济学知识"
+      },
+      {
+        "fr": "L'Internet contient toutes les connaissances du monde.",
+        "zh": "互联网包含世界上一切知识。"
+      },
+      {
+        "fr": "J'ai exactement le même stylo.",
+        "zh": "我有一支完全一样的笔。"
+      },
+      {
+        "fr": "Pas exactement.",
+        "zh": "不完全是这样。"
+      },
+      {
+        "fr": "Quel est exactement le montant de vos dettes ?",
+        "zh": "您的债务总额到底是多少？"
+      },
+      {
+        "fr": "une femme idéale",
+        "zh": "理想的女人"
+      },
+      {
+        "fr": "la solution idéale",
+        "zh": "理想的解决办法"
+      },
+      {
+        "fr": "C'est l'endroit idéal pour passer des vacances.",
+        "zh": "这是度假的理想地点。"
+      },
+      {
+        "fr": "idéaliser la personne aimée",
+        "zh": "将心爱的人理想化"
+      },
+      {
+        "fr": "des activités pour les jeunes",
+        "zh": "青年人的活动"
+      },
+      {
+        "fr": "un volcan en activité",
+        "zh": "活火山"
+      },
+      {
+        "fr": "une activité clandestine",
+        "zh": "秘密活动"
+      },
+      {
+        "fr": "tirer avantage de qch.",
+        "zh": "从某事中获得好处"
+      },
+      {
+        "fr": "avoir un avantage sur qch.",
+        "zh": "对某事占优势"
+      },
+      {
+        "fr": "bénéficier d'un avantage",
+        "zh": "享受某一利益"
+      },
+      {
+        "fr": "profiter d'un avantage",
+        "zh": "利用某一优势"
+      },
+      {
+        "fr": "les avantages et les inconvénients de qch.",
+        "zh": "某事的利弊"
+      },
+      {
+        "fr": "Il n'y a pas d'inconvénient à prendre ce remède.",
+        "zh": "服这种药不会有什么妨害。"
+      },
+      {
+        "fr": "un espace vide",
+        "zh": "空处"
+      },
+      {
+        "fr": "Il n'y a pas assez d'espace.",
+        "zh": "没有足够的空间。"
+      },
+      {
+        "fr": "l'espace aérien d'un pays",
+        "zh": "某国的领空"
+      },
+      {
+        "fr": "Ce restaurant est un espace non fumeur.",
+        "zh": "这家餐厅是无烟场所。"
+      },
+      {
+        "fr": "la pollution des sources d'eau",
+        "zh": "水源污染"
+      },
+      {
+        "fr": "la pollution atmosphérique",
+        "zh": "大气污染"
+      },
+      {
+        "fr": "L'industrie pétrochimique cause la pollution de l'air.",
+        "zh": "石油化工业造成了空气污染。"
+      },
+      {
+        "fr": "polluer l'atmosphère",
+        "zh": "污染大气"
+      },
+      {
+        "fr": "polluer l'environnement",
+        "zh": "污染环境"
+      },
+      {
+        "fr": "perdre la raison",
+        "zh": "丧失理智"
+      },
+      {
+        "fr": "ramener qn. à la raison",
+        "zh": "使某人恢复理智"
+      },
+      {
+        "fr": "Cette soirée est vraiment super.",
+        "zh": "这个晚会真是太棒了。"
+      },
+      {
+        "fr": "Philippe a eu une semaine super chargée.",
+        "zh": "菲利普度过了极其忙碌的一周。"
+      },
+      {
+        "fr": "grâce à",
+        "zh": "多亏了"
+      },
+      {
+        "fr": "Nous avons fini ça à dix !",
+        "zh": "我们十个人才完成了这项工作！"
+      }
+    ],
+    "L21": [
+      {
+        "fr": "donner qch. à qn.",
+        "zh": "给某人某物"
+      },
+      {
+        "fr": "donner des explications",
+        "zh": "给出解释"
+      },
+      {
+        "fr": "donner un exemple",
+        "zh": "举例子"
+      },
+      {
+        "fr": "Pouvez-vous me donner votre adresse e-mail ?",
+        "zh": "能给我您的邮箱地址吗？"
+      },
+      {
+        "fr": "prêter qch. à qn.",
+        "zh": "向某人借出某物"
+      },
+      {
+        "fr": "rendre visite à qn.",
+        "zh": "看望某人"
+      },
+      {
+        "fr": "être en retard",
+        "zh": "迟到"
+      },
+      {
+        "fr": "participer à la soirée",
+        "zh": "参加晚会"
+      },
+      {
+        "fr": "jouer aux jeux vidéo",
+        "zh": "玩电子游戏"
+      },
+      {
+        "fr": "compléter ce formulaire",
+        "zh": "填写这份表格"
+      },
+      {
+        "fr": "Je peux vous aider ?",
+        "zh": "我能帮您吗？"
+      },
+      {
+        "fr": "Savez-vous nager ?",
+        "zh": "您会游泳吗？"
+      },
+      {
+        "fr": "en mode vibreur",
+        "zh": "震动模式"
+      },
+      {
+        "fr": "Je veux acheter un nouveau portable, je n'aime plus l'ancien.",
+        "zh": "我想买部新手机，我不再喜欢旧的了。"
+      },
+      {
+        "fr": "au décollage de l'avion",
+        "zh": "飞机起飞时"
+      },
+      {
+        "fr": "promouvoir la mécanisation de l'agriculture",
+        "zh": "推进农业机械化"
+      },
+      {
+        "fr": "Si tu veux, tu peux.",
+        "zh": "有志者事竟成。"
+      },
+      {
+        "fr": "Excusez-moi, mais je ne suis pas d'accord.",
+        "zh": "抱歉，但我不同意。"
+      },
+      {
+        "fr": "Défense d'entrer",
+        "zh": "禁止入内"
+      },
+      {
+        "fr": "Défense de fumer",
+        "zh": "禁止吸烟"
+      },
+      {
+        "fr": "un permis de conduire",
+        "zh": "驾照"
+      },
+      {
+        "fr": "un permis de chasse",
+        "zh": "狩猎许可证"
+      },
+      {
+        "fr": "la classe économique",
+        "zh": "经济舱"
+      },
+      {
+        "fr": "Je voudrais...",
+        "zh": "我想要……（礼貌点单）"
+      },
+      {
+        "fr": "Je vais prendre...",
+        "zh": "我要点……（口语点单）"
+      },
+      {
+        "fr": "Pour moi, ce sera...",
+        "zh": "我要……（多人点单）"
+      },
+      {
+        "fr": "Pour moi, ce sera un café crème, s'il vous plaît.",
+        "zh": "我要一杯奶咖，谢谢。"
+      },
+      {
+        "fr": "Et pour moi, ce sera la même chose.",
+        "zh": "我也要一样的。"
+      },
+      {
+        "fr": "interdire à qn. de faire qch.",
+        "zh": "禁止某人做某事"
+      },
+      {
+        "fr": "interdire le stationnement dans le centre de la ville",
+        "zh": "不准在市中心停车"
+      },
+      {
+        "fr": "permettre qch. à qn.",
+        "zh": "准许某人某事"
+      },
+      {
+        "fr": "permettre à qn. de faire qch.",
+        "zh": "允许某人做某事"
+      },
+      {
+        "fr": "Je ne peux excuser une telle erreur.",
+        "zh": "我无法原谅这样的错误。"
+      },
+      {
+        "fr": "penser à qn.",
+        "zh": "想念某人"
+      }
+    ],
+    "L22": [
+      {
+        "fr": "allumer la bougie avec un briquet",
+        "zh": "用打火机点蜡烛"
+      },
+      {
+        "fr": "boire avec une paille",
+        "zh": "用一根吸管喝"
+      },
+      {
+        "fr": "une école maternelle",
+        "zh": "幼儿园"
+      },
+      {
+        "fr": "une école primaire",
+        "zh": "小学"
+      },
+      {
+        "fr": "une école privée",
+        "zh": "私立学校"
+      },
+      {
+        "fr": "montrer qch. à qn.",
+        "zh": "展示某物给某人看"
+      },
+      {
+        "fr": "dire qch. à qn.",
+        "zh": "告诉某人某事"
+      },
+      {
+        "fr": "dire à qn. de faire qch.",
+        "zh": "叫某人做某事"
+      },
+      {
+        "fr": "dire au revoir",
+        "zh": "说再见"
+      },
+      {
+        "fr": "dire un secret",
+        "zh": "透露秘密"
+      },
+      {
+        "fr": "contacter qn. par téléphone",
+        "zh": "电话联系某人"
+      },
+      {
+        "fr": "une personne très dynamique",
+        "zh": "十分有活力的人"
+      },
+      {
+        "fr": "passer un entretien",
+        "zh": "参加面试"
+      },
+      {
+        "fr": "un entretien d'embauche",
+        "zh": "招聘面试"
+      },
+      {
+        "fr": "une expérience inoubliable",
+        "zh": "难忘的经历"
+      },
+      {
+        "fr": "les langues étrangères",
+        "zh": "外语"
+      },
+      {
+        "fr": "un touriste étranger",
+        "zh": "外国游客"
+      },
+      {
+        "fr": "la politique étrangère",
+        "zh": "外交政策"
+      },
+      {
+        "fr": "le ministère des Affaires étrangères",
+        "zh": "外交部"
+      },
+      {
+        "fr": "mot à mot",
+        "zh": "逐字逐句"
+      },
+      {
+        "fr": "Il répète cette phrase mot à mot.",
+        "zh": "他逐字逐句地重复这句话。"
+      },
+      {
+        "fr": "Qui a le dernier mot ?",
+        "zh": "谁拍板？"
+      },
+      {
+        "fr": "des idées folles",
+        "zh": "疯狂的想法"
+      },
+      {
+        "fr": "affronter un problème",
+        "zh": "面对难题"
+      },
+      {
+        "fr": "avoir de bonnes qualités",
+        "zh": "拥有许多优点"
+      },
+      {
+        "fr": "la qualité des aliments",
+        "zh": "食品质量"
+      },
+      {
+        "fr": "sourire à qn.",
+        "zh": "向某人微笑"
+      },
+      {
+        "fr": "un visage souriant",
+        "zh": "微笑的脸"
+      },
+      {
+        "fr": "Elle est toujours très souriante.",
+        "zh": "她总是微笑着。"
+      },
+      {
+        "fr": "la vie privée",
+        "zh": "私生活"
+      },
+      {
+        "fr": "la propriété privée",
+        "zh": "私有制"
+      },
+      {
+        "fr": "savoir le nom de qn.",
+        "zh": "知道某人的名字"
+      },
+      {
+        "fr": "savoir le chemin",
+        "zh": "认识路"
+      },
+      {
+        "fr": "savoir par cœur",
+        "zh": "熟记于心"
+      },
+      {
+        "fr": "Il a un grand désir de savoir.",
+        "zh": "他有很强的求知欲。"
+      }
+    ],
+    "L23": [
+      {
+        "fr": "Vous avez choisi ?",
+        "zh": "您准备好点菜了吗？"
+      },
+      {
+        "fr": "choisir un cadeau",
+        "zh": "挑礼物"
+      },
+      {
+        "fr": "choisir une carrière",
+        "zh": "选定职业"
+      },
+      {
+        "fr": "goût amer",
+        "zh": "苦味"
+      },
+      {
+        "fr": "goût sucré",
+        "zh": "甜味"
+      },
+      {
+        "fr": "goût acide",
+        "zh": "酸味"
+      },
+      {
+        "fr": "goût salé",
+        "zh": "咸味"
+      },
+      {
+        "fr": "prendre goût à qch",
+        "zh": "开始喜欢某事物"
+      },
+      {
+        "fr": "avoir des goûts différents",
+        "zh": "有不同的品味"
+      },
+      {
+        "fr": "avoir un goût inné pour la musique",
+        "zh": "对音乐有天生的爱好"
+      },
+      {
+        "fr": "laisser qn tranquille / en paix",
+        "zh": "让某人安静、不打扰"
+      },
+      {
+        "fr": "Laissez-moi réfléchir.",
+        "zh": "让我想想。"
+      },
+      {
+        "fr": "laisser qch à qn",
+        "zh": "把某物留给某人"
+      },
+      {
+        "fr": "laisser qch",
+        "zh": "留下某物"
+      },
+      {
+        "fr": "laisser qn faire qch",
+        "zh": "让、允许某人做某事"
+      },
+      {
+        "fr": "tenir un livre",
+        "zh": "拿着一本书"
+      },
+      {
+        "fr": "tenir son chapeau à la main",
+        "zh": "手里拿着帽子"
+      },
+      {
+        "fr": "tenir un enfant par la main",
+        "zh": "牵着孩子的手"
+      },
+      {
+        "fr": "relayer un collègue",
+        "zh": "接替一位同事"
+      },
+      {
+        "fr": "s'entendre bien avec ses collègues",
+        "zh": "和同事融洽相处"
+      },
+      {
+        "fr": "connaître qn / connaître qch",
+        "zh": "了解某人、某物"
+      },
+      {
+        "fr": "connaître le grec",
+        "zh": "懂得希腊语"
+      },
+      {
+        "fr": "connaître un métier",
+        "zh": "熟悉某行业"
+      },
+      {
+        "fr": "connaître un texte par cœur",
+        "zh": "熟记一篇课文"
+      },
+      {
+        "fr": "avoir de solides connaissances en économie",
+        "zh": "具有扎实的经济学知识"
+      },
+      {
+        "fr": "les idées traditionnelles",
+        "zh": "传统观念"
+      },
+      {
+        "fr": "Bonne idée !",
+        "zh": "好主意！"
+      },
+      {
+        "fr": "idée reçue",
+        "zh": "成见"
+      },
+      {
+        "fr": "une idée originale",
+        "zh": "新颖的想法"
+      },
+      {
+        "fr": "un mauvais produit",
+        "zh": "低劣的产品"
+      },
+      {
+        "fr": "mauvaise qualité",
+        "zh": "劣质"
+      },
+      {
+        "fr": "mauvaise chance",
+        "zh": "坏运气"
+      },
+      {
+        "fr": "être mauvais en chimie",
+        "zh": "化学很差"
+      },
+      {
+        "fr": "offrir qch à qn",
+        "zh": "向某人提供某物"
+      },
+      {
+        "fr": "offrir un cadeau",
+        "zh": "送礼物"
+      },
+      {
+        "fr": "offrir / donner son aide",
+        "zh": "提供帮助"
+      },
+      {
+        "fr": "offrir ses hommages à qn",
+        "zh": "向某人致敬"
+      },
+      {
+        "fr": "Cette solution offre de nombreux avantages.",
+        "zh": "这个解决方法呈现出众多优越性。"
+      },
+      {
+        "fr": "offre d'emploi",
+        "zh": "招聘启事"
+      },
+      {
+        "fr": "peintre abstrait",
+        "zh": "抽象派画家"
+      },
+      {
+        "fr": "peintre amateur",
+        "zh": "业余画家"
+      },
+      {
+        "fr": "une femme peintre",
+        "zh": "女画家"
+      },
+      {
+        "fr": "peindre un soleil levant",
+        "zh": "画一轮初升的太阳"
+      },
+      {
+        "fr": "peindre des paysages",
+        "zh": "画风景画"
+      },
+      {
+        "fr": "vrai ou faux",
+        "zh": "对还是错"
+      },
+      {
+        "fr": "quitter son poste",
+        "zh": "离职"
+      },
+      {
+        "fr": "prendre la retraite",
+        "zh": "退休"
+      },
+      {
+        "fr": "pension de retraite",
+        "zh": "退休金"
+      },
+      {
+        "fr": "bien profiter de sa retraite",
+        "zh": "享受退休生活"
+      },
+      {
+        "fr": "Elle profite vraiment bien de sa retraite !",
+        "zh": "她真的很享受退休生活！"
+      },
+      {
+        "fr": "sur ce point",
+        "zh": "关于这点"
+      },
+      {
+        "fr": "ne pas être d'accord avec qn sur un problème",
+        "zh": "在某问题上不赞同某人"
+      }
+    ],
+    "L24": [
+      {
+        "fr": "ce soir",
+        "zh": "今晚"
+      },
+      {
+        "fr": "hier soir",
+        "zh": "昨晚"
+      },
+      {
+        "fr": "tous les soirs",
+        "zh": "每晚"
+      },
+      {
+        "fr": "à 8 heures du soir",
+        "zh": "晚上 8 点"
+      },
+      {
+        "fr": "passer une bonne soirée",
+        "zh": "度过愉快的一晚"
+      },
+      {
+        "fr": "toute la soirée",
+        "zh": "一整个晚上"
+      },
+      {
+        "fr": "organiser une soirée",
+        "zh": "举办一场派对"
+      },
+      {
+        "fr": "Bonsoir !",
+        "zh": "晚上好（见面时用）"
+      },
+      {
+        "fr": "Bonne soirée !",
+        "zh": "祝晚上愉快（告别时用）"
+      },
+      {
+        "fr": "Il pleut.",
+        "zh": "正在下雨。"
+      },
+      {
+        "fr": "Il commence à pleuvoir.",
+        "zh": "开始下雨了。"
+      },
+      {
+        "fr": "Il a plu.",
+        "zh": "刚才下过雨了。"
+      },
+      {
+        "fr": "Il pleut des cordes.",
+        "zh": "下倾盆大雨。"
+      },
+      {
+        "fr": "Elle a les cheveux longs et blonds.",
+        "zh": "她有一头金色长发。"
+      },
+      {
+        "fr": "Il a les cheveux courts et marron.",
+        "zh": "他留着棕色短发。"
+      },
+      {
+        "fr": "Elle a les cheveux bouclés et roux.",
+        "zh": "她有一头红棕色卷发。"
+      },
+      {
+        "fr": "avoir une bonne présentation",
+        "zh": "外表好、仪态佳"
+      },
+      {
+        "fr": "écrire correctement",
+        "zh": "正确地写"
+      },
+      {
+        "fr": "La machine fonctionne correctement.",
+        "zh": "机器正常运转。"
+      },
+      {
+        "fr": "à mes yeux / selon moi / à mon avis",
+        "zh": "在我看来"
+      },
+      {
+        "fr": "Je suis pour.",
+        "zh": "我赞成。"
+      },
+      {
+        "fr": "Je suis contre.",
+        "zh": "我反对。"
+      },
+      {
+        "fr": "attirer l'attention de qn sur qch",
+        "zh": "提请某人注意某事"
+      },
+      {
+        "fr": "Votre dissertation est trop courte.",
+        "zh": "您的论文太短了。"
+      },
+      {
+        "fr": "femme idéale",
+        "zh": "理想的女人"
+      },
+      {
+        "fr": "C'est la solution idéale.",
+        "zh": "这是理想的解决办法。"
+      },
+      {
+        "fr": "idéaliser la personne aimée",
+        "zh": "将心爱的人理想化"
+      },
+      {
+        "fr": "le blanc de l'œil",
+        "zh": "眼白"
+      },
+      {
+        "fr": "avoir les yeux bleus",
+        "zh": "有一双蓝眼睛"
+      },
+      {
+        "fr": "J'ai jeté un coup d'œil sur le journal ce matin.",
+        "zh": "我今早扫了一眼报纸。"
+      },
+      {
+        "fr": "Elle jette un coup d'œil sur sa montre.",
+        "zh": "她瞥了一眼手表。"
+      },
+      {
+        "fr": "Je vais jeter un coup d'œil sur la carte.",
+        "zh": "我先看一下菜单。"
+      },
+      {
+        "fr": "pendant toute la journée",
+        "zh": "在一整天里"
+      },
+      {
+        "fr": "pendant l'hiver",
+        "zh": "在冬季"
+      },
+      {
+        "fr": "raconter des histoires",
+        "zh": "讲故事"
+      },
+      {
+        "fr": "raconter qch à qn",
+        "zh": "向某人讲述某事"
+      },
+      {
+        "fr": "rechercher une lettre dans des archives",
+        "zh": "在档案中找一封函件"
+      },
+      {
+        "fr": "rechercher des informations",
+        "zh": "寻找信息"
+      },
+      {
+        "fr": "rechercher la vérité dans les faits",
+        "zh": "实事求是"
+      },
+      {
+        "fr": "à la recherche de qch",
+        "zh": "追寻某物"
+      },
+      {
+        "fr": "À la recherche du temps perdu",
+        "zh": "追忆似水年华"
+      },
+      {
+        "fr": "répondre à une lettre",
+        "zh": "回信"
+      },
+      {
+        "fr": "répondre à une question",
+        "zh": "回答问题"
+      },
+      {
+        "fr": "donner une réponse",
+        "zh": "给予答复"
+      },
+      {
+        "fr": "trouver la bonne réponse",
+        "zh": "找到正确答案"
+      },
+      {
+        "fr": "une réponse explicite",
+        "zh": "一个明确的回答"
+      },
+      {
+        "fr": "réussir une affaire",
+        "zh": "办成一件事"
+      },
+      {
+        "fr": "la réussite d'un plan",
+        "zh": "一个计划的成功"
+      },
+      {
+        "fr": "utiliser un instrument",
+        "zh": "使用一种工具"
+      },
+      {
+        "fr": "utiliser un procédé",
+        "zh": "运用一种方法"
+      },
+      {
+        "fr": "Est-ce que je peux utiliser votre téléphone ?",
+        "zh": "我可以用一下您的电话吗？"
+      }
+    ],
+    "L25": [
+      {
+        "fr": "Je ne vais plus au restaurant.",
+        "zh": "我不再去餐馆了。"
+      },
+      {
+        "fr": "Je ne rêve plus.",
+        "zh": "我不再做梦了。"
+      },
+      {
+        "fr": "faire la vaisselle",
+        "zh": "洗碗"
+      },
+      {
+        "fr": "Le train sortit du tunnel.",
+        "zh": "火车穿出了隧道。"
+      },
+      {
+        "fr": "sortir le samedi soir",
+        "zh": "周六晚外出"
+      },
+      {
+        "fr": "chercher des informations sur internet",
+        "zh": "在网上查资料"
+      },
+      {
+        "fr": "surfer sur internet",
+        "zh": "上网冲浪"
+      },
+      {
+        "fr": "activités pour les jeunes",
+        "zh": "青年人的活动"
+      },
+      {
+        "fr": "un volcan en activité",
+        "zh": "活火山"
+      },
+      {
+        "fr": "activité clandestine",
+        "zh": "秘密活动"
+      },
+      {
+        "fr": "Vous avez quel âge ?",
+        "zh": "您多大了？"
+      },
+      {
+        "fr": "en France",
+        "zh": "在法国"
+      },
+      {
+        "fr": "en Chine",
+        "zh": "在中国"
+      },
+      {
+        "fr": "en janvier",
+        "zh": "在一月"
+      },
+      {
+        "fr": "en été",
+        "zh": "在夏天"
+      },
+      {
+        "fr": "en deux heures",
+        "zh": "在两小时内"
+      },
+      {
+        "fr": "en voiture",
+        "zh": "开车、乘汽车"
+      },
+      {
+        "fr": "en train",
+        "zh": "坐火车"
+      },
+      {
+        "fr": "en avion",
+        "zh": "坐飞机"
+      },
+      {
+        "fr": "en bois",
+        "zh": "木制的"
+      },
+      {
+        "fr": "en français",
+        "zh": "用法语"
+      },
+      {
+        "fr": "Elle ne s'occupe pas des questions commerciales.",
+        "zh": "她不处理商业事务。"
+      }
+    ],
+    "L26": [
+      {
+        "fr": "quitter son poste",
+        "zh": "离职"
+      },
+      {
+        "fr": "Ils se sont quittés il y a plus d'un an.",
+        "zh": "他们分手已经一年多了。"
+      },
+      {
+        "fr": "être en colère contre qn",
+        "zh": "生某人的气"
+      },
+      {
+        "fr": "peu de",
+        "zh": "很少"
+      },
+      {
+        "fr": "un peu de",
+        "zh": "一点点"
+      },
+      {
+        "fr": "pas mal de",
+        "zh": "不少"
+      },
+      {
+        "fr": "beaucoup de",
+        "zh": "很多"
+      },
+      {
+        "fr": "trop de",
+        "zh": "太多"
+      },
+      {
+        "fr": "Bon voyage !",
+        "zh": "旅途愉快！"
+      },
+      {
+        "fr": "payer en espèces",
+        "zh": "现金支付"
+      },
+      {
+        "fr": "payer par chèque",
+        "zh": "支票支付"
+      },
+      {
+        "fr": "Parce qu'elle a travaillé toute la journée.",
+        "zh": "因为她工作了一整天。"
+      },
+      {
+        "fr": "Parce qu'elle a travaillé trop tard hier soir.",
+        "zh": "因为她昨晚工作得太晚了。"
+      },
+      {
+        "fr": "attendre une lettre",
+        "zh": "盼望来信"
+      },
+      {
+        "fr": "tirer avantage de qch",
+        "zh": "从某事中获得好处"
+      },
+      {
+        "fr": "bénéficier / jouir / profiter d'un avantage",
+        "zh": "享受某一利益"
+      },
+      {
+        "fr": "avoir un avantage sur qch",
+        "zh": "对某事占优势"
+      },
+      {
+        "fr": "avantages et inconvénients de qch",
+        "zh": "某事的利弊"
+      },
+      {
+        "fr": "Je suis contre.",
+        "zh": "我反对。"
+      },
+      {
+        "fr": "espace vide",
+        "zh": "空处"
+      },
+      {
+        "fr": "espace aérien d'un pays",
+        "zh": "某国的领空"
+      },
+      {
+        "fr": "Il n'y a pas assez d'espace.",
+        "zh": "没有足够的空间。"
+      },
+      {
+        "fr": "gagner de l'argent",
+        "zh": "挣钱"
+      },
+      {
+        "fr": "gagner sa vie",
+        "zh": "养活自己"
+      },
+      {
+        "fr": "J'ai gagné !",
+        "zh": "我赢了！"
+      },
+      {
+        "fr": "gagner une bataille",
+        "zh": "赢了一仗"
+      },
+      {
+        "fr": "gagner un match",
+        "zh": "赢了一场比赛"
+      },
+      {
+        "fr": "gagner du temps",
+        "zh": "节省时间"
+      },
+      {
+        "fr": "gagner de la place",
+        "zh": "节省空间"
+      },
+      {
+        "fr": "se marier avec qn",
+        "zh": "与某人结婚"
+      },
+      {
+        "fr": "Il va se marier avec une comédienne.",
+        "zh": "他即将和一位女演员结婚。"
+      },
+      {
+        "fr": "la pollution des sources d'eau",
+        "zh": "水源的污染"
+      },
+      {
+        "fr": "la pollution atmosphérique",
+        "zh": "大气污染"
+      },
+      {
+        "fr": "polluer l'atmosphère",
+        "zh": "污染大气"
+      },
+      {
+        "fr": "polluer l'environnement",
+        "zh": "污染环境"
+      },
+      {
+        "fr": "perdre la raison",
+        "zh": "丧失理智"
+      },
+      {
+        "fr": "ramener qn à la raison",
+        "zh": "使某人恢复理智"
+      },
+      {
+        "fr": "Vous êtes trop aimable.",
+        "zh": "您真好。"
+      },
+      {
+        "fr": "vivre dans le présent",
+        "zh": "活在当下"
+      },
+      {
+        "fr": "vivre à la campagne",
+        "zh": "住在乡下"
+      },
+      {
+        "fr": "vivre chez qn",
+        "zh": "住在某人家中"
+      },
+      {
+        "fr": "Il faut travailler pour vivre.",
+        "zh": "应该为了生存而工作。"
+      },
+      {
+        "fr": "vivre un grand amour",
+        "zh": "经历一段伟大的爱情"
+      },
+      {
+        "fr": "vivre des moments difficiles",
+        "zh": "经历一些艰难的时刻"
+      },
+      {
+        "fr": "ne ... plus",
+        "zh": "不再"
+      },
+      {
+        "fr": "se connaître",
+        "zh": "相互认识"
+      },
+      {
+        "fr": "Pourquoi est-ce que vous partez à la campagne ?",
+        "zh": "你们为什么要搬到乡下？"
+      },
+      {
+        "fr": "Il s'appelle Paul.",
+        "zh": "他叫保罗。"
+      }
+    ],
+    "L27": [
+      {
+        "fr": "faire une pause",
+        "zh": "休息一下、做个停顿"
+      },
+      {
+        "fr": "avoir l'habitude de faire qch",
+        "zh": "习惯做某事"
+      },
+      {
+        "fr": "prendre l'habitude de faire qch",
+        "zh": "养成做某事的习惯"
+      },
+      {
+        "fr": "bousculer des habitudes",
+        "zh": "打乱生活习惯"
+      },
+      {
+        "fr": "comme d'habitude",
+        "zh": "像往常一样"
+      },
+      {
+        "fr": "J'ai conservé l'habitude de me lever tôt.",
+        "zh": "我一直保持着早起的习惯。"
+      },
+      {
+        "fr": "cornet de glace",
+        "zh": "甜筒冰淇淋"
+      },
+      {
+        "fr": "glace au chocolat",
+        "zh": "巧克力冰淇淋"
+      },
+      {
+        "fr": "glace à la vanille",
+        "zh": "香草冰淇淋"
+      },
+      {
+        "fr": "glace à la fraise",
+        "zh": "草莓冰淇淋"
+      },
+      {
+        "fr": "Vivement que le jour de sa naissance approche !",
+        "zh": "真盼望他出生的日子！"
+      },
+      {
+        "fr": "s'amuser à lire",
+        "zh": "以阅读作消遣"
+      },
+      {
+        "fr": "arrêter un voleur",
+        "zh": "捉住一个贼"
+      },
+      {
+        "fr": "Il n'arrête pas de me critiquer.",
+        "zh": "他不停地批评我。"
+      },
+      {
+        "fr": "se baigner dans la mer",
+        "zh": "洗海水浴"
+      },
+      {
+        "fr": "le visage baigné de soleil",
+        "zh": "沐浴在阳光下的面孔"
+      },
+      {
+        "fr": "calmer une querelle",
+        "zh": "平息一场争吵"
+      },
+      {
+        "fr": "calmer une douleur",
+        "zh": "止住痛苦"
+      },
+      {
+        "fr": "calmer la soif",
+        "zh": "止渴"
+      },
+      {
+        "fr": "calmer sa colère",
+        "zh": "平息怒气"
+      },
+      {
+        "fr": "Elle est attentive, souriante, enfin, charmante.",
+        "zh": "她很认真，总是微笑，总之很有魅力。"
+      },
+      {
+        "fr": "Cette soirée est vraiment super.",
+        "zh": "这个晚会真是太棒了。"
+      },
+      {
+        "fr": "Il est toujours en retard.",
+        "zh": "他总是迟到。"
+      },
+      {
+        "fr": "Cette rue est toujours encombrée.",
+        "zh": "这条街一直很堵。"
+      },
+      {
+        "fr": "se laver",
+        "zh": "洗澡、洗漱"
+      },
+      {
+        "fr": "se rencontrer",
+        "zh": "见面、相遇"
+      },
+      {
+        "fr": "se téléphoner",
+        "zh": "互相打电话"
+      },
+      {
+        "fr": "se parler",
+        "zh": "互相交谈"
+      },
+      {
+        "fr": "Ne l'appelle pas.",
+        "zh": "别给他打电话。"
+      },
+      {
+        "fr": "N'en parle pas à Paul.",
+        "zh": "别跟保罗说。"
+      }
+    ]
+  },
+  "total_phrases": 653,
+  "audited": true
+}

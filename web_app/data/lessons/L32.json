@@ -1,0 +1,859 @@
+{
+  "id": "L32",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 8 · Tout le monde en parle...",
+  "unit_zh": "大家都在说这事儿",
+  "code": "Leçon 32",
+  "title_fr": "La 2CV",
+  "title_zh": "两马力车",
+  "book_pages": [
+    162,
+    165
+  ],
+  "page_images": [
+    {
+      "book_page": 162,
+      "pdf_page": 170,
+      "label": "P.162"
+    },
+    {
+      "book_page": 163,
+      "pdf_page": 171,
+      "label": "P.163"
+    },
+    {
+      "book_page": 164,
+      "pdf_page": 172,
+      "label": "P.164"
+    },
+    {
+      "book_page": 165,
+      "pdf_page": 173,
+      "label": "P.165"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 162,
+      "pdf_page": 170,
+      "label": "P.162 · 课文 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Quatre roues sous un parapluie",
+          "audio_file": "Lecon 32.mp3",
+          "lines": [
+            {
+              "id": "L32_D1_1",
+              "fr": "Elle s'est d'abord appelée la TPV, la Toute Petite Voiture. Eh oui ! Et puis, plus tard, la 2CV. Aujourd'hui, en France, tout le monde l'appelle la « deudeuche ». Elle est célèbre dans tous les pays du monde. Mais est-ce que vous connaissez son histoire ?",
+              "zh": "起初它叫TPV（小小汽车）。是的！后来它叫“两马力车”。今天在法国，人们都叫它“嘟嘟车”，它在全世界都很有名。不过，你知道它的故事吗？",
+              "start": 9.7,
+              "end": 32.09
+            },
+            {
+              "id": "L32_D1_2",
+              "fr": "Quatre roues sous un parapluie",
+              "zh": "两马力车，雨伞下面的四个轮子",
+              "start": 47.05,
+              "end": 49.45
+            },
+            {
+              "id": "L32_D1_3",
+              "fr": "Tout a commencé en 1935. Pierre Boulanger, le directeur de Citroën, voulait sortir une nouvelle voiture, petite et pas chère : il a alors demandé de fabriquer « quatre roues sous un parapluie »...",
+              "zh": "故事始于1935年。雪铁龙公司的总经理皮埃尔·布朗热想要推出一款小而便宜的新型轿车。他想要生产“雨伞下面的四个轮子”。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L32_D1_4",
+              "fr": "Quatre ans plus tard, le 3 septembre 1939, la première 2CV est née... et, le 4 septembre, chez Citroën, on a tout arrêté ! C'était la guerre...",
+              "zh": "四年之后，1939年9月3日，第一辆两马力车诞生了，但9月4日，雪铁龙所有的生产都戛然而止！因为战争……",
+              "start": 51.49,
+              "end": 65.77
+            },
+            {
+              "id": "L32_D1_5",
+              "fr": "Finalement, on a présenté la nouvelle Citroën aux Français le 7 octobre... 1948. Et, à partir de là, la « deudeuche » a tout fait : elle a voyagé dans le monde, elle a travaillé pour la poste, elle a été taxi... et elle a fait du cinéma ! Célèbre. Elle était célèbre !",
+              "zh": "终于，在1948年10月7日，这款全新的雪铁龙轿车出现在法国人的面前。从此，“嘟嘟车”无往不利：它环球旅行，为邮局工作，当过出租车，甚至还拍过电影，名声大振！它可太有名了！",
+              "start": 77.72,
+              "end": 100.0
+            },
+            {
+              "id": "L32_D1_6",
+              "fr": "...et autres symboles !",
+              "zh": "……还有其他代表法国的象征标志！",
+              "start": 117.55,
+              "end": 118.13
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L32_p162_1.jpg",
+              "caption": "法国象征标志组图（1-6：羊角面包、高卢雄鸡、玛丽安娜、香槟酒塞、高定服装、埃菲尔铁塔纪念品）"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Aujourd'hui, en France, tout le monde l'appelle la « deudeuche ». 今天在法国，人们都叫它“嘟嘟车”。",
+              "paragraphs": [
+                "appeler qn / qch. XXX表示“称某人或某物为XXX”，其中qn或qch.都是动词appeler的直接宾语，XXX这个部分是直接宾语的补语，用来补充说明宾语的名称。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "2CV 两马力车",
+              "paragraphs": [
+                "2CV读作：la deux-chevaux。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "le 4 septembre, chez Citroën, on a tout arrêté ! 9月4日，雪铁龙所有的生产都戛然而止！",
+              "paragraphs": [
+                "tout是泛指代词，作为动词arrêtr的直接宾语，当动词使用复合过去时时，它常被放在助动词和过去分词之间。同理还有下文中的la « deudeuche » a tout fait。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "et elle a fait du cinéma （它）甚至还拍过电影！",
+              "paragraphs": [
+                "■ 部分冠词用在表示职业活动的名词前，表示从事该行业的活动，例如faire du cinéma就是指“拍电影”。",
+                "■ 和前面的几个句子一样，主语elle是2CV，这一组句子用的是拟人的修辞手法，表述这个款型的汽车用途广泛，就像一个人一样经历很丰富。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 163,
+      "pdf_page": 171,
+      "label": "P.163 · 课文（续）/ 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "2",
+          "title": "Quatre roues sous un parapluie (suite)",
+          "audio_file": "Lecon 32.mp3",
+          "lines": [
+            {
+              "id": "L32_D2_1",
+              "fr": "Jusqu'en 1990... Parce que, le 27 juillet 1990, on a arrêté de fabriquer la petite Citroën préférée des Français...",
+              "zh": "直到1990年……因为从1990年7月27日起，这款法国人最钟爱的雪铁龙小轿车停产了。",
+              "start": 105.69,
+              "end": 116.67
+            },
+            {
+              "id": "L32_D2_2",
+              "fr": "Et aujourd'hui ? Eh bien, aujourd'hui, il existe un club, le Club des Amis de la 2CV¹. Et, tous les ans, ces amis de la « deudeuche » se rencontrent en France, en Finlande, en Hollande mais aussi dans d'autres pays du monde.",
+              "zh": "那现在呢？嗯，现在，人们成立了一个两马力车车友俱乐部。每年，“嘟嘟车”车迷们都会在法国、芬兰、荷兰和世界其他国家相聚一堂。",
+              "start": 117.55,
+              "end": 137.03
+            },
+            {
+              "id": "L32_D2_3",
+              "fr": "1. www.clubamis2cv.org",
+              "zh": "",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L32_p163_1.jpg",
+              "caption": "雪铁龙两马力车（2CV）家庭出游老照片"
+            },
+            {
+              "src": "/assets/crops/L32_p163_2.jpg",
+              "caption": "法国象征标志组图（7-10：环法自行车赛、法棍面包、卡芒贝尔奶酪、TGV高铁）"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 32 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L32_V01",
+              "word": "appeler",
+              "speak": "appeler",
+              "pos": "v.t.",
+              "zh": "称呼……为",
+              "start": 1.51,
+              "end": 2.89
+            },
+            {
+              "id": "L32_V02",
+              "word": "baguette",
+              "speak": "baguette",
+              "pos": "n.f.",
+              "zh": "法国长棍面包，法棍",
+              "start": 4.03,
+              "end": 4.99
+            },
+            {
+              "id": "L32_V03",
+              "word": "camembert",
+              "speak": "camembert",
+              "pos": "n.m.",
+              "zh": "卡芒贝尔奶酪",
+              "start": 6.31,
+              "end": 7.43
+            },
+            {
+              "id": "L32_V04",
+              "word": "célèbre",
+              "speak": "célèbre",
+              "pos": "adj.",
+              "zh": "有名的，著名的",
+              "start": 8.57,
+              "end": 9.41
+            },
+            {
+              "id": "L32_V05",
+              "word": "champagne",
+              "speak": "champagne",
+              "pos": "n.m.",
+              "zh": "香槟酒",
+              "start": 10.81,
+              "end": 11.41
+            },
+            {
+              "id": "L32_V06",
+              "word": "cheval (pl.chevaux)",
+              "speak": "cheval, chevaux",
+              "pos": "n.m.",
+              "zh": "马；[机]马力",
+              "start": 12.47,
+              "end": 14.93
+            },
+            {
+              "id": "L32_V07",
+              "word": "club",
+              "speak": "club",
+              "pos": "n.m.",
+              "zh": "〈英〉俱乐部，会，社",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L32_V08",
+              "word": "construction",
+              "speak": "construction",
+              "pos": "n.f.",
+              "zh": "建造，建筑；建筑物",
+              "start": 14.69,
+              "end": 16.99
+            },
+            {
+              "id": "L32_V09",
+              "word": "coq",
+              "speak": "coq",
+              "pos": "n.m.",
+              "zh": "公鸡，雄鸡",
+              "start": 17.61,
+              "end": 19.11
+            },
+            {
+              "id": "L32_V10",
+              "word": "croissant",
+              "speak": "croissant",
+              "pos": "n.m.",
+              "zh": "羊角面包；月牙",
+              "start": 20.27,
+              "end": 21.13
+            },
+            {
+              "id": "L32_V11",
+              "word": "couture",
+              "speak": "couture",
+              "pos": "n.f.",
+              "zh": "服装业，时装业",
+              "start": 22.45,
+              "end": 23.25
+            },
+            {
+              "id": "L32_V12",
+              "word": "haute couture",
+              "speak": "haute couture",
+              "pos": "",
+              "zh": "高档时装业",
+              "start": 24.49,
+              "end": 25.59
+            },
+            {
+              "id": "L32_V13",
+              "word": "deux-chevaux",
+              "speak": "deux-chevaux",
+              "pos": "n.f.",
+              "zh": "两马力的小汽车",
+              "start": 26.35,
+              "end": 27.87
+            },
+            {
+              "id": "L32_V14",
+              "word": "fabriquer",
+              "speak": "fabriquer",
+              "pos": "v.t.",
+              "zh": "制造，生产",
+              "start": 28.81,
+              "end": 30.07
+            },
+            {
+              "id": "L32_V15",
+              "word": "finalement",
+              "speak": "finalement",
+              "pos": "adv.",
+              "zh": "最终，终于",
+              "start": 30.79,
+              "end": 32.03
+            },
+            {
+              "id": "L32_V16",
+              "word": "Finlande",
+              "speak": "Finlande",
+              "pos": "n.f.",
+              "zh": "芬兰",
+              "start": 33.09,
+              "end": 34.67
+            },
+            {
+              "id": "L32_V17",
+              "word": "guerre",
+              "speak": "guerre",
+              "pos": "n.f.",
+              "zh": "战争",
+              "start": 35.35,
+              "end": 36.43
+            },
+            {
+              "id": "L32_V18",
+              "word": "*haut(e)",
+              "speak": "haut, haute",
+              "pos": "adj.",
+              "zh": "高的；高等的",
+              "start": 37.53,
+              "end": 39.37
+            },
+            {
+              "id": "L32_V19",
+              "word": "*Hollande",
+              "speak": "Hollande",
+              "pos": "n.f.",
+              "zh": "荷兰（非官方称谓）",
+              "start": 40.57,
+              "end": 41.35
+            },
+            {
+              "id": "L32_V20",
+              "word": "Marianne",
+              "speak": "Marianne",
+              "pos": "",
+              "zh": "玛利亚娜，法国的别称，共和国的象征",
+              "start": 42.51,
+              "end": 44.15
+            },
+            {
+              "id": "L32_V21",
+              "word": "octobre",
+              "speak": "octobre",
+              "pos": "n.m.",
+              "zh": "十月",
+              "start": 44.29,
+              "end": 45.79
+            },
+            {
+              "id": "L32_V22",
+              "word": "parapluie",
+              "speak": "parapluie",
+              "pos": "n.m.",
+              "zh": "雨伞",
+              "start": 47.03,
+              "end": 48.17
+            },
+            {
+              "id": "L32_V23",
+              "word": "pays",
+              "speak": "pays",
+              "pos": "n.m.",
+              "zh": "国家",
+              "start": 49.17,
+              "end": 49.69
+            },
+            {
+              "id": "L32_V24",
+              "word": "présenter",
+              "speak": "présenter",
+              "pos": "v.t.",
+              "zh": "展示；介绍",
+              "start": 51.05,
+              "end": 51.89
+            },
+            {
+              "id": "L32_V25",
+              "word": "roue",
+              "speak": "roue",
+              "pos": "n.f.",
+              "zh": "轮子",
+              "start": 53.27,
+              "end": 54.23
+            },
+            {
+              "id": "L32_V26",
+              "word": "septembre",
+              "speak": "septembre",
+              "pos": "n.m.",
+              "zh": "九月",
+              "start": 55.11,
+              "end": 55.93
+            },
+            {
+              "id": "L32_V27",
+              "word": "sortir",
+              "speak": "sortir",
+              "pos": "v.t.",
+              "zh": "出产",
+              "start": 57.23,
+              "end": 57.99
+            },
+            {
+              "id": "L32_V28",
+              "word": "symbole",
+              "speak": "symbole",
+              "pos": "n.m.",
+              "zh": "象征，标志，符号",
+              "start": 59.47,
+              "end": 60.33
+            },
+            {
+              "id": "L32_V29",
+              "word": "taxi",
+              "speak": "taxi",
+              "pos": "n.m.",
+              "zh": "出租车",
+              "start": 61.49,
+              "end": 62.25
+            },
+            {
+              "id": "L32_V30",
+              "word": "tour",
+              "speak": "tour",
+              "pos": "n.f.",
+              "zh": "塔，细高建筑物",
+              "start": 63.51,
+              "end": 64.11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 164,
+      "pdf_page": 172,
+      "label": "P.164 · 初识 / 交际 / 文化一瞥",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "De quoi ça parle ? Lisez le titre et l'introduction de l'article. Dites quel est le sujet de l'article.",
+              "zh": "这是在说什么？ 读文章标题和引言，说说文章的主题是什么。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Repérages · Lisez l'article et :",
+              "zh": "定位 · 读文章并找出：",
+              "subitems": [
+                "1 relevez tous les noms donnés à la 2CV ; 用以指称“两马力车”的所有名词；",
+                "2 relevez toutes les indications de temps. 所有的时间标志。"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "En résumé · Complétez le tableau ci-dessous sur le modèle suivant.",
+              "zh": "总结 · 遵循示例，把下面的表格填写完整。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L32_p164_1.jpg",
+              "caption": "埃菲尔铁塔信息卡（照片与建造数据）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "En résumé 总结",
+          "color": "purple",
+          "headers": [
+            "Quand ?",
+            "Quoi ?"
+          ],
+          "rows": [
+            [
+              "1 en 1935",
+              "Pierre Boulanger a demandé de fabriquer une petite voiture pas chère."
+            ],
+            [
+              "2 ...",
+              ""
+            ],
+            [
+              "3 ...",
+              ""
+            ],
+            [
+              "4 ...",
+              ""
+            ],
+            [
+              "5 ...",
+              ""
+            ],
+            [
+              "6 ...",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Les symboles de la France",
+              "zh": "法国的标志",
+              "subitems": [
+                "1 Observez les photos ① à ⑩ et associez-les à un des mots suivants. 观察图 ① 到 ⑩。从下列词语中找出与各图相对应的那个词。",
+                "a le TGV",
+                "b Marianne",
+                "c la tour Eiffel",
+                "d la baguette",
+                "e la haute couture",
+                "f le champagne",
+                "g le camembert",
+                "h le tour de France",
+                "i le croissant",
+                "j le coq",
+                "2 Avec votre voisin(e), choisissez vos trois symboles de la France. Comparez avec les autres groupes. 和邻座同学一起，选择三个法国的标志。与其他小组的选择进行比较。"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Moi, la tour Eiffel. Utilisez les informations ci-dessous et, à la manière du texte sur la 2CV, écrivez un petit article sur la tour Eiffel.",
+              "zh": "我呢，选埃菲尔铁塔。 使用以下信息，仿照本课课文写一篇介绍埃菲尔铁塔的小文章。",
+              "subitems": [
+                "• Née le 31/03/1889",
+                "• Père : Gustave Eiffel",
+                "• Coût de la construction : 1 200 000 €",
+                "• Trois étages, grande, brune, célèbre",
+                "• Utilisée pour la radio, la télévision"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL",
+          "title_zh": "文化一瞥 · 法国的电影",
+          "audio_files": [],
+          "paragraphs": [
+            "法国是电影艺术的发源地。1895年12月28日，法国发明家卢米埃尔兄弟(les frères Lumière)在巴黎卡普辛路14号(le 14 boulevard des Capucines)的“大咖啡馆”(le Grand Café)公映了《工厂大门》(La Sortie des usines Lumière)等10部无声短片，这一天被视为电影艺术的诞生日。1896年，乔治·梅里爱(Georges Méliès)创立了世界电影史上的第一个“摄影棚”(le studio de cinéma)。法国对世界电影业的贡献不限于此：上世纪20年代的先锋派电影(la première avant-garde)，50年代末的“新浪潮”运动(la Nouvelle Vague)，都极大地推动了世界电影业的发展"
+          ],
+          "items": [],
+          "tips": [
+            "Les frères Lumière (Louis Lumière, 1864-1948; Auguste Lumière, 1862-1954)"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L32_p164_2.jpg",
+              "caption": "卢米埃尔兄弟（Les frères Lumière）历史照片"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 165,
+      "pdf_page": 173,
+      "label": "P.165 · 文化一瞥（续）/ 视频",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL (suite)",
+          "title_zh": "文化一瞥 · 法国的电影（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "进程；每年5月在法国东南部海滨小城戛纳(Cannes)举行的为期两周左右的戛纳国际电影节(le Festival de Cannes)，已成为世界上规模最大、最具权威性的电影节之一。",
+            "法国电影曾一度因受到电视业和美国电影的冲击而陷入萧条。为了振兴本土电影产业，法国国家电影中心CNC(le Centre national du cinéma et de l'image animée)采取了诸多措施，其中包括投入重金，在巴黎贝尔西地区(Bercy)建立法国电影资料馆(la Cinémathèque française)新馆。在法国政府和电影界人士的共同努力下，自20世纪90年代起，法国电影开始走出低谷，影片产量和票房收入逐年提高。据法国国家电影中心公布的数据显示，2011年法国全国电影院共接待观众约2.16亿人次，创下45年来的新高。",
+            "法国影坛可谓群星璀璨，著名导演有无声电影时期的代表人物路易·德吕克(Louis Delluc)，“新浪潮”运动的领军者弗朗索瓦·特吕弗(François Truffaut)、让-吕克·戈达尔(Jean-Luc Godard)、新生代导演让-雅克·阿诺(Jean-Jacques Annaud)、吕克·贝松(Luc Besson)等；还有一大批享誉世界的演员，如路易·德·菲奈斯(Louis de Funès)、阿兰·德龙(Alain Delon)、热拉尔·德帕迪约(Gérard Depardieu)、凯瑟琳·德纳芙(Catherine Deneuve)、伊莎贝尔·阿佳妮(Isabelle Adjani)、苏菲·玛索(Sophie Marceau)、朱丽叶·比诺什(Juliette Binoche)等。这些极具天赋的导演和魅力四射的巨星携手为世界奉献了无数精彩的影片。",
+            "从诞生之日起，现代电影艺术已走过了将近120年的历程。毋庸置疑，在这段历史长河中，法国电影以其独树一帜的风格和辉煌的成就赢得了全球观众的青睐，并且成为法兰西文化不可或缺的一部分。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "VIDÉO · Reportage",
+          "title_zh": "视频 · 二十世纪五十年代",
+          "audio_files": [],
+          "paragraphs": [
+            "Reportage > Dans les années 1950 二十世纪五十年代"
+          ],
+          "items": [],
+          "tips": [
+            "课文《两马力车，雨伞下面的四个轮子》官方中文译文已与第162—163页法语原文逐条对应。"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "032.mp3",
+      "label": "032 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 32 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    },
+    {
+      "file": "Lecon 32.mp3",
+      "label": "本课课文原声",
+      "kind": "课文"
+    }
+  ],
+  "word_audio_map": {
+    "appeler": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 1.51,
+      "end": 2.89,
+      "source": "vocab"
+    },
+    "baguette": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 4.03,
+      "end": 4.99,
+      "source": "vocab"
+    },
+    "camembert": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 6.31,
+      "end": 7.43,
+      "source": "vocab"
+    },
+    "célèbre": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 8.57,
+      "end": 9.41,
+      "source": "vocab"
+    },
+    "champagne": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 10.81,
+      "end": 11.41,
+      "source": "vocab"
+    },
+    "cheval": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 12.47,
+      "end": 14.93,
+      "source": "vocab"
+    },
+    "chevaux": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 12.47,
+      "end": 14.93,
+      "source": "vocab"
+    },
+    "construction": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 14.69,
+      "end": 16.99,
+      "source": "vocab"
+    },
+    "coq": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 17.61,
+      "end": 19.11,
+      "source": "vocab"
+    },
+    "croissant": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 20.27,
+      "end": 21.13,
+      "source": "vocab"
+    },
+    "couture": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 22.45,
+      "end": 23.25,
+      "source": "vocab"
+    },
+    "haute couture": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 24.49,
+      "end": 25.59,
+      "source": "vocab"
+    },
+    "deux-chevaux": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 26.35,
+      "end": 27.87,
+      "source": "vocab"
+    },
+    "fabriquer": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 28.81,
+      "end": 30.07,
+      "source": "vocab"
+    },
+    "finalement": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 30.79,
+      "end": 32.03,
+      "source": "vocab"
+    },
+    "finlande": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 33.09,
+      "end": 34.67,
+      "source": "vocab"
+    },
+    "guerre": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 35.35,
+      "end": 36.43,
+      "source": "vocab"
+    },
+    "*haut": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 37.53,
+      "end": 39.37,
+      "source": "vocab"
+    },
+    "haute": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 37.53,
+      "end": 39.37,
+      "source": "vocab"
+    },
+    "haut": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 37.53,
+      "end": 39.37,
+      "source": "vocab"
+    },
+    "hollande": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 40.57,
+      "end": 41.35,
+      "source": "vocab"
+    },
+    "*hollande": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 40.57,
+      "end": 41.35,
+      "source": "vocab"
+    },
+    "marianne": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 42.51,
+      "end": 44.15,
+      "source": "vocab"
+    },
+    "octobre": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 44.29,
+      "end": 45.79,
+      "source": "vocab"
+    },
+    "parapluie": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 47.03,
+      "end": 48.17,
+      "source": "vocab"
+    },
+    "pays": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 49.17,
+      "end": 49.69,
+      "source": "vocab"
+    },
+    "présenter": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 51.05,
+      "end": 51.89,
+      "source": "vocab"
+    },
+    "roue": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 53.27,
+      "end": 54.23,
+      "source": "vocab"
+    },
+    "septembre": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 55.11,
+      "end": 55.93,
+      "source": "vocab"
+    },
+    "sortir": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 57.23,
+      "end": 57.99,
+      "source": "vocab"
+    },
+    "symbole": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 59.47,
+      "end": 60.33,
+      "source": "vocab"
+    },
+    "taxi": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 61.49,
+      "end": 62.25,
+      "source": "vocab"
+    },
+    "tour": {
+      "track": "Lecon 32 Vocabulaire.mp3",
+      "start": 63.51,
+      "end": 64.11,
+      "source": "vocab"
+    }
+  }
+}

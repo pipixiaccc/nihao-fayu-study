@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L10",
+  "lesson_code": "Leçon 10",
+  "title_fr": "C'est par où ?",
+  "title_zh": "从哪儿走？",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与地图 · Dialogue 1 路线追踪与 P.61 街区地图方位（Dialogue & Plan）",
+      "prompt": "À propos de la demande d'itinéraire vers le musée du Louvre, des choix de transport et de la localisation du Louvre sur le plan de Paris, quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le passant adore le métro ; le monsieur lui conseille de tourner à droite de la rue Scribe dans la rue Auber et indique que, dans la cour du Louvre, le jardin des Tuileries est à gauche et le Louvre à droite.",
+        "Le passant refuse d'abord le métro, le bus et le vélo pour aller à pied au Louvre, mais après avoir entendu le long trajet (boulevard Haussmann, poste, banque, place de l'Opéra, avenue de l'Opéra, rue de Rivoli), il demande finalement où sont les Vélib' ; le Louvre se trouve entre la rue de Rivoli et la Seine, et l'entrée du musée est sous la Pyramide.",
+        "Les Galeries Lafayette se trouvent entre la rue de Rivoli et la Seine, et l'entrée du musée du Louvre se trouve au-dessus du pont.",
+        "Le monsieur dit dès le début que le Louvre est très près à pied ; dans « vous arrivez place de l'Opéra », il faut obligatoirement ajouter « à » devant « place »."
+      ],
+      "answer": 1,
+      "explanation": "逐句核对 P.60 对话与 P.61 地图（Plan）：1）问路人起初表示不喜欢坐地铁（Je n'aime pas le métro.），也不采用公交或公共自行车建议而坚持步行（Non, non. J'y vais à pied.），但听完一长串步行路线后，结尾却反问 Merci, euh... les Vélib', c'est où ?（体现路远后的幽默反转）；2）路线要点：穿过 boulevard Haussmann [bulvaʁ osman]，走对面 rue Scribe，左转（tournez à gauche）进入 rue Auber，经过邮局与银行（la poste et la banque），到达歌剧院广场（vous arrivez place de l'Opéra，注意此处 place 前不加介词 à），沿对面大道（avenue de l'Opéra）直走到头，穿过 rue de Rivoli 进入卢浮宫院内（la cour du Louvre [la kuʁ dy luvʁ]）；3）卢浮宫方位：在地图上位于里沃利街与塞纳河（la Seine [la sɛn]）之间，进院后右手边（à droite）是杜伊勒里公园（le jardin des Tuileries [lə ʒaʁdɛ̃ de tɥilʁi]），左手边（à gauche）是卢浮宫，入口在金字塔下面（sous la Pyramide [su la piʁamid]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · pardon、par où、Vélib'、程度副词 tout 与 jusque + à（Notes 1–3）",
+      "prompt": "Quelle affirmation sur les expressions « pardon », « par où », « Vélib' », « tout droit » et « jusque » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« pardon » sert uniquement à s'excuser d'une faute et jamais à faire répéter ; « par où » s'emploie uniquement pour demander une position fixe.",
+        "« Vélib' » est l'abréviation d'une carte combinée métro-bus mise en place à Paris en juillet 2007.",
+        "Dans « tout droit », « tout » est un adverbe de degré signifiant « très / complètement » (ex. : « Ils sont tout petits. », « Elle est tout étonnée. ») ; « jusque » s'emploie avec « à » pour indiquer une limite (ex. : « jusqu'à Paris », « jusqu'au bout »).",
+        "Dans « tout droit », « tout » est un pronom indéfini ; « jusque » se place directement devant un nom de lieu sans « à » (« *jusque Paris », « *jusque le bout »)."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.60 注释 1–3：1）Note 1：pardon [paʁdɔ̃] 可用于打扰别人（Pardon, je vous dérange ?）、请人帮忙（Pardon, monsieur, passez-moi ce livre-là.）或请人重复（Pardon ? Pouvez-vous répéter votre question ?）；par où [paʁ u] 意为“从什么地方，经过哪儿”（如 Par où comptes-tu passer ?）。2）Note 2：Vélib' = vélos en libre-service à Paris，是巴黎市政府于 2007 年 7 月起设置的公共自行车自助租赁服务。3）Note 3：tout droit [tu dʁwa] 中的 tout [tu] 为程度副词（非代词），用在形容词、过去分词或副词前表“十分，非常，完全”（如 Ils sont tout petits. / Elle est tout étonnée. [ɛl ɛ tut‿etɔne]，遇元音开头时读出联诵 [t]）；jusque [ʒysk] 与介词 à 连用表示空间或时间限度“直到”，如 jusqu'à Paris [ʒyska paʁi]、jusqu'au bout [ʒysko bu]（à + le 缩合为 au，bout 词末 t 不发音）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 · 命令式（L'impératif）构成与 -er 动词 / aller 的 tu 形式去 -s 规则（Grammaire 1 & 练习 3）",
+      "prompt": "Quelle phrase à l'impératif (avec « tu ») donne correctement ces indications : traverser la rue, tourner à gauche, aller tout droit et prendre le bus ?",
+      "prompt_zh": "",
+      "options": [
+        "Traverse la rue, tourne à gauche, va tout droit et prends le bus.",
+        "Traverses la rue, tournes à gauche, vas tout droit et prend le bus.",
+        "Traverse la rue, tournez à gauche, vas tout droit et prends le bus.",
+        "Tu traverse la rue, tourne à gauche, va tout droit et prends le bus."
+      ],
+      "answer": 0,
+      "explanation": "命令式（L'impératif）两大核心铁律：1）命令式句子中绝不出现主语人称代词（排除含 Tu 的选项）；2）动词命令式现在时词形与直陈式现在时相同，但以 -er 结尾的第一组动词以及动词 aller，其第二人称单数（tu）命令式必须去掉直陈式词尾的 -s，即 Traverse（← tu traverses）、tourne（← tu tournes）、va（← tu vas，再如 Entre. / Parle français !），而 vous 形式仍保持 -ez（Traversez / Tournez / Allez）；3）非 -er 结尾动词（如 prendre）在 tu 命令式中保留词尾 -s，写作 prends [pʁɑ̃]（不可写作 *prend）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法与练习 · 第一组动词（-er）tu 命令式去 -s 变位（Entraînez-vous 3）",
+      "prompt": "Conjuguez « tourner » à l'impératif présent (avec « tu ») : Prends la rue Scribe, puis ___ à gauche dans la rue Auber.",
+      "prompt_zh": "",
+      "placeholder": "例如：passe",
+      "acceptable_answers": [
+        "tourne"
+      ],
+      "answer": "tourne",
+      "explanation": "句首命令式 Prends [pʁɑ̃] 为第二人称单数（tu）形式，因此后半句须保持同一人称。动词 tourner [tuʁne] 属于以 -er 结尾的第一组动词，其直陈式现在时为 tu tournes，变为 tu 命令式时必须去掉词尾字母 s，写作 tourne [tuʁn]（注意对比 vous 命令式 Tournez [tuʁne]）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 · 动词 être 与 avoir 的特殊命令式形式（Grammaire 1 续表）",
+      "prompt": "Choisissez la série de phrases à l'impératif (verbes « être » et « avoir ») toutes grammaticalement correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Tu prends la moto : es prudent ! / Bonjour, monsieur : soyez le bienvenu ! / As de la patience ! / Ayez du courage !",
+        "Tu prends la moto : sois prudent ! / Bonjour, monsieur : êtes le bienvenu ! / Aie de la patience ! / Avez du courage !",
+        "Tu prends la moto : soies prudent ! / Bonjour, monsieur : soiez le bienvenu ! / Aies de la patience ! / Aiez du courage !",
+        "Tu prends la moto : sois prudent ! / Bonjour, monsieur : soyez le bienvenu ! / Aie de la patience ! / Ayez du courage !"
+      ],
+      "answer": 3,
+      "explanation": "动词 être 与 avoir 的命令式属于特殊不规则变位（不可直接套用直陈式的 es / êtes / as / avez，也不可拼作 *soies / *aies）：1）être：tu → sois [swa]（Sois prudent ! [swa pʁydɑ̃] 小心点儿！），vous → soyez [swaje]（Soyez le(s) bienvenu(s) ! [swaje lə/le bjɛ̃vny] 欢迎您（你们）！）；2）avoir：tu → aie [ɛ]（Aie de la patience ! [ɛ də la pasjɑ̃s] 耐心点儿！），vous → ayez [ɛje]（部分词典亦记为 [eje]，Ayez du courage ! [ɛje dy kuʁaʒ] 勇敢点儿！）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法与变位 · 动词 prendre 的直陈式现在时变位与发音（Grammaire 2 · Conjugaison）",
+      "prompt": "Choisissez la série de phrases où le verbe « prendre » est correctement conjugué au présent de l'indicatif.",
+      "prompt_zh": "",
+      "options": [
+        "Je prend le bus. / Il prends la rue Scribe. / Nous prenons le métro. / Ils prennent un taxi.",
+        "Je prends le bus. / Il prend la rue Scribe. / Nous prenent le métro. / Ils prenent un taxi.",
+        "Je prends le bus. / Il prend la rue Scribe. / Nous prenons le métro. / Ils prennent un taxi.",
+        "Je prends le bus. / Il prend la rue Scribe. / Nous prennons le métro. / Vous prennez un taxi."
+      ],
+      "answer": 2,
+      "explanation": "动词 prendre [pʁɑ̃dʁ]（搭乘；选取路线；拿）直陈式现在时全变位：je prends [pʁɑ̃]、tu prends [pʁɑ̃]、il/elle prend [pʁɑ̃]、nous prenons [pʁənɔ̃]、vous prenez [pʁəne]、ils/elles prennent [pʁɛn]。三大高频拼写陷阱：1）第三人称单数 il/elle prend 词尾是 d 而非 ds（不可多加 s）；2）nous prenons 与 vous prenez 词干只有单写 n（不可双写为 *prennons / *prennez）；3）第三人称复数 ils/elles prennent 必须双写 n，且元音由 [ə] 变为清晰的 [ɛn] 音。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "语法 · 动词 prendre 第三人称复数现在时变位（Grammaire 2）",
+      "prompt": "Conjuguez « prendre » au présent de l'indicatif : Pour aller au lycée, mes amis ___ le métro.",
+      "prompt_zh": "",
+      "placeholder": "例如：prend",
+      "acceptable_answers": [
+        "prennent"
+      ],
+      "answer": "prennent",
+      "explanation": "主语 mes amis（我的朋友们）对应第三人称复数 ils，动词 prendre 的第三人称复数现在时变位必须双写字母 n，写作 prennent [pʁɛn]（不可漏写一个 n 误作 *prenent）。对比记忆：单数 je/tu prends、il/elle prend 均读作 [pʁɑ̃]，nous prenons [pʁənɔ̃] 与 vous prenez [pʁəne] 为单写 n。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法 · 介词 à 与 de 的缩合冠词（Grammaire 3）",
+      "prompt": "Choisissez la série d'expressions toutes correctes avec les prépositions « à » et « de » + article (« Canada », « bureau », « directeur » : masc. ; « bibliothèque », « rue » : fém. ; « hôtel », « Opéra » : voyelle / h muet ; « États-Unis », « professeurs » : plur.).",
+      "prompt_zh": "",
+      "options": [
+        "aller à le Canada / habiter aux États-Unis / aller à la bibliothèque / travailler à l'hôtel / le bureau du directeur / la place de l'Opéra / au coin de la rue / les livres des professeurs",
+        "aller au Canada / habiter aux États-Unis / aller à la bibliothèque / travailler à l'hôtel / le bureau du directeur / la place de l'Opéra / au coin de la rue / les livres des professeurs",
+        "aller au Canada / habiter à les États-Unis / aller à la bibliothèque / travailler au hôtel / le bureau de le directeur / la place du Opéra / au coin de la rue / les livres des professeurs",
+        "aller au Canada / habiter aux États-Unis / aller à l'bibliothèque / travailler à l'hôtel / le bureau du directeur / la place de l'Opéra / au coin du rue / les livres de les professeurs"
+      ],
+      "answer": 1,
+      "explanation": "介词 à 与 de 遇定冠词的四条缩合铁律：1）à + le → au [o]（au Canada），à + les → aux [o]（aux États-Unis [ozetazyni]，须联诵 [z] 音），而 à + la（à la bibliothèque）与 à + l'（à l'hôtel [a lotɛl]）不缩合；2）de + le → du [dy]（du directeur），de + les → des [de]（des professeurs），而 de + la（de la rue）与 de + l'（de l'Opéra）不缩合。复习第 2 课：以辅音开头的阳性单数国名用 au（au Canada），阴性单数国名及以元音开头的阳性单数国名用 en（en France / en Iran），复数国名用 aux（aux États-Unis）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语法 · 副代词 y 的替代功能与否定句语序（Grammaire 5 & Entraînez-vous 4）",
+      "prompt": "Complétez avec le pronom adverbial remplaçant « en banlieue » : – Vous habitez en banlieue ? – Non, je n'___ habite pas.",
+      "prompt_zh": "",
+      "placeholder": "例如：le",
+      "acceptable_answers": [
+        "y"
+      ],
+      "answer": "y",
+      "explanation": "本句改编自 P.62 语法 5 例句（– Vous habitez en banlieue [bɑ̃ljø] ? – Oui, j'y habite.）。副代词 y [i] 用来代替由 à、dans、en 等介词引导的地点状语，固定置于相关动词之前；在否定句中，ne... pas 位于“y + 动词”的两边，且 ne 在 y 前省音为 n'（如 je n'y habite pas [ʒə ni abit pa]、Il n'y a pas de métro près de chez moi.）。在肯定句中，je 在 y 前同样省音为 j'（J'y vais à pied. [ʒi vɛ a pje]）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "语法 · 交通方式介词 à 与 en 的搭配规则（Grammaire 4 & Communiquez 5）",
+      "prompt": "Choisissez la série de phrases où toutes les prépositions devant les moyens de transport sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "J'y vais en pied, à vélo ou en taxi. / Tu vas au travail à métro ou en voiture ?",
+        "J'y vais à pied, à cheval ou en bus. / Tu vas au travail à voiture, à taxi ou à train ?",
+        "J'y vais à pied, à moto ou en cheval. / Tu vas au travail à bus, à train ou en rollers ?",
+        "J'y vais à pied, à vélo ou à moto. / Tu vas au travail en bus, en métro, en voiture ou en rollers ?"
+      ],
+      "answer": 3,
+      "explanation": "本课 P.62 交通方式介词搭配对照：1）使用介词 à [a]：步行与骑跨类交通方式——à pied [a pje]（注意 pied 为单数且词末 d 不发音）、à vélo [a velo]、à bicyclette [a bisiklɛt]、à moto [a mɔto]、à cheval [a ʃval]；2）使用介词 en [ɑ̃]：乘坐在内部空间中的交通工具及轮滑——en voiture [ɑ̃ vwatyʁ]、en bus [ɑ̃ bys]、en taxi [ɑ̃ taksi]、en métro [ɑ̃ metʁo]、en train [ɑ̃ tʁɛ̃]、en avion [ɑ̃navjɔ̃]、en bateau [ɑ̃ bato]、en rollers [ɑ̃ ʁɔlœʁ]（切勿把 en rollers 错写或误记忆成与骑车同一类的 à，也不得说 *en pied、*à métro、*à voiture）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "学会说与副代词 · 问路、指路、交通表达与肯定命令式 Allez-y（Savoir dire & Grammaire 5）",
+      "prompt": "Quel dialogue de demande et d'indication d'itinéraire est entièrement correct ?",
+      "prompt_zh": "",
+      "options": [
+        "– Pour aller à la gare, s'il vous plaît ? – C'est loin ! Allez-y en métro ou prenez l'avenue en face de vous et continuez tout droit.",
+        "– Pour aller à la gare, s'il vous plaît ? – C'est par là ! Y allez en métro : je vais y à pied aussi.",
+        "– Pardon, madame, je cherche à la poste. – Allez tout droit : c'est au bout du rue, à droite.",
+        "– Tu vas au lycée comment ? – Oui, j'y vais en métro ! – Le musée du Louvre, c'est où par ?"
+      ],
+      "answer": 0,
+      "explanation": "逐项核对《Savoir dire》高频句型与副代词 y 语序：1）问路三句式：Le musée du Louvre, c'est par où ?（不可颠倒为 *c'est où par ?）、Pour aller à la gare, s'il vous plaît ? [puʁ ale a la ɡaʁ, sil vu plɛ]、Pardon, madame, je cherche la poste.（chercher 为直接及物动词，直接接 la poste，不加介词 à）；2）指路句型：C'est par là / au bout de la rue [o bu də la ʁy]（rue 为阴性，用 de la 而非 *du）/ à droite、Allez tout droit. / Continuez tout droit.、Prenez l'avenue en face de vous.；3）副代词 y 位置差异：在肯定命令式中，y 必须置于动词之后并用连字符连接，即 Allez-y en métro. [alezi ɑ̃ metʁo]（读出联诵 [z]，不可说 *Y allez）；在陈述句中则置于动词前（J'y vais à pied.，不可说 *je vais y）。此外，Tu vas au lycée comment ? 询问方式（“怎么去”），不能用 Oui 回答。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇与语音 · 本课核心名词词性、词义辨析与特殊读音规则（Vocabulaire）",
+      "prompt": "Quelle affirmation sur le genre, le sens et la prononciation des mots de vocabulaire liés à la ville et aux transports est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« musée » est un nom féminin (« une musée »), le « s » final de « bus » est muet ([by]), et le « d » final de « pied » se prononce.",
+        "Dans « direct » au masculin, « ct » est muet ([diʁɛ]) ; « travail » se prononce [tʁaval] ; « rollers » est un nom féminin singulier.",
+        "« musée », « opéra » et « pont » sont masculins ; « poste », « place » et « ligne » sont féminins ; le « s » final de « bus » se prononce ([bys]), tandis que le « d » de « pied » ([pje]) et le « t » de « pont » ([pɔ̃]) sont muets.",
+        "« sûr » dans « bien sûr » a la même orthographe et le même sens que la préposition « sur » ; « loin » se prononce [lɔ̃] et le « e » final de « jusque » se prononce [ə]."
+      ],
+      "answer": 2,
+      "explanation": "本课《词汇表》三大高频考点汇总：1）易错词性陷阱：musée [myze]（博物馆）、opéra [ɔpeʁa]（歌剧院）、pont [pɔ̃]（桥）、jardin [ʒaʁdɛ̃]（公园）、travail [tʁavaj]（工作）均为阳性名词（n.m.，尤其 musée 虽以 -e 结尾仍为阳性），rollers [ʁɔlœʁ] 为阳性复数名词（n.m.pl.）；poste [pɔst]（邮局）、place [plas]（广场）、ligne [liɲ]（线路）、banque [bɑ̃k]（银行）、voiture [vwatyʁ]（汽车）、moto [mɔto]（摩托车）均为阴性名词（n.f.）；2）特殊拼读规律：bus [bys] 词末字母 s 必须发 [s] 音；direct [diʁɛkt] 词末 ct 须发音；travail 中 -ail 发 [aj]；ligne 中 gn 发硬腭鼻音 [ɲ]；而 pied [pje]、pont [pɔ̃] 与 droit [dʁwa] 的词末辅音 d / t 均不发音；3）重音符号与长相近词区分：bien sûr [bjɛ̃ syʁ]（当然）中的 sûr 带长音符（意为“确定的”），不同于第 5 课介词 sur [syʁ]（在……上）；loin [lwɛ̃]（远）读作 [lwɛ̃]，jusque [ʒysk] 词末 e 不发音。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "语音辨音 · 联诵（liaison）与连音（enchaînement）分辨（045.mp3 · Prononcez）",
+      "prompt": "Écoutez la phrase. Quelle proposition indique exactement la phrase entendue et ses liaisons ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "045.mp3",
+        "start": 33.4,
+        "end": 35.65
+      },
+      "transcript": "Ils entrent dans un hôtel.",
+      "options": [
+        "« Ils entrent dans un hôtel. » - 3 liaisons : Ils_entrent ([z]), dans_un ([z]) et un_hôtel ([n]).",
+        "« Il entre dans un hôtel. » - Un seul enchaînement dans « Il_entre », sans autre liaison.",
+        "« Ils entrent dans un hôtel. » - Ce sont 3 enchaînements consonantiques, car le « s » final de « ils » et « dans » se prononce toujours [s].",
+        "« Elles entrent dans un hôtel. » - Pas de liaison entre « un » et « hôtel » car le « h » est aspiré."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 “Ils entrent dans un hôtel.” [ilzɑ̃tʁ dɑ̃zœ̃notɛl]（他们走进一家旅馆）。全句包含三处典型的联诵（liaison）：1）Ils‿entrent（ils 词末原本不发音的 s 遇元音开头的 entrent 联诵读作 [z]）；2）dans‿un（dans 词末原本不发音的 s 遇元音 un 联诵读作 [z]）；3）un‿hôtel（hôtel 词首为哑音 h，故 un 词尾鼻化后联诵读出 [n] 音）。对比本课 P.63 语音规律：将“原本不发音的词末辅音”在元音/哑音 h 前读出并拼合叫联诵（如 vous‿êtes、elles‿ont des‿euros）；将“本身就发音的词末辅音”顺势带入下一元音音节叫辅音连音（enchaînement，如 elle‿a [ɛla]、elle‿habite au troisième‿étage [ɛlabit o tʁwazjɛmetaʒ]）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 问路、距离判断、路线指引与步行确认（043.mp3 · Communiquez 5）",
+      "prompt": "Écoutez le dialogue. Où veut aller cette personne et quel est l'itinéraire indiqué ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "043.mp3",
+        "start": 8.05,
+        "end": 20.65
+      },
+      "transcript": "– Pardon, madame, je cherche la poste, s'il vous plaît. – Oh, ce n'est pas loin. Vous prenez la première à gauche, vous allez tout droit et c'est au bout de la rue, sur la place. – J'y vais à pied ? – Oui, bien sûr.",
+      "options": [
+        "Elle cherche la gare ; c'est très loin et il faut y aller en métro ou en taxi.",
+        "Elle cherche la poste ; ce n'est pas loin : première rue à gauche, tout droit jusqu'au bout sur la place, et on peut y aller à pied.",
+        "Elle cherche la banque ; ce n'est pas loin : première rue à droite, en face de la place.",
+        "Elle cherche la poste ; c'est trop loin pour y aller à pied, il faut aller tout droit puis tourner à droite."
+      ],
+      "answer": 1,
+      "explanation": "录音逐句解码：1）问路人客气地用 P.62《Savoir dire》句型询问邮局：“Pardon, madame, je cherche la poste, s'il vous plaît.” [ʒə ʃɛʁʃ la pɔst]；2）女士表示不远：“Oh, ce n'est pas loin.” [sə nɛ pa lwɛ̃]；3）指路关键三步：“Vous prenez la première à gauche”（在第一个路口左转）、“vous allez tout droit”（一直向前走）、“et c'est au bout de la rue, sur la place.”（就在街尽头的广场上 [o bu də la ʁy, syʁ la plas]）；4）问路人用副代词 y 确认“我走着去吗？”（J'y vais à pied ? [ʒi vɛ a pje]），女士肯定答复“Oui, bien sûr.” [wi, bjɛ̃ syʁ]（是的，当然可以）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 目的地确认、交通方式取舍与建议（044.mp3 · Communiquez 5）",
+      "prompt": "Écoutez le dialogue. Où vont les deux amis et quel moyen de transport choisissent-ils ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "044.mp3",
+        "start": 7.0,
+        "end": 23.0
+      },
+      "transcript": "– Salut Tristan, tu vas où ? – Au lycée. – Ah ! moi aussi. Tu y vas comment, toi ? À vélo ? – Non, non, en métro. – Ah bon ? Tu ne prends pas le bus ? C'est direct ? – Ah non ! C'est long en bus. – Bon, d'accord. Prenons le métro.",
+      "options": [
+        "Ils vont tous les deux à la gare ; Tristan veut y aller à vélo, mais son ami trouve ça dangereux.",
+        "Ils vont tous les deux au musée ; Tristan prend le métro, mais son ami préfère le bus direct.",
+        "Seul Tristan va au lycée ; d'habitude il prend son vélo, mais aujourd'hui il y va à pied.",
+        "Ils vont tous les deux au lycée ; même si le bus est direct, Tristan trouve que c'est trop long, alors ils prennent le métro ensemble."
+      ],
+      "answer": 3,
+      "explanation": "录音逐句解码：1）目的地确认：“– Salut Tristan, tu vas où ? – Au lycée. – Ah ! moi aussi.”（两人都去高中 au lycée [o lise]）；2）交通方式试探：“Tu y vas comment, toi ? À vélo ? – Non, non, en métro.”（询问去那儿的方式，否定 à vélo，选择 en métro）；3）排除公交车：“– Ah bon ? Tu ne prends pas le bus ? C'est direct ? – Ah non ! C'est long en bus.”（虽然公交车是直达的 direct [diʁɛkt]，但 Tristan 表示坐公交太费时间——注意辨听 long [lɔ̃]“漫长的、耗时的”与本课词 loin [lwɛ̃]“遥远的”）；4）最终决定：“Bon, d'accord. Prenons le métro.”（动词 prendre 的第一人称复数命令式 Prenons [pʁənɔ̃]，“好吧，我们一起坐地铁吧”）。"
+    }
+  ]
+}

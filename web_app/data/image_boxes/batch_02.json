@@ -1,0 +1,42 @@
+[
+  {
+    "lesson_id": "L0-3",
+    "book_page": 14,
+    "pdf_page": 22,
+    "anchor": "Qu'est-ce que c'est",
+    "caption": "看图读单词（5张插图：un lapin, un chien, un éléphant, un papillon, une montagne）",
+    "box": {"ymin": 762, "xmin": 120, "ymax": 880, "xmax": 930}
+  },
+  {
+    "lesson_id": "L0-3",
+    "book_page": 15,
+    "pdf_page": 23,
+    "anchor": "Qu'est-ce que c'est",
+    "caption": "看图读单词（续，5张插图：un bonbon, une voiture, un parapluie, le soleil, un avion）",
+    "box": {"ymin": 78, "xmin": 124, "ymax": 195, "xmax": 925}
+  },
+  {
+    "lesson_id": "L0-4",
+    "book_page": 17,
+    "pdf_page": 25,
+    "anchor": "Qu'est-ce que c'est",
+    "caption": "看图读单词（10张插图：un arbre, un crabe, un tigre, une agrafeuse, une flèche, un bras, un professeur, un blouson, un dragon, une règle）",
+    "box": {"ymin": 472, "xmin": 132, "ymax": 724, "xmax": 928}
+  },
+  {
+    "lesson_id": "L01",
+    "book_page": 23,
+    "pdf_page": 31,
+    "anchor": "Jeu",
+    "caption": "猜词填空字谜方格图（FRANÇAIS）",
+    "box": {"ymin": 416, "xmin": 85, "ymax": 572, "xmax": 402}
+  },
+  {
+    "lesson_id": "L02",
+    "book_page": 24,
+    "pdf_page": 32,
+    "anchor": "Dialogue 1",
+    "caption": "场景照片：三名大学生在广场草地上交谈",
+    "box": {"ymin": 175, "xmin": 313, "ymax": 438, "xmax": 1000}
+  }
+]

@@ -1,0 +1,1131 @@
+{
+  "id": "AX1",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Annexes",
+  "unit_zh": "附录",
+  "code": "Vocabulaire thématique",
+  "title_fr": "Vocabulaire thématique",
+  "title_zh": "主题词汇表",
+  "book_pages": [
+    187,
+    191
+  ],
+  "page_images": [
+    {
+      "book_page": 187,
+      "pdf_page": 195,
+      "label": "P.187"
+    },
+    {
+      "book_page": 188,
+      "pdf_page": 196,
+      "label": "P.188"
+    },
+    {
+      "book_page": 189,
+      "pdf_page": 197,
+      "label": "P.189"
+    },
+    {
+      "book_page": 190,
+      "pdf_page": 198,
+      "label": "P.190"
+    },
+    {
+      "book_page": 191,
+      "pdf_page": 199,
+      "label": "P.191"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 187,
+      "pdf_page": 195,
+      "label": "P.187 · 主题词汇表 (Unité 1 – Unité 2)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "Vocabulaire thématique — UNITÉ 1",
+          "title_zh": "主题词汇表 — 第1单元",
+          "audio_files": [],
+          "paragraphs": [
+            "这里列出的是各个单元所涉及的主题领域在A1级别中最为常用的词汇。"
+          ],
+          "items": [
+            {
+              "num": "",
+              "fr": "ACTIVITÉS",
+              "zh": "职业活动",
+              "subitems": [
+                "une profession",
+                "un(e) assistant(e)",
+                "un(e) boulanger/boulangère",
+                "un(e) dentiste",
+                "un(e) directeur/directrice",
+                "un(e) étudiant(e)",
+                "un(e) photographe",
+                "un professeur",
+                "un(e) secrétaire",
+                "un(e) serveur/serveuse"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "ALIMENTATION",
+              "zh": "食品与饮品",
+              "subitems": [
+                "un café",
+                "un thé"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "CARACTÉRISATION",
+              "zh": "特点描绘",
+              "subitems": [
+                "un bébé",
+                "un garçon – une fille",
+                "un homme – une femme",
+                "un nom",
+                "un prénom",
+                "allemand(e)",
+                "belge",
+                "chinois(e)",
+                "espagnol(e)",
+                "français(e)",
+                "guyanais(e)",
+                "italien(ne)",
+                "japonais(e)",
+                "polonais(e)",
+                "québécois(e)",
+                "sénégalais(e)",
+                "sympa",
+                "bien"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "FAMILLE",
+              "zh": "家人",
+              "subitems": [
+                "un frère – une sœur",
+                "un mari – une femme",
+                "un père – une mère"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "LOCALISATION",
+              "zh": "地点",
+              "subitems": [
+                "une adresse",
+                "un bar",
+                "un bureau",
+                "une chambre d'hôtel",
+                "un club",
+                "une rue"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "OBJETS",
+              "zh": "物品",
+              "subitems": [
+                "un badge",
+                "une carte de visite",
+                "une clé",
+                "une photo(graphie)",
+                "un téléphone"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "RELATIONS ET COMMUNICATION",
+              "zh": "关系与交际",
+              "subitems": [
+                "un(e) ami(e)",
+                "un(e) correspondant(e)",
+                "un cours",
+                "un e-mail",
+                "un numéro (de téléphone)",
+                "un rendez-vous",
+                "un(e) voisin(e)"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "RELATIONS SOCIALES ET POLITESSE",
+              "zh": "社会关系与礼节",
+              "subitems": [
+                "à bientôt",
+                "au revoir/salut",
+                "bonjour/salut",
+                "bonne journée",
+                "bonne nuit",
+                "madame – monsieur",
+                "merci",
+                "pardon",
+                "s'il vous plaît"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "SPORTS ET LOISIRS",
+              "zh": "体育运动与休闲",
+              "subitems": [
+                "le cinéma",
+                "la danse",
+                "le football",
+                "le golf",
+                "la lecture",
+                "la littérature",
+                "la musique classique",
+                "la nature",
+                "le rap",
+                "le rock",
+                "le volley-ball"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "TEMPS ET DURÉE",
+              "zh": "时点与时长",
+              "subitems": [
+                "un âge",
+                "un an",
+                "maintenant"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "QUANTITÉ ET FRÉQUENCE",
+              "zh": "数量和频率",
+              "subitems": [
+                "beaucoup",
+                "(un) peu",
+                "souvent"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 2",
+          "title_zh": "第2单元",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "ACTIVITÉS",
+              "zh": "职业活动",
+              "subitems": [
+                "un(e) artiste",
+                "un écrivain",
+                "un(e) musicien(ne)",
+                "un peintre",
+                "un poète",
+                "un sculpteur"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "ACHATS",
+              "zh": "购物",
+              "subitems": [
+                "une boutique",
+                "un euro",
+                "un prix",
+                "coûter"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "CARACTÉRISATION",
+              "zh": "特点描绘",
+              "subitems": [
+                "une couleur",
+                "blanc(he)",
+                "bleu(e)",
+                "blond(e)",
+                "brun(e)",
+                "cher/chère",
+                "grand(e) ≠ petit(e)",
+                "gris(e)",
+                "jaune",
+                "joli(e)",
+                "noir(e)",
+                "rouge",
+                "vert(e)"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "LOCALISATION",
+              "zh": "地点定位",
+              "subitems": [
+                "à côté (de)",
+                "à droite (de)",
+                "à gauche (de)",
+                "au dessous (de) ≠ au dessus (de)"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 188,
+      "pdf_page": 196,
+      "label": "P.188 · 主题词汇表 (Unité 2 – Unité 4)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 2 (suite)",
+          "title_zh": "第2单元（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "LOCALISATION (suite)",
+              "zh": "地点定位（续）",
+              "subitems": [
+                "contre",
+                "dans",
+                "devant ≠ derrière",
+                "entre",
+                "sous ≠ sur"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "LOGEMENT",
+              "zh": "住房",
+              "subitems": [
+                "une fenêtre",
+                "un mur",
+                "une pièce",
+                "une porte"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "OBJETS ET MEUBLES",
+              "zh": "物品与家具",
+              "subitems": [
+                "une affiche",
+                "une assiette",
+                "une chaise",
+                "une étagère",
+                "un fauteuil",
+                "un livre",
+                "un meuble",
+                "un ordinateur",
+                "une table",
+                "un tableau",
+                "un vase",
+                "un verre"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "VÊTEMENTS ET ACCESSOIRES",
+              "zh": "服装与配饰",
+              "subitems": [
+                "des baskets (f.)",
+                "un blouson",
+                "un chapeau",
+                "des chaussures (f.)",
+                "une chemise",
+                "un jean",
+                "des lunettes (f.)",
+                "un manteau",
+                "un pantalon",
+                "un pull(-over)",
+                "une robe",
+                "un sac",
+                "une taille (de vêtement)",
+                "un tee-shirt"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 3",
+          "title_zh": "第3单元",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "ARTS ET SCIENCES",
+              "zh": "艺术与科学",
+              "subitems": [
+                "l'archéologie (f.)",
+                "l'art contemporain (m.)",
+                "l'histoire (f.)"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "CARACTÉRISATION",
+              "zh": "特点描绘",
+              "subitems": [
+                "ancien(ne) ≠ récent(e)",
+                "calme ≠ bruyant(e)",
+                "clair(e) ≠ sombre",
+                "gratuit(e)",
+                "intéressant(e)",
+                "premier/première ≠ dernier/dernière"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "DÉPLACEMENTS",
+              "zh": "出行",
+              "subitems": [
+                "un avion",
+                "un bateau",
+                "un billet (de train/d'avion)",
+                "un bus",
+                "un chemin",
+                "l'est (m.)",
+                "un kilomètre",
+                "une ligne (de bus/métro)",
+                "un métro",
+                "une moto",
+                "le nord",
+                "l'ouest (m.)",
+                "(à) pied",
+                "un plan",
+                "des rollers (m.)",
+                "le sud",
+                "un TGV",
+                "un train",
+                "un vélo",
+                "une voiture"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "LIEUX",
+              "zh": "地点",
+              "subitems": [
+                "une avenue",
+                "une banque",
+                "une bibliothèque",
+                "un boulevard",
+                "une cour",
+                "une école",
+                "une gare",
+                "un hôtel",
+                "un jardin",
+                "un magasin",
+                "un musée",
+                "une place",
+                "un pont",
+                "un port",
+                "une poste",
+                "une prison",
+                "un quai",
+                "un quartier",
+                "un restaurant"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "LOGEMENT",
+              "zh": "住房",
+              "subitems": [
+                "une agence immobilière",
+                "l'air conditionné (m.)",
+                "une annonce immobilière",
+                "un appartement",
+                "un ascenseur",
+                "un couloir",
+                "une cuisine",
+                "une douche",
+                "une entrée",
+                "un étage",
+                "un immeuble",
+                "un mètre carré",
+                "un parking",
+                "un placard",
+                "un plan",
+                "un rez-de-chaussée",
+                "une salle de bains",
+                "un salon",
+                "une télévision",
+                "une terrasse",
+                "des toilettes (f.)",
+                "louer"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "VOYAGE",
+              "zh": "旅行",
+              "subitems": [
+                "un aéroport",
+                "une agence de voyages",
+                "une carte",
+                "une carte postale",
+                "un château",
+                "un circuit",
+                "une destination",
+                "un hélicoptère",
+                "une île",
+                "la mer",
+                "la montagne",
+                "un office de tourisme",
+                "une piscine",
+                "une plage",
+                "la réception (d'un hôtel)",
+                "un week-end"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 4",
+          "title_zh": "第4单元",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "ACTIVITÉS QUOTIDIENNES",
+              "zh": "日常活动",
+              "subitems": [
+                "un déjeuner",
+                "un petit déjeuner",
+                "se coucher",
+                "se détendre",
+                "dormir",
+                "écouter (de la musique)",
+                "écrire (à)",
+                "faire le ménage",
+                "faire les courses",
+                "faire sa toilette",
+                "s'habiller",
+                "jouer (à)",
+                "se laver",
+                "se lever",
+                "lire",
+                "prendre un repas"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 189,
+      "pdf_page": 197,
+      "label": "P.189 · 主题词汇表 (Unité 4 – Unité 6)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 4 (suite)",
+          "title_zh": "第4单元（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "ACTIVITÉS QUOTIDIENNES (suite)",
+              "zh": "日常活动（续）",
+              "subitems": [
+                "se préparer",
+                "se reposer",
+                "travailler"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "ALIMENTATION",
+              "zh": "食品与饮品",
+              "subitems": [
+                "des céréales (f.)",
+                "un fruit",
+                "un jus d'orange",
+                "un yaourt"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "DÉPLACEMENTS",
+              "zh": "出行",
+              "subitems": [
+                "un aller simple",
+                "un aller-retour",
+                "un départ",
+                "une deuxième classe",
+                "une voie",
+                "complet/complète"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "PROFESSIONS",
+              "zh": "职业",
+              "subitems": [
+                "un(e) acteur/actrice",
+                "un docteur",
+                "un(e) employé(e)",
+                "un(e) informaticien(ne)",
+                "un(e) vendeur/vendeuse"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "SPORTS ET LOISIRS",
+              "zh": "体育运动与休闲",
+              "subitems": [
+                "l'athlétisme (m.)",
+                "(aller en) boîte",
+                "(aller à) la campagne",
+                "un(e) champion(ne)",
+                "un footing",
+                "la gymnastique",
+                "la natation",
+                "le ski",
+                "le tennis",
+                "les vacances",
+                "s'entraîner",
+                "jouer aux cartes",
+                "jouer de la guitare",
+                "nager"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "TEMPS ET DURÉE",
+              "zh": "时点与时长",
+              "subitems": [
+                "un après-midi",
+                "une heure",
+                "un horaire",
+                "une journée",
+                "midi",
+                "une nuit",
+                "une pendule",
+                "un soir",
+                "tard ≠ tôt"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 5",
+          "title_zh": "第5单元",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "ACTIVITÉS QUOTIDIENNES",
+              "zh": "日常活动",
+              "subitems": [
+                "acheter",
+                "boire",
+                "déjeuner",
+                "dîner",
+                "faire les magasins",
+                "manger",
+                "marcher",
+                "téléphoner"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "ALIMENTATION",
+              "zh": "食品与饮品",
+              "subitems": [
+                "le beurre",
+                "le cidre",
+                "le Coca",
+                "la confiture",
+                "une crêpe",
+                "un dessert",
+                "un dîner",
+                "l'eau (minérale) (f.)",
+                "la farine",
+                "le fromage",
+                "un gâteau",
+                "le lait",
+                "un légume",
+                "une liste (de courses)",
+                "un œuf",
+                "le pain",
+                "des pâtes (f.)",
+                "le poisson",
+                "une pomme de terre",
+                "un repas",
+                "le riz",
+                "la salade",
+                "le sucre",
+                "la viande",
+                "le vin"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "CARACTÉRISATION",
+              "zh": "特点描绘",
+              "subitems": [
+                "beau, bel, belle",
+                "bon(ne)",
+                "excellent(e)",
+                "magnifique",
+                "romantique"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "FÊTES ET SORTIES",
+              "zh": "节日与外出",
+              "subitems": [
+                "un cadeau",
+                "la Chandeleur",
+                "un feu d'artifice",
+                "un groupe (de musique)",
+                "un mariage",
+                "Noël",
+                "le nouvel an",
+                "une soirée"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "LIEUX",
+              "zh": "地点",
+              "subitems": [
+                "une fac(ulté)",
+                "un parc",
+                "une pâtisserie"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "QUANTITÉS",
+              "zh": "数量",
+              "subitems": [
+                "une bouteille (de)",
+                "un gramme",
+                "un kilo(gramme)",
+                "un litre",
+                "une livre"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "TEMPS ET DURÉE",
+              "zh": "时点与时长",
+              "subitems": [
+                "une minute",
+                "un souvenir",
+                "hier/aujourd'hui/demain",
+                "la semaine dernière/cette semaine/la semaine prochaine",
+                "le mois dernier/ce mois-ci/le mois prochain",
+                "l'année dernière/cette année/l'année prochaine"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 6",
+          "title_zh": "第6单元",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "ACTIVITÉS ET RELATIONS PROFESSIONNELLES",
+              "zh": "职场活动与关系",
+              "subitems": [
+                "une (petite) annonce",
+                "un(e) candidat(e)",
+                "un(e) client(e)",
+                "un(e) collègue",
+                "une entreprise",
+                "un entretien",
+                "une expérience (professionnelle)",
+                "le matériel informatique",
+                "un médecin",
+                "un(e) réceptionniste",
+                "(partir à) la retraite"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 190,
+      "pdf_page": 198,
+      "label": "P.190 · 主题词汇表 (Unité 6 – Unité 9)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 6 (suite)",
+          "title_zh": "第6单元（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "ALIMENTATION",
+              "zh": "食品与饮品",
+              "subitems": [
+                "le chocolat",
+                "un plat",
+                "un régime"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "CARACTÉRISATION",
+              "zh": "特点描绘",
+              "subitems": [
+                "un point fort/faible",
+                "court(e)",
+                "dynamique",
+                "familier/familière",
+                "idéal(e)",
+                "important(e)",
+                "interdit(e)",
+                "original(e)",
+                "possible",
+                "privé(e)",
+                "souriant(e)"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "COMMUNICATION",
+              "zh": "交际",
+              "subitems": [
+                "une lettre",
+                "un (téléphone) portable"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "PARTIES DU CORPS",
+              "zh": "身体部位",
+              "subitems": [
+                "un cheveu, des cheveux",
+                "un œil, des yeux"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 7",
+          "title_zh": "第7单元",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "CARACTÉRISATION",
+              "zh": "特点描绘",
+              "subitems": [
+                "un avantage ≠ un inconvénient",
+                "culturel(le)",
+                "fatigué(e)",
+                "ouvert(e)",
+                "pratique",
+                "sportif/sportive",
+                "super",
+                "tranquille"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "GOÛTS ET LOISIRS",
+              "zh": "喜好与休闲",
+              "subitems": [
+                "une discothèque",
+                "un journal",
+                "un magazine",
+                "l'opéra (m.)",
+                "adorer ≠ détester",
+                "aller sur Internet",
+                "s'amuser à",
+                "se baigner",
+                "s'ennuyer",
+                "préférer",
+                "regarder la télévision"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "MOIS DE L'ANNÉE",
+              "zh": "月份",
+              "subitems": [
+                "janvier",
+                "février",
+                "mars",
+                "avril",
+                "mai",
+                "juin",
+                "juillet",
+                "août",
+                "septembre",
+                "octobre",
+                "novembre",
+                "décembre"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "OPINION",
+              "zh": "舆论",
+              "subitems": [
+                "une enquête",
+                "une opinion",
+                "un point de vue",
+                "un questionnaire"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "QUANTITÉ",
+              "zh": "数量",
+              "subitems": [
+                "assez (de)",
+                "beaucoup (de)",
+                "un peu (de)",
+                "trop (de)"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "RELATIONS",
+              "zh": "人际关系",
+              "subitems": [
+                "un couple",
+                "ensemble",
+                "le monde (= les gens)"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "VACANCES ET ENVIRONNEMENT",
+              "zh": "假期与环境",
+              "subitems": [
+                "le camping",
+                "un espace vert",
+                "l'étranger (masc.)",
+                "une location",
+                "la pollution",
+                "une résidence secondaire",
+                "le soleil"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 8",
+          "title_zh": "第8单元",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "CARACTÉRISATION",
+              "zh": "特点描绘",
+              "subitems": [
+                "amoureux/amoureuse",
+                "célèbre",
+                "heureux/heureuse",
+                "malade",
+                "neuf/neuve",
+                "terrible",
+                "terrifié(e)"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "MÉDIAS ET COMMUNICATION",
+              "zh": "传媒与交际",
+              "subitems": [
+                "un article (de journal)",
+                "un fait divers",
+                "une interview",
+                "un(e) journaliste",
+                "une radio",
+                "un reportage",
+                "un témoignage",
+                "un texte"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "SPORTS ET LOISIRS",
+              "zh": "体育运动与休闲",
+              "subitems": [
+                "un album (de musique)",
+                "le basket",
+                "une chanson",
+                "un(e) fan",
+                "le slam"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "SYMBOLES FRANÇAIS",
+              "zh": "法国的象征",
+              "subitems": [
+                "une baguette",
+                "un camembert",
+                "le champagne",
+                "un coq",
+                "un croissant",
+                "la haute couture"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "TEMPS ET DURÉE",
+              "zh": "时点与时长",
+              "subitems": [
+                "l'enfance (f.)",
+                "une époque"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "TRANSPORTS",
+              "zh": "交通",
+              "subitems": [
+                "un accident",
+                "une autoroute",
+                "un(e) blessé(e)",
+                "un camion",
+                "une route",
+                "rouler"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 9",
+          "title_zh": "第9单元",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "CARACTÉRISATION",
+              "zh": "特点描绘",
+              "subitems": [
+                "certain(e)",
+                "facile",
+                "fantastique",
+                "probable",
+                "sûr(e)"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 191,
+      "pdf_page": 199,
+      "label": "P.191 · 主题词汇表 (Unité 9)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "UNITÉ 9 (suite)",
+          "title_zh": "第9单元（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "LOGEMENT",
+              "zh": "住房",
+              "subitems": [
+                "une cheminée",
+                "la peinture",
+                "faire des travaux"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "MÉTÉO",
+              "zh": "气象",
+              "subitems": [
+                "un bulletin météo",
+                "un degré",
+                "un nuage",
+                "un parapluie",
+                "la pluie",
+                "une prévision météorologique",
+                "la température",
+                "le temps",
+                "briller",
+                "faire beau/chaud/froid"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "TEMPS ET DURÉE",
+              "zh": "时点与时长",
+              "subitems": [
+                "l'avenir (m.)",
+                "un projet",
+                "d'abord",
+                "bientôt",
+                "longtemps",
+                "tout de suite"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [],
+  "word_audio_map": {}
+}

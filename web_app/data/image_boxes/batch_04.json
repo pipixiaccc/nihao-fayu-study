@@ -1,0 +1,82 @@
+[
+  {
+    "lesson_id": "L04",
+    "book_page": 33,
+    "pdf_page": 41,
+    "anchor": "Messages",
+    "caption": "笔友网页信息（玛丽昂、波丽娜、桑德罗照片与个人简介）",
+    "box": {"ymin": 95, "xmin": 0, "ymax": 665, "xmax": 995}
+  },
+  {
+    "lesson_id": "L04",
+    "book_page": 35,
+    "pdf_page": 43,
+    "anchor": "La Francophonie",
+    "caption": "第13届法语国家组织首脑峰会（2010蒙特勒）徽标",
+    "box": {"ymin": 268, "xmin": 386, "ymax": 492, "xmax": 596}
+  },
+  {
+    "lesson_id": "L04",
+    "book_page": 35,
+    "pdf_page": 43,
+    "anchor": "VIDÉO",
+    "caption": "视频报道插图：巴黎风光（3张照片）",
+    "box": {"ymin": 805, "xmin": 485, "ymax": 955, "xmax": 1000}
+  },
+  {
+    "lesson_id": "SF1",
+    "book_page": 36,
+    "pdf_page": 44,
+    "anchor": "Bingo-Bingo",
+    "caption": "大满贯节目照片与个人信息卡片",
+    "box": {"ymin": 170, "xmin": 488, "ymax": 498, "xmax": 940}
+  },
+  {
+    "lesson_id": "SF1",
+    "book_page": 36,
+    "pdf_page": 44,
+    "anchor": "Rendez-vous",
+    "caption": "牙医诊所网页名录（3位牙医信息）",
+    "box": {"ymin": 535, "xmin": 48, "ymax": 760, "xmax": 536}
+  },
+  {
+    "lesson_id": "SF1",
+    "book_page": 36,
+    "pdf_page": 44,
+    "anchor": "Présentez une amie",
+    "caption": "安德丽娅·桑迪手写个人信息表",
+    "box": {"ymin": 752, "xmin": 325, "ymax": 966, "xmax": 932}
+  },
+  {
+    "lesson_id": "L05",
+    "book_page": 38,
+    "pdf_page": 46,
+    "anchor": "Trouvez l'objet",
+    "caption": "梅拉妮房间物品词汇插图与电话对话漫画",
+    "box": {"ymin": 0, "xmin": 422, "ymax": 452, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L05",
+    "book_page": 38,
+    "pdf_page": 46,
+    "anchor": "À gauche ? À droite ?",
+    "caption": "方位介词配对示意图（7组位置关系）",
+    "box": {"ymin": 820, "xmin": 520, "ymax": 960, "xmax": 912}
+  },
+  {
+    "lesson_id": "L05",
+    "book_page": 39,
+    "pdf_page": 47,
+    "anchor": "Trouvez l'objet",
+    "caption": "房间物品词汇插图（续：海报、包、夹克衫、帽子）",
+    "box": {"ymin": 0, "xmin": 0, "ymax": 336, "xmax": 400}
+  },
+  {
+    "lesson_id": "L05",
+    "book_page": 40,
+    "pdf_page": 48,
+    "anchor": "Qu'est-ce que c'est ?",
+    "caption": "方位副词立体方块示意图（前后、中间、上下）",
+    "box": {"ymin": 625, "xmin": 510, "ymax": 760, "xmax": 992}
+  }
+]

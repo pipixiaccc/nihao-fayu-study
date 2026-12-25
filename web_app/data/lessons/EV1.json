@@ -1,0 +1,241 @@
+{
+  "id": "EV1",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 3 · Ça se trouve où ?",
+  "unit_zh": "在哪儿呢？",
+  "code": "Évaluation 1",
+  "title_fr": "DILF A1.1 / DELF A1",
+  "title_zh": "仿真模拟 1",
+  "book_pages": [
+    73,
+    74
+  ],
+  "page_images": [
+    {
+      "book_page": 73,
+      "pdf_page": 81,
+      "label": "P.73"
+    },
+    {
+      "book_page": 74,
+      "pdf_page": 82,
+      "label": "P.74"
+    }
+  ],
+  "audio_refs": [
+    "051"
+  ],
+  "pages": [
+    {
+      "book_page": 73,
+      "pdf_page": 81,
+      "label": "P.73 · Évaluation 1 · 听力理解 / 口语表达",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "COMPRÉHENSION DE L'ORAL",
+          "title_zh": "听力理解",
+          "audio_files": [
+            "051.mp3"
+          ],
+          "paragraphs": [
+            "OBJECTIF 目标：Comprendre une indication ou un message simple 听懂简单的问题和信息"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez les messages et regardez les dessins.",
+              "zh": "听录音，观察图片。",
+              "subitems": [
+                "Dessin a",
+                "Dessin b",
+                "Dessin c",
+                "Dessin d",
+                "Dessin e"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez à nouveau les messages. Associez les messages et les dessins.",
+              "zh": "再听一遍录音，找出与每条信息相对应的图片。",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DILF A1.1 / DELF A1"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/EV1_p073_1.jpg",
+              "caption": "听力理解配图 a（红色扶手椅与遥控器）"
+            },
+            {
+              "src": "/assets/crops/EV1_p073_2.jpg",
+              "caption": "听力理解配图 b（海滩场景）"
+            },
+            {
+              "src": "/assets/crops/EV1_p073_3.jpg",
+              "caption": "听力理解配图 c（两人握手）"
+            },
+            {
+              "src": "/assets/crops/EV1_p073_4.jpg",
+              "caption": "听力理解配图 d（试买牛仔裤）"
+            },
+            {
+              "src": "/assets/crops/EV1_p073_5.jpg",
+              "caption": "听力理解配图 e（街头指路）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Associez les messages et les dessins",
+          "color": "blue",
+          "headers": [],
+          "rows": [
+            [
+              "Message 1",
+              "Dessin ..."
+            ],
+            [
+              "Message 2",
+              "Dessin ..."
+            ],
+            [
+              "Message 3",
+              "Dessin ..."
+            ],
+            [
+              "Message 4",
+              "Dessin ..."
+            ],
+            [
+              "Message 5",
+              "Dessin ..."
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "PRODUCTION ORALE",
+          "title_zh": "口语表达",
+          "audio_files": [],
+          "paragraphs": [
+            "OBJECTIF 目标：Se présenter et présenter des personnes 自我介绍及介绍他人"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Dans le train, vous parlez avec votre voisin(e). Il/Elle est français(e). Vous vous présentez et vous lui posez des questions. Vous lui montrez une photo de votre famille et vous présentez les personnes sur la photo.",
+              "zh": "在火车上，你和邻座的人聊天。他/她是法国人。你作自我介绍并向他/她提问题。你给他/她看家人的照片，向他/她介绍照片上的人。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Jouez la scène avec votre voisin(e).",
+              "zh": "和邻座同学一起表演该场景。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/EV1_p073_6.jpg",
+              "caption": "口语表达配图（家庭合照）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 74,
+      "pdf_page": 82,
+      "label": "P.74 · 仿真模拟 1 · 阅读理解 / 书面表达",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "COMPRÉHENSION DES ÉCRITS",
+          "title_zh": "阅读理解",
+          "audio_files": [],
+          "paragraphs": [
+            "OBJECTIF 目标：Identifier une personne 识别人物",
+            "Lisez les messages et trouvez la personne sur la photo. 读信息，在照片上找出短信描述的那个人。"
+          ],
+          "items": [
+            {
+              "num": "SMS 1",
+              "fr": "Il est comment ton frère ? Max",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "SMS 2",
+              "fr": "Il est grand, brun. Il porte un jean bleu, un tee-shirt jaune et il a un sac noir. Son train arrive à 4h58. Tony",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/EV1_p074_1.jpg",
+              "caption": "阅读理解配图（手机短信与火车站人群照片）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "PRODUCTION ÉCRITE",
+          "title_zh": "书面表达",
+          "audio_files": [],
+          "paragraphs": [
+            "OBJECTIF 目标：Écrire un message simple 写简单的信息",
+            "Regardez la carte de visite du restaurant et répondez à l'e-mail de Sébastien. 观察饭店的名片，回复塞巴斯蒂安的邮件。"
+          ],
+          "items": [
+            {
+              "num": "Carte de visite",
+              "fr": "Côté Sud Restaurant — 56, rue du Péré, 17180 Périgny, 05 46 55 74 03, www.cotesud-restaurant.com",
+              "zh": "",
+              "subitems": [
+                "Plan : Chemin des Oiseaux, Rue du Stade, Rue des Mottes, Rue des Tourterelles, Rue du Péré, Rue Eugène Delacroix, Route d'Aytré, Rue de la Vallée"
+              ]
+            },
+            {
+              "num": "E-mail",
+              "fr": "De : seb.perret@wahoo.fr | À : micky_79@freenet.com | Objet : Dîner — Salut Micky, Je cherche un restaurant pour ce soir. Tu as une idée ? Seb",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "Réponse",
+              "fr": "De : micky_79@freenet.com | À : seb.perret@wahoo.fr | Objet : Re : Dîner",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/EV1_p074_2.jpg",
+              "caption": "Côté Sud 餐厅名片及位置地图"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "051.mp3",
+      "label": "051 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

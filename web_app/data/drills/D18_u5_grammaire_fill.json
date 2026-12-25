@@ -1,0 +1,313 @@
+{
+  "id": "D18_u5_grammaire_fill",
+  "order": 18,
+  "category": "grammar",
+  "unit": "Unité 5",
+  "title": "易混语法纯填空营 · 部分冠词 / beau 配合 / 时间介词与节日表达",
+  "subtitle": "直击 Unité 5 高频失分点 · 告别部分冠词否定、过去分词外貌词形与时段介词混淆",
+  "description": "专攻部分冠词与否定缩减（du / de la / de l' / des vs de）、数量单位后 de、aimer 接定冠词、téléphoner à、形容词 beau/nouveau 元音前变体、复数前置形容词 des → de、pour vs dans 时段、tous vs toutes 及节日日期搭配。",
+  "lesson_ids": [
+    "L17",
+    "L18",
+    "L19",
+    "L20"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "语法 · 部分冠词 (阴性单数 de la)",
+      "prompt": "Pour faire des crêpes, il faut ___ farine et six œufs.",
+      "prompt_zh": "请填入限定不可数阴性名词 farine（面粉）所需的部分冠词（2 个词）",
+      "placeholder": "du / de la / des",
+      "acceptable_answers": [
+        "de la"
+      ],
+      "answer": "de la",
+      "speak_text": "Pour faire des crêpes, il faut de la farine et six œufs.",
+      "explanation": "farine [faʁin]（面粉）为阴性单数不可数名词（la farine），表示不确定数量的“一些面粉”必须用阴性部分冠词 de la [də la]（同理：de la confiture、de la viande、de la salade）。注意句末 six œufs 必须联诵读作 [siz‿ø]。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "语法 · 否定句中的部分冠词替代规则 (ne ... pas de)",
+      "prompt": "Le soir, mon frère ne boit pas ___ thé, il boit de l'eau.",
+      "prompt_zh": "请填入否定句 ne ... pas 后替代部分冠词 du 的介词（表零数量，1 个词）",
+      "placeholder": "du / de / le",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Le soir, mon frère ne boit pas de thé, il boit de l'eau.",
+      "explanation": "根据 Leçon 17 语法 1 铁律：在否定句（ne ... pas）中，不可数名词作直接宾语表示“零数量”时，必须用介词 de（元音或哑音 h 前用 d'）代替原有的部分冠词 du / de la / de l' / des。因此肯定句 du thé 在否定句中变为 ne boit pas de thé [nə bwa pa də te]。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "语法 · 计量单位名词后用介词 de（不加冠词）",
+      "prompt": "Achète un kilo ___ sucre et une bouteille d'eau minérale.",
+      "prompt_zh": "请填入重量单位 un kilo 后连接不可数名词 sucre 所需的介词（1 个词）",
+      "placeholder": "de / du / des",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Achète un kilo de sucre et une bouteille d'eau minérale.",
+      "explanation": "在明确计量单位或容器名词（un kilo de、250 grammes de、un litre de、une bouteille d'）以及 combien de 之后，只用介词 de（元音前作 d'），**绝不能**再加部分冠词 du / de la / des（切勿误写作 *un kilo du sucre）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "语法 · 好恶动词 aimer 后表泛指用定冠词（不用部分冠词）",
+      "prompt": "Les Français aiment beaucoup ___ fromage et le bon vin.",
+      "prompt_zh": "请填入好恶动词 aiment 后限定阳性名词 fromage（总体概念）所需的定冠词（1 个词）",
+      "placeholder": "le / du / un",
+      "acceptable_answers": [
+        "le"
+      ],
+      "answer": "le",
+      "speak_text": "Les Français aiment beaucoup le fromage et le bon vin.",
+      "explanation": "Leçon 17 语法 1《请注意》核心对照：当不可数名词表示总体概念、尤其是跟在好恶动词（aimer 等）之后时，必须使用**定冠词**（le / la / l' / les），绝不能用部分冠词（切忌 *aiment beaucoup du fromage）。fromage [fʁɔmaʒ] 为阳性名词，故填 le。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "词汇用法 · téléphoner à qn (不及物动词必带介词 à)",
+      "prompt": "Ce soir, je téléphone ___ ma sœur pour le dîner.",
+      "prompt_zh": "请填入动词 téléphoner 后引出通话对象所需的介词（注意重音符号，1 个词）",
+      "placeholder": "填入 1 个介词",
+      "acceptable_answers": [
+        "à"
+      ],
+      "answer": "à",
+      "speak_text": "Ce soir, je téléphone à ma sœur pour le dîner.",
+      "explanation": "téléphoner [telefɔne] 为不及物动词（v.i.），表达“给某人打电话”固定结构为 téléphoner à quelqu'un（如 Tu téléphones à Max et Sarah ?），介词 à [a] 绝不可省略（区别于直接及物动词 inviter quelqu'un）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "语法 · 形容词 beau 遇元音或哑音 h 开头阳性单数名词 (bel)",
+      "prompt": "Dans la rue, nous avons vu un ___ homme avec un grand sac.",
+      "prompt_zh": "请用形容词 beau 配合以哑音 h 开头的阳性单数名词 homme 填空（1 个词）",
+      "placeholder": "beau / bel / belle",
+      "acceptable_answers": [
+        "bel"
+      ],
+      "answer": "bel",
+      "speak_text": "Dans la rue, nous avons vu un bel homme avec un grand sac.",
+      "explanation": "形容词 beau [bo] 共有两种阳性单数形式：在辅音开头的阳性单数名词前用 beau（un beau pull）；在以元音或哑音 h 开头的阳性单数名词前必须改用 bel [bɛl]，以便连音读作 un bel‿homme [œ̃ bɛl‿ɔm]（同例：un bel ami）。注意不可把修饰阳性名词的 bel 误拼为阴性 *belle。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "语法 · 复数名词前有前置形容词时不定冠词 des → de",
+      "prompt": "Pour Noël, elle a acheté ___ beaux cadeaux à sa famille.",
+      "prompt_zh": "请填入复数前置形容词 beaux 前正确的不定冠词降格形式（1 个词）",
+      "placeholder": "des / de / les",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Pour Noël, elle a acheté de beaux cadeaux à sa famille.",
+      "explanation": "根据 Leçon 18 语法 3《请注意》：当品质形容词（如 beaux、belles、jolies、petits 等）位于复数名词之前时，复数不定冠词 des 必须缩减为 **de**（遇元音开头形容词则省音为 d'），固定写作 de beaux cadeaux [də bo kado]，切忌写作 *des beaux cadeaux。另外注意 cadeau 的复数加 -x。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "注释 · 泛指形容词 tout(e) 配合阴性单数名词 (toute la journée)",
+      "prompt": "Hier, Paul a marché ___ la journée dans les rues de Lyon.",
+      "prompt_zh": "请用泛指形容词 tout（整个的）配合阴性单数名词 la journée 填空（1 个词）",
+      "placeholder": "tout / toute / tous / toutes",
+      "acceptable_answers": [
+        "toute"
+      ],
+      "answer": "toute",
+      "speak_text": "Hier, Paul a marché toute la journée dans les rues de Lyon.",
+      "explanation": "根据 Leçon 18 Note 6：journée（一天，白天）是阴性单数名词（la journée），置于定冠词 la 之前表示“一整天”须用阴性单数形容词 toute，写作 toute la journée [tut la ʒuʁne]（词末 t 须清晰发音）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "语法 · pour + 一段时间（动作预期持续的时长）",
+      "prompt": "– Ils sont partis ___ combien de temps ? – Pour un mois.",
+      "prompt_zh": "请填入询问“离开预计将持续多久”所需的介词（区分 pour 与 dans，1 个词）",
+      "placeholder": "pour / dans / à",
+      "acceptable_answers": [
+        "pour"
+      ],
+      "answer": "pour",
+      "speak_text": "– Ils sont partis pour combien de temps ? – Pour un mois.",
+      "explanation": "根据 Leçon 19 语法 2：“pour + 一段时间”表示动作发生以后预计其进程、结果或影响将延续的时间（如计划离开/待多久），提问用 pour combien de temps ? [puʁ kɔ̃bjɛ̃ də tɑ̃]（注意 temps [tɑ̃] 末 ps 不发音）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "语法 · dans + 一段时间（以说话时为起点的“在……之后”）",
+      "prompt": "– Quand est-ce que tu rentres de Vienne ? – ___ deux jours.",
+      "prompt_zh": "请填入表示“（从现在起）两天以后”所需的介词（句首大小写均可，1 个词）",
+      "placeholder": "Pour / Dans",
+      "acceptable_answers": [
+        "Dans",
+        "dans"
+      ],
+      "answer": "Dans",
+      "speak_text": "– Quand est-ce que tu rentres de Vienne ? – Dans deux jours.",
+      "explanation": "根据 Leçon 19 Note 4 与语法 2：“dans + 一段时间”表示以说话此刻为起点的“在……之后”（将来某一时刻），用来回答 quand ?（什么时候回来？），即 Dans deux jours. [dɑ̃ dø ʒuʁ]（两天以后）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "注释 · tous les trois vs toutes les trois（全女性复数配合）",
+      "prompt": "Léa, Mathilde et Sarah sont allées au parc ___ les trois.",
+      "prompt_zh": "请填入泛指形容词 tout 配合全女性群体（Léa, Mathilde et Sarah）的阴性复数形式（1 个词）",
+      "placeholder": "tous / toutes / tout",
+      "acceptable_answers": [
+        "toutes"
+      ],
+      "answer": "toutes",
+      "speak_text": "Léa, Mathilde et Sarah sont allées au parc toutes les trois.",
+      "explanation": "根据 Leçon 19 Note 2：当提到的几个人**全部为女性**时，表示“三个人一起”必须使用阴性复数 toutes，即 toutes les trois [tut le tʁwa]（清晰读出 [t] 音）；唯有包含男性时才用阳性复数 tous [tu]（tous les trois）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "注释 · dernier(ère) 修饰阴性时间名词 (l'année dernière)",
+      "prompt": "Nous sommes allés à Barcelone l'année ___ pour les vacances.",
+      "prompt_zh": "请用形容词 dernier（上一次的）配合阴性单数名词 année 填空（注意重音符号）",
+      "placeholder": "dernier / dernière",
+      "acceptable_answers": [
+        "dernière"
+      ],
+      "answer": "dernière",
+      "speak_text": "Nous sommes allés à Barcelone l'année dernière pour les vacances.",
+      "explanation": "根据 Leçon 20 Note 2：dernier(ère) 置于时间名词**之后**表示“（以说话时为起点的）上一次的”。année [ane] 为阴性单数名词，故须使用阴性形式 dernière [dɛʁnjɛʁ]（将 -ier 中的 e 改为 è 并加 e，词尾清晰发出小舌音 [ʁ]）。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "注释 · 固定句型 passer + 时间用语 + à + 动词不定式",
+      "prompt": "Pour la fête de la Musique, j'ai passé la nuit ___ écouter des groupes dans les rues.",
+      "prompt_zh": "请填入固定句型“passer + 时间 + 介词 + 动词不定式（花多少时间做……）”所需的介词（注意重音符号，1 个词）",
+      "placeholder": "de / à / pour",
+      "acceptable_answers": [
+        "à"
+      ],
+      "answer": "à",
+      "speak_text": "Pour la fête de la Musique, j'ai passé la nuit à écouter des groupes dans les rues.",
+      "explanation": "根据 Leçon 20 Note 4：“passer + 时间用语 + à + 动词不定式”表示“用（多少）时间做……”，固定使用介词 **à** [a]（必须带抑音符 `，绝不可用 de 或 pour），如 passer la nuit à écouter de la musique / passer toute ma soirée à regarder la télé。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "词法 · 形容词 nouveau 遇元音开头阳性单数名词 (nouvel an)",
+      "prompt": "Au ___ an, on dit « Bonne année ! » à ses amis.",
+      "prompt_zh": "请用形容词 nouveau（新的）配合以元音开头的阳性单数名词 an 填空（1 个词）",
+      "placeholder": "nouveau / nouvel / nouvelle",
+      "acceptable_answers": [
+        "nouvel"
+      ],
+      "answer": "nouvel",
+      "speak_text": "Au nouvel an, on dit « Bonne année ! » à ses amis.",
+      "explanation": "形容词 nouveau [nuvo] 在以元音或哑音 h 开头的阳性单数名词（如 an、appartement、hôtel）前必须改用 **nouvel** [nuvɛl]，以便连音读作 au nouvel‿an [o nuvɛl‿ɑ̃]。注意祝贺语 Bonne‿année ! [bɔn‿ane] 配合阴性名词 année，故用 bonne。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "语法与词汇 · 节日名称 Saint-Valentin 的阴阳性与定冠词保留",
+      "prompt": "Pour ___ Saint-Valentin, Arthur va toujours au restaurant avec sa femme.",
+      "prompt_zh": "请填入节日名词 Saint-Valentin（情人节）前必须保留的定冠词（注意其阴阳性，1 个词）",
+      "placeholder": "le / la / l'",
+      "acceptable_answers": [
+        "la"
+      ],
+      "answer": "la",
+      "speak_text": "Pour la Saint-Valentin, Arthur va toujours au restaurant avec sa femme.",
+      "explanation": "在法语中，情人节 Saint-Valentin 为**阴性**且前面必须保留定冠词 la，即 la Saint-Valentin [la sɛ̃ valɑ̃tɛ̃]（用介词 à 时亦作 à la Saint-Valentin，不可写作 *au Saint-Valentin 或省掉冠词作 *pour Saint-Valentin）。"
+    },
+    {
+      "id": "Q16",
+      "type": "choice",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "语法辨析 · 部分冠词 (du / de la / de l' / des)、否定 de、数量 de 与 aimer 定冠词综合",
+      "prompt": "Quelle phrase emploie correctement les articles partitifs et les expressions de quantité ?",
+      "prompt_zh": "",
+      "options": [
+        "Il faut de la eau minérale, de le beurre et des œufs ; je ne bois pas du Coca.",
+        "Il faut du sucre, du farine et un kilo des pommes de terre ; il ne prend pas du fromage.",
+        "Il faut de l'eau minérale, du beurre et des œufs ; je ne bois pas de Coca mais j'aime le cidre.",
+        "Elle aime bien du café ; achète une bouteille de l'eau et combien des œufs ?"
+      ],
+      "answer": 2,
+      "speak_text": "Il faut de l'eau minérale, du beurre et des œufs ; je ne bois pas de Coca mais j'aime le cidre.",
+      "explanation": "逐条核对：① 元音开头单数不可数名词须用 de l'（de l'eau minérale [də lo mineʁal]，非 *de la eau），阳性单数须缩合为 du（du beurre，非 *de le beurre），阴性 farine 须用 de la（非 *du farine）；② 否定句零数量须用 de 替代 du（je ne bois pas de Coca / il ne prend pas de fromage）；③ 好恶动词 aimer 后接定冠词（j'aime le cidre / elle aime bien le café，非 *du café）；④ 数量名词及 combien 后只接 de / d'，不可保留部分冠词（un kilo de pommes de terre、une bouteille d'eau、combien d'œufs）。"
+    },
+    {
+      "id": "Q17",
+      "type": "choice",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "语法辨析 · beau/bel 配合、副代词 y 在复合过去时中语序与副词位置",
+      "prompt": "Quelle phrase respecte l'accord de l'adjectif, la place de l'adverbe et la position du pronom « y » au passé composé ?",
+      "prompt_zh": "",
+      "options": [
+        "C'est un beau appartement : on est y allé deux fois, on n'est y pas resté tard, et on a aimé beaucoup la cuisine.",
+        "C'est un bel appartement : on y est allé deux fois, on n'y est pas resté tard, et on a beaucoup aimé la cuisine.",
+        "C'est un bel appartement : on y est allé deux fois, on y n'est pas resté tard, et j'ai aussi pris de belles fleurs.",
+        "C'est un belle appartement : j'y ai vécu deux ans, mais je n'ai pas pris du dessert."
+      ],
+      "answer": 1,
+      "speak_text": "C'est un bel appartement : on y est allé deux fois, on n'y est pas resté tard, et on a beaucoup aimé la cuisine.",
+      "explanation": "① appartement 为元音开头的阳性单数名词，前置形容词 beau 必须用 bel [bɛl]（un bel‿appartement [œ̃ bɛl‿apaʁtəmɑ̃]，非 *beau 或 *belle）；② 复合过去时中副代词 y 必须置于助动词之前（on y est allé），否定句中 ne ... pas 夹住“y + 助动词”（on n'y est pas resté tard，非 *on n'est y pas resté 或 *on y n'est pas resté）；③ 短副词 beaucoup 须置于助动词与过去分词之间（on a beaucoup aimé，非 *aimé beaucoup）；④ 否定直接宾语零数量用 de（pas pris de dessert，非 *du dessert）。"
+    },
+    {
+      "id": "Q18",
+      "type": "choice",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "语法辨析 · 节日日期搭配、à + 基数词与 dernier(ère) 前后位置语义对立",
+      "prompt": "Quelle phrase emploie correctement les expressions de fête, « à + nombre » et la place de l'adjectif « dernier » ?",
+      "prompt_zh": "",
+      "options": [
+        "Au Noël, ils sont venus en six ; le dernier mardi, elle a vu un film, et le 31 décembre est le jour dernier de l'année.",
+        "À Noël, ils sont venus à six ; au Saint-Valentin, nous avons dîné sur un bateau et en 14 juillet on voit le feu d'artifice.",
+        "À Noël, ils sont venus à six ; mardi dernier, elle a vu un film, et le 31 décembre est le dernier jour de l'année.",
+        "Pour Noël, j'ai passé toute ma soirée de regarder la télé et ils sont venus en six."
+      ],
+      "answer": 2,
+      "speak_text": "À Noël, ils sont venus à six ; mardi dernier, elle a vu un film, et le 31 décembre est le dernier jour de l'année.",
+      "explanation": "逐条核对 Leçon 20 四大高频搭配：① 圣诞节用 À Noël [a nɔɛl]（不加定冠词 le，非 *Au Noël）；情人节为阴性，用 à la Saint-Valentin（非 *au Saint-Valentin）；具体日期直接用 Le 14 juillet（不加 en）；②“几个人一起”用“介词 à + 基数词”（ils sont venus à six [a sis]，非 *en six）；③ dernier 放在时间名词**后**表“刚过去的/上周二”（mardi dernier），放在时间名词**前**表“最后的”（le dernier jour de l'année 一年的最后一天）；④ passer + 时间 + à + 不定式用介词 à（passé toute ma soirée à regarder la télé，非 *de regarder）。"
+    }
+  ]
+}

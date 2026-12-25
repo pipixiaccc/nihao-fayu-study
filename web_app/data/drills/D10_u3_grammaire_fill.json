@@ -1,0 +1,313 @@
+{
+  "id": "D10_u3_grammaire_fill",
+  "order": 10,
+  "category": "grammar",
+  "unit": "Unité 3",
+  "title": "易混语法纯填空营 · 重读代词 / 缩合冠词 / 副代词 y 与方位介词",
+  "subtitle": "直击 Unité 3 高频失分点 · 告别介词缩合与代词位置混淆",
+  "description": "专攻复数重读人称代词（eux/elles/nous）、介词 à/de 缩合（au/du/des）、交通方式（à vs en）、副代词 y（肯定/否定/命令式）、地理方位（au sud de vs dans le sud de）与形容词阴阳性配合。",
+  "lesson_ids": [
+    "L09",
+    "L10",
+    "L11",
+    "L12"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "语法 · 复数重读人称代词 (chez eux)",
+      "prompt": "Paul et Claire ont une grande cuisine ; chez ___, il y a aussi un salon très clair.",
+      "prompt_zh": "请填入指代 Paul et Claire（男女合称）的复数重读人称代词",
+      "placeholder": "nous / vous / eux / elles",
+      "acceptable_answers": [
+        "eux"
+      ],
+      "answer": "eux",
+      "speak_text": "Paul et Claire ont une grande cuisine ; chez eux, il y a aussi un salon très clair.",
+      "explanation": "介词 chez [ʃe] 后必须接重读人称代词。Paul et Claire 包含一男一女，按法语阳性复数规则用 eux [ø]（若是全女性则用 elles [ɛl]）。必考联诵：chez eux 必须联诵读作 [ʃezø]！"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "语法 · 复数重读人称代词同位语强调 (Elles, elles...)",
+      "prompt": "___, elles adorent les musées d'art contemporain à Marseille.",
+      "prompt_zh": "请填入句首加强阴性复数主语 elles 语气的重读人称代词（句首大小写均可）",
+      "placeholder": "Eux / Elles / Nous",
+      "acceptable_answers": [
+        "Elles",
+        "elles"
+      ],
+      "answer": "Elles",
+      "speak_text": "Elles, elles adorent les musées d'art contemporain à Marseille.",
+      "explanation": "复数重读人称代词置于主语代词前作同位语以加强语气时，必须与主语保持性数一致：elles 须搭配 Elles [ɛl]（Elles, elles adorent...）；若是阳性复数 ils 则搭配 Eux（Eux, ils...）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "注释与语法 · 楼层介词缩合 (au troisième étage)",
+      "prompt": "Mon bureau n'est pas au rez-de-chaussée : il est ___ troisième étage avec ascenseur.",
+      "prompt_zh": "请填入“在第四层（le troisième étage）”所需的介词缩合形式（提示：étage 为阳性名词）",
+      "placeholder": "à / au / à la / dans",
+      "acceptable_answers": [
+        "au"
+      ],
+      "answer": "au",
+      "speak_text": "Mon bureau n'est pas au rez-de-chaussée : il est au troisième étage avec ascenseur.",
+      "explanation": "根据 Leçon 9 Note 3：表达“在第几层楼”固定用介词 à。由于 étage [etaʒ]（楼层）虽以 -e 结尾却是阳性名词（le troisième étage），à + le 必须缩合为 au [o]（au troisième étage [o tʁwazjɛmetaʒ]，对应中国楼层的 4 楼；troisième 与 étage 辅音连音）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "注释 · 频率/分配表达 par + 时间单位 (par mois)",
+      "prompt": "Cet appartement calme coûte six cents euros ___ mois.",
+      "prompt_zh": "请根据 Leçon 9 注释 7“每月”的表达规则填入正确介词（1 个词）",
+      "placeholder": "le / par / pour",
+      "acceptable_answers": [
+        "par"
+      ],
+      "answer": "par",
+      "speak_text": "Cet appartement calme coûte six cents euros par mois.",
+      "explanation": "根据 Leçon 9 Note 7：“介词 par + 表示时间单位的名词（不带冠词）”表分配或频率，如 550 euros par mois [paʁ mwa]（每月 550 欧元）、trois fois par jour（每日三次）。注意 six cents euros 中 cents 与 euros 联诵读作 [si sɑ̃zøʁo]，mois 词末 s 不发音。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "语法 · 疑问副词 où (区分于连词 ou)",
+      "prompt": "– Ça se trouve ___, l'office de tourisme ? – Près de la gare.",
+      "prompt_zh": "请填入询问地点的疑问副词“在哪里”（注意重音符号）",
+      "placeholder": "où / comment / qui",
+      "acceptable_answers": [
+        "où"
+      ],
+      "answer": "où",
+      "speak_text": "– Ça se trouve où, l'office de tourisme ? – Près de la gare.",
+      "explanation": "疑问副词 où [u]（在哪里）字母 u 上方必须带抑音符 `，绝不能漏掉重音写成表示“或者”的连词 ou [u]。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "词汇与配合 · 形容词阴性变化 (-ien → -ienne)",
+      "prompt": "La salle de bains est récente, mais la cuisine est ___.",
+      "prompt_zh": "请写出形容词 ancien（旧的，与 récente 意思相反）配合阴性单数名词 la cuisine 的正确形式",
+      "placeholder": "注意 -ien 变阴性的规则",
+      "acceptable_answers": [
+        "ancienne"
+      ],
+      "answer": "ancienne",
+      "speak_text": "La salle de bains est récente, mais la cuisine est ancienne.",
+      "explanation": "与 récent(e)（新近的）相反的形容词是 ancien(ne)。以 -ien 结尾的形容词变阴性时必须双写 n 并加 e，写作 ancienne [ɑ̃sjɛn]（词尾鼻化元音 [ɛ̃] 去鼻化为 [ɛ] 并清晰读出 [n] 音，词首 [ɑ̃] 保持鼻化；切勿漏写一个 n 误作 *anciene）。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "语法 · 缩合冠词 du (en face du musée)",
+      "prompt": "L'hôtel est juste en face ___ musée d'archéologie.",
+      "prompt_zh": "请填入“在考古博物馆对面”所需的词（注意 musée 为阳性单数名词）",
+      "placeholder": "de / du / de la / de l'",
+      "acceptable_answers": [
+        "du"
+      ],
+      "answer": "du",
+      "speak_text": "L'hôtel est juste en face du musée d'archéologie.",
+      "explanation": "双重高频考点：① musée [myze]（博物馆）虽以 -e 结尾，却是阳性名词（le musée）；② 复合方位介词 en face de 末尾的 de 遇阳性单数定冠词 le 必须缩合为 du [dy]（de + le = du），写作 en face du musée [ɑ̃ fas dy myze]。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "语法 · 交通方式介词 à (à vélo)",
+      "prompt": "Tu vas au travail à pied ou ___ vélo ?",
+      "prompt_zh": "请根据 Leçon 10 交通方式介词规则，填入“骑自行车”所需的介词（1 个词）",
+      "placeholder": "à / en / par",
+      "acceptable_answers": [
+        "à"
+      ],
+      "answer": "à",
+      "speak_text": "Tu vas au travail à pied ou à vélo ?",
+      "explanation": "根据 Leçon 10 语法 4：步行与骑跨类交通方式（à pied, à vélo, à bicyclette, à moto, à cheval）固定用介词 à [a]（必须带抑音符 `，不能写成 *en vélo 或动词变位 a）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "语法 · 交通方式介词 en (en rollers)",
+      "prompt": "Alice n'aime pas le métro : elle va à l'école ___ rollers.",
+      "prompt_zh": "请根据 Leçon 10 语法 4 交通方式表，填入“滑轮滑”所需的介词（1 个词）",
+      "placeholder": "à / en / aux",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "speak_text": "Alice n'aime pas le métro : elle va à l'école en rollers.",
+      "explanation": "Leçon 10 语法 4 高频陷阱：虽然 à pied / à vélo 用介词 à，但“滑轮滑”固定使用介词 en，写作 en rollers [ɑ̃ ʁɔlœʁ]（同 en bus / en métro / en voiture 一样归入 en 类，切勿误写为 *à rollers 或 *aux rollers）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "语法 · 副代词 y 在否定句中的位置",
+      "prompt": "– Vous allez souvent à la plage le week-end ? – Non, nous n'___ allons pas souvent.",
+      "prompt_zh": "请填入代替地点状语 à la plage 的法语副代词",
+      "placeholder": "le / y / lui",
+      "acceptable_answers": [
+        "y"
+      ],
+      "answer": "y",
+      "speak_text": "– Vous allez souvent à la plage le week-end ? – Non, nous n'y allons pas souvent.",
+      "explanation": "副代词 y [i] 用来代替由 à / dans / en 引导的地点状语（此处代替 à la plage），固定放在动词前；在否定句中，ne... pas 位于“y + 动词”两侧，且 ne 在元音发音的 y 前省音为 n'，写作 nous n'y allons pas [nu ni alɔ̃ pa]。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "语法 · C'est vs Ce sont（复数配合）",
+      "prompt": "Regarde la photo de l'île : ce ___ mes deux amis de Fort-de-France.",
+      "prompt_zh": "请填入构成复数指示句“这是……”所需的动词 être 变位形式",
+      "placeholder": "est / sont / va",
+      "acceptable_answers": [
+        "sont"
+      ],
+      "answer": "sont",
+      "speak_text": "Regarde la photo de l'île : ce sont mes deux amis de Fort-de-France.",
+      "explanation": "根据 Leçon 11 语法 1：中性指示代词 ce 后接复数名词短语（mes deux amis）作表语时，规范语法须用复数形式 Ce sont [sə sɔ̃]（虽口语中常听到 c'est 代替 ce sont，但在规范句型训练中复数填 sont）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "语法 · 地理区域内部方位 (dans le nord de)",
+      "prompt": "Mes amis voyagent ___ le nord de la France en voiture.",
+      "prompt_zh": "请根据 Leçon 11 语法 3“在某个较大地理区域内部的方位部分”的介词规则填空（1 个词）",
+      "placeholder": "à / au / dans",
+      "acceptable_answers": [
+        "dans"
+      ],
+      "answer": "dans",
+      "speak_text": "Mes amis voyagent dans le nord de la France en voiture.",
+      "explanation": "根据 Leçon 11 语法 3：表示“在某个较大地理区域（如国家、大区）内部的北方/南方地区”时，固定用介词 dans + 定冠词，写作 dans le nord de la France [dɑ̃ lə nɔʁ də la fʁɑ̃s]（nord 词末 d 不发音）。对比：au nord de 表示“在某地以北的外部界点”。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "语法 · 方位界点介词 à (à l'est de)",
+      "prompt": "La ville de Strasbourg se trouve ___ l'est de Paris.",
+      "prompt_zh": "请根据 Leçon 11 语法 3“在某参照点以东（方位界点）”的表达规则填入介词（1 个词）",
+      "placeholder": "à / au / en / dans",
+      "acceptable_answers": [
+        "à"
+      ],
+      "answer": "à",
+      "speak_text": "La ville de Strasbourg se trouve à l'est de Paris.",
+      "explanation": "根据 Leçon 11 语法 3：表示相对于某参照点的方位界点（“在巴黎以东”，而非巴黎市内东部）固定用介词 à；方位词 est [ɛst]（东，词尾 -st 必须清晰发音，区分于动词 est [ɛ]）以元音开头，用省音冠词 l' 且不缩合，故填 à。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L12",
+      "lesson_code": "Leçon 12",
+      "knowledge_point": "注释与缩合 · autour de + les → autour des",
+      "prompt": "On voyage en bateau autour ___ îles, près de Marseille.",
+      "prompt_zh": "请填入“在岛屿四周（autour de + les îles）”所需的缩合冠词（1 个词）",
+      "placeholder": "de / du / des",
+      "acceptable_answers": [
+        "des"
+      ],
+      "answer": "des",
+      "speak_text": "On voyage en bateau autour des îles, près de Marseille.",
+      "explanation": "根据 Leçon 12 Note 1：介词短语 autour de [otuʁ də]（在……四周）末尾的 de 遇到复数定冠词 les（les îles）时必须缩合为 des（de + les = des），绝不可拆写作 *autour de les îles。必考联诵：des îles 联诵读作 [dezil]！"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L12",
+      "lesson_code": "Leçon 12",
+      "knowledge_point": "词汇与词法 · 不规则形容词 vieux → vieille",
+      "prompt": "Nous visitons le vieux quartier du Panier et la ___ ville de Marseille.",
+      "prompt_zh": "请写出形容词 vieux（古老的，旧的）配合阴性单数名词 la ville 的正确形式",
+      "placeholder": "输入 vieux 的阴性形式",
+      "acceptable_answers": [
+        "vieille"
+      ],
+      "answer": "vieille",
+      "speak_text": "Nous visitons le vieux quartier du Panier et la vieille ville de Marseille.",
+      "explanation": "vieux [vjø]（古老的；年老的，词末 x 不发音）变阴性是不规则变化，写作 vieille [vjɛj]（双写 l 加 e，-eille 发 [ɛj] 音）。注意对照：ville 读作 [vil]（此处 -ill- 发 [l]，不发 [j]）。"
+    },
+    {
+      "id": "Q16",
+      "type": "choice",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "语法辨析 · pour qui / pour quoi、à + 不定式与 chez 用法",
+      "prompt": "Dans quelle série les prépositions (« pour », « à + infinitif », « chez ») et les pronoms toniques sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "– Ce billet est pour quoi ? – C'est pour moi. / Un appartement à loué. / Ils habitent chez de eux.",
+        "– Ce billet est pour qui ? – C'est pour elle. / Vous venez pour quoi ? – Pour parler avec vous. / Une maison à vendre.",
+        "– Ce billet est pour qui ? – C'est pour lui. / Vous venez pour qui ? – Pour un rendez-vous. / Un travail à refais.",
+        "– Cette carte postale est pour qui ? – C'est pour ils. / Eux, ils habitent à côté chez nous."
+      ],
+      "answer": 1,
+      "speak_text": "– Ce billet est pour qui ? – C'est pour elle. Vous venez pour quoi ? – Pour parler avec vous. Une maison à vendre.",
+      "explanation": "① pour 表对象（给谁）用 pour qui [puʁ ki] 提问，后接名词或重读人称代词（pour elle / pour lui / pour moi，不能用主语代词 *ils）；② pour 表目的（为了什么）用 pour quoi [puʁ kwa] 提问，后接动词必须用原形不定式（Pour parler avec vous）；③ “名词 + à + 不定式”表“待……的”，动词必须用原形（une maison à vendre / appartement à louer）；④ chez 后直接接重读代词（chez eux），而复合介词 à côté de 后必须保留 de（à côté de chez nous）。"
+    },
+    {
+      "id": "Q17",
+      "type": "choice",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "语法辨析 · 副代词 y 语序、交通介词与 jusque + à 缩合",
+      "prompt": "Quelle phrase emploie correctement les moyens de transport, le pronom « y » et la préposition « jusque » ?",
+      "prompt_zh": "",
+      "options": [
+        "Le musée est loin : y allez en bus ou en vélo, jusqu'à le bout de l'avenue.",
+        "Le musée n'est pas loin : allez-y à pied ou à moto, et continuez jusqu'au bout de l'avenue.",
+        "Je vais au travail en pied ou à voiture ; mon ami n'habite y pas.",
+        "Traversez jusque Paris en train, puis prenez à gauche jusqu'à du pont."
+      ],
+      "answer": 1,
+      "speak_text": "Le musée n'est pas loin : allez-y à pied ou à moto, et continuez jusqu'au bout de l'avenue.",
+      "explanation": "① 副代词 y 在肯定命令式中必须置于动词后并用连字符连接，即 allez-y [alezi]（读出联诵 [z]，不可作 *y allez）；在否定陈述句中则置于动词前（n'y habite pas）；② 交通方式：à pied、à vélo、à moto 用 à，en voiture、en bus、en train 用 en；③ jusque 须与 à 连用，遇阳性单数 le bout 缩合为 jusqu'au bout [ʒysko bu]。"
+    },
+    {
+      "id": "Q18",
+      "type": "choice",
+      "lesson_id": "L12",
+      "lesson_code": "Leçon 12",
+      "knowledge_point": "语法与词法综合 · 祝愿表达、场所介词与 L12 形容词配合",
+      "prompt": "Dans quelle série les formules de souhait, le verbe « visiter » et l'accord des adjectifs sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Bon voyage ! / Bonne fête ! / On visite le musée d'art contemporain et le musée d'archéologie méditerranéenne ; l'entrée est gratuite.",
+        "Bonne voyage ! / Bon week-end ! / On visite à Marseille en bateau ; l'entrée est gratuit.",
+        "Bon anniversaire ! / Bonne fête ! / On visite le musée d'archéologie méditerranéene ; l'entrée du musée est gratuits.",
+        "Bon fête ! / On est sur un hôtel au bord du mer et la visite continue dans la Seine en bateau."
+      ],
+      "answer": 0,
+      "speak_text": "Bon voyage ! Bonne fête ! On visite le musée d'art contemporain et le musée d'archéologie méditerranéenne ; l'entrée est gratuite.",
+      "explanation": "① 祝愿配合：voyage、week-end、anniversaire 为阳性，用 Bon（Bon anniversaire [bɔnanivɛʁsɛʁ] 联诵）；fête 为阴性，用 Bonne fête；② visiter 直接接参观对象（不加 à）；③ 场所介词：dans un hôtel（酒店内）、au bord de la mer（mer 为阴性）、sur la Seine（河面上）；④ L12 形容词配合：l'art 为阳性故用 contemporain；archéologie 为阴性，-en 结尾须双写 n 加 e 作 méditerranéenne；l'entrée 为阴性，故用 gratuite [ɡʁatɥit]。"
+    }
+  ]
+}

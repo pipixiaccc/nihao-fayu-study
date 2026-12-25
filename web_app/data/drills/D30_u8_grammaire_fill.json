@@ -1,0 +1,314 @@
+{
+  "id": "D30_u8_grammaire_fill",
+  "order": 30,
+  "category": "grammar",
+  "unit": "Unité 8",
+  "title": "易混语法纯填空营 · parler 搭配 / qu'est-ce qui / 时间定位 / tout 位置与目的表达",
+  "subtitle": "直击 Unité 8 高频失分点 · 告别日期误加 en、指人误用 en 与 tout 放错位置",
+  "description": "专攻 Unité 8（L29–L32）核心语法与注释难点：parler de + 人（重读代词）vs 物（en）、comme + 无冠词名词、demander à qn de faire qch.、疑问主语 qu'est-ce qui、arriver à qn（COI）、中性代词 le、se souvenir de + 物（en）、日期 le vs 年份 en / jusqu'en / à partir de / plus tard、目的表达 pour + infinitif，以及 tout 在复合过去时中的位置与嘘音 h 词规则。",
+  "lesson_ids": [
+    "L29",
+    "L30",
+    "L31",
+    "L32"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "L29 注释 1 · parler de + 指人名词（须用 de + 重读代词，不能用 en）",
+      "prompt": "Son grand-père ? Elle parle souvent ___ avec beaucoup de plaisir.",
+      "prompt_zh": "请用“介词 de + 重读人称代词”代替“de son grand-père（关于他）”填空（2 个词）",
+      "placeholder": "例如：de ...",
+      "acceptable_answers": [
+        "de lui"
+      ],
+      "answer": "de lui",
+      "speak_text": "Son grand-père ? Elle parle souvent de lui avec beaucoup de plaisir.",
+      "explanation": "根据 Leçon 29 注释 1：对于 parler de qn（谈起某人），因为介词 de 后面是**指人的名词**，绝不能用副代词 en 替代，必须使用“**de + 重读人称代词**”（如 de lui / d'elle / d'eux / d'elles）。此处指代阳性单数 son grand-père，故填 de lui [də lɥi]。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "L29 注释 1 · parler de + 事物（用副代词 en 替代）",
+      "prompt": "Son enfance ? Non, il n'___ parle jamais dans ses interviews.",
+      "prompt_zh": "请填入代替“de son enfance（关于他的童年）”的副代词，置于变位动词前（1 个词）",
+      "placeholder": "en / lui / le",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "speak_text": "Son enfance ? Non, il n'en parle jamais dans ses interviews.",
+      "explanation": "根据 Leçon 29 注释 1 对照（教材原例：Son enfance, il n'en parle jamais.）：当 parler de qch. 后的宾语指**事物或事件**而非人时，直接用副代词 **en** 替代整个“de + 事物”，置于变位动词前（ne 在元音前省音为 n'），即 il n'en parle jamais [il nɑ̃ paʁl ʒamɛ]。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "L29 注释 5 · comme + 无冠词名词（作为，当做）",
+      "prompt": "Qu'est-ce qu'il voulait faire ___ profession, quand il était petit ?",
+      "prompt_zh": "请填入第 29 课注释 5 介词/连词，与无冠词名词 profession 搭配表示“作为（什么职业）”",
+      "placeholder": "comme / pour / en",
+      "acceptable_answers": [
+        "comme"
+      ],
+      "answer": "comme",
+      "speak_text": "Qu'est-ce qu'il voulait faire comme profession, quand il était petit ?",
+      "explanation": "根据 Leçon 29 注释 5：“**comme + 无冠词名词**”表示“作为，以……身份；当做”，如 faire comme profession（做什么职业）、Comme directeur, il est efficace.（作为经理，他很有效率）、Qu'est-ce que vous prenez comme dessert ?（您要什么甜点？）。注意名词前不加冠词。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "L29 词汇搭配 · demander à qn de faire qch.",
+      "prompt": "Le directeur de la radio a demandé ___ son journaliste de faire un reportage à Nîmes.",
+      "prompt_zh": "请填入“demander ... qn de faire qch.（要求某人做某事）”结构中引导人物的介词（1 个词）",
+      "placeholder": "à / de / pour",
+      "acceptable_answers": [
+        "à"
+      ],
+      "answer": "à",
+      "speak_text": "Le directeur de la radio a demandé à son journaliste de faire un reportage à Nîmes.",
+      "explanation": "第 29 课核心动词搭配：**demander à qn de faire qch.**（请求/要求某人做某事）。千万不要受英语 ask someone to do 影响而漏掉介词 **à**（必须带抑音符 `，不能写成动词 a）；后续动作动词前则固定用介词 de（de faire）。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "L30 注释 3 · 对事件主语提问 (qu'est-ce qui vs qu'est-ce que)",
+      "prompt": "– ___ s'est passé exactement sur l'autoroute A9 ? – Un camion s'est couché sur la route.",
+      "prompt_zh": "请填入对事物/事件“主语”提问的疑问短语（3 个部分，含连字符与撇号，注意区分 qu'est-ce qui 与 qu'est-ce que）",
+      "placeholder": "Qu'est-ce ...",
+      "acceptable_answers": [
+        "Qu'est-ce qui",
+        "qu'est-ce qui"
+      ],
+      "answer": "Qu'est-ce qui",
+      "speak_text": "– Qu'est-ce qui s'est passé exactement sur l'autoroute A9 ? – Un camion s'est couché sur la route.",
+      "explanation": "Leçon 30 注释 3 核心疑问句法：当提问“什么事情/什么东西”且该疑问词在句中充当**主语**（后紧接动词 s'est passé）时，必须使用 **Qu'est-ce qui** [kɛski]（注意结尾是 **qui** 而非 *que*！qu'est-ce que 只能作直接宾语）。若对“人”作主语提问，则用 Qui。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "L30 注释 2 · arriver à qn（发生在某人身上，用 COI 代词）",
+      "prompt": "Paul est blessé ? Oh là là ! Qu'est-ce qui ___ est arrivé exactement ?",
+      "prompt_zh": "请填入代替“à Paul（发生在保罗身上）”的间接宾语人称代词 COI（1 个词）",
+      "placeholder": "lui / le / en",
+      "acceptable_answers": [
+        "lui"
+      ],
+      "answer": "lui",
+      "speak_text": "Paul est blessé ? Oh là là ! Qu'est-ce qui lui est arrivé exactement ?",
+      "explanation": "根据 Leçon 30 注释 2：“某个事件发生在某人身上”固定表达为 **arriver à qn**。其中的 à qn 是**间接宾语（COI）**，人称代词化时必须用间接宾语代词（me / te / lui / nous / vous / leur），而非直接宾语 le/la。此处指 Paul（第三人称单数），故填 **lui** [lɥi]（Qu'est-ce qui lui est arrivé ?）。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "L30 词汇 · au-dessus de（在……上方）",
+      "prompt": "Quand l'accident est arrivé, madame Besson traversait à vélo un pont ___ de l'autoroute.",
+      "prompt_zh": "请填入第 30 课表示“在……上方”的复合介词前半部分（含连字符，注意区分 au-dessus 与 au-dessous）",
+      "placeholder": "au-...",
+      "acceptable_answers": [
+        "au-dessus"
+      ],
+      "answer": "au-dessus",
+      "speak_text": "Quand l'accident est arrivé, madame Besson traversait à vélo un pont au-dessus de l'autoroute.",
+      "explanation": "**au-dessus de** [od(ə)sy də] 意为“在……上方，在……之上”（与第 5 课学过的 **au-dessous de** [od(ə)su də]“在……下方”仅一字之差）。语音区别：dessus 含前圆唇元音 [y]，dessous 含后圆唇元音 [u]。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "L31 注释 1 · 中性直接宾语代词 le 指代整个分句/事实",
+      "prompt": "Aujourd'hui, c'est le 14 février, la Saint-Valentin : vous ___ savez tous !",
+      "prompt_zh": "请填入第 31 课注释 1 中的中性代词，指代前面“今天是 2 月 14 日情人节”这件事（1 个词）",
+      "placeholder": "le / la / en",
+      "acceptable_answers": [
+        "le"
+      ],
+      "answer": "le",
+      "speak_text": "Aujourd'hui, c'est le 14 février, la Saint-Valentin : vous le savez tous !",
+      "explanation": "根据 Leçon 31 注释 1：代词 **le** [lə] 除替代阳性单数名词外，还可作**中性代词**，用来指代前面（或后面）提到的整个句子或事实（此处指“今天是 2 月 14 日情人节”这件事），本身无阴阳性与单复数变化。另注意句末 tous 作代词指代“你们所有人”，词尾 s 必须发音：[vu lə save tus]！"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "L31 注释 2 · se souvenir de qch. 用副代词 en 替代",
+      "prompt": "Ma première histoire d'amour ? Oh oui, je m'___ souviens très bien !",
+      "prompt_zh": "请填入代替“de ma première histoire d'amour（关于我的初恋故事）”的副代词（1 个词）",
+      "placeholder": "en / le / y",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "speak_text": "Ma première histoire d'amour ? Oh oui, je m'en souviens très bien !",
+      "explanation": "根据 Leçon 31 注释 2：se souvenir de 后接**事物或事件**时，整个“de + 事物”用副代词 **en** 替代，置于自反代词之后、变位动词之前（me 在 en 前省音为 m'），即 je m'en souviens [ʒə mɑ̃ suvjɛ̃]（若 de 后接指人名词，则仍须用 de + 重读代词，如 elle se souvient de lui）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "L31 语法 1 · 具体日期前用定冠词 le（不加 en / à）",
+      "prompt": "La première 2CV est née ___ 3 septembre 1939.",
+      "prompt_zh": "请填入法语具体日期（几月几日）前必须使用的定冠词（切勿照搬英语加介词，1 个词）",
+      "placeholder": "le / en / à",
+      "acceptable_answers": [
+        "le"
+      ],
+      "answer": "le",
+      "speak_text": "La première 2CV est née le 3 septembre 1939.",
+      "explanation": "根据 Leçon 31 语法 1 与 Leçon 32 课文：法语表达“在某月某日”时，具体日期前一律直接用定冠词 **le**（如 le 3 septembre 1939 / le 14 juillet），**绝不**加介词 *en 或 *à（切勿受英语 on September 3rd 影响误用介词）。只有单独说“在某月”或“在某年”时才用 en（en septembre / en 1939）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "L31 语法 1 · jusqu'en + 年份（直到……年为止）",
+      "prompt": "Il a habité à Saint-Denis ___ 1996, puis il est allé vivre à Lyon.",
+      "prompt_zh": "请填入表示“直到（某年）为止”的介词短语（含省音撇号，1 组词）",
+      "placeholder": "jusqu'...",
+      "acceptable_answers": [
+        "jusqu'en"
+      ],
+      "answer": "jusqu'en",
+      "speak_text": "Il a habité à Saint-Denis jusqu'en 1996, puis il est allé vivre à Lyon.",
+      "explanation": "根据 Leçon 31 语法 1：表示时间持续“直到（某年或某月）”时，固定用 **jusqu'en** [ʒyskɑ̃]（因为年份和月份前原本就用 en，故 jusque + en 省音为 jusqu'en，如 jusqu'en 2008 / jusqu'en 96，切勿误写成 *jusqu'à 1996）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "L31 语法 1 · à partir de（从……起）",
+      "prompt": "___ seize ans, il est parti en vacances à la mer avec ses copains.",
+      "prompt_zh": "请填入第 31 课表示时间或年龄起点“从……起”的介词短语（3 个词，注意抑音符）",
+      "placeholder": "À ... de",
+      "acceptable_answers": [
+        "À partir de",
+        "à partir de"
+      ],
+      "answer": "À partir de",
+      "speak_text": "À partir de seize ans, il est parti en vacances à la mer avec ses copains.",
+      "explanation": "根据 Leçon 31 语法 1：表示“从（某时间/某年龄/某节点）起”，使用介词短语 **à partir de** [a paʁtiʁ də]（如 à partir de 6 ans / à partir de 1998 / à partir de là）。注意第一个词 À 必须带抑音符 `。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "L31 注释 3 · 一段时间 + plus tard（从过去某点算起……之后）",
+      "prompt": "Ils se sont rencontrés en 2010 et leur premier enfant est né trois ans ___.",
+      "prompt_zh": "请填入第 31 课注释 3 表示从过去时间点算起“……之后”的时间短语（2 个词，切勿混用 dans）",
+      "placeholder": "输入 2 个法语词",
+      "acceptable_answers": [
+        "plus tard"
+      ],
+      "answer": "plus tard",
+      "speak_text": "Ils se sont rencontrés en 2010 et leur premier enfant est né trois ans plus tard.",
+      "explanation": "根据 Leçon 31 注释 3 黄金对比：① “**一段时间 + plus tard / après**”表示从**过去的某个时间点**算起“一段时间之后”（trois ans plus tard [tʁwaz‿ɑ̃ ply taʁ]，注意 plus 词末 s 不发音、tard 词末 d 不发音）；② “**dans + 一段时间**”则表示从**说话的当下**算起“一段时间之后”（如 Le train part dans cinq minutes.）。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "L31 语法 2 · 表达目的 (pour + 动词不定式)",
+      "prompt": "À quinze ans, elle est allée en Irlande ___ apprendre l'anglais.",
+      "prompt_zh": "请填入第 31 课表示“为了（做某事）”的目的介词（1 个词）",
+      "placeholder": "pour / de / à",
+      "acceptable_answers": [
+        "pour"
+      ],
+      "answer": "pour",
+      "speak_text": "À quinze ans, elle est allée en Irlande pour apprendre l'anglais.",
+      "explanation": "根据 Leçon 31 语法 2：介词 **pour** [puʁ] 引导目的状语，后接**动词不定式**（如 pour apprendre l'anglais / pour passer les vacances / pour réussir）或抽象名词（pour le plaisir / pour la liberté）。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L32",
+      "lesson_code": "Leçon 32",
+      "knowledge_point": "L32 注释 3 · 泛指代词 tout 在复合过去时中的位置",
+      "prompt": "En 1939, c'était la guerre : chez Citroën, on a ___ arrêté !",
+      "prompt_zh": "请填入第 32 课注释 3 的泛指代词 tout（全部/一切），注意它在复合过去时中的位置（1 个词）",
+      "placeholder": "tout / tous / toute",
+      "acceptable_answers": [
+        "tout"
+      ],
+      "answer": "tout",
+      "speak_text": "En 1939, c'était la guerre : chez Citroën, on a tout arrêté !",
+      "explanation": "根据 Leçon 32 注释 3：泛指代词 **tout** [tu]（一切，全部）作直接宾语且动词使用复合过去时时，**通常放在助动词和过去分词之间**（如 on a tout arrêté [ɔ̃n‿a tut‿aʁete] / elle a tout fait [ɛl a tu fɛ]）。发音提醒：tout 在元音开头的 arrêté 前必须联诵出尾音 [t]，读作 [tut‿aʁete]！"
+    },
+    {
+      "id": "Q16",
+      "type": "choice",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "语法辨析 · parler / se souvenir 代词替代与 comme + 无冠词名词综合",
+      "prompt": "Dans quelle option les constructions avec « parler », « se souvenir » et « comme » sont-elles toutes correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Il sait parler le français. Son père, elle en parle souvent. Mon enfance, je me souviens d'elle. Comme un directeur, il est efficace.",
+        "Il sait parler français. Son père, elle parle souvent de lui. Mon enfance, je m'en souviens bien. Comme directeur, il est efficace.",
+        "Il sait parler français. Sophie est là ? Je veux la parler ! Mon enfance, je m'y souviens. Qu'est-ce que vous prenez comme le dessert ?",
+        "Il sait parler de français. Son père, elle lui parle souvent de lui. Mon premier ami, je m'en souviens toujours. Comme profession, il est prof."
+      ],
+      "answer": 1,
+      "speak_text": "Il sait parler français. Son père, elle parle souvent de lui. Mon enfance, je m'en souviens bien. Comme directeur, il est efficace.",
+      "explanation": "逐一核对四大高频考点：① **parler + 语言** 直接及物不加冠词（Il sait parler français，排除 *parler le français / *parler de français）；② **parler à qn** 用 COI（Je veux lui parler，非 *la parler），而 **parler de qn / se souvenir de qn** 指人时**不可用 en**，必须用“de + 重读代词”（elle parle souvent de lui / je me souviens de lui）；③ **parler de qch. / se souvenir de qch.** 指物/事时用副代词 **en**（Mon enfance, je m'en souviens，非 *d'elle / *m'y）；④ **comme + 无冠词名词** 表“作为/当做”（Comme directeur / comme dessert，绝不加冠词）。"
+    },
+    {
+      "id": "Q17",
+      "type": "choice",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "语法辨析 · 时间定位表达综合 (le 日期 / en 年月 / jusqu'en / à partir de / dans vs plus tard)",
+      "prompt": "Dans quelle option toutes les expressions pour situer dans le temps sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Elle est née en 14 février 1980. Elle a étudié à Paris de 1998 à 2002, et elle a travaillé là-bas jusqu'à 2010. Deux ans dans, elle a eu un bébé.",
+        "Elle est née au 14 février 1980. À partir 2002, elle a vécu à Lyon pendant cinq ans, et son fils est né dans trois ans.",
+        "Elle est née le 14 février 1980. Elle a étudié à Paris de 1998 à 2002, puis elle a travaillé là-bas jusqu'en 2010. Trois ans plus tard, son bébé est né ; et aujourd'hui, son train part dans dix minutes.",
+        "Elle est née le 14 février en 1980. Elle a travaillé à Bordeaux depuis 2000 en 2008, et à partir d'octobre, son avion va partir trois jours plus tard."
+      ],
+      "answer": 2,
+      "speak_text": "Elle est née le 14 février 1980. Elle a étudié à Paris de 1998 à 2002, puis elle a travaillé là-bas jusqu'en 2010. Trois ans plus tard, son bébé est né ; et aujourd'hui, son train part dans dix minutes.",
+      "explanation": "一口气打通 Leçon 31 全套时间介词：① **具体日期**前只用定冠词 **le**，绝不加 en 或 au（le 14 février 1980，排除 *en 14 février / *au 14 février）；② 单独**年份/月份**前用 **en**（en 1980 / en février）；③ “从 A 年到 B 年”用 **de A à B**（de 1998 à 2002），“直到某年为止”用 **jusqu'en**（jusqu'en 2010，排除 *jusqu'à 2010）；④ 过去时间点后推用“**一段时间 + plus tard / après**”（Trois ans plus tard, son bébé est né），而从**说话当下**后推才用“**dans + 一段时间**”（son train part dans dix minutes）。"
+    },
+    {
+      "id": "Q18",
+      "type": "choice",
+      "lesson_id": "L32",
+      "lesson_code": "Leçon 32",
+      "knowledge_point": "语法辨析 · qu'est-ce qui、tout 位置、嘘音 h (*heurter/*Hollande/*haute) 与 faire du cinéma",
+      "prompt": "Dans quelle option les mots interrogatifs, « tout », le « h » aspiré et les articles sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Qu'est-ce qui s'est passé ? La voiture a heurté le camion, mais chez Citroën on a tout arrêté. Aujourd'hui, ces amis se rencontrent en Hollande, et on adore la haute couture et le cinéma !",
+        "Qu'est-ce que s'est passé ? La voiture a heurter le camion, et chez Citroën on a arrêté tout. Ces amis se rencontrent à la Hollande, et ils aiment l'haute couture.",
+        "Qui s'est passé sur l'autoroute ? Elle a vu un camion se coucher, elle a fait de cinéma, et tous les ans ils voyagent en la Finlande.",
+        "Qu'est-ce qui vous êtes arrivé ? En 1948, la voiture a tout fait : elle a travaillé pour poste, et on a présenté elle aux Français le 7 octobre."
+      ],
+      "answer": 0,
+      "speak_text": "Qu'est-ce qui s'est passé ? La voiture a heurté le camion, mais chez Citroën on a tout arrêté. Aujourd'hui, ces amis se rencontrent en Hollande, et on adore la haute couture et le cinéma !",
+      "explanation": "全面排查 L30 & L32 高频细节：① **事件主语提问**用 **Qu'est-ce qui**（排除 *Qu'est-ce que s'est passé / *Qui s'est passé）；“您出什么事了”助动词须配合第三人称单数主语 Qu'est-ce qui，作 **Qu'est-ce qui vous est arrivé ?**（切勿误写作 *vous êtes arrivé）；② 复合过去时中，泛指代词 **tout** 置于助动词与过去分词之间（on a tout arrêté）；③ 嘘音 h 词（*heurter、*Hollande、*haut(e)）**不省音、不联诵**：写作 **la haute couture**（非 *l'haute couture），且 **en Hollande** 读作 [ɑ̃ ɔlɑ̃d]（en 与 Hollande 之间绝不联诵 [n]！）；④ L32 课文固定搭配 **faire du cinéma**（部分冠词表从事某行业活动）及 **pour la poste**（不漏定冠词）。"
+    }
+  ]
+}

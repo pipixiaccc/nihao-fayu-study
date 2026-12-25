@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L15",
+  "lesson_code": "Leçon 15",
+  "title_fr": "Le dimanche matin",
+  "title_zh": "周日的上午",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · 周日上午活动调查、人物图文匹配与细节核对（Dialogue & Découvrez 1–2）",
+      "prompt": "D'après les cinq témoignages sur les activités du dimanche matin, quelle proposition associe correctement chaque personne à ses activités ?",
+      "prompt_zh": "",
+      "options": [
+        "Personne 1 (a) : ménage puis football, repos l'après-midi ; Personne 2 (e) : courses au marché, déjeuner avec les parents ; Personne 3 (b) : footing puis musique ou lettres ; Personne 4 (d) : boîte le samedi soir, lever à midi ; Personne 5 (c) : souvent à la campagne avec sa femme.",
+        "Personne 1 (b) : footing puis football ou tennis le matin, repos l'après-midi ; Personne 2 (e) : courses et souvent à la campagne avec sa femme et ses enfants ; Personne 3 (a) : ménage, toilette, puis musique, lecture ou lettres ; Personne 4 (d) : boîte le samedi soir, retour tôt le matin et lever à midi ; Personne 5 (c) : petit déjeuner vers 9 h, marché, puis déjeuner à midi avec leurs enfants.",
+        "Personne 1 (b) : courses au marché le matin et campagne l'après-midi ; Personne 2 (c) : petit déjeuner à 9 h et déjeuner à la maison ; Personne 3 (a) : ménage et préparation des enfants ; Personne 4 (d) : footing tôt le dimanche matin ; Personne 5 (e) : courses et lettres à des amis.",
+        "Personne 1 (b) : footing le matin, campagne l'après-midi ; Personne 2 (e) : ménage puis toilette ; Personne 3 (a) : boîte le samedi soir, retour vers 5 ou 6 heures ; Personne 4 (d) : petit déjeuner vers 9 h et marché ; Personne 5 (c) : déjeuner seul à la maison à midi."
+      ],
+      "answer": 1,
+      "explanation": "逐一核对 P.84 五则受访证词（témoignages [temwaɲaʒ]）、漫画 a–e 及 P.85《初识 2》答案：1）受访者 1 → 图 b（女跑者，Elle fait un footing le matin et se repose l'après-midi.）；2）受访者 2 → 图 e（手提购物袋上楼的男士与孩子，Ils font des courses et vont souvent à la campagne.）；3）受访者 3 → 图 a（用吸尘器打扫的男士，Il fait le ménage, écoute de la musique, lit et écrit à des amis.）；4）受访者 4 → 图 d（睡到中午的女士，Elle rentre chez elle vers 5 ou 6 heures du matin, dort et se lève à midi.）；5）受访者 5 → 图 c（吃早餐的夫妇，Ils prennent le petit déjeuner vers 9 heures, vont au marché et déjeunent avec leurs enfants.）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · 习惯性时间表达（le dimanche matin / tous les samedis soir）、préparer qn 与 boîte（Notes 1, 2 & 4）",
+      "prompt": "Concernant les expressions d'habitude (« le dimanche matin », « tous les samedis soir »), « préparer les enfants » et « en boîte », quelle affirmation est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Le dimanche matin » désigne un seul dimanche ; « tous les samedis soir » s'écrit avec un « s » à « soirs » (*tous les samedis soirs) ; « préparer les enfants » signifie leur faire à manger ; on dit *aller à la boîte.",
+        "« Ma femme prépare les enfants » signifie qu'elle prépare le repas ; « boîte » signifie ici un carton ; « le matin » signifie uniquement « ce matin » ; on écrit *les tous samedis soir.",
+        "« Dimanche matin » désigne un dimanche précis, tandis que « le dimanche matin » exprime l'habitude (chaque dimanche) ; « tous les samedis soir » équivaut à « le samedi soir » (« samedis » au pluriel, « soir » invariable) ; « préparer les enfants » signifie les aider à se lever et s'habiller ; « aller en boîte » signifie aller en discothèque.",
+        "On peut remplacer « le » par « un » (*un dimanche matin) pour exprimer l'habitude ; on écrit *tous les samedi soir sans « s » ; « boîte de nuit » ne peut jamais s'abréger en « boîte »."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.84 Notes 1, 2 & 4：1）Note 1：星期或时段不加冠词（如 dimanche matin）指某一次“周日上午”，前加定冠词 le / l'（le dimanche matin [lə dimɑ̃ʃ matɛ̃]、le matin、l'après-midi）则表习惯性重复动作“每个周日上午 / 每天上午 / 每天下午”；2）Note 2：préparer qn [pʁepaʁe] 原意是“使某人做好准备”，在“ma femme prépare les enfants”中指帮孩子们起床整理、穿衣洗漱；3）Note 4：tous les samedis soir [tu le samdi swaʁ] = le samedi soir，其中泛指形容词 tous 位于 les 之前，samedis 带复数词尾 -s 而 soir 保持单数形式不加 -s；boîte [bwat] 在此等同于 boîte de nuit（夜总会），固定搭配为 aller en boîte [ale ɑ̃ bwat]。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 · 同位语结构、三餐表达（prendre / déjeuner / dîner）与 écrire 搭配（Notes 3 & 5）",
+      "prompt": "Concernant la structure « Ma femme et moi, nous... », les repas et le verbe « écrire », quelle affirmation est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Ma femme et moi » est en apposition au sujet « nous » ; on dit « prendre le petit déjeuner / son déjeuner » (en accordant le possessif : Je prends mon déjeuner) ou directement les verbes « déjeuner » et « dîner » (Je déjeune à midi) ; « écrire » peut avoir un complément d'objet direct (une lettre) ou être suivi de « à » pour la personne (j'écris à des amis).",
+        "« Ma femme et moi » est complément d'objet direct ; on dit toujours *Je prends son déjeuner ; « déjeuner » et « dîner » ne sont jamais des verbes ; « écrire » ne peut ni prendre de complément direct ni être suivi de « à ».",
+        "« Déjeuner » et « dîner » sont uniquement des noms (on ne dit pas *Je déjeune à midi) ; on dit *Ma femme et moi, je prends le petit déjeuner ; pour la personne, on écrit sans préposition (*j'écris mes amis).",
+        "« Ce soir, je dîne avec M. Dupont » parle du petit déjeuner ; on dit *Je prends déjeuner sans article ; « Ma femme et moi » ne peut jamais s'employer avec « nous »."
+      ],
+      "answer": 0,
+      "explanation": "逐条核对 P.84 Notes 3 & 5：1）Note 5：“Ma femme et moi”是主语 nous 的同位语，突出“吃早饭”的主体；表示“吃某一餐”多用 prendre [pʁɑ̃dʁ] + le petit déjeuner / son déjeuner / son dîner，其中的主有形容词 son 须随主语变换人称（je → mon，tu → ton，nous → notre 等）；此外 déjeuner [deʒœne] 与 dîner [dine] 还可直接用作不及物动词（Je déjeune à midi. / Ce soir, je dîne avec M. Dupont.）；2）Note 3：écrire [ekʁiʁ] 可作及物动词直接接信件宾语（écrire une lettre / une carte postale），也可独立使用表示“写信”，但若引出收信人（通信对象），必须用介词 à 引导（j'écris à des amis [ʒekʁi a dezami]）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法与变位 · 动词 écrire 直陈式现在时复数变位（Grammaire 1 & Entraînez-vous 3）",
+      "prompt": "– Qu'est-ce que vous ___ (écrire) ? – Une lettre. C'est pour Charlotte.",
+      "prompt_zh": "",
+      "placeholder": "例如：écris",
+      "acceptable_answers": [
+        "écrivez"
+      ],
+      "answer": "écrivez",
+      "explanation": "动词 écrire [ekʁiʁ]（写）的直陈式现在时全变位为：j'écris [ʒekʁi]、tu écris [ty ekʁi]、il/elle écrit [ilekʁi / ɛlekʁi]、nous écrivons [nuzekʁivɔ̃]、vous écrivez [vuzekʁive]、ils/elles écrivent [ilzekʁiv / ɛlzekʁiv]。三大要点：1）单数词尾依次为 -s, -s, -t（末尾辅音均不发音）；2）复数人称词干必须加 -v-（écriv-）；3）语流中的连音与强制联诵：il/elle 与 écrit 之间须自然连音（[ilekʁi / ɛlekʁi]），而复数主语代词 nous / vous / ils / elles 后接元音开头的 écrivons / écrivez / écrivent 时均属强制联诵，必须清晰读出 [z] 音（即 [nuzekʁivɔ̃]、[vuzekʁive]、[ilzekʁiv / ɛlzekʁiv]）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法与变位 · 动词 lire、écrire 与 dormir 现在时全变位与读音辨析（Grammaire 1 & Conjugaison）",
+      "prompt": "Quelle série présente correctement la conjugaison au présent et la prononciation des verbes « lire », « écrire » et « dormir » ?",
+      "prompt_zh": "",
+      "options": [
+        "Je lis le journal. / Il lis un livre. / Nous lissons le journal. / Vous écrivez à des amis. / Elles écrivent souvent. / Je dors, il dort, ils dorment. — Le « s » de « lisons » se double et se prononce [s].",
+        "Je lit le journal. / Tu écrit à Charlotte. / Nous écrions une lettre. / Ils écrient souvent. / Elle dors jusqu'à midi. / Ils dorment [dɔʁ]. — La 3e personne du pluriel se prononce comme le singulier.",
+        "J'écris [ʒekʁis] une lettre. / Ils lisent [li] le journal. / Nous dormons le matin. / Vous dormez tôt. / Elles dors à midi. / Il écrit [ekʁit] souvent. — Les consonnes finales de « lisent » et « écrivent » sont muettes.",
+        "Je lis [li] et elle lit [li] le journal. / Nous lisons [lizɔ̃] et ils lisent [liz]. / J'écris [ʒekʁi] et il écrit [ekʁi]. / Elles écrivent [ekʁiv] souvent. / Je dors [dɔʁ], il dort [dɔʁ], ils dorment [dɔʁm]. — À la 3e personne du pluriel, on prononce [z], [v] et [m]."
+      ],
+      "answer": 3,
+      "explanation": "全面核对三大动词直陈式现在时变位与语音规则：1）lire [liʁ]（读）：je/tu lis [li]、il/elle lit [li]、nous lisons [lizɔ̃]、vous lisez [lize]、ils/elles lisent [liz]（切勿双写 s 误作 *lissons，元音间单 s 读浊音 [z]）；2）écrire [ekʁiʁ]（写）：j'écris [ʒekʁi]、tu écris [ty ekʁi]、il/elle écrit [ilekʁi / ɛlekʁi]、nous écrivons [nuzekʁivɔ̃]、vous écrivez [vuzekʁive]、ils/elles écrivent [ilzekʁiv / ɛlzekʁiv]（单数末尾 s/t 不发音，复数词干加 v，nous/vous/ils/elles 均须强制联诵 [z]）；3）dormir [dɔʁmiʁ]（睡觉）：je/tu dors [dɔʁ]、il/elle dort [dɔʁ]、nous dormons [dɔʁmɔ̃]、vous dormez [dɔʁme]、ils/elles dorment [dɔʁm]（单数去掉词干 m，复数恢复 m）。听力辨别单复数铁律：il lit [il li] vs ils lisent [il liz]、elle écrit [ɛlekʁi] vs elles écrivent [ɛlzekʁiv]、il dort [il dɔʁ] vs ils dorment [il dɔʁm]。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法与变位 · 代词式动词 se lever 词干元音变化（Grammaire 2 & Entraînez-vous 4）",
+      "prompt": "Le dimanche matin, elle se ___ (se lever) à dix heures, puis elle fait le ménage.",
+      "prompt_zh": "",
+      "placeholder": "例如：levons",
+      "acceptable_answers": [
+        "lève"
+      ],
+      "answer": "lève",
+      "explanation": "代词式动词 se lever [sə ləve]（起床）在直陈式现在时存在词干元音交替变化（e → è）：je me lève [ʒə mə lɛv]、tu te lèves [ty tə lɛv]、il/elle se lève [il/ɛl sə lɛv]、nous nous levons [nu nu ləvɔ̃]、vous vous levez [vu vu ləve]、ils/elles se lèvent [il/ɛl sə lɛv]。记忆规律：仅 nous 和 vous 保持不带重音符号的 e（[ə]），其余四个人称的词干均须将 e 改写为 è（发开音 [ɛ]）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 · 代词式动词（1）：自反代词搭配、省音规则与 se lever 变位（Grammaire 2 & Entraînez-vous 4）",
+      "prompt": "Quelle série de phrases avec des verbes pronominaux respecte l'accord du pronom, l'élision et la conjugaison de « se lever » ?",
+      "prompt_zh": "",
+      "options": [
+        "Je me repose l'après-midi. / Je me habille [ʒə mə abij] le matin. / Tu se lèves à 10 heures ? / Nous nous lèvons [nu nu lɛvɔ̃] tôt et vous vous lèvez tard. / Ils se lève à midi et elles s'habillent tôt.",
+        "Je me repose l'après-midi. / Je me lave et je m'habille [ʒə mabij]. / Tu te lèves [ty tə lɛv] à 10 heures ? / Nous nous levons [nu nu ləvɔ̃] et vous vous levez [vu vu ləve]. / Ils se lèvent [il sə lɛv] à midi et elles s'habillent [ɛl sabij].",
+        "Je m'habille après, puis je me lave. / Elle se leve à 10 heures, puis elle se repose. / Tu te lève tôt le dimanche ? / Vous se levez à quelle heure ? / Nous nous lavons et vous vous habillez [vu vuzabije].",
+        "Tu t'habilles et tu te lave le matin. / Il s'habille tôt et il se reposent l'après-midi. / Nous vous levons tôt et vous vous levez tard. / Elles se habillent après le petit déjeuner."
+      ],
+      "answer": 1,
+      "explanation": "逐条核对代词式动词三大铁律：1）自反代词必须与主语保持人称和数一致：je → me、tu → te、il/elle → se、nous → nous、vous → vous、ils/elles → se（排除 *Tu se lèves、*Vous se levez、*Nous vous levons）；2）省音规则：me / te / se 遇元音或哑音 h 开头的动词时必须省音为 m' / t' / s'（如 s'habiller [sabije] 变位为 je m'habille [ʒə mabij]、tu t'habilles、elles s'habillent [ɛl sabij]，不可写 *je me habille 或 *elles se habillent）；3）se lever 变位：nous nous levons 与 vous vous levez 中的字母 e 绝不加开音符 è（排除 *nous nous lèvons、*vous vous lèvez），而 elle se lève 不可漏写 è（排除 *elle se leve）。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法 · 代词式动词语义分类：自反意义 vs 相互意义及直接/间接宾语（Grammaire 2）",
+      "prompt": "Concernant le sens réfléchi, le sens réciproque et la fonction du pronom « se » (COD ou COI), quelle analyse est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Il se lave » (sens réfléchi, « se » = COD) ; « Il se lave les mains » (sens réfléchi, « les mains » = COD, « se » = COI) ; « Ils se regardent » (sens réciproque, sujet forcément pluriel) ; dans « Ils se serrent la main et se disent bonjour », les deux « se » sont COI.",
+        "« Il se lave » (« se » = COI) ; « Il se lave les mains » (« se » = COD et « les mains » = COI) ; « Ils se regardent » peut avoir un sujet singulier ; dans « Ils se serrent la main et se disent bonjour », les deux « se » sont COD.",
+        "« Il se lave » est réfléchi mais « Il se lave les mains » est réciproque ; « Ils se regardent » est réfléchi ; « Ils se serrent la main » signifie que chacun serre sa propre main.",
+        "« Il se lave » est réciproque ; dans « Il se lave les mains », « se » est un complément de lieu ; « Ils se regardent » est réfléchi ; « la main » et « bonjour » sont COI."
+      ],
+      "answer": 0,
+      "explanation": "逐条核对 P.86 语法 2 两大分类标准：1）自反意义（动作施于主语自身）：① Il se lave.（se 直接承受洗的动作 → 直接宾语）；② Il se lave les mains.（les mains 是 laver 的直接宾语，se 相当于 à lui“给自己”，作间接宾语）；2）相互意义（动作在复数主体间相互影响，主语必须为复数名词或代词）：① Ils se regardent.（互相看着对方，se 作 regarder 的直接宾语）；② Ils se serrent la main et se disent bonjour.（互相握手、互相问好；la main 和 bonjour 分别是 serrer 和 dire 的直接宾语，两个 se 相当于 à eux“向对方”，均作间接宾语）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语法 · 动词 jouer 接体育或棋牌项目时的介词缩合（Grammaire 3）",
+      "prompt": "Le dimanche après-midi, nous jouons ___ échecs à la maison. (préposition + article)",
+      "prompt_zh": "",
+      "placeholder": "例如：au",
+      "acceptable_answers": [
+        "aux"
+      ],
+      "answer": "aux",
+      "explanation": "根据本课 P.86 语法 3《动词 jouer》，表示进行球类或棋牌类等对抗性运动或游戏时，用介词 à 引导项目名称并与定冠词缩合（à + le → au，à + les → aux，à + la → à la，à + l' → à l'）。“国际象棋”固定使用复数 les échecs [lezeʃɛk]，故 à + les 缩合为 aux，即 jouer aux échecs [ʒwe ozeʃɛk]（注意 aux 与 échecs 之间必须联诵读出 [z]）。同理还有 jouer aux cartes（玩扑克）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "语法与 TIPS · jouer à / jouer de 与 faire + 部分冠词用法对比（Grammaire 3, TIPS & Entraînez-vous 5）",
+      "prompt": "Quelle série de phrases sur les sports et les instruments de musique emploie correctement « jouer à », « jouer de » et « faire + article partitif » ?",
+      "prompt_zh": "",
+      "options": [
+        "Je joue du football et du tennis. / Elle joue au piano et au violon. / Nous faisons au vélo, de la natation et au ski. / Il fait la gymnastique et de l'athlétisme le dimanche.",
+        "Je joue à football et à les cartes. / Tu joues de piano ou de violon ? / Il fait du natation et de l'ski. / Elle joue à la guitare et fait du moto avec des amis.",
+        "Je joue au football et au basket-ball. / Tu joues du piano ou du violon ? / Elle joue de la guitare. / Nous faisons du vélo, de la natation et du ski. / Il fait de l'athlétisme, de la gymnastique et de la moto.",
+        "Je fais au tennis et aux échecs. / Elle joue à la moto et au vélo. / Nous jouons du basket-ball et de la natation. / Tu fais de le ski et de l'gymnastique le dimanche ?"
+      ],
+      "answer": 2,
+      "explanation": "牢记本课 P.86–87 运动与乐器动词搭配铁律：1）jouer [ʒwe] + 球类/棋牌等对抗性项目 → 用介词 à + 定冠词缩合：jouer au football / au tennis / au basket-ball、jouer aux échecs / aux cartes；2）jouer + 乐器 → 用介词 de + 定冠词缩合：jouer du piano [ʒwe dy pjano]、jouer du violon [ʒwe dy vjɔlɔ̃]、jouer de la guitare（阴性名词不缩合，保留 de la）；3）faire [fɛʁ] + 各类运动（范围更广）→ 用部分冠词 du / de la / de l'：faire du sport / du vélo / du ski / du tennis、faire de la natation / de la moto / de la gymnastique、faire de l'athlétisme [fɛʁ də latletism]。切忌混淆两套介词体系（绝不可说 *jouer du tennis、*jouer au piano、*faire au vélo 或 *de le ski）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · 询问正在进行的活动 vs 习惯性活动及谈论运动（Savoir dire & Communiquez 6）",
+      "prompt": "Quelle proposition associe correctement chaque situation de communication (activité en cours, activité habituelle, sport) à un dialogue correct ?",
+      "prompt_zh": "",
+      "options": [
+        "Activité en cours : « – Qu'est-ce que vous faites le dimanche ? – Je fais du sport. » ; activité habituelle : « – Qu'est-ce que vous faites maintenant ? – Je lis. » ; sport : « – Quel sport est-ce que tu fais ? – Je joue du piano. »",
+        "Sport : « – Qu'est-ce que vous faites dans le sport ? » ; activité en cours : « – Quel sport est-ce que tu fais maintenant ? – Je lis. » ; réponse à « Qu'est-ce que vous faites comme sport ? » : « – Nous faisons le vélo. »",
+        "Activité en cours : « – Qu'est-ce que vous faites tous les dimanches ? – Je lis. » ; activité habituelle : « – Qu'est-ce que vous faites dimanche ? » ; sport : « – Je joue de la natation. »",
+        "Activité en cours : « – Qu'est-ce que vous faites (maintenant) ? – Je lis. » ; activité habituelle : « – Qu'est-ce que vous faites le dimanche ? – Je fais du sport. » ; sport : « – Quel sport est-ce que tu fais ? – Je joue au tennis et je fais de la natation. » ou « – Qu'est-ce que vous faites comme sport ? – Nous faisons du vélo. »"
+      ],
+      "answer": 3,
+      "explanation": "逐条核对 P.86《Savoir dire》与 P.87《Communiquez 6》三大交际功能句型：1）询问正在进行的活动（en cours）：– Qu'est-ce que vous faites (maintenant) ? [kɛskə vu fɛt mɛ̃tnɑ̃] – Je lis. [ʒə li]；2）询问习惯性活动（habituelle）：– Qu'est-ce que vous faites le dimanche ? – Je fais du sport. / Que fait-on, en général, le week-end dans votre pays ?（注意 le dimanche / le matin 前加定冠词 le 表习惯性“每逢……”）；3）询问与说出运动项目：– Quel sport est-ce que tu fais ? – Je joue au tennis et je fais de la natation. / – Qu'est-ce que vous faites comme sport ? – Nous faisons du vélo.（注意 comme sport 之间不加冠词，且回答运动问题不可误答乐器或阅读）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · 本课核心词阴阳性、特殊复数、及物性与读音规律（Vocabulaire）",
+      "prompt": "Concernant le genre, le pluriel, la prononciation et l'emploi des mots suivants, quelle proposition est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Ménage » [menaʒ], « témoignage » [temwaɲaʒ], « athlétisme » [atletism] et « marché » [maʁʃe] sont masculins ; « campagne » [kɑ̃paɲ] (« gn » = [ɲ]), « gymnastique » et « natation » [natasjɔ̃] sont féminins ; le pluriel masculin de « général » est « généraux » [ʒeneʁo] ; le « s » de « tennis » [tenis] se prononce, le « d » de « d'abord » [dabɔʁ] est muet, « s'habiller » a un h muet et « -ill- » = [j] ; « écouter » est transitif direct (écouter de la musique).",
+        "« Ménage » et « témoignage » sont féminins (*une ménage) ; le pluriel de « général » est *générals ; « gymnastique » et « natation » sont masculins ; le « s » de « tennis » est muet (*[teni]) ; on dit *j'écoute à la musique.",
+        "Le « d » de « d'abord » se prononce (*[dabɔʁd]) ; « gn » dans « campagne » se prononce *[ɡn] ; le « t » de « enfant » se prononce toujours ; « boîte », « course » et « campagne » sont masculins ; « -ill- » dans « s'habiller » se prononce [l].",
+        "« Athlétisme », « footing » et « ski » sont féminins ; « s'habiller » a un h aspiré (*je me habille) ; « -tion » dans « natation » se prononce *[tjɔ̃] ; le pluriel masculin de « général » est *générales."
+      ],
+      "answer": 0,
+      "explanation": "本课 P.85《词汇表》五大高频考点汇总：1）易错阳性名词（n.m.）：ménage [menaʒ]、témoignage [temwaɲaʒ]（以 -age 结尾通常为阳性）、athlétisme [atletism]（l'athlétisme）、marché [maʁʃe]、footing [futiŋ]、ski [ski]、petit déjeuner [pəti deʒœne]、enfant [ɑ̃fɑ̃]（词末 t 不发音，les enfants [lezɑ̃fɑ̃] 联诵 [z]）；2）阴性名词（n.f.）：boîte [bwat]、campagne [kɑ̃paɲ]（gn 发鼻腭音 [ɲ]）、course [kuʁs]（常用复数 faire les courses）、gymnastique [ʒimnastik]、natation [natasjɔ̃]（-tion 发 [sjɔ̃]）；3）特殊复数：général [ʒeneʁal] 的阳性复数为 généraux [ʒeneʁo]（-al → -aux）；4）拼读陷阱：tennis [tenis] 词尾 s 必须发音，d'abord [dabɔʁ] 词尾 d 不发音，s'habiller [sabije] 为哑音 h 且 -ill- 发半元音 [j]；5）及物性：écouter [ekute] 为直接及物动词（v.t.），直接接音乐作宾语（j'écoute de la musique），切勿受英语 listen to 影响误加介词 à。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力与语音 · 小舌音 [ʁ] 在词尾、两个元音间及词首的位置辨析（062.mp3 · Prononcez）",
+      "prompt": "Écoutez les trois mots. Quels sont ces mots et où se trouve le son [ʁ] dans chacun d'eux ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "062.mp3",
+        "start": 24.55,
+        "end": 29.65
+      },
+      "transcript": "heure, heureux, revient",
+      "options": [
+        "heure ([ʁ] initial), heureux ([ʁ] final), revient ([ʁ] entre deux voyelles).",
+        "heure [œʁ] ([ʁ] final), heureux [øʁø] ([ʁ] entre deux voyelles), revient [ʁəvjɛ̃] ([ʁ] initial).",
+        "soir [swaʁ], soirée [swaʁe], réponse [ʁepɔ̃s], avec un « r » final muet dans le premier mot.",
+        "heure, heureux, revient, avec un « r » final muet dans « heure » et un « r » final dans « revient »."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “heure, heureux, revient” [œʁ, øʁø, ʁəvjɛ̃]（对应 P.87《Prononcez · Le [r]: final, entre deux voyelles ou initial》）。逐词定位：1）heure [œʁ]：词尾字母 e 不发音，因此 [ʁ] 位于发音词尾（final）；2）heureux [øʁø]：前有 [ø]、后有 [ø]，[ʁ] 位于两个元音之间（entre deux voyelles）；3）revient [ʁəvjɛ̃]：[ʁ] 位于词首（initial）。复习提醒：与第一组动词不定式词尾 -er（如 laver [lave] 中的 r 不发音）不同，名词和 -re/-ir 动词词尾的 r（如 heure [œʁ]、soir [swaʁ]、lire [liʁ]、écrire [ekʁiʁ]、dormir [dɔʁmiʁ]）均须清晰发出小舌音 [ʁ]。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 询问并说出从事的体育运动（Lecon 15 Savoir dire.mp3）",
+      "prompt": "Écoutez le dialogue. Quels sont les deux sports pratiqués par cette personne ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 15 Savoir dire.mp3",
+        "start": 29.99,
+        "end": 36.73
+      },
+      "transcript": "– Quel sport est-ce que tu fais ? – Je joue au tennis et je fais de la natation.",
+      "options": [
+        "Le football et le ski.",
+        "Les échecs et la gymnastique.",
+        "Le tennis et la natation.",
+        "Le tennis et le vélo."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “– Quel sport est-ce que tu fais ? [kɛl spɔʁ ɛskə ty fɛ] – Je joue au tennis et je fais de la natation. [ʒə ʒu o tenis e ʒə fɛ də la natasjɔ̃]”（——你做什么运动？——我打网球，还游泳。）。听力解码要点：1）“打网球”使用 jouer + au tennis [o tenis]（注意 tennis 词末 s 清晰发音）；2）“游泳”使用 faire + de la natation [də la natasjɔ̃]（注意 -tion 读作 [sjɔ̃]）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 周日早间作息、去向与午间聚餐细节（061.mp3 · Témoignage 5）",
+      "prompt": "Écoutez le témoignage. Que fait cet homme avec sa femme le dimanche ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "061.mp3",
+        "start": 67.65,
+        "end": 79.55
+      },
+      "transcript": "Ah ! Ma femme et moi, nous prenons le petit déjeuner vers 9 heures. Après, on va au marché. À midi, nous déjeunons avec nos enfants, chez eux ou chez nous.",
+      "options": [
+        "Ils prennent le petit déjeuner vers 8 heures, se promènent à la campagne, puis se reposent chez eux à midi.",
+        "Ils prennent le petit déjeuner vers 9 heures, font le ménage, puis déjeunent seulement avec des amis à midi.",
+        "Ils dorment jusqu'à midi, font les courses au supermarché l'après-midi et dînent vers 21 heures.",
+        "Ils prennent le petit déjeuner vers 9 heures, vont au marché, puis déjeunent à midi avec leurs enfants, chez eux ou à la maison."
+      ],
+      "answer": 3,
+      "explanation": "录音逐句解码：1）吃早饭时间：“Ah ! Ma femme et moi, nous prenons le petit déjeuner vers 9 heures.” [a ma fam e mwa, nu pʁənɔ̃ lə pəti deʒœne vɛʁ nœvœʁ]（我和妻子在 9 点左右吃早饭，注意 femme 读作 [fam]，neuf 在 heures 前联诵浊化为 [nœvœʁ]）；2）饭后去向：“Après, on va au marché.” [apʁɛ, ɔ̃ va o maʁʃe]（之后我们去集市/市场）；3）中午聚餐：“À midi, nous déjeunons avec nos enfants, chez eux ou chez nous.” [a midi, nu deʒœnɔ̃ avɛk nozɑ̃fɑ̃, ʃezø u ʃe nu]（中午我们和孩子们一起吃午饭，或在他们家，或在自己家；注意 nos‿enfants 与 chez‿eux 均须联诵读出 [z]）。"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "lesson_id": "L26",
+  "lesson_code": "Leçon 26",
+  "title_fr": "Quitter Paris",
+  "title_zh": "离开巴黎",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.136 对话内容与 P.137–138《Découvrez 1》双方观点对比",
+      "prompt": "À propos du dialogue sur le départ de Céline et de son mari, quelle proposition est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Céline et son mari ont acheté une maison de vacances près de Paris pour y aller le week-end, mais ils continuent d'habiter à Paris.",
+        "Les deux amis trouvent qu'il y a trop peu de sorties à Paris et que les magasins sont fermés le dimanche ; l'homme qui part déteste que tout le monde se connaisse à la campagne.",
+        "Céline et son mari ont acheté une maison près d'Albi pour quitter Paris et habiter à la campagne : le mari trouve qu'à Paris il y a trop de voitures, de pollution et de bruit et pas assez d'espaces verts ; son ami défend les théâtres, cinémas, bars, boîtes et magasins ouverts le dimanche à Paris, et n'aime pas que tout le monde se connaisse à la campagne.",
+        "L'ami ne connaît aucun voisin dans son immeuble, alors que l'homme qui part les connaît tous et avoue que Céline ne veut pas quitter Paris."
+      ],
+      "answer": 2,
+      "explanation": "对照 P.136 对话与 P.137–138《Découvrez 1.2–1.3》：1）**搬家性质与地点**：Céline 夫妇在法国南部城镇**阿尔比（Albi `[albi]`）附近**买了房并打算定居（`on va habiter là-bas`，对应《Découvrez 1.2》选项 b：`quittent Paris pour habiter à la campagne [kɑ̃paɲ]`），既不是度假屋，也不在巴黎附近；2）**巴黎弊端 vs 优势**：丈夫认为巴黎车辆过多（`trop de voitures`）、污染重（`trop de pollution [pɔlysjɔ̃]`）、绿地不够（`pas assez d'espaces verts [ɛspas vɛʁ]`）且太吵（`trop bruyant [bʁɥijɑ̃]`）；友人列举巴黎有剧院（`théâtres`）、电影院（`cinémas`）、酒吧夜店（`dans les bars ou en boîte`）及周日营业的商店（`des magasins ouverts [uvɛʁ] le dimanche`）；3）**邻里关系与 Céline 态度**：丈夫觉得乡下互相认识聊聊天很不错，且自己在巴黎大楼（`immeuble [imœbl]`）里根本不认识邻居（`je ne connais pas du tout mes voisins [vwazɛ̃]`）；友人则全部认识邻居（`je les connais tous [tus]`）且不喜欢乡下“人人相识”；Céline 赞同丈夫（`elle est d'accord [dakɔʁ] avec moi`），也更愿意离开。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · P.137 Notes 1–3 & 6–7（s'imaginer、tout le monde / se connaître、pas... du tout、être d'accord 与 avoir raison de）",
+      "prompt": "Quelle explication sur « attends », « s'imaginer », « tout le monde », « se connaître », « pas du tout » et « avoir raison de » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Attends » garde son « -s » à l'impératif « tu » ; « s'imaginer » indique qu'on croit la chose vraie ; « tout le monde » s'accorde au singulier (« Tout le monde est là. ») et « le monde entier » signifie la planète entière ; « se connaître » peut être réciproque ou réfléchi ; on peut insérer un mot dans « pas... du tout » (« Je me sens pas bien du tout. ») ; « avoir raison » se construit avec « de + infinitif » (« Ils ont raison de quitter Paris. »).",
+        "À l'impératif « tu », on écrit *attend sans « -s » ; « tout le monde » s'accorde au pluriel (*Tout le monde sont là.) et on dit *tout le monde entier.",
+        "« Se connaître » a seulement un sens réciproque (jamais réfléchi) ; « avoir raison » se construit avec « à » (*Ils ont raison à quitter Paris.).",
+        "On ne peut jamais séparer « pas » et « du tout » ; on dit *Elle a d'accord avec moi et *Ils ont raison quitter Paris."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.137 Notes 1–3, 6–7：1）**Note 1**：`attendre` [atɑ̃dʁ] 为 `-re` 动词，对 `tu` 的命令式保留 `-s` 写作 `attends` [atɑ̃]；`s'imaginer` [simaʒine] 暗含主语深信其为真（`Je m'imagine que...` = `J'ai la confiance que...`），而 `imaginer` 仅视作一种可能；2）**Note 2**：集合名词 **`tout le monde`** `[tu lə mɔ̃d]`（大家）作主语时动词用**第三人称单数**（`tout le monde se connaît / est là`），“全世界”固定说 **`le monde entier`** `[lə mɔ̃d ɑ̃tje]`；`se connaître` 既可表相互（`Ils se connaissent en Chine.`），也可表自反（`Il ne se connaît pas très bien.`）；3）**Note 3**：`pas du tout` 可插入成分构成 `pas mal du tout` / `Je me sens pas bien du tout.`（绝不可将 `du` 错改作 `*de tout`）；4）**Notes 6–7**：`être d'accord avec qn` 用 **`être`**；`avoir raison [avwaʁ ʁɛzɔ̃] de + 不定式` 须由 **`de`** 引导（`Ils ont raison de quitter Paris.`）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 · P.137 Note 4（特殊复数名词 gens 的三种阴阳性配合规则）",
+      "prompt": "Dans quelle série les accords avec le nom pluriel « gens » sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "les vieux gens / de petites gens / les gens sots / des gens d'affaires fatigués",
+        "les vieilles gens / de petites gens / les gens sots / des gens d'affaires fatigués",
+        "les vieilles gens / de petits gens / les gens sottes / des gens d'affaires fatiguées",
+        "les vieilles gens / de petites gens / les gens sots / des gens d'affaires fatiguées"
+      ],
+      "answer": 1,
+      "explanation": "牢记 P.137 Note 4 关于复数名词 `gens` `[ʒɑ̃]` 阴阳性的三条核心规则：1）**形容词紧邻位于 `gens` 前面**时，`gens` 视为**阴性**，前置形容词须变为**阴性复数**（`les vieilles gens [le vjɛj ʒɑ̃]` 老人们、`de(s) petites gens [pətit ʒɑ̃]` 收入微薄者，排除 `*les vieux gens` 与 `*de petits gens`）；2）**形容词、代词或分词位于 `gens` 后面或作表语**时，`gens` 为**阳性**（`les gens sots [le ʒɑ̃ so]` 愚蠢的人们，排除 `*les gens sottes`）；3）**`gens` 后紧跟 `de + 性质/职业名词`**（如 `gens d'affaires` 商界人士、`gens de lettres` 文人作家）时，`gens` 为**阳性**，故其后形容词仍用阳性复数 `fatigués` [fatiɡe]（排除 `*fatiguées`）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "注释 · P.137 Note 5（penser... de 接事物用 en 与接人用 de + 重读人称代词的区分）",
+      "prompt": "Dans quel échange les pronoms utilisés avec « penser de » (pour une chose et pour une personne) sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "– Tu as vu le dernier film de Luc Besson ? – Oui, qu'en penses-tu ? / – Tu as parlé à Mme Dupont, la nouvelle directrice ? – Oui, qu'en penses-tu ?",
+        "– As-tu vu le dernier film de Luc Besson ? Qu'en penses-tu ? / – Tu as parlé à Mme Dupont, la nouvelle directrice ? Que penses-tu d'elle ?",
+        "– As-tu vu le dernier film de Luc Besson ? Qu'y penses-tu ? / – Tu as parlé à Mme Dupont, la nouvelle directrice ? Que penses-tu de lui ?",
+        "– As-tu vu le dernier film de Luc Besson ? Que penses-tu de lui ? / – Tu as parlé à Mme Dupont, la nouvelle directrice ? Tu la penses comment ?"
+      ],
+      "answer": 1,
+      "explanation": "精确掌握 P.137 Note 5 高频易错对比：1）**对“事件或事物”发表看法（`penser... de + 事物`）**：可用副代词 **`en`** 代替 `de + 事物`，`que` 就 `penser` 的直接宾语提问（`Qu'en penses-tu ?` `[kɑ̃ pɑ̃s ty]` / `Qu'est-ce qu'elle en pense ?` `[kɛs kɛl ɑ̃ pɑ̃s]`，切勿误用 `y` 或指人的 `de lui`）；2）**对“某人”发表看法（`penser... de + 人`）**：当 `de` 后的宾语指**人**时，**绝不能用 `en`**（排除 `*qu'en penses-tu` 指代 `Mme Dupont`），而必须采用 **`de + 重读人称代词`** 结构，杜邦夫人为女性，故写作 **`Que penses-tu d'elle ?`** `[kə pɑ̃s ty dɛl]`（若为男性老板 `ton patron`，则作 `de lui`）。发音提醒：`penser` `[pɑ̃se]` 中字母 `n` 后的单 `s` 读清音 `[s]`。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "knowledge_point": "动词变位 · 不规则动词 vivre 直陈式现在时第三人称单数（il/elle vit）",
+      "prompt": "Aujourd'hui, mon frère ___ à la campagne, à côté d'Albi. (vivre au présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：part",
+      "acceptable_answers": [
+        "vit"
+      ],
+      "answer": "vit",
+      "explanation": "结合本课 `Lecon 26 Conjugaison.mp3` 原声，第三组动词 `vivre` [vivʁ] 的直陈式现在时全变位为：`je vis [vi], tu vis [vi], il/elle vit [vi], nous vivons [vivɔ̃], vous vivez [vive], ils/elles vivent [viv]`。核心拼写与读音规律：单数三人称词干去掉 `v`（`vi-`），分别加词尾 `-s, -s, -t`（均不发音，读作 `[vi]`）；主语 `mon frère` 为第三人称单数（`il`），故必须写作 **`vit`**（切勿误写成第一/二人称 `*vis` 或误类推写成 `*vive`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 1 与练习 2 · P.138 表达原因（pourquoi 提问、parce que 省音及句法搭配）",
+      "prompt": "Pour exprimer la cause (« pourquoi » / « parce que »), quelle série de dialogues est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "– Pourquoi est-ce que vous partez à la campagne ? – Parce que à Paris, il y a trop de voitures. / – Pourquoi est-ce qu'elle est fatiguée ? – Parce que elle travaille trop.",
+        "– Pourquoi est-ce que vous partez à la campagne ? – Pourquoi à Paris, il y a trop de voitures. / – Pourquoi est-ce qu'elle est fatiguée ? – Pour elle travaille trop.",
+        "– Pourquoi est-ce que vous partez à la campagne ? – Parce qu'habiter là-bas. / – Pourquoi est-ce qu'elle est fatiguée ? – Parce qu'est-ce qu'elle travaille trop.",
+        "– Pourquoi est-ce que vous partez à la campagne ? – Parce qu'à Paris, il y a trop de voitures. / – Pourquoi est-ce qu'elle est fatiguée ? – Parce qu'elle travaille trop."
+      ],
+      "answer": 3,
+      "explanation": "准确掌握 P.138 Grammaire 1 与练习 2 要点：1）提问原因用 **`pourquoi`** `[puʁkwa]`，回答原因用连词短语 **`parce que`** `[paʁskə]` + 完整从句（绝不可把疑问词 `pourquoi` 用在答句开头，也不可用介词 `pour` 直接引导从句 `*Pour elle travaille trop` 或用 `parce que` 直接接不定式 `*Parce qu'habiter`）；2）**省音规则**：`parce que` 末尾的 `que` 遇到以元音或哑音 `h` 开头的词时，**必须省音**写作 **`parce qu'`**（如 `Parce qu'à Paris...`、`Parce qu'elle travaille trop.`），绝不可漏掉省音写成 `*Parce que à` 或 `*Parce que elle`；3）`parce que` 后直接跟陈述句语序，不可混入疑问结构 `est-ce que`。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 2 与提示 · P.138《Trop et assez》（修饰形容词/动词 vs + de + 无冠词名词）",
+      "prompt": "Dans quelle série l'emploi de « trop » et « assez » (avec un adjectif, un verbe ou un nom) est-il entièrement correct ?",
+      "prompt_zh": "",
+      "options": [
+        "Cette rue est trop de bruyante. / Vous avez travaillé trop de. / Il y a trop de monde à Beijing. / Il n'a pas assez de temps libre pour voyager.",
+        "Cette rue est trop bruyante. / Tu travailles assez. / Il y a trop des voitures à Paris. / Il n'y a pas assez d'un espace vert.",
+        "Cette rue est trop bruyante. / Vous avez assez travaillé. / Il y a trop de monde à Beijing. / Il n'a pas assez de temps libre pour voyager.",
+        "Cette rue est très trop bruyante. / Vous avez assez de travaillé. / Ne mange pas trop de la viande ! / Il n'y a pas assez d'espaces verts."
+      ],
+      "answer": 2,
+      "explanation": "全面梳理 P.138 Grammaire 2 与 Tips 四大规则：1）**`trop / assez + 形容词或动词`（不加 `de`）**：修饰形容词置其前（`Cette rue est trop bruyante [bʁɥijɑ̃t].`、`Ce manteau est assez chaud [ʃo].`），修饰简单时态动词置其后（`Tu travailles trop.`），修饰**复合过去时**动词时通常置于助动词与过去分词之间（`Vous avez assez travaillé.`），且 `trop` 本身表“太/过多”，不可再加 `très`（排除 `*très trop`）；2）**`trop / assez + de / d' + 名词`（表数量）**：名词前由介词 `de`（元音前省为 `d'`）引导；3）**P.138 Tips 无冠词铁律**：无论肯定句还是**否定句**，`beaucoup / un peu / peu / trop / assez + de + 名词` 中，**名词前绝不带任何冠词**（故写作 `trop de monde`、`trop de voitures`、`pas assez de temps libre`、`pas assez d'espaces verts`、`Ne mange pas trop de viande !`，排除 `*trop des voitures`、`*d'un espace`、`*de la viande`）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法 2 与练习 3 · P.138 Tips“数量副词 + de + 名词（不带冠词）”",
+      "prompt": "Passe à la boulangerie. Il n'y a pas assez ___ pain pour le dîner. (préposition)",
+      "prompt_zh": "",
+      "placeholder": "例如：du",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "explanation": "本题出自 P.139 练习 3 第 3 句：`Passe à la boulangerie. Il n'y a pas assez de pain pour le dîner.`（去趟面包店吧，晚饭的面包不够了）。根据 P.138《请注意》：无论肯定句还是**否定句**，`beaucoup / un peu / peu / trop / assez + de + 名词` 结构中，名词前**只用介词 `de`**（遇元音或哑音 `h` 省作 `d'`），**不再保留部分冠词 `du / de la / de l' / des`**，因此切勿受 `du pain` 影响误填 `*du`。发音提醒：`pain` `[pɛ̃]`、`dîner` `[dine]`。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "语法 3 与练习 5 · P.138–139《Tout》（泛指形容词 4 形 vs 泛指代词 3 形及 tous [tu]/[tus] 读音对立）",
+      "prompt": "Dans quelle série les formes de « tout » (adjectif ou pronom) et la prononciation de « tous » sont-elles toutes correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Toute sa famille habite là-bas. / Tous [tu] nos amis viennent ce soir. / Je les connais tous [tus]. / – Les photos sont belles ? – Oui, toutes.",
+        "Tout sa famille habite là-bas. / Tous [tus] nos amis viennent ce soir. / Je les connais tous [tu]. / – Les photos sont belles ? – Oui, tous.",
+        "Toute le temps, il y a du bruit. / Toutes les filles aiment ce film. / Elles aiment toute ce chanteur. / – Les petits gâteaux sont sur la table ? – Oui, toutes.",
+        "Toute sa famille habite là-bas. / Tous [tu] nos amis viennent ce soir. / Je les connais tous [tu]. / – Vos filles sont mariées ? – Oui, tous."
+      ],
+      "answer": 0,
+      "explanation": "全面落实 P.138 Grammaire 3 与 P.139 Ex. 4–5 三大考点：1）**泛指形容词（位于“限定词 + 名词”前）**：有 `tout, toute, tous, toutes` 四种词形，须与名词性数一致——`famille` 为阴性单数（`Toute sa famille`）、`temps` 为阳性单数（`tout le temps`）、`amis` 为阳性复数（`Tous nos amis`）、`filles` 为阴性复数（`Toutes les filles`）；2）**泛指代词（独立使用，不接名词）**：共有 `tout, tous, toutes` **三种**词形（无 `*toute` 形式，排除 `*Elles aiment toute...`）——① **阳性单数 `tout`** `[tu]` 意为“一切，所有的事物”，可作主语（`Tout va bien.` 一切都很好）或宾语（`Je mange tout.` 我什么都吃）；② **阳性/阴性复数 `tous / toutes`** 作主/宾语同位语或单独回答时须守原名词性别——`photo`（`une photo`）为**阴性**故答 **`toutes`** [tut]，`petits gâteaux` / `voisins` / `invités` 为阳性故答 **`tous`**；3）**核心读音铁律**：泛指形容词 `tous`（如 `Tous nos amis`、`tous les jours`）词末 `s` **不发音**，读作 **`[tu]`**；泛指代词 `tous`（如 `Je les connais tous.`）词末 `s` **必须清晰发出 `[s]`**，读作 **`[tus]`**。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "语法 3 与练习 4 · P.139 泛指形容词 tout 的阴性复数形式（toutes）",
+      "prompt": "___ ses amies sont parties habiter à Paris. (tout, accordé)",
+      "prompt_zh": "",
+      "placeholder": "例如：Tous",
+      "acceptable_answers": [
+        "Toutes",
+        "toutes"
+      ],
+      "answer": "Toutes",
+      "explanation": "本题出自 P.139 练习 4 第 4 句：`Toutes ses amies sont parties habiter à Paris.`（她所有的女性朋友都搬去巴黎住了）。句中 `ses amies`（`-es`）及助动词 `être` 后的过去分词 `parties`（`-es`）均明确标明为**阴性复数**，因此修饰它的泛指形容词必须用阴性复数形式 **`Toutes`** `[tut]`（位于句首首字母大写；另提醒教材 P.138 表格中一处误印为 `toues`，正确拼写为 **`toutes`**）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · P.138《Savoir dire》与 P.139《Communiquez 6》句型及介词搭配",
+      "prompt": "Pour donner son avis, exprimer son désaccord et parler de son mode de vie, quelle série d'expressions est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Avis : Je trouve ça pas mal de tout. / Vous êtes raison. ; Mode de vie : vivre en la ville ou en la campagne / gagner un peu argent",
+        "Avis : J'ai d'accord avec toi. / Qu'est-ce qu'elle pense ça ? ; Mode de vie : faire les courses dans le marché ou à un supermarché / gagner beaucoup de l'argent",
+        "Désaccord : Qu'est-ce que tu imagines-toi ! / Je ne comprend pas ! ; Mode de vie : voyager avec des ami / travailler beaucoup et gagner beaucoup argent",
+        "Avis : Qu'est-ce qu'elle en pense ? / Je trouve ça pas mal du tout. / Je n'aime pas ça. / Je suis d'accord. / Vous avez raison. ; Désaccord : Qu'est-ce que tu t'imagines ! / Je ne comprends pas ! ; Mode de vie : vivre en ville ou à la campagne / faire les courses au marché ou dans un supermarché / gagner un peu d'argent"
+      ],
+      "answer": 3,
+      "explanation": "全面核对 P.138《Savoir dire》与 P.139《Communiquez 6》高频表达：1）**询问与表达意见**：`Qu'est-ce qu'elle en pense ?`（`penser de` 须用 `en`）、`Je trouve ça pas mal du tout.`（固定说 **`du tout`**，不可作 `*de tout`）、`Je n'aime pas ça.`、`Je suis d'accord.`（用 **`être d'accord`**，不可作 `*avoir d'accord`）、`Vous avez raison.`（用 **`avoir raison`**，不可作 `*être raison`）；2）**表达异议**：`Qu'est-ce que tu t'imagines !`（代词位于动词前）、`Je ne comprends pas !`（第一人称单数 `comprends` 须带 `-s`）；3）**生活场景介词与数量**：固定说 **`vivre en ville`**（在城里，用 `en`，不加冠词）与 **`à la campagne`**（在乡下，用 `à la`，绝不可作 `*en la campagne`）；购物场所为 **`au marché`**（`à + le` 缩合）与 **`dans un supermarché`**；挣钱表达为 **`gagner un peu / beaucoup d'argent`** `[ɡaɲe œ̃ pø daʁʒɑ̃]`（数量副词后须加 `d'` 且不带冠词 `l'`）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · P.136《Vocabulaire》名词阴阳性、形容词变化与标准 IPA 读音",
+      "prompt": "Quelle série d'informations sur le genre, le féminin et la prononciation des mots est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Avantage », « espace » et « monde » sont féminins (*une avantage, *une espace verte, *toute le monde) ; « trop » se prononce *[tʁɔp] et « comment » se prononce *[kɔmɑ̃t].",
+        "Masculins : argent [aʁʒɑ̃], avantage [avɑ̃taʒ], espace [ɛspas] (« un espace vert »), inconvénient [ɛ̃kɔ̃venjɑ̃], monde [mɔ̃d] ; féminins : pollution [pɔlysjɔ̃], raison [ʁɛzɔ̃] ; adjectifs : ouvert [uvɛʁ] / ouverte [uvɛʁt], fatigué(e) [fatiɡe] ; verbes : gagner [ɡaɲe], penser [pɑ̃se].",
+        "« Pollution » et « raison » sont masculins (*un pollution, *le raison) ; « penser » se prononce *[pɑ̃ze], « fatigué » *[fatiʒe] et « gagner » *[ɡaɡne].",
+        "« Inconvénient » est féminin et se prononce *[ɛ̃kɔ̃venjɑ̃t] ; « ouvert » et « ouverte » se prononcent pareil (*[uvɛʁ]) ; « gens » se prononce *[ʒɑ̃s] et « ensemble » *[ɛ̃sɑ̃bl]."
+      ],
+      "answer": 1,
+      "explanation": "逐一落实 P.136《Vocabulaire》高错词汇考点：1）**以 `-e` 结尾却为阳性的高频词**：`avantage` [avɑ̃taʒ]（`n.m.`）、`espace` [ɛspas]（`n.m.`，故“绿地”是 `un espace vert / des espaces verts`）、`monde` [mɔ̃d]（`n.m.`），连同 `argent` [aʁʒɑ̃] 与 `inconvénient` [ɛ̃kɔ̃venjɑ̃]（`n.m.`，词末 `t` 静音，`-en-` 发 `[jɑ̃]`）均为**阳性**；2）**阴性名词与清浊 `s`**：`pollution` [pɔlysjɔ̃]（`n.f.`，`-tion` 读 `[sjɔ̃]`）、`raison` [ʁɛzɔ̃]（`n.f.`，元音间单 `s` 读浊音 `[z]`）；而 **`penser`** [pɑ̃se] 中 `s` 位于辅音字母 `n` 之后，故读清音 **`[s]`**；3）**其他核心 IPA 与静音字母**：`ouvert` [uvɛʁ]（末 `t` 不发音）→ 阴性 `ouverte` [uvɛʁt]（发出 `[t]`）；`fatigué(e)` [fatiɡe] 中 `gu` 在 `e` 前发硬音 **`[ɡ]`**，阴阳性同音；`gagner` [ɡaɲe] 中 `gn` 发 **`[ɲ]`**；`trop` [tʁo] 末 `p` 静音，`comment` [kɔmɑ̃]（在 `Comment !` 中表惊讶“怎么！”）末 `t` 静音，`gens` [ʒɑ̃] 末 `ns` 静音，`ensemble` `[ɑ̃sɑ̃bl]` 首音节 `en` 发 `[ɑ̃]`；4）**词性特例与代词式动词**：词汇表将 **`pour`** [puʁ]（赞成；有利的方面）与 **`contre`** [kɔ̃tʁ]（反对；不利）标注为**阳性名词（`n.m.`）**（如 `le pour et le contre`）；**`se marier`** [sə maʁje] 为代词式动词（`v.pr.`，结婚）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 动词 vivre 第三人称单复数现在时听辨（il vit vs ils vivent）",
+      "prompt": "Écoutez l'audio. Quelle forme du verbe « vivre » au présent entendez-vous ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 26 Conjugaison.mp3",
+        "start": 5.55,
+        "end": 7.3
+      },
+      "transcript": "il vit",
+      "options": [
+        "3e personne du pluriel (ils vivent) : on entend clairement le [v] final du radical ([il viv]).",
+        "3e personne du singulier (elle vit) : on entend « elle » ([ɛl]) suivi de [vi] ([ɛl vi]).",
+        "1re personne du pluriel (nous vivons) : le verbe se termine par la voyelle nasale [ɔ̃] ([nu vivɔ̃]).",
+        "3e personne du singulier (il vit) : « il » et « ils » se prononcent pareil devant « v », mais le verbe s'arrête sur [i] ([il vi], « t » muet) sans le [v] du pluriel."
+      ],
+      "answer": 3,
+      "explanation": "录音原文为 “`il vit`” `[il vi]`（他生活/居住）。这是 TCF 听力辨别第三人称单复数的经典对比：1）因为 `vit` 与 `vivent` 均以辅音 `v` 开头，单数主语 `il` 与复数主语 `ils` 在语流中读音完全一致（都读 `[il]`，不存在 `[z]` 联诵）；2）因此听辨单复数的**唯一依据**在动词词尾——录音中动词干脆停在元音 **`[i]`**（`il vit [il vi]`，词末 `t` 静音），并未发出复数形式 `ils vivent [il viv]` 词干还原后末尾清晰的 **`[v]`** 音（`vivent` 中 `-ent` 亦不发音）。对比全变位：`je vis [vi], tu vis [vi], il/elle vit [vi], nous vivons [vivɔ̃], vous vivez [vive], ils/elles vivent [viv]`。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音与语调 · P.139《Prononcez》对比语调与核心词发音听辨（088.mp3 · 第 5 句）",
+      "prompt": "Écoutez l'audio. Quelle phrase entendez-vous et quelles caractéristiques d'intonation et de prononciation sont exactes ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "088.mp3",
+        "start": 35.65,
+        "end": 38.4
+      },
+      "transcript": "Vous préférez la ville ou la campagne ?",
+      "options": [
+        "Vous préférez la ville ou la campagne ? — Pour opposer les deux choix, l'intonation monte sur « la ville » (↗) et descend sur « la campagne » (↘) ; « ville » se prononce [vil] et « gn » dans « campagne » se prononce [ɲ].",
+        "Vous préférez la ville ou la campagne ? — L'intonation monte fortement à la fin sur « la campagne » (↗), et « ville » se prononce *[vij] comme « fille ».",
+        "Vous aimez la ville ou la campagne ? — Il n'y a pas de liaison entre « Vous » et « aimez » ([vu ɛme]), et « campagne » se prononce *[kɑ̃paɡn].",
+        "Vous préférez la ville et la campagne. — L'intonation descend sur « la ville » puis monte sur « la campagne » pour exprimer une affirmation."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.139《Prononcez》第 5 句 `Vous préférez la ville ou la campagne ?` `[vu pʁefeʁe la vil u la kɑ̃paɲ]`（您更喜欢城市还是乡下？）。两大语音要点：1）**对比选择语调（Opposer des termes par l'intonation）**：在选择疑问句 `X ou Y ?` 中，通过把第一个对立项 **`la ville`** 音高推高（上扬 `↗`）、将句末第二个对立项 **`la campagne`** 降调收尾（下降 `↘`），清晰凸显“城市”与“乡下”的对立；2）**高频易错读音**：`ville` 属于例外词，其中 `-ll-` 正常发 **`[l]`**（`[vil]`，切勿按 `fille [fij]` 错读成 `*[vij]`）；`campagne` 中字母组合 `gn` 固定发舌面鼻音 **`[ɲ]`**（`[kɑ̃paɲ]`）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.136《Quitter Paris》完整对话原声细节解码（087.mp3）",
+      "prompt": "Écoutez le dialogue. Quelle affirmation résume correctement la conversation sur le déménagement à la campagne ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "087.mp3",
+        "start": 10.2,
+        "end": 82.5
+      },
+      "transcript": "– Comment ! Céline et toi, vous quittez Paris ? – Eh oui, on a acheté une maison à la campagne, à côté d'Albi. – Et vous... ? – Eh oui, on va habiter là-bas. – Mais attends, je ne comprends pas, là. Pourquoi est-ce que vous partez à la campagne ? – Mais parce qu'à Paris, il y a trop de voitures, trop de pollution, il n'y a pas assez d'espaces verts... Et puis, c'est trop bruyant aussi ! Moi, tu comprends, je ne peux plus vivre ici. – Écoute, il y a aussi beaucoup d'avantages à Paris ! Il y a des théâtres, des cinémas... On peut sortir tous les jours dans les bars ou en boîte... Il y a des magasins ouverts le dimanche... – Mais attends, mais qu'est-ce que tu t'imagines ! À la campagne aussi, il y a des choses à faire. – Oui, mais alors vraiment pas beaucoup ! Et puis, tout le monde se connaît ; moi, je n'aime pas ça ! – Eh bien, moi, je trouve ça pas mal du tout. On connaît les gens, on parle ensemble... Ici, dans mon immeuble, je ne connais pas du tout mes voisins. – Eh bien, moi, je les connais tous ! Et Céline, qu'est-ce qu'elle en pense ? – Ah ! Céline, elle est d'accord avec moi. Elle aussi, elle préfère partir. – Ah, vous avez peut-être raison...",
+      "options": [
+        "Le couple a acheté une maison de vacances près d'Albi sans vouloir y habiter ; ils veulent quitter Paris surtout à cause des loyers élevés et des magasins fermés le dimanche.",
+        "L'ami veut lui aussi déménager à la campagne pour sa vie nocturne ; l'homme qui part connaît tous ses voisins à Paris et hésite donc beaucoup à quitter la ville.",
+        "L'homme et Céline ont acheté une maison près d'Albi pour y habiter parce qu'à Paris il y a trop de voitures, de pollution et de bruit, pas assez d'espaces verts, et il ne connaît pas ses voisins ; son ami vante les sorties, les magasins ouverts le dimanche et dit connaître tous ses voisins, mais à la fin il admet qu'ils ont peut-être raison, car Céline préfère aussi partir.",
+        "Céline est contre le départ et préfère rester à Paris pour le théâtre et les bars ; à la fin, l'ami reste fermement convaincu que déménager à la campagne est une erreur."
+      ],
+      "answer": 2,
+      "explanation": "录音逐段解码：1）**搬家与原因**：`on a acheté une maison à la campagne, à côté d'Albi` / `on va habiter là-bas`；离开原因：`trop de voitures, trop de pollution, pas assez d'espaces verts, trop bruyant, je ne peux plus vivre ici`（并注意对话口语细节：`Je ne comprends pas, là.`、结尾 `Ah, vous avez peut-être raison...`）；2）**巴黎优势与乡下分歧**：友人列举巴黎优势（`théâtres, cinémas, sortir tous [tu] les jours dans les bars ou en boîte, magasins ouverts le dimanche`），质疑乡下活动太少且 `tout le monde se connaît ; moi, je n'aime pas ça !`；3）**邻里关系对比**：搬走一方表示 `Ici, dans mon immeuble, je ne connais pas du tout mes voisins.`（完全不认识邻居），友人反驳 `Eh bien, moi, je les connais tous !`（清楚发出代词 `tous` 末音 **`[tus]`**）；4）**Céline 态度与结局**：`Céline, elle est d'accord avec moi. Elle aussi, elle préfère partir.`，友人退让道 `Ah, vous avez peut-être raison...`。"
+    }
+  ]
+}

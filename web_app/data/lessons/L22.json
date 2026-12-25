@@ -1,0 +1,1158 @@
+{
+  "id": "L22",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 6 · Vivre avec les autres",
+  "unit_zh": "与人相处",
+  "code": "Leçon 22",
+  "title_fr": "Petites annonces",
+  "title_zh": "启事",
+  "book_pages": [
+    116,
+    119
+  ],
+  "page_images": [
+    {
+      "book_page": 116,
+      "pdf_page": 124,
+      "label": "P.116"
+    },
+    {
+      "book_page": 117,
+      "pdf_page": 125,
+      "label": "P.117"
+    },
+    {
+      "book_page": 118,
+      "pdf_page": 126,
+      "label": "P.118"
+    },
+    {
+      "book_page": 119,
+      "pdf_page": 127,
+      "label": "P.119"
+    }
+  ],
+  "audio_refs": [
+    "077",
+    "078",
+    "079"
+  ],
+  "pages": [
+    {
+      "book_page": 116,
+      "pdf_page": 124,
+      "label": "P.116 · 课文 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "HÔTEL DU MUSÉE · NICE",
+          "lines": [
+            {
+              "id": "L22_D1_1",
+              "fr": "HÔTEL DU MUSÉE\nNICE",
+              "zh": "尼斯·博物馆酒店",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L22_D1_2",
+              "fr": "Vous êtes un H ou une F entre 25 et 35 ans, souriant(e) et dynamique. Vous voulez travailler avec des clients français et étrangers. Vous savez parler anglais, espagnol et italien. Vous pouvez travailler parfois le week-end.",
+              "zh": "如果您是一位年龄在25岁到35岁之间的男性或女性，常带笑容并充满活力。您想为法国和外国的顾客服务。您会讲英语、法语和意大利语。您有时周末也可以工作。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L22_D1_3",
+              "fr": "Nous cherchons un(e) réceptionniste.",
+              "zh": "那么，我们诚聘一名接待员。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L22_D1_4",
+              "fr": "Contactez Madame Davoust\nDirectrice",
+              "zh": "有意向者请联系酒店经理达武女士",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L22_D1_5",
+              "fr": "Hôtel du musée",
+              "zh": "博物馆酒店",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L22_D1_6",
+              "fr": "56, promenade des Anglais",
+              "zh": "英国人漫步大道56号",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L22_D1_7",
+              "fr": "06200 Nice",
+              "zh": "06200尼斯",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L22_D1_8",
+              "fr": "04 93 75 28 39",
+              "zh": "电话：04 93 75 28 39",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L22_p116_1.jpg",
+              "caption": "尼斯博物馆酒店招聘启事卡片"
+            },
+            {
+              "src": "/assets/crops/L22_p116_2.jpg",
+              "caption": "等待面试的求职者照片"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "un H ou une F entre 25 et 35 ans 年龄在25岁到35岁之间的男性或女性",
+              "paragraphs": [
+                "un H = un homme    une F = une femme",
+                "启事这种文体一般篇幅较短，为了保证一定量信息的传达，经常使用缩略语，因此我们应学会根据启事的整体内容猜测缩略语的意思。",
+                "以下面这则征友启事为例：",
+                "JF 30 a, cél, blonde, yx bleus, ss enfants, secrétaire, rech pour relations amicales H env. 35 a, brun, cél, sincère, dyn.",
+                "将每个缩略语补充完整，即为：",
+                "Jeune femme 30 ans, célibataire, blonde, yeux bleus, sans enfants, secrétaire, recherche pour relations amicales, homme environ 35 ans, brun, célibataire, sincère, dynamique.（年轻女性，30岁，单身，金发，蓝眼睛，无子女，秘书，欲寻一名单身男性，35岁左右，棕发，真诚，充满活力。）"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "Vous savez parler anglais, espagnol et italien. 您会讲英语、西班牙语和意大利语。",
+              "paragraphs": [
+                "“savoir + 动词不定式”表示“有做某事的能力，会做某事”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Il sait nager.",
+                  "zh": "他会游泳。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "promenade des Anglais 英国人漫步大道",
+              "paragraphs": [
+                "英国人漫步大道位于法国尼斯，1830年由尼斯的英国侨民募款修建而成，一路通往天使湾（Baie des Anges）。现在这条海滨大道长达5公里，两旁种满各种植物和花卉，沿途不仅风光明媚，还分布着许多艺术画廊、商店和豪华饭店。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 117,
+      "pdf_page": 125,
+      "label": "P.117 · 词汇表 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 22 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L22_V01",
+              "word": "avec",
+              "speak": "avec",
+              "pos": "prép.",
+              "zh": "[表示人际相互关系]和，同，跟，与",
+              "start": 1.35,
+              "end": 2.93
+            },
+            {
+              "id": "L22_V02",
+              "word": "client(e)",
+              "speak": "client, cliente",
+              "pos": "n.",
+              "zh": "顾客，客户",
+              "start": 5.09,
+              "end": 7.11
+            },
+            {
+              "id": "L22_V03",
+              "word": "contacter",
+              "speak": "contacter",
+              "pos": "v.t.",
+              "zh": "联系",
+              "start": 7.45,
+              "end": 10.27
+            },
+            {
+              "id": "L22_V04",
+              "word": "déjà",
+              "speak": "déjà",
+              "pos": "adv.",
+              "zh": "已经",
+              "start": 10.03,
+              "end": 12.23
+            },
+            {
+              "id": "L22_V05",
+              "word": "dire",
+              "speak": "dire",
+              "pos": "v.t.",
+              "zh": "说，说出",
+              "start": 11.99,
+              "end": 14.31
+            },
+            {
+              "id": "L22_V06",
+              "word": "dynamique",
+              "speak": "dynamique",
+              "pos": "adj.",
+              "zh": "有活力的",
+              "start": 14.07,
+              "end": 16.71
+            },
+            {
+              "id": "L22_V07",
+              "word": "école",
+              "speak": "école",
+              "pos": "n.f.",
+              "zh": "小学",
+              "start": 16.47,
+              "end": 18.75
+            },
+            {
+              "id": "L22_V08",
+              "word": "entretien",
+              "speak": "entretien",
+              "pos": "n.m.",
+              "zh": "面试，会面",
+              "start": 18.51,
+              "end": 21.01
+            },
+            {
+              "id": "L22_V09",
+              "word": "étranger(ère)",
+              "speak": "étranger, étrangère",
+              "pos": "adj.",
+              "zh": "外国的",
+              "start": 20.77,
+              "end": 24.07
+            },
+            {
+              "id": "L22_V10",
+              "word": "expérience",
+              "speak": "expérience",
+              "pos": "n.f.",
+              "zh": "经验；经历",
+              "start": 23.83,
+              "end": 26.23
+            },
+            {
+              "id": "L22_V11",
+              "word": "indispensable",
+              "speak": "indispensable",
+              "pos": "adj.",
+              "zh": "不可或缺的",
+              "start": 33.04,
+              "end": 35.44
+            },
+            {
+              "id": "L22_V12",
+              "word": "italien",
+              "speak": "italien",
+              "pos": "n.m.",
+              "zh": "意大利语",
+              "start": 35.2,
+              "end": 38.0
+            },
+            {
+              "id": "L22_V13",
+              "word": "langue",
+              "speak": "langue",
+              "pos": "n.f.",
+              "zh": "语言；舌头",
+              "start": 37.76,
+              "end": 39.92
+            },
+            {
+              "id": "L22_V14",
+              "word": "lettre",
+              "speak": "lettre",
+              "pos": "n.f.",
+              "zh": "信；字母",
+              "start": 39.68,
+              "end": 42.38
+            },
+            {
+              "id": "L22_V15",
+              "word": "mot",
+              "speak": "mot",
+              "pos": "n.m.",
+              "zh": "词语",
+              "start": 42.14,
+              "end": 44.18
+            },
+            {
+              "id": "L22_V16",
+              "word": "Nice",
+              "speak": "Nice",
+              "pos": "",
+              "zh": "尼斯（法国）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L22_V17",
+              "word": "parfois",
+              "speak": "parfois",
+              "pos": "adv.",
+              "zh": "有时",
+              "start": 45.94,
+              "end": 48.42
+            },
+            {
+              "id": "L22_V18",
+              "word": "privé(e)",
+              "speak": "privé, privée",
+              "pos": "adj.",
+              "zh": "私人的",
+              "start": 55.34,
+              "end": 57.6
+            },
+            {
+              "id": "L22_V19",
+              "word": "problème",
+              "speak": "problème",
+              "pos": "n.m.",
+              "zh": "问题",
+              "start": 59.2,
+              "end": 60.26
+            },
+            {
+              "id": "L22_V20",
+              "word": "promenade",
+              "speak": "promenade",
+              "pos": "n.f.",
+              "zh": "散步；散步场所，散步大道",
+              "start": 60.02,
+              "end": 62.68
+            },
+            {
+              "id": "L22_V21",
+              "word": "qualité",
+              "speak": "qualité",
+              "pos": "n.f.",
+              "zh": "品质，质量",
+              "start": 62.44,
+              "end": 64.84
+            },
+            {
+              "id": "L22_V22",
+              "word": "réceptionniste",
+              "speak": "réceptionniste",
+              "pos": "n.",
+              "zh": "（旅馆、商店等的）接待员",
+              "start": 64.6,
+              "end": 67.38
+            },
+            {
+              "id": "L22_V23",
+              "word": "réserver",
+              "speak": "réserver",
+              "pos": "v.t.",
+              "zh": "预订，保留，预留",
+              "start": 67.14,
+              "end": 70.04
+            },
+            {
+              "id": "L22_V24",
+              "word": "savoir",
+              "speak": "savoir",
+              "pos": "v.t.",
+              "zh": "知道，会",
+              "start": 72.2,
+              "end": 74.52
+            },
+            {
+              "id": "L22_V25",
+              "word": "souriant(e)",
+              "speak": "souriant, souriante",
+              "pos": "adj.",
+              "zh": "面带微笑的",
+              "start": 74.28,
+              "end": 77.8
+            },
+            {
+              "id": "L22_V26",
+              "word": "vouloir",
+              "speak": "vouloir",
+              "pos": "v.t.",
+              "zh": "想要",
+              "start": 77.56,
+              "end": 80.08
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. F cherche travail",
+          "title_zh": "一名女性求职。",
+          "audio_files": [
+            "077.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Lisez la petite annonce. Répondez aux questions.",
+              "zh": "阅读启事，回答问题。",
+              "subitems": [
+                "a Que signifient H et F ?  H和F是什么意思？",
+                "b Quelles sont les qualités demandées pour ce travail ?  这份工作要求具备哪些资质？"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez le dialogue. Répondez aux questions. (▶ 77)",
+              "zh": "听对话，回答问题。",
+              "subitems": [
+                "a Combien de personnes parlent ?  讲话者有几个人？",
+                "b Qui sont ces personnes ?  这些人是谁？",
+                "c Quels sont les points forts et les points faibles de la personne pour ce travail ?  对于这份工作，应聘者有哪些优势和不足？"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L22_p117_1.jpg",
+              "caption": "等待面试的求职者照片（笔记本电脑与打电话）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1. Les verbes vouloir et savoir au présent",
+          "title_zh": "动词vouloir和savoir的现在时变位",
+          "audio_files": [
+            "Lecon 22 Conjugaison.mp3"
+          ],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "请注意：“我想要一杯茶”有两种表达方式：Je veux un thé, s'il vous plaît.和Je voudrais un thé. 第一句通过s'il vous plaît表示礼貌，第二句则是借助于动词vouloir的条件式现在时的变位形式voudrais来体现婉转的语气。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "vouloir",
+          "color": "purple",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1ʳᵉ",
+              "je veux",
+              "nous voulons"
+            ],
+            [
+              "2ᵉ",
+              "tu veux",
+              "Vous voulez"
+            ],
+            [
+              "3ᵉ",
+              "il/elle veut",
+              "ils/elles veulent"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "savoir",
+          "color": "orange",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1ʳᵉ",
+              "je sais",
+              "nous savons"
+            ],
+            [
+              "2ᵉ",
+              "tu sais",
+              "Vous savez"
+            ],
+            [
+              "3ᵉ",
+              "il/elle sait",
+              "ils/elles savent"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2. Il faut",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 该句型是无人称动词falloir的基本用法。无人称动词（le verbe impersonnel）是一类特殊的动词，只有单数第三人称的变位形式，主语使用中性代词il，但这个主语没有实际意义。",
+            "■ il faut表示“必须，需要”，后面可以接名词（词组）或者具有名词性质的成分，例如：",
+            "Il faut de la farine et des œufs, c'est ça ?  需要面粉和鸡蛋，对吧？",
+            "Combien de kilos de farine faut-il ?  需要几公斤面粉？",
+            "Il faut un ingénieur ici pour ce travail.  这项工作需要一名工程师。",
+            "■ “il faut + 动词不定式”表示“必须……，应该……”，例如：",
+            "Il faut finir ce travail avant midi.  中午之前要完成这项工作。"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 118,
+      "pdf_page": 126,
+      "label": "P.118 · 语法 / 学会说 / 练习 / 交际",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2. Il faut（续）",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "Est-ce qu'il faut prendre un taxi ?  要乘出租车吗？",
+            "Il ne faut pas fumer dans cette salle.  这间大厅里禁止吸烟。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "3. Le futur proche",
+          "title_zh": "最近将来时",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 最近将来时在现代法语中，特别是口语中被广泛使用，表示即将发生的动作或有关将来的某种意向，包含“要”的意思。",
+            "■ 基本结构：aller 的直陈式现在时 + 动词不定式",
+            "Il va avoir 22 ans.  他马上就22岁了。",
+            "Je vais acheter une nouvelle voiture.  我要买一辆新车。"
+          ],
+          "items": [],
+          "tips": [
+            "请注意：前面讲过的间接宾语人称代词、副代词y应位于相关动词前，这个“相关”指的是动词与这些代词在逻辑关系上直接相关。有时这个动词不一定都是句子的谓语动词，或者可能带有助动词。例如，如果动词使用了最近将来时，那么代词应位于动词不定式的前面。",
+            "Elle va y habiter.  她将住在那里。",
+            "Je vais lui téléphoner demain.  明天我给他打电话。"
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 22 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Exprimer la possibilité",
+              "heading_zh": "表达可能性",
+              "lines": [
+                {
+                  "fr": "– Oui, je peux travailler le week-end.",
+                  "zh": "",
+                  "start": 6.6,
+                  "end": 9.26
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer le savoir-faire",
+              "heading_zh": "表达能力才干",
+              "lines": [
+                {
+                  "fr": "– Je sais parler anglais et allemand.",
+                  "zh": "",
+                  "start": 14.18,
+                  "end": 17.0
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer la volonté",
+              "heading_zh": "表达意愿",
+              "lines": [
+                {
+                  "fr": "– Elle veut travailler.",
+                  "zh": "",
+                  "start": 21.11,
+                  "end": 22.93
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer l'obligation",
+              "heading_zh": "表达必须性",
+              "lines": [
+                {
+                  "fr": "– Il faut travailler le week-end.",
+                  "zh": "",
+                  "start": 27.87,
+                  "end": 29.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "2. Pouvoir, vouloir ou savoir ?",
+          "title_zh": "pouvoir, vouloir 还是 savoir？",
+          "audio_files": [],
+          "paragraphs": [
+            "Complétez les phrases avec un de ces trois verbes. 用这三个动词把句子补充完整。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Elle ... parler allemand ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Tu ... mettre cette lettre à la poste ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "– Vous ... aller au cinéma, ce soir ?\n– Ah ! oui, c'est une bonne idée.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "– Ils ... venir à la fête, samedi ?\n– Non, ce n'est pas possible.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Pas de problème, nous ... répondre au téléphone.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "3. Que faire ?",
+          "title_zh": "该做些什么呢？",
+          "audio_files": [],
+          "paragraphs": [
+            "Qu'est-ce qu'il faut faire dans les situations suivantes ? 在以下情况下，应该做些什么？",
+            "Exemple : Vous voulez aller au théâtre. → Il faut réserver des places."
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Vous voulez réserver une chambre d'hôtel à Paris.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Vous voulez apprendre l'italien.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Vous voulez avoir les horaires des trains pour Nice.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Vous voulez acheter un appartement.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "4. Ils vont le faire.",
+          "title_zh": "他们要去做这件事。",
+          "audio_files": [],
+          "paragraphs": [
+            "Dites ce qu'ils vont faire, comme dans l'exemple. 仿照示例，说出他们要做的事。",
+            "Exemple : – Mathilde est allée à la poste ? → – Non, mais elle va y aller."
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Tu as déjeuné ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Il est venu chez toi ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Ils sont partis hier ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Vous êtes allés dans ce restaurant ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Elle s'est levée ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "6",
+              "fr": "Ils se sont promenés ce matin ?",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "5. Cours particulier",
+          "title_zh": "请家教",
+          "audio_files": [
+            "078.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et répondez aux questions. 听录音回答问题。 (▶ 78)"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Quel est le problème de l'enfant ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Combien d'heures de cours la femme veut-elle pour sa fille ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Quand l'étudiant peut-il venir ?",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 119,
+      "pdf_page": 127,
+      "label": "P.119 · 交际 / 发音 / 听力文本与译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "6. Un entretien",
+          "title_zh": "面试",
+          "audio_files": [],
+          "paragraphs": [
+            "Lisez la petite annonce. Jouez avec votre voisin(e) l'entretien entre le directeur du restaurant et le/la candidat(e). 读下面的广告。和邻座同学分别扮演饭店经理和应聘者，表演这场面试。",
+            "Restaurant\nLA BONNE ASSIETTE\n7, place de la Victoire – 33000 Bordeaux\nCherche un(e) serveur/serveuse, minimum 23 ans, deux années d'expérience dans la restauration. Anglais indispensable.\nContactez M. André – 05 56 10 51 47"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L22_p119_1.jpg",
+              "caption": "餐厅招聘启事卡片（LA BONNE ASSIETTE）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Les semi-voyelles [ɥ] et [w]",
+          "title_zh": "半元音[ɥ]和[w]",
+          "audio_files": [
+            "079.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et dites si vous entendez [ɥ] ou [w]. Puis prononcez la phrase. 听录音，说出你听到的是[ɥ]还是[w]。然后朗读句子。 (▶ 79)"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Il va dans la cuisine.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Ils ont dit oui.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "C'est bruyant ici !",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Louis est venu.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Ils arrivent aujourd'hui.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "transcription",
+          "title": "Découvrez 2 · 听力文本",
+          "audio_file": "077.mp3",
+          "lines": [
+            {
+              "fr": "– Alors, vous avez quel âge, s'il vous plaît ?",
+              "zh": "– 那么请问您的年龄？",
+              "start": 11.61,
+              "end": 13.99
+            },
+            {
+              "fr": "– Je vais avoir 22 ans dans un mois.",
+              "zh": "– 还有一个月满22周岁。",
+              "start": 14.19,
+              "end": 16.15
+            },
+            {
+              "fr": "– Très bien. Et vous avez déjà travaillé dans un hôtel ?",
+              "zh": "– 很好。您已经有在宾馆工作的经验吗？",
+              "start": 16.35,
+              "end": 19.29
+            },
+            {
+              "fr": "– Oui, j'ai travaillé un an à la réception d'un hôtel, à Berlin.",
+              "zh": "– 是的，我在柏林的一家宾馆做了一年的前台接待。",
+              "start": 19.63,
+              "end": 22.85
+            },
+            {
+              "fr": "– Oh ! vous savez parler allemand, alors ?",
+              "zh": "– 哦，这么说您会讲德语了？",
+              "start": 23.11,
+              "end": 25.75
+            },
+            {
+              "fr": "– Oui, oui, je parle allemand et anglais, et je vais apprendre l'espagnol.",
+              "zh": "– 对，我会说德语和英语，我还要学西班牙语。",
+              "start": 25.93,
+              "end": 30.15
+            },
+            {
+              "fr": "– Très bien. Dites-moi, est-ce que vous faites du sport ?",
+              "zh": "– 非常好！请告诉我您做运动吗？",
+              "start": 29.93,
+              "end": 33.71
+            },
+            {
+              "fr": "– Du sport ? Oui, je fais du tennis et de la natation. C'est important ?",
+              "zh": "– 体育运动？是的，我打网球、游泳。这重要吗？",
+              "start": 34.15,
+              "end": 39.11
+            },
+            {
+              "fr": "– Écoutez, non, non... Non, ce n'est pas très important... Mais il faut parfois travailler le samedi et le dimanche. Vous pouvez travailler le week-end ?",
+              "zh": "– 听我说，这不是很重要。可是我们这里有时候周六和周日也需要上班。您周末可以上班吗？",
+              "start": 39.43,
+              "end": 47.89
+            },
+            {
+              "fr": "– Ah ! oui, oui, pas de problème.",
+              "zh": "– 啊，那没问题！",
+              "start": 48.01,
+              "end": 50.05
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "DVD-Rom",
+          "title_zh": "配套光盘",
+          "audio_files": [],
+          "paragraphs": [
+            "▶ AUDIO piste 40",
+            "▶ ACTIVITÉS 33 et 34"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "022.mp3",
+      "label": "022 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "077.mp3",
+      "label": "077 · 听力文本",
+      "kind": "numbered"
+    },
+    {
+      "file": "078.mp3",
+      "label": "078 · 请家教",
+      "kind": "numbered"
+    },
+    {
+      "file": "079.mp3",
+      "label": "079 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 22 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 22 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 22 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "avec": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 1.35,
+      "end": 2.93,
+      "source": "vocab"
+    },
+    "client": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 5.09,
+      "end": 7.11,
+      "source": "vocab"
+    },
+    "cliente": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 5.09,
+      "end": 7.11,
+      "source": "vocab"
+    },
+    "contacter": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 7.45,
+      "end": 10.27,
+      "source": "vocab"
+    },
+    "déjà": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 10.03,
+      "end": 12.23,
+      "source": "vocab"
+    },
+    "dire": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 11.99,
+      "end": 14.31,
+      "source": "vocab"
+    },
+    "dynamique": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 14.07,
+      "end": 16.71,
+      "source": "vocab"
+    },
+    "école": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 16.47,
+      "end": 18.75,
+      "source": "vocab"
+    },
+    "entretien": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 18.51,
+      "end": 21.01,
+      "source": "vocab"
+    },
+    "étranger": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 20.77,
+      "end": 24.07,
+      "source": "vocab"
+    },
+    "étrangère": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 20.77,
+      "end": 24.07,
+      "source": "vocab"
+    },
+    "expérience": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 23.83,
+      "end": 26.23,
+      "source": "vocab"
+    },
+    "indispensable": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 33.04,
+      "end": 35.44,
+      "source": "vocab"
+    },
+    "italien": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 35.2,
+      "end": 38.0,
+      "source": "vocab"
+    },
+    "langue": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 37.76,
+      "end": 39.92,
+      "source": "vocab"
+    },
+    "lettre": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 39.68,
+      "end": 42.38,
+      "source": "vocab"
+    },
+    "mot": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 42.14,
+      "end": 44.18,
+      "source": "vocab"
+    },
+    "parfois": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 45.94,
+      "end": 48.42,
+      "source": "vocab"
+    },
+    "privée": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 55.34,
+      "end": 57.6,
+      "source": "vocab"
+    },
+    "privé": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 55.34,
+      "end": 57.6,
+      "source": "vocab"
+    },
+    "problème": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 59.2,
+      "end": 60.26,
+      "source": "vocab"
+    },
+    "promenade": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 60.02,
+      "end": 62.68,
+      "source": "vocab"
+    },
+    "qualité": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 62.44,
+      "end": 64.84,
+      "source": "vocab"
+    },
+    "réceptionniste": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 64.6,
+      "end": 67.38,
+      "source": "vocab"
+    },
+    "réserver": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 67.14,
+      "end": 70.04,
+      "source": "vocab"
+    },
+    "savoir": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 72.2,
+      "end": 74.52,
+      "source": "vocab"
+    },
+    "souriant": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 74.28,
+      "end": 77.8,
+      "source": "vocab"
+    },
+    "souriante": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 74.28,
+      "end": 77.8,
+      "source": "vocab"
+    },
+    "vouloir": {
+      "track": "Lecon 22 Vocabulaire.mp3",
+      "start": 77.56,
+      "end": 80.08,
+      "source": "vocab"
+    }
+  }
+}

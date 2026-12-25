@@ -1,0 +1,1229 @@
+{
+  "id": "L13",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 4 · Au rythme du temps",
+  "unit_zh": "跟随时间的节奏",
+  "code": "Leçon 13",
+  "title_fr": "Un aller simple",
+  "title_zh": "单程车票",
+  "book_pages": [
+    76,
+    79
+  ],
+  "page_images": [
+    {
+      "book_page": 76,
+      "pdf_page": 84,
+      "label": "P.76"
+    },
+    {
+      "book_page": 77,
+      "pdf_page": 85,
+      "label": "P.77"
+    },
+    {
+      "book_page": 78,
+      "pdf_page": 86,
+      "label": "P.78"
+    },
+    {
+      "book_page": 79,
+      "pdf_page": 87,
+      "label": "P.79"
+    }
+  ],
+  "audio_refs": [
+    "052",
+    "053",
+    "054",
+    "055",
+    "056"
+  ],
+  "pages": [
+    {
+      "book_page": 76,
+      "pdf_page": 84,
+      "label": "P.76 · 对话 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "052.mp3",
+          "lines": [
+            {
+              "id": "L13_D1_1",
+              "fr": "– Bonjour, monsieur, je voudrais un aller Paris-Marseille, s’il vous plaît.",
+              "zh": "– 您好，先生，我想买一张从巴黎到马赛的票。",
+              "start": 14.36,
+              "end": 18.64
+            },
+            {
+              "id": "L13_D1_2",
+              "fr": "– Vous partez quand ?",
+              "zh": "– 请问您哪一天出发？",
+              "start": 18.94,
+              "end": 19.84
+            },
+            {
+              "id": "L13_D1_3",
+              "fr": "– Mardi prochain.",
+              "zh": "– 下周二。",
+              "start": 20.14,
+              "end": 21.02
+            },
+            {
+              "id": "L13_D1_4",
+              "fr": "– Le 15 ?",
+              "zh": "– 15号吗？",
+              "start": 21.28,
+              "end": 21.9
+            },
+            {
+              "id": "L13_D1_5",
+              "fr": "– Oui, c’est ça...",
+              "zh": "– 是的。",
+              "start": 22.28,
+              "end": 23.18
+            },
+            {
+              "id": "L13_D1_6",
+              "fr": "– Le matin ou l’après-midi ?",
+              "zh": "– 上午还是下午？",
+              "start": 23.36,
+              "end": 25.06
+            },
+            {
+              "id": "L13_D1_7",
+              "fr": "– Le matin.",
+              "zh": "– 上午。",
+              "start": 25.28,
+              "end": 26.06
+            },
+            {
+              "id": "L13_D1_8",
+              "fr": "– Alors... Il y a un train à 7 h 18... un autre à 8 h 46... à 9 h 22...",
+              "zh": "– 嗯，有一趟7点18分出发的，一趟8点46分的，还有一趟是9点22分的……",
+              "start": 26.88,
+              "end": 39.74
+            },
+            {
+              "id": "L13_D1_9",
+              "fr": "– Le train de 7 h 18, s’il vous plaît.",
+              "zh": "– 7点18分的吧，谢谢。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L13_D1_10",
+              "fr": "– Ah ! Je suis désolé, monsieur. Ce train est complet.",
+              "zh": "– 啊！不好意思，这辆车没座位了。",
+              "start": 42.42,
+              "end": 45.68
+            },
+            {
+              "id": "L13_D1_11",
+              "fr": "– Et le train de 8 h 46, il est complet aussi ?",
+              "zh": "– 那8点46分的那趟呢，也没座儿了吗？",
+              "start": 46.16,
+              "end": 48.94
+            },
+            {
+              "id": "L13_D1_12",
+              "fr": "– Non, il y a de la place.",
+              "zh": "– 不，还有座位。",
+              "start": 49.38,
+              "end": 51.26
+            },
+            {
+              "id": "L13_D1_13",
+              "fr": "– C’est parfait.",
+              "zh": "– 太好了。",
+              "start": 51.9,
+              "end": 52.54
+            },
+            {
+              "id": "L13_D1_14",
+              "fr": "– Un aller simple ou un aller-retour ?",
+              "zh": "– 您要单程票还是往返票？",
+              "start": 53.34,
+              "end": 55.1
+            },
+            {
+              "id": "L13_D1_15",
+              "fr": "– Un aller simple. En deuxième classe.",
+              "zh": "– 一张单程票，二等座。",
+              "start": 55.64,
+              "end": 57.54
+            },
+            {
+              "id": "L13_D1_16",
+              "fr": "– Voilà.",
+              "zh": "– 给您。",
+              "start": 60.48,
+              "end": 61.14
+            },
+            {
+              "id": "L13_D1_17",
+              "fr": "– C’est combien ?",
+              "zh": "– 多少钱？",
+              "start": 61.64,
+              "end": 62.48
+            },
+            {
+              "id": "L13_D1_18",
+              "fr": "",
+              "zh": "– 80欧元10分。",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L13_p076_1.jpg",
+              "caption": "火车站售票窗口场景照片"
+            },
+            {
+              "src": "/assets/crops/L13_p076_2.jpg",
+              "caption": "手写日程周历卡片（14日至20日）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Agenda 周程表",
+          "color": "gray",
+          "headers": [
+            "lundi 14",
+            "mardi 15",
+            "mercredi 16",
+            "jeudi 17",
+            "vendredi 18",
+            "samedi 19",
+            "dimanche 20"
+          ],
+          "rows": [
+            [
+              "aller à la banque",
+              "départ",
+              "",
+              "",
+              "",
+              "",
+              "visiter appartement"
+            ]
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "je voudrais un aller Paris-Marseille 我想买一张从巴黎到马赛的票。",
+              "paragraphs": [
+                "■ je voudrais 意为“我想要……”，这是一种客气地提出要求的表达方式，常在购物、点餐等场合使用。例如：",
+                "■ un aller Paris-Marseille 一张从巴黎到马赛的（去程）车票",
+                "■ un aller simple意为“单程票”，如：",
+                "■ un aller-retour / aller et retour 一张往返票"
+              ],
+              "examples": [
+                {
+                  "fr": "Je voudrais un café, s’il vous plaît.",
+                  "zh": "劳驾，我要一杯咖啡。",
+                  "mark": ""
+                },
+                {
+                  "fr": "prendre un aller simple pour Paris",
+                  "zh": "买一张去巴黎的单程票",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "mardi prochain 下周二",
+              "paragraphs": [
+                "prochain表示“下一个的……，即将到来的……”，所以mardi prochain有两种可能：",
+                "■ 如果说话的当下是在周二到周日，那么就是指“下周二”；",
+                "■ 如果说话的当下是周一，那么指的是“本周二”。",
+                "? vendredi prochain指的是哪一天？"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "Le 15 ? 15号吗？",
+              "paragraphs": [
+                "法语表达日期“几号”，使用“le + 数字”的形式；但是每月的一号为le premier，可写作1er。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "Il y a de la place. 有座位。",
+              "paragraphs": [
+                "de la place中的de la是一类特殊的冠词：部分冠词（见第17课语法❶）。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "5",
+              "title": "en deuxième classe （坐）二等车厢",
+              "paragraphs": [
+                "■ 在法国，火车坐席和客运轮船的舱位一般分为première classe（头等座）和deuxième/seconde classe（二等座）两个级别。",
+                "■ 飞机上的舱位从高到低依次为：première classe（头等舱），classe Affaires（商务舱），classe économique（经济舱）。",
+                "■ 多与介词en一起使用。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 77,
+      "pdf_page": 85,
+      "label": "P.77 · 词汇表 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 13 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L13_V01",
+              "word": "aller",
+              "speak": "aller",
+              "pos": "n.m.",
+              "zh": "去程（的火车、飞机）票",
+              "start": 1.92,
+              "end": 3.4
+            },
+            {
+              "id": "L13_V02",
+              "word": "aller-retour",
+              "speak": "aller-retour",
+              "pos": "n.m.",
+              "zh": "往返票",
+              "start": 4.0,
+              "end": 6.02
+            },
+            {
+              "id": "L13_V03",
+              "word": "après-midi",
+              "speak": "après-midi",
+              "pos": "n.inv.",
+              "zh": "下午",
+              "start": 7.42,
+              "end": 8.36
+            },
+            {
+              "id": "L13_V04",
+              "word": "classe",
+              "speak": "classe",
+              "pos": "n.f.",
+              "zh": "等级，级别",
+              "start": 8.98,
+              "end": 10.6
+            },
+            {
+              "id": "L13_V05",
+              "word": "complet(ète)",
+              "speak": "complet, complète",
+              "pos": "adj.",
+              "zh": "满员的；完全的",
+              "start": 11.54,
+              "end": 14.4
+            },
+            {
+              "id": "L13_V06",
+              "word": "départ",
+              "speak": "départ",
+              "pos": "n.m.",
+              "zh": "出发",
+              "start": 15.9,
+              "end": 16.42
+            },
+            {
+              "id": "L13_V07",
+              "word": "désolé(e)",
+              "speak": "désolé, désolée",
+              "pos": "adj.",
+              "zh": "感到遗憾的，感到抱歉的",
+              "start": 18.0,
+              "end": 18.8
+            },
+            {
+              "id": "L13_V08",
+              "word": "deuxième",
+              "speak": "deuxième",
+              "pos": "adj.num.ord.",
+              "zh": "第二的",
+              "start": 20.46,
+              "end": 22.42
+            },
+            {
+              "id": "L13_V09",
+              "word": "dimanche",
+              "speak": "dimanche",
+              "pos": "n.m.",
+              "zh": "周日",
+              "start": 23.62,
+              "end": 25.22
+            },
+            {
+              "id": "L13_V10",
+              "word": "employé(e)",
+              "speak": "employé, employée",
+              "pos": "n.",
+              "zh": "雇员",
+              "start": 26.18,
+              "end": 27.78
+            },
+            {
+              "id": "L13_V11",
+              "word": "gare",
+              "speak": "gare",
+              "pos": "n.f.",
+              "zh": "车站",
+              "start": 29.42,
+              "end": 31.32
+            },
+            {
+              "id": "L13_V12",
+              "word": "heure",
+              "speak": "heure",
+              "pos": "n.f.",
+              "zh": "时间；小时",
+              "start": 32.54,
+              "end": 33.24
+            },
+            {
+              "id": "L13_V13",
+              "word": "horaire",
+              "speak": "horaire",
+              "pos": "n.m.",
+              "zh": "时刻表",
+              "start": 34.76,
+              "end": 35.48
+            },
+            {
+              "id": "L13_V14",
+              "word": "jeudi",
+              "speak": "jeudi",
+              "pos": "n.m.",
+              "zh": "周四",
+              "start": 37.16,
+              "end": 37.88
+            },
+            {
+              "id": "L13_V15",
+              "word": "lundi",
+              "speak": "lundi",
+              "pos": "n.m.",
+              "zh": "周一",
+              "start": 39.18,
+              "end": 40.16
+            },
+            {
+              "id": "L13_V16",
+              "word": "mardi",
+              "speak": "mardi",
+              "pos": "n.m.",
+              "zh": "周二",
+              "start": 40.92,
+              "end": 42.3
+            },
+            {
+              "id": "L13_V17",
+              "word": "matin",
+              "speak": "matin",
+              "pos": "n.m.",
+              "zh": "早晨",
+              "start": 43.08,
+              "end": 44.52
+            },
+            {
+              "id": "L13_V18",
+              "word": "mercredi",
+              "speak": "mercredi",
+              "pos": "n.m.",
+              "zh": "周三",
+              "start": 45.86,
+              "end": 46.98
+            },
+            {
+              "id": "L13_V19",
+              "word": "pendule",
+              "speak": "pendule",
+              "pos": "n.f.",
+              "zh": "挂钟，座钟；钟摆",
+              "start": 48.12,
+              "end": 49.18
+            },
+            {
+              "id": "L13_V20",
+              "word": "place",
+              "speak": "place",
+              "pos": "n.f.",
+              "zh": "地方，位置",
+              "start": 50.62,
+              "end": 51.38
+            },
+            {
+              "id": "L13_V21",
+              "word": "prochain(e)",
+              "speak": "prochain, prochaine",
+              "pos": "adj.",
+              "zh": "下一个的",
+              "start": 52.72,
+              "end": 55.1
+            },
+            {
+              "id": "L13_V22",
+              "word": "quand",
+              "speak": "quand",
+              "pos": "adv. interr.",
+              "zh": "什么时候，何时",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L13_V23",
+              "word": "renseignement",
+              "speak": "renseignement",
+              "pos": "n.m.",
+              "zh": "有关资料，情况，消息",
+              "start": 58.38,
+              "end": 59.48
+            },
+            {
+              "id": "L13_V24",
+              "word": "samedi",
+              "speak": "samedi",
+              "pos": "n.m.",
+              "zh": "周六",
+              "start": 61.0,
+              "end": 61.8
+            },
+            {
+              "id": "L13_V25",
+              "word": "simple",
+              "speak": "simple",
+              "pos": "adj.",
+              "zh": "单一的",
+              "start": 61.56,
+              "end": 63.96
+            },
+            {
+              "id": "L13_V26",
+              "word": "tarif",
+              "speak": "tarif",
+              "pos": "n.m.",
+              "zh": "定价",
+              "start": 64.6,
+              "end": 66.2
+            },
+            {
+              "id": "L13_V27",
+              "word": "vendredi",
+              "speak": "vendredi",
+              "pos": "n.m.",
+              "zh": "周五",
+              "start": 67.5,
+              "end": 68.56
+            },
+            {
+              "id": "L13_V28",
+              "word": "voie",
+              "speak": "voie",
+              "pos": "n.f.",
+              "zh": "道路；车道，轨道",
+              "start": 69.74,
+              "end": 70.62
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [
+            "052.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Quelle heure est-il ? Écoutez le dialogue et regardez le billet de train. Trouvez les trois erreurs.",
+              "zh": "几点了？听录音，观察车票，找出三处与录音不符的地方。 ▶ 52",
+              "subitems": [
+                "SNCF · 17/05/2009",
+                "Départ : Paris gare de Lyon | TGV 6109 | 07 : 18",
+                "Arrivée : Marseille Saint-Charles | 10 : 20",
+                "Classe : 2e | Tarif : 55 euros"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L13_p077_1.jpg",
+              "caption": "巴黎里昂火车站夜景照片"
+            },
+            {
+              "src": "/assets/crops/L13_p077_2.jpg",
+              "caption": "SNCF 法国国家铁路公司车票图"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Donnez l’heure",
+              "zh": "表述时间",
+              "subitems": [
+                "■ 提问时间（“几点了？”），有两种句式：\nQuelle heure est-il ? （无人称句式）\nVous avez / Tu as l’heure (s’il vous plaît) ?",
+                "请注意：",
+                "■ 疑问词quelle heure的前面有时可根据需要加上适当的介词，例如：\nLe train part à quelle heure ? 火车几点出发？\nTu as cours de quelle heure à quelle heure ? 你几点到几点有课？",
+                "■ 本课出现的quand 用来就更宽泛的时间进行提问，意思是“什么时候”：\n– Vous partez quand ? 您什么时候出发？\n– Samedi prochain, le 15. 下周六，15号。",
+                "■ 表述时间用无人称句式“il est + 数字 + heure(s)”，如：\nIl est huit heures. 现在八点。",
+                "■ 在车站、机场等地以及电台广播中，常常采用24小时制，即所谓的“官方时间表示法”；\n日常口语中常使用12小时制（即所谓的“口语时间表示法”），为了区分一天当中的不同时段，还可以加上du matin, de l’après-midi, du soir（晚上）；\n在书面语中，特别是在各类预报、时刻表、营业表中，时间的表述更为简单：6h, 11h30, 14h15, 16h58。"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 78,
+      "pdf_page": 86,
+      "label": "P.78 · 时间表 / 动词变位 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "时间表示法对照表",
+          "color": "blue",
+          "headers": [
+            "官方时间表示法",
+            "口语时间表示法"
+          ],
+          "rows": [
+            [
+              "trois heures",
+              "trois heures (du matin)"
+            ],
+            [
+              "quinze heures",
+              "trois heures de l’après-midi"
+            ],
+            [
+              "douze heures / midi",
+              "midi"
+            ],
+            [
+              "vingt-quatre heures / minuit",
+              "minuit"
+            ],
+            [
+              "six heures trente",
+              "six heures et demie (du matin)"
+            ],
+            [
+              "dix-huit heures trente",
+              "six heures et demie de l’après-midi"
+            ],
+            [
+              "dix heures quinze",
+              "dix heures et quart (du matin)"
+            ],
+            [
+              "vingt-deux heures quinze",
+              "dix heures et quart du soir"
+            ],
+            [
+              "trois heures quarante-cinq",
+              "quatre heures moins le quart (du matin)"
+            ],
+            [
+              "quinze heures quarante-cinq",
+              "quatre heures moins le quart de l’après-midi"
+            ],
+            [
+              "neuf heures dix",
+              "neuf heures dix (du matin)"
+            ],
+            [
+              "vingt et une heures dix",
+              "neuf heures dix du soir"
+            ],
+            [
+              "une heure cinquante",
+              "deux heures moins dix (du matin)"
+            ],
+            [
+              "treize heures cinquante",
+              "deux heures moins dix de l’après-midi"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE (suite)",
+          "title_zh": "语法（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Le verbe partir au présent",
+              "zh": "动词partir的现在时变位",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "请注意：\n数字与后面的名词heure(s)可以联诵。例如：\nune heure [y-nœ:r]\ntrois heures [trwa-zœ:r]\nquatre heures [ka-trœ:r]"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L13_p078_1.jpg",
+              "caption": "钟面时间与官方/口语时间对照图表（7个钟面）"
+            },
+            {
+              "src": "/assets/crops/L13_p078_2.jpg",
+              "caption": "看时钟连线练习插图（5个时钟）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Le verbe partir au présent 动词partir的现在时变位",
+          "color": "purple",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re",
+              "je pars",
+              "nous partons"
+            ],
+            [
+              "2e",
+              "tu pars",
+              "Vous partez"
+            ],
+            [
+              "3e",
+              "il/elle part",
+              "ils/elles partent"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 13 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Demander et donner l’heure",
+              "heading_zh": "询问和表述时间",
+              "lines": [
+                {
+                  "fr": "– Quelle heure est-il ?",
+                  "zh": "",
+                  "start": 7.78,
+                  "end": 9.4
+                },
+                {
+                  "fr": "– Il est cinq heures moins dix.",
+                  "zh": "",
+                  "start": 10.76,
+                  "end": 12.58
+                },
+                {
+                  "fr": "– Vous avez l’heure, s’il vous plaît ?",
+                  "zh": "",
+                  "start": 14.44,
+                  "end": 17.28
+                },
+                {
+                  "fr": "– Oui, il est deux heures et demie.",
+                  "zh": "",
+                  "start": 18.22,
+                  "end": 20.8
+                }
+              ]
+            },
+            {
+              "heading_fr": "Indiquer une date",
+              "heading_zh": "表述日期",
+              "lines": [
+                {
+                  "fr": "– Nous sommes le samedi 15.",
+                  "zh": "",
+                  "start": 25.9,
+                  "end": 28.34
+                }
+              ]
+            },
+            {
+              "heading_fr": "Demander poliment",
+              "heading_zh": "礼貌地提出请求",
+              "lines": [
+                {
+                  "fr": "– Je voudrais un aller simple Paris-Marseille, s’il vous plaît.",
+                  "zh": "",
+                  "start": 33.14,
+                  "end": 37.34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [
+            "053.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Les pendules sont à l’heure ?",
+              "zh": "这些时钟准吗？",
+              "subitems": [
+                "1 Écoutez et répétez les heures. 听录音并跟读时间。 ▶ 53",
+                "a Il est midi et quart.",
+                "b Il est une heure moins le quart.",
+                "c Il est deux heures moins vingt.",
+                "d Il est onze heures et demie.",
+                "e Il est sept heures dix.",
+                "2 Associez les heures de l’exercice précédent aux pendules suivantes. 从下图中找出与上个练习中出现的时间相对应的时钟。（1–5）"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Vous avez l’heure, s’il vous plaît ? Dites l’heure.",
+              "zh": "请问几点了？说出时间。",
+              "subitems": [
+                "Exemple : 10 h 15 → Il est 10 heures et quart.",
+                "1 8 h 20",
+                "2 17 h 30",
+                "3 11 h 55",
+                "4 6 h 45",
+                "5 Et maintenant, quelle heure est-il ?"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 79,
+      "pdf_page": 87,
+      "label": "P.79 · 交际 / 发音 / 对话译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "054.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "À la gare Écoutez et notez les informations.",
+              "zh": "在车站 听录音，记下信息。 ▶ 54",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Quand est-ce que vous partez ? Vous prenez le train pour Nantes. Demandez des renseignements à un(e) employé(e). Jouez la scène avec votre voisin(e).",
+              "zh": "你什么时候出发？你要乘火车去南特。向工作人员询问相关信息。和邻座同学一起表演该场景。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L13_p079_1.jpg",
+              "caption": "巴黎至南特高铁时刻表卡片"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "4. À la gare 信息记录表",
+          "color": "gray",
+          "headers": [
+            "",
+            "1",
+            "2",
+            "3"
+          ],
+          "rows": [
+            [
+              "Destination",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Heure de départ",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Numéro de la voie",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Horaires des trains Paris-Nantes",
+          "color": "gray",
+          "headers": [
+            "Train",
+            "Départ",
+            "Arrivée",
+            "Jours"
+          ],
+          "rows": [
+            [
+              "TGV 8903",
+              "Paris-Montparnasse : 07:00",
+              "Nantes : 09:00",
+              "tlj"
+            ],
+            [
+              "TGV 8909",
+              "Paris-Montparnasse : 09:00",
+              "Nantes : 11:09",
+              "tlj"
+            ],
+            [
+              "TGV 8163",
+              "Paris-Montparnasse : 10:00",
+              "Nantes : 12:13",
+              "tlj"
+            ],
+            [
+              "TGV 8823",
+              "Paris-Montparnasse : 12:00",
+              "Nantes : 14:14",
+              "tlj"
+            ],
+            [
+              "TGV 8179",
+              "Paris-Montparnasse : 17:00",
+              "Nantes : 19:13",
+              "ven"
+            ],
+            [
+              "TGV 8965",
+              "Paris-Montparnasse : 18:30",
+              "Nantes : 20:33",
+              "tlj"
+            ],
+            [
+              "TGV 8879",
+              "Paris-Montparnasse : 20:00",
+              "Nantes : 22:09",
+              "dim"
+            ],
+            [
+              "说明",
+              "tlj : tous les jours",
+              "dim : dimanche",
+              "ven : vendredi"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ",
+          "title_zh": "发音",
+          "audio_files": [
+            "055.mp3",
+            "056.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "A",
+              "fr": "Attention aux chiffres ! Écoutez et répétez.",
+              "zh": "注意数字！听录音并重述。",
+              "subitems": []
+            },
+            {
+              "num": "B",
+              "fr": "Opposer [s] et [z] Écoutez et répétez.",
+              "zh": "区分[s]和[z] 听录音并复述。",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom : ▶ AUDIO piste 32 / ▶ ACTIVITÉ 20"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "013.mp3",
+      "label": "013 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "052.mp3",
+      "label": "052 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "053.mp3",
+      "label": "053 · 练习",
+      "kind": "numbered"
+    },
+    {
+      "file": "054.mp3",
+      "label": "054 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "055.mp3",
+      "label": "055 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "056.mp3",
+      "label": "056 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 13 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 13 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "aller": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 1.92,
+      "end": 3.4,
+      "source": "vocab"
+    },
+    "aller-retour": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 4.0,
+      "end": 6.02,
+      "source": "vocab"
+    },
+    "après-midi": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 7.42,
+      "end": 8.36,
+      "source": "vocab"
+    },
+    "classe": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 8.98,
+      "end": 10.6,
+      "source": "vocab"
+    },
+    "complet": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 11.54,
+      "end": 14.4,
+      "source": "vocab"
+    },
+    "complète": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 11.54,
+      "end": 14.4,
+      "source": "vocab"
+    },
+    "départ": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 15.9,
+      "end": 16.42,
+      "source": "vocab"
+    },
+    "désolée": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 18.0,
+      "end": 18.8,
+      "source": "vocab"
+    },
+    "désolé": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 18.0,
+      "end": 18.8,
+      "source": "vocab"
+    },
+    "deuxième": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 20.46,
+      "end": 22.42,
+      "source": "vocab"
+    },
+    "dimanche": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 23.62,
+      "end": 25.22,
+      "source": "vocab"
+    },
+    "employée": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 26.18,
+      "end": 27.78,
+      "source": "vocab"
+    },
+    "employé": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 26.18,
+      "end": 27.78,
+      "source": "vocab"
+    },
+    "gare": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 29.42,
+      "end": 31.32,
+      "source": "vocab"
+    },
+    "heure": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 32.54,
+      "end": 33.24,
+      "source": "vocab"
+    },
+    "horaire": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 34.76,
+      "end": 35.48,
+      "source": "vocab"
+    },
+    "jeudi": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 37.16,
+      "end": 37.88,
+      "source": "vocab"
+    },
+    "lundi": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 39.18,
+      "end": 40.16,
+      "source": "vocab"
+    },
+    "mardi": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 40.92,
+      "end": 42.3,
+      "source": "vocab"
+    },
+    "matin": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 43.08,
+      "end": 44.52,
+      "source": "vocab"
+    },
+    "mercredi": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 45.86,
+      "end": 46.98,
+      "source": "vocab"
+    },
+    "pendule": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 48.12,
+      "end": 49.18,
+      "source": "vocab"
+    },
+    "place": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 50.62,
+      "end": 51.38,
+      "source": "vocab"
+    },
+    "prochaine": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 52.72,
+      "end": 55.1,
+      "source": "vocab"
+    },
+    "prochain": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 52.72,
+      "end": 55.1,
+      "source": "vocab"
+    },
+    "renseignement": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 58.38,
+      "end": 59.48,
+      "source": "vocab"
+    },
+    "samedi": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 61.0,
+      "end": 61.8,
+      "source": "vocab"
+    },
+    "simple": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 61.56,
+      "end": 63.96,
+      "source": "vocab"
+    },
+    "tarif": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 64.6,
+      "end": 66.2,
+      "source": "vocab"
+    },
+    "vendredi": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 67.5,
+      "end": 68.56,
+      "source": "vocab"
+    },
+    "voie": {
+      "track": "Lecon 13 Vocabulaire.mp3",
+      "start": 69.74,
+      "end": 70.62,
+      "source": "vocab"
+    }
+  }
+}

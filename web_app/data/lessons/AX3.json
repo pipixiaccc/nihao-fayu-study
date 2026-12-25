@@ -1,0 +1,1587 @@
+{
+  "id": "AX3",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Annexes",
+  "unit_zh": "附录",
+  "code": "Mémento grammatical",
+  "title_fr": "Mémento grammatical",
+  "title_zh": "语法概要",
+  "book_pages": [
+    199,
+    209
+  ],
+  "page_images": [
+    {
+      "book_page": 199,
+      "pdf_page": 207,
+      "label": "P.199 · 语法概要：句子（肯定句、否定句、疑问句）"
+    },
+    {
+      "book_page": 200,
+      "pdf_page": 208,
+      "label": "P.200 · 限定词（冠词、主有形容词、指示形容词）"
+    },
+    {
+      "book_page": 201,
+      "pdf_page": 209,
+      "label": "P.201 · 疑问/泛指形容词 · 名词（阳性和阴性）"
+    },
+    {
+      "book_page": 202,
+      "pdf_page": 210,
+      "label": "P.202 · 名词（单数和复数）· 代词（人称代词）"
+    },
+    {
+      "book_page": 203,
+      "pdf_page": 211,
+      "label": "P.203 · 代词（重读代词续、副代词en/y、代词的位置）"
+    },
+    {
+      "book_page": 204,
+      "pdf_page": 212,
+      "label": "P.204 · 代词的位置（续）· 泛指代词 · 指示代词ça · 品质形容词"
+    },
+    {
+      "book_page": 205,
+      "pdf_page": 213,
+      "label": "P.205 · 形容词性数变化与位置"
+    },
+    {
+      "book_page": 206,
+      "pdf_page": 214,
+      "label": "P.206 · 形容词位置（续）与动词"
+    },
+    {
+      "book_page": 207,
+      "pdf_page": 215,
+      "label": "P.207 · 动词（续）、副词与介词"
+    },
+    {
+      "book_page": 208,
+      "pdf_page": 216,
+      "label": "P.208 · 介词（续）与连词"
+    },
+    {
+      "book_page": 209,
+      "pdf_page": 217,
+      "label": "P.209 · 特殊字符及标点符号与缩略语表"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 199,
+      "pdf_page": 207,
+      "label": "P.199 · 语法概要：句子（肯定句、否定句、疑问句）",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "LA PHRASE · I. LA PHRASE AFFIRMATIVE",
+          "title_zh": "句子 · I. 肯定句",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "I. LA PHRASE AFFIRMATIVE 肯定句",
+          "color": "orange",
+          "headers": [
+            "主语",
+            "谓语动词（+宾语）",
+            "补充成分（非必须项）"
+          ],
+          "rows": [
+            [
+              "Mes amis",
+              "sont étudiants",
+              "en Italie."
+            ],
+            [
+              "Les enfants",
+              "font du sport",
+              "le samedi."
+            ],
+            [
+              "Vous",
+              "écrivez à vos amis",
+              "tous les mois."
+            ],
+            [
+              "Ils",
+              "sont venus",
+              "hier."
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "II. LA PHRASE NÉGATIVE",
+          "title_zh": "否定句",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "法语的否定句一般使用否定副词ne... pas表示“不……，没有……”，还有表示其他否定意义的副词，如ne... plus（再也不……，不再……）。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Je ne sais pas.",
+              "zh": "一般而言，否定副词的两个组成部分分别位于谓语动词的前后两侧。",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Je ne vais pas sortir ce soir.   Je n’ai pas dormi.",
+              "zh": "如果谓语动词使用复合过去时、最近过去时或者最近将来时，那么否定副词应位于助动词或构成时态的动词aller或venir的前后两侧。",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Ne regarde pas !",
+              "zh": "否定形式的命令式，否定副词ne位于句首，pas（或plus）位于变位动词的后面。",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "如果谓语动词是代词式动词，或者带有宾语人称代词、副代词（y, en），否定副词ne应提到这些代词的前面，pas（或plus）的位置不变，仍位于谓语动词的后面。（参见第203页“代词的位置”。）\nJe ne le vois plus.   Ne le regarde pas !"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "III. LA PHRASE INTERROGATIVE 疑问句",
+          "color": "orange",
+          "headers": [
+            "规范语言 Langue standard（多用于口语）",
+            "规范语言 Langue standard（口语或书面语）",
+            "正式语言 Langue formel（多用于书面语）"
+          ],
+          "rows": [
+            [
+              "陈述句语序",
+              "est-ce que+陈述句语序",
+              "主谓倒装"
+            ],
+            [
+              "Questions fermées (oui ou non) 一般疑问句（回答“是”或“不是”）",
+              "",
+              ""
+            ],
+            [
+              "Vous êtes français ?",
+              "Est-ce que vous êtes français ?",
+              "Êtes-vous français ?"
+            ],
+            [
+              "Questions ouvertes 特殊疑问句",
+              "",
+              ""
+            ],
+            [
+              "Vous cherchez qui ?",
+              "Qui est-ce que vous cherchez ?",
+              "Qui cherchez-vous ?"
+            ],
+            [
+              "Vous voulez quoi ?",
+              "Qu’est-ce que vous voulez ?",
+              "Que voulez-vous ?"
+            ],
+            [
+              "Vous allez où ?",
+              "Où est-ce que vous allez ?",
+              "Où allez-vous ?"
+            ],
+            [
+              "Vous êtes combien ?",
+              "Combien est-ce que vous êtes ?",
+              "Combien êtes-vous ?"
+            ],
+            [
+              "Vous partez quand ?",
+              "Quand est-ce que vous partez ?",
+              "Quand partez-vous ?"
+            ],
+            [
+              "Vous venez comment ?",
+              "Comment est-ce que vous venez ?",
+              "Comment venez-vous ?"
+            ],
+            [
+              "Vous avez quel âge ?",
+              "Quel âge est-ce que vous avez ?",
+              "Quel âge avez-vous ?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 200,
+      "pdf_page": 208,
+      "label": "P.200 · 限定词（冠词、主有形容词、指示形容词）",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "LES DÉTERMINANTS · I. Les articles",
+          "title_zh": "限定词 · I. 冠词",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "在人名和城市名前一般不加冠词，如：\nAlain Fournier vit à Paris .",
+            "国家名称前一般都带有约定俗成的定冠词，如：\nla France   le Canada   les États-Unis",
+            "法国各大区名称前的定冠词也是约定俗成的，如：\nla Bretagne   le Cantal   la Corse"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "I. Les articles 冠词",
+          "color": "orange",
+          "headers": [
+            "",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "Articles définis 定冠词",
+              "le voisin / la voisine / l’étudiant(e)",
+              "les voisins / les voisines / les étudiant(e)s"
+            ],
+            [
+              "Articles indéfinis 不定冠词",
+              "un voisin / une voisine",
+              "des voisins / des voisines"
+            ],
+            [
+              "Articles partitifs 部分冠词",
+              "du sucre / de la farine / de l’argent / de l’eau",
+              "des céréales"
+            ],
+            [
+              "Articles contractés 缩合冠词",
+              "du(=de+le)\nle train du matin\nau(=à+le)\nau premier étage",
+              "des(=de+les)\nle train des vacances\naux(=à+les)\naux toilettes"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "II. Les adjectifs possessifs 主有形容词",
+          "color": "orange",
+          "headers": [
+            "",
+            "单数 · 阳性",
+            "单数 · 阴性",
+            "复数 · 阳性",
+            "复数 · 阴性"
+          ],
+          "rows": [
+            [
+              "je",
+              "mon pays",
+              "ma ville",
+              "mes voisins",
+              "mes voisines"
+            ],
+            [
+              "tu",
+              "ton pays",
+              "ta ville",
+              "tes voisins",
+              "tes voisines"
+            ],
+            [
+              "il /elle",
+              "son pays",
+              "sa ville",
+              "ses voisins",
+              "ses voisines"
+            ],
+            [
+              "nous",
+              "notre pays",
+              "notre ville",
+              "nos voisins",
+              "nos voisines"
+            ],
+            [
+              "vous",
+              "votre pays",
+              "votre ville",
+              "vos voisins",
+              "vos voisines"
+            ],
+            [
+              "ils/elles",
+              "leur pays",
+              "leur ville",
+              "leurs voisins",
+              "leurs voisines"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "II. Les adjectifs possessifs (Remarques)",
+          "title_zh": "主有形容词要点提示",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "主有形容词应与所限定的名词保持性、数一致，如：\nla mère de Paul = sa mère   les livres de Sophie = ses livres",
+            "以元音或哑音h开头的阴性单数名词前也要使用mon, ton, son，如：\nmon amie, son adresse."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "III. Les adjectifs démonstratifs 指示形容词",
+          "color": "orange",
+          "headers": [
+            "单数 · 阳性",
+            "单数 · 阴性",
+            "复数 · 阳性",
+            "复数 · 阴性"
+          ],
+          "rows": [
+            [
+              "ce sac\ncet objet/cet homme",
+              "cette robe",
+              "ces vêtements",
+              "ces chaussures"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "III. Les adjectifs démonstratifs (Remarque)",
+          "title_zh": "指示形容词要点提示",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "cet用在以元音或哑音h开头的单数阳性名词的前面。"
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 201,
+      "pdf_page": 209,
+      "label": "P.201 · 疑问/泛指形容词 · 名词（阳性和阴性）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "IV. L’adjectif interrogatif quel 疑问形容词quel",
+          "color": "orange",
+          "headers": [
+            "单数 · 阳性",
+            "单数 · 阴性",
+            "复数 · 阳性",
+            "复数 · 阴性"
+          ],
+          "rows": [
+            [
+              "Quel",
+              "Quelle",
+              "Quels",
+              "Quelles"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "IV. L’adjectif interrogatif quel",
+          "title_zh": "疑问形容词quel",
+          "audio_files": [],
+          "paragraphs": [
+            "Quel sport est-ce que tu préfères ?",
+            "Quelle ville aimez-vous visiter ?",
+            "Quels vêtements est-ce qu’il porte ?",
+            "Vous avez quelles couleurs ?"
+          ],
+          "items": [],
+          "tips": [
+            "quel还可以用在疑问句中做表语：\nQuelle est votre profession ?\n这时，quel要与主语（profession）保持性数形式的一致。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "V. L’adjectif indéfini tout 泛指形容词tout",
+          "color": "orange",
+          "headers": [
+            "单数 · 阳性",
+            "单数 · 阴性",
+            "复数 · 阳性",
+            "复数 · 阴性"
+          ],
+          "rows": [
+            [
+              "tout le monde",
+              "toute la ville",
+              "tous [tu] les amis",
+              "toutes les filles"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "V. L’adjectif indéfini tout",
+          "title_zh": "泛指形容词tout",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "泛指形容词tout（toute, tous, toutes）应位于名词（包括其限定词）的前面。",
+            "根据单复数形式的不同，其意义有所区别：单数形式可以表示“整个的”；复数形式多表示“所有的”。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "LES NOMS · I. Le genre (masculin ou féminin)",
+          "title_zh": "名词 · I. 阳性和阴性",
+          "audio_files": [],
+          "paragraphs": [
+            "表示人或动物的名词依其天然性别划分阴阳性；其他名词的阴阳性则是约定俗成的。"
+          ],
+          "items": [],
+          "tips": [
+            "由于历史原因，一些表示职业的名词只有阳性形式；为了指称从事该职业的女性，可以在这些名词的前面加上单词femme，如：\nle professeur → la femme professeur\nle médecin → la femme médecin"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "I. Le genre (masculin ou féminin) 阳性和阴性",
+          "color": "orange",
+          "headers": [
+            "阳性",
+            "阴性",
+            "变化规则"
+          ],
+          "rows": [
+            [
+              "un voisin",
+              "une voisine",
+              "+ e"
+            ],
+            [
+              "un chanteur",
+              "une chanteuse",
+              "-eur → -euse"
+            ],
+            [
+              "un conducteur",
+              "une conductrice",
+              "-teur → -trice"
+            ],
+            [
+              "un épicier",
+              "une épicière",
+              "-er → -ère"
+            ],
+            [
+              "un informaticien",
+              "une informaticienne",
+              "-ien → -ienne"
+            ],
+            [
+              "un photographe, un secrétaire...",
+              "une photographe, une secrétaire...",
+              "="
+            ],
+            [
+              "un homme, un garçon...",
+              "une femme, une fille...",
+              "≠"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 202,
+      "pdf_page": 210,
+      "label": "P.202 · 名词（单数和复数）· 代词（人称代词）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "II. Le nombre (singulier ou pluriel) 单数和复数",
+          "color": "orange",
+          "headers": [
+            "单数",
+            "复数",
+            "变化规则",
+            "依据"
+          ],
+          "rows": [
+            [
+              "一般情况",
+              "",
+              "",
+              ""
+            ],
+            [
+              "le livre, la table",
+              "les livres, les tables",
+              "+ s",
+              "普通原则"
+            ],
+            [
+              "其他特例",
+              "",
+              "",
+              ""
+            ],
+            [
+              "le fils, le mois, le prix, le riz",
+              "les fils, les mois, les prix, les riz",
+              "=",
+              "以s, x, z结尾"
+            ],
+            [
+              "le noyau, le tableau, le cheveu",
+              "les noyaux, les tableaux, les cheveux",
+              "+ x",
+              "以au, eau, eu结尾"
+            ],
+            [
+              "le cheval, le journal",
+              "les chevaux, les journaux",
+              "-al → -aux",
+              "以al结尾"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "II. Le nombre (Remarque)",
+          "title_zh": "单数和复数要点提示",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "绝大多数名词的单数形式与复数形式从发音上看是相同的(-al → -aux除外)。在听力理解和口语表达中判断名词是单数还是复数，可以依据名词前面的限定词以及二者之间可能的联诵或连音。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "LES PRONOMS · I. Les pronoms personnels",
+          "title_zh": "代词 · I. 人称代词",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "除了直接宾语人称代词 le, la, les可以指代人或事物，其他的宾语人称代词都只指代人。",
+            "对于单音节代词（je, me, te, se, le, la），如果后面接以元音和哑音h开头的词，代词要变为省音形式的j’, m’, t’, s’, l’。",
+            "重读人称代词的主要用法：\n➤ 用在介词后面做介词的宾语：\nIls mangent chez eux.\n➤ 做主语的同位语，用来强调主语：\nMoi, je parle et lui, il écoute."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "I. Les pronoms personnels 人称代词",
+          "color": "orange",
+          "headers": [
+            "Pronoms toniques 重读人称代词",
+            "Pronoms sujets 主语人称代词",
+            "Pronoms réfléchis 自反代词",
+            "Pronoms COD 直接宾语人称代词",
+            "Pronoms COI 间接宾语人称代词"
+          ],
+          "rows": [
+            [
+              "moi",
+              "je\nje mange",
+              "me\nje me lève",
+              "me (m’)\ntu me connais\ntu m’écoutes",
+              "me\ntu me parles"
+            ],
+            [
+              "toi",
+              "tu\ntu manges",
+              "te\ntu te lèves",
+              "te (t’)\nje te connais\nje t’écoute",
+              "te\nje te parle"
+            ],
+            [
+              "lui/elle",
+              "il/elle\nil/elle mange",
+              "se\nil/elle se lève",
+              "le/la (l’)\nil/elle le/la connaît\nil/elle l’écoute",
+              "lui\nil/elle lui parle"
+            ],
+            [
+              "nous",
+              "nous\nnous mangeons",
+              "nous\nnous nous levons",
+              "nous\ntu nous écoutes",
+              "nous\ntu nous parles"
+            ],
+            [
+              "vous",
+              "vous\nvous mangez",
+              "vous\nvous vous levez",
+              "vous\nje vous écoute",
+              "vous\nje vous parle"
+            ],
+            [
+              "eux",
+              "ils/elles\nils/elles mangent",
+              "se\nils/elles se lèvent",
+              "les\ntu les écoutes",
+              "leur\ntu leur parles"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 203,
+      "pdf_page": 211,
+      "label": "P.203 · 代词（重读代词续、副代词en/y、代词的位置）",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "I. Les pronoms personnels (Suite)",
+          "title_zh": "人称代词（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "➤ 用在c’est的后面做表语：\nLà, c’est elle, notre nouvelle directrice.",
+            "➤ 用在没有动词的省略句中：\nJe suis journaliste, et vous ?"
+          ],
+          "items": [],
+          "tips": [
+            "泛指人称代词on一般用作主语，谓语动词用单数第三人称的变位形式，表语为阳性单数形式。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "II. Les pronoms adverbiaux",
+          "title_zh": "副代词",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "en",
+              "zh": "基本原则：en=de+名词",
+              "subitems": [
+                "可以用来代替由不定冠词、部分冠词或某些数量词引入的名词：",
+                "–Tu veux du pain? – Oui, j’en veux bien.",
+                "– Tu fais de la gymnastique ? – Oui, j’en fais.",
+                "– Il fait beaucoup de sport ? – Oui, il en fait beaucoup.",
+                "–Est-ce que tu as des frères ? – Oui, j’en ai trois."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "y",
+              "zh": "代替由à, dans, en, sur, sous, chez等介词引导的地点状语：",
+              "subitems": [
+                "– Tu vas dans le jardin ? – Oui, j’y vais.",
+                "– Tu habite au Canada ? – Oui, j’y habite."
+              ]
+            }
+          ],
+          "tips": [
+            "在se souvenir de和penser de两个结构中，只有当de后面的名词指代事物的时候，才能用副代词en来代替de及其后面的名词：\nMon enfance, je m’en souviens très bien.\nAs-tu vu le dernier film de Luc Besson. Qu’en penses-tu ?\n如果de后面的名词指代人，则不能用副代词en，而要使用“de+重读人称代词”的形式来简化语句：\nSon premier petit ami, elle se souvient toujours de lui.\nTu as parlé à Mme Dupont, la nouvelle directrice? Que penses-tu d’elle ?"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "III. La place des pronoms",
+          "title_zh": "代词的位置",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Tu me parles.\nIl se couche tard tous les week-ends.\nJ’y irai demain.\nElles n’en ont pas.",
+              "zh": "自反代词、直接宾语人称代词、间接宾语人称代词以及副代词en, y的位置规则相同——位于相关动词的前面：",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "在否定形式的命令式中，这一原则同样适用，相关代词位于动词的前面，否定副词位于句首：\nNe l’écoute pas.\nNe leur parlez pas, s’il vous plaît !\nN’y irons plus !\nN’en parle pas, s’il te plaît!",
+            "在否定句中，如果谓语动词带有上述类型的代词，则否定副词ne位于这些代词的前面：\nTu ne me parles pas.\nIl ne se lève pas très tôt le dimanche matin.\nJe n’y irai pas demain.",
+            "如果相关动词使用复合过去时，上述类型的代词位于助动词的前面；表示否定时，否定副词ne提至代词的前面：\nTu leur as parlé."
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 204,
+      "pdf_page": 212,
+      "label": "P.204 · 代词的位置（续）· 泛指代词 · 指示代词ça · 品质形容词",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "III. La place des pronoms (Suite)",
+          "title_zh": "代词的位置（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "Ce village? J’y suis allé(e) hier.",
+            "Il ne l’a pas vu depuis 2003."
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Parle-moi.\nRegarde-les.\nPrends-en.\nAllez-y.",
+              "zh": "在肯定形式的命令式中，与动词相关的代词位于动词的后面，由连字符“-”将二者相连接，其中 me 和 te 分别变为 moi 和 toi：",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "如果相关动词使用最近过去时或最近将来时，无论句子为肯定形式还是否定形式，上述几类代词都应位于以不定式形式出现的相关动词之前：\nTu vas les voir.\nTu ne vas pas les voir.\nJe viens d’en parler."
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "IV. Les pronoms indéfinis",
+          "title_zh": "泛指代词",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "On",
+              "zh": "泛指代词 On",
+              "subitems": [
+                "可以表示有明确所指的人：On fait des crêpes ce soir ? ( on=nous )",
+                "可以表示无明确所指的人，指“人，人们，大家，某人，有人，别人，任何人”：À la Martinique, on parle français. ( on=les gens )",
+                "无论哪种指代情况，谓语动词都使用单数第三人称的变位形式，表语都是阳性单数形式。"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Tout",
+              "zh": "表示“一切，一切的东西；所有人，大家”，单独使用，有三种形式：",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "2 Tout",
+          "color": "orange",
+          "headers": [],
+          "rows": [
+            [
+              "阳性单数",
+              "tout",
+              "Tout va bien.（主语）\nJe mange tout.（宾语）"
+            ],
+            [
+              "阳性复数",
+              "tous[tus]",
+              "Je les connais tous.（宾语同位语）"
+            ],
+            [
+              "阴性复数",
+              "toutes",
+              "Elles sont toutes d’accord avec moi.（主语同位语）"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "V. Le pronom démonstratif ça",
+          "title_zh": "指示代词ça",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "ça=cela",
+              "zh": "ça=cela，口语中经常出现，表示“这个，那个”。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Le chocolat ? Oui, j’aime ça.",
+              "zh": "代替名词：",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Dîner dans un restaurant italien ? J’adore ça !",
+              "zh": "代替一个不定式的句子：",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "LES ADJECTIFS QUALIFICATIFS · I. L’accord en genre et en nombre",
+          "title_zh": "品质形容词 · I. 性数配合",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "法语的名词有阴阳性、单复数两大词形的变化，用来修饰名词的品质形容词都必须与其相关联的名词进行“配合”，保持性数形式的一致。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 205,
+      "pdf_page": 213,
+      "label": "P.205 · 形容词性数变化与位置",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "形容词阴阳性的变化规则",
+          "color": "orange",
+          "headers": [
+            "阳性",
+            "阴性",
+            "词形变化",
+            "发音变化",
+            "变化依据"
+          ],
+          "rows": [
+            [
+              "rouge, jeune, moderne...",
+              "rouge, jeune, moderne...",
+              "=",
+              "=",
+              "词末为e"
+            ],
+            [
+              "noir, espagnol, bleu...",
+              "noire, espagnole, bleue...",
+              "+ e",
+              "=",
+              "普通原则"
+            ],
+            [
+              "vert, allemand, français...",
+              "verte, allemande, française...",
+              "+ e",
+              "+[t], [d], [z]……",
+              "词末为不发音的辅音字母"
+            ],
+            [
+              "italien\naméricain\nmasculin",
+              "italienne\naméricaine\nmasculine",
+              "-ien → -ienne\n-ain → -aine\n-in → -ine",
+              "[jɛ̃] → [jɛn]\n[ɛ̃] → [ɛn]\n[ɛ̃] → [in]",
+              "词末为ien, ain, ein, in"
+            ],
+            [
+              "sportif, neuf...",
+              "sportive, neuve...",
+              "-f → -ve",
+              "[f] → [v]",
+              "词末为f"
+            ],
+            [
+              "cher",
+              "chère",
+              "-er → -ère",
+              "=",
+              ""
+            ],
+            [
+              "dernier",
+              "dernière",
+              "-er → -ère",
+              "[e] → [ɛr]",
+              "词末为er"
+            ],
+            [
+              "heureux",
+              "heureuse",
+              "-eux → -euse",
+              "[ø] → [øz]",
+              "词末为eux"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "形容词复数与名词复数的变化规则一致",
+          "color": "orange",
+          "headers": [
+            "单数",
+            "复数",
+            "词形变化",
+            "发音变化",
+            "变化依据"
+          ],
+          "rows": [
+            [
+              "un tee-shirt blanc\nune fille blonde",
+              "des tee-shirts blancs\ndes filles blondes",
+              "+s",
+              "",
+              "普通原则"
+            ],
+            [
+              "un cheval gris\nun homme heureux",
+              "des chevaux gris\ndes hommes heureux",
+              "=",
+              "",
+              "词末为s, x"
+            ],
+            [
+              "un film nouveau",
+              "des films nouveaux",
+              "+x",
+              "",
+              "词末为eau"
+            ],
+            [
+              "un drapeau national",
+              "des drapeaux nationaux",
+              "-al → -aux",
+              "[al] → [o]",
+              "词末为al"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "特殊形式",
+          "color": "orange",
+          "headers": [
+            "单数（阳性）",
+            "单数（阴性）",
+            "复数（阳性）",
+            "复数（阴性）"
+          ],
+          "rows": [
+            [
+              "vieux/vieil",
+              "vieille",
+              "vieux",
+              "vieilles"
+            ],
+            [
+              "beau/bel",
+              "belle",
+              "beaux",
+              "belles"
+            ],
+            [
+              "nouveau/nouvel",
+              "nouvelle",
+              "nouveaux",
+              "nouvelles"
+            ],
+            [
+              "blanc",
+              "blanche",
+              "blancs",
+              "blanches"
+            ],
+            [
+              "bon",
+              "bonne",
+              "bons",
+              "bonnes"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Remarque",
+          "title_zh": "注意",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "vieil, bel, nouvel 用在以元音或哑音h开头的阳性单数名词的前面。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "II. La place des adjectifs qualificatifs",
+          "title_zh": "品质形容词的位置",
+          "audio_files": [],
+          "paragraphs": [
+            "品质形容词一般情况下位于名词之后："
+          ],
+          "items": [
+            {
+              "num": "",
+              "fr": "un pantalon rouge / une ville française / un livre intéressant",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 206,
+      "pdf_page": 214,
+      "label": "P.206 · 形容词位置（续）与动词",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "II. La place des adjectifs qualificatifs (suite)",
+          "title_zh": "品质形容词的位置（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "某些形容词（beau, bon, grand, gros, joli, nouveau, petit等）位于名词之前："
+          ],
+          "items": [
+            {
+              "num": "",
+              "fr": "une petite voiture / un grand appartement / une nouvelle robe",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "形容词位于复数名词的前面时，如果名词由不定冠词des限定，des应变为de：de bonnes nouvelles."
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "LE VERBE — I. La conjugaison",
+          "title_zh": "动词 — 动词变位",
+          "audio_files": [],
+          "paragraphs": [
+            "法语的动词在实际语言应用中因人称（la personne）、时态（le temps）、语式（le mode）、语态（la voix）等因素，有不同的词形变化，即动词变位。",
+            "根据词尾的形式，动词可以分为三大组：第一组规则动词以-er结尾，第二组规则动词以-ir结尾，第三组动词为不规则动词。因此法语动词的变位也是根据这三个分组有其各自的规则。",
+            "直陈式现在时是法语动词变位的基础。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "II. Le présent, le passé et le futur de l'indicatif",
+          "title_zh": "直陈式的现在时、过去时和将来时",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Le présent",
+              "zh": "现在时",
+              "subitems": [
+                "描述普遍真理：Tous les hommes sont égaux.",
+                "描述正在进行的动作：Je lis quand tu es venu.",
+                "描述习惯性动作：Je déjeune à une heure tous les jours.",
+                "描述将要发生的事情：Tu pars demain ?",
+                "表示命令：Tu ranges ta chambre !"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Le passé composé",
+              "zh": "复合过去时",
+              "subitems": [
+                "构成：avoir/être+过去分词",
+                "在叙事中用于交代在特定的时间内一次性发生并且已经完成的动作及事件。Je suis sorti hier."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "L'imparfait",
+              "zh": "未完成过去时",
+              "subitems": [
+                "描写动作或事件发生的背景、环境和氛围：Quand il est arrivé, je lisais.",
+                "描写人物过去的精神状态：Les gens étaient heureux.",
+                "描写过去的习惯性动作：Avant, je me levais à 7 heures."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Le futur simple",
+              "zh": "简单将来时",
+              "subitems": [
+                "表示未来的某种可能性：Il viendra (peut-être/probablement)."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 207,
+      "pdf_page": 215,
+      "label": "P.207 · 动词（续）、副词与介词",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "4. Le futur simple (suite)",
+          "title_zh": "简单将来时（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "Il fera beau.",
+              "zh": "预测将来发生的动作、出现的状态：",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "还有两个动词结构可以表达“最近过去时”和“最近将来时”。",
+            "“venir de + 动词不定式”表示刚刚发生且已经完成的动作：Je viens de rentrer en Chine.",
+            "“aller + 动词不定式”表示即将发生的动作或有关将来的某种意向，包含“要”的意思：Il va avoir 22 ans."
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "III. L'impératif",
+          "title_zh": "命令式",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "Ne fumez pas ici !",
+              "zh": "发出指令或提出请求：",
+              "subitems": []
+            },
+            {
+              "num": "",
+              "fr": "Offrez-lui des fleurs ! / Entrez, bienvenue !",
+              "zh": "表示建议、邀请等：",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "命令式的否定形式参见第199页“否定句”部分。",
+            "关于命令式中的自反代词、宾语人称代词、副代词的位置，参见第203–204页“代词的位置”。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "LES ADVERBES",
+          "title_zh": "副词",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "I",
+              "fr": "Adverbes de fréquence et d'intensité",
+              "zh": "频率副词和程度副词",
+              "subitems": [
+                "Il sort parfois/souvent/beaucoup/peu.",
+                "Ce café est très/trop/assez chaud."
+              ]
+            },
+            {
+              "num": "II",
+              "fr": "Adverbes de quantité",
+              "zh": "数量副词",
+              "subitems": [
+                "beaucoup / un peu / peu / trop / assez + de + 名词",
+                "Ne mange pas trop de viande !",
+                "Il y a assez de choses à faire.",
+                "Il n'a pas assez de temps libre pour voyager.",
+                "J'ai beaucoup de livres anglais.",
+                "Elle fait beaucoup de sport.",
+                "Elle a peu d'amis.",
+                "Je fais un peu de ski."
+              ]
+            }
+          ],
+          "tips": [
+            "名词前面不带冠词。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "LES PRÉPOSITIONS",
+          "title_zh": "介词",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "I",
+              "fr": "à",
+              "zh": "",
+              "subitems": [
+                "表示方位：au sud / nord (de), à l'est / l'ouest (de)",
+                "表示地点：à Paris, au Japon, à la campagne, à la bibliothèque",
+                "表示交通方式：à pied, à vélo, à bicyclette, à moto, à cheval"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 208,
+      "pdf_page": 216,
+      "label": "P.208 · 介词（续）与连词",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "LES PRÉPOSITIONS (suite)",
+          "title_zh": "介词（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "II",
+              "fr": "en",
+              "zh": "",
+              "subitems": [
+                "表示交通方式（“在某种交通工具上”）：en voiture, en bus, en taxi, en métro, en train, en avion, en bateau, en rollers",
+                "表示地点：en France, en Bretagne",
+                "表示时间：en 2012, en septembre"
+              ]
+            },
+            {
+              "num": "III",
+              "fr": "dans",
+              "zh": "",
+              "subitems": [
+                "表示方位：dans le nord / le sud / l'est / l'ouest (de)",
+                "表示未来的时间：Ils rentreront dans trois mois."
+              ]
+            },
+            {
+              "num": "IV",
+              "fr": "pour",
+              "zh": "",
+              "subitems": [
+                "表示延续的时间：Ils sont partis pour combien de temps?",
+                "表示对象：C'est pour Alice.",
+                "表示目的：Vous venez pour quoi ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "LES CONJONCTIONS",
+          "title_zh": "连词",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "I",
+              "fr": "si",
+              "zh": "",
+              "subitems": [
+                "引导从句，用来表示条件或假设：",
+                "Si tu veux, on fait une promenade au bord du lac.",
+                "Si on supprime le mur entre ces deux pièces, ça fera un grand salon.",
+                "Si tu n'aimes pas la couleur des murs, je vais la changer.",
+                "Si tu es pressé, prends un taxi.",
+                "⚠ si引导的从句一般使用直陈式现在时，主句可以使用直陈式现在时，也可以使用将来的时态，还可以使用命令式。"
+              ]
+            },
+            {
+              "num": "II",
+              "fr": "quand",
+              "zh": "",
+              "subitems": [
+                "引导时间状语从句，表示“当……的时候”：",
+                "Quand j'étais petite, j'aimais aller au marché avec mémé le dimanche.",
+                "可以表示条件：",
+                "Quand tu finiras ce travail, tu pourras prendre des vacances.",
+                "⚠ 这时，从句和主句一样都使用简单将来时。"
+              ]
+            },
+            {
+              "num": "III",
+              "fr": "parce que",
+              "zh": "",
+              "subitems": [
+                "引导原因从句：",
+                "– Pourquoi est-ce que vous partez à la campagne ?",
+                "– Parce que c'est trop bruyant à Paris."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 209,
+      "pdf_page": 217,
+      "label": "P.209 · 特殊字符及标点符号与缩略语表",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "ACCENTS ET SIGNES DE PONCTUATION",
+          "title_zh": "特殊字符及标点符号",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "I",
+              "fr": "Les quatre accents",
+              "zh": "四个语音符号",
+              "subitems": [
+                "闭音符（l'accent aigu，“´”）：l'été。",
+                "开音符（l'accent grave，“`”）：mère, là, où。",
+                "长音符（l'accent circonflexe，“^”）：âge, être, île, hôtel, coûter。",
+                "分音符（le tréma，“¨”）：maïs, Noël。"
+              ]
+            },
+            {
+              "num": "II",
+              "fr": "Les signes orthographiques",
+              "zh": "拼写符号",
+              "subitems": [
+                "省音符（l'apostrophe，“’”）：用在以元音或哑音h开头的词前，代替字母e或a：l'ami, l'école。",
+                "带软音符（la cédille）的ç应发[s]音：un garçon。",
+                "连字符（le trait d'union，“-”）：用来连接单词，如vingt-trois；或者把行尾的单词分成两个音节，如fran-çais。"
+              ]
+            },
+            {
+              "num": "III",
+              "fr": "Les signes de ponctuation",
+              "zh": "标点符号",
+              "subitems": [
+                "句号（le point，“.”）：用于句末或缩略语中，如M. (= monsieur)。",
+                "逗号（la virgule，“,”）和分号（le point-virgule，“;”）：用于表示句子或词组间的停顿。",
+                "冒号（le deux-points，“:”）：用于引起解释说明或者引语。",
+                "引号（les guillemets，“« »”）：用于标记（对话中的）直接引语或者引用的他人话语。",
+                "括号（les parenthèses，“()”）：用于表示单独的评注。",
+                "破折号（le tiret，“–”）：用于引起（对话中的）直接引语或者用于列举。"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "缩略语表",
+          "color": "orange",
+          "headers": [
+            "缩略语",
+            "法语全称",
+            "中文释义"
+          ],
+          "rows": [
+            [
+              "adj.",
+              "adjectif",
+              "形容词"
+            ],
+            [
+              "adj.exclam.",
+              "adjectif exclamatif",
+              "感叹形容词"
+            ],
+            [
+              "adj.indéf.",
+              "adjectif indéfini",
+              "泛指形容词"
+            ],
+            [
+              "adj.interr.",
+              "adjectif interrogatif",
+              "疑问形容词"
+            ],
+            [
+              "adj.num.ord.",
+              "adjectif numéral ordinal",
+              "序数形容词"
+            ],
+            [
+              "adj.poss.",
+              "adjectif possessif",
+              "主有形容词"
+            ],
+            [
+              "adv.",
+              "adverbe",
+              "副词"
+            ],
+            [
+              "adv.interr.",
+              "adverbe interrogatif",
+              "疑问副词"
+            ],
+            [
+              "art.",
+              "article",
+              "冠词"
+            ],
+            [
+              "art.contr.",
+              "article contracté",
+              "缩合冠词"
+            ],
+            [
+              "conj.",
+              "conjonction",
+              "连词"
+            ],
+            [
+              "inf.",
+              "infinitif",
+              "动词不定式"
+            ],
+            [
+              "interj.",
+              "interjection",
+              "感叹词"
+            ],
+            [
+              "loc.",
+              "locution",
+              "短语"
+            ],
+            [
+              "loc.adv.",
+              "locution adverbiale",
+              "副词短语"
+            ],
+            [
+              "loc. prép.",
+              "locution prépositive",
+              "介词短语"
+            ],
+            [
+              "n.",
+              "nom",
+              "名词"
+            ],
+            [
+              "n.f.",
+              "nom féminin",
+              "阴性名词"
+            ],
+            [
+              "n.m.",
+              "nom masculin",
+              "阳性名词"
+            ],
+            [
+              "prép.",
+              "préposition",
+              "介词"
+            ],
+            [
+              "pron.dém.",
+              "pronom démonstratif",
+              "指示代词"
+            ],
+            [
+              "pron.indéf.",
+              "pronom indéfini",
+              "泛指代词"
+            ],
+            [
+              "pron.interr.",
+              "pronom interrogatif",
+              "疑问代词"
+            ],
+            [
+              "pron.pers.",
+              "pronom personnel",
+              "人称代词"
+            ],
+            [
+              "v.i.",
+              "verbe intransitif",
+              "不及物动词"
+            ],
+            [
+              "v.impers.",
+              "verbe impersonnel",
+              "无人称动词"
+            ],
+            [
+              "v.pr.",
+              "verbe pronominal",
+              "代词式动词"
+            ],
+            [
+              "v.t.",
+              "verbe transitif",
+              "及物动词"
+            ],
+            [
+              "v.t.dir.",
+              "verbe transitif direct",
+              "直接及物动词"
+            ],
+            [
+              "v.t.ind.",
+              "verbe transitif indirect",
+              "间接及物动词"
+            ],
+            [
+              "inv.",
+              "invariable",
+              "不变的"
+            ],
+            [
+              "pl.",
+              "pluriel",
+              "复数的"
+            ],
+            [
+              "qch.",
+              "quelque chose",
+              "某事（物）"
+            ],
+            [
+              "qn",
+              "quelqu'un",
+              "某人"
+            ],
+            [
+              "sing.",
+              "singulier",
+              "单数的"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [],
+  "word_audio_map": {}
+}

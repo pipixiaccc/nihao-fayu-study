@@ -1,0 +1,146 @@
+[
+  {
+    "lesson_id": "L12",
+    "book_page": 68,
+    "pdf_page": 76,
+    "anchor": "Marseille",
+    "caption": "马赛夜景照片（守护圣母教堂与旧港）",
+    "box": {"ymin": 165, "xmin": 246, "ymax": 328, "xmax": 591}
+  },
+  {
+    "lesson_id": "L12",
+    "book_page": 68,
+    "pdf_page": 76,
+    "anchor": "La ville de Zidane !",
+    "caption": "齐达内照片与标语（La ville de Zidane !）",
+    "box": {"ymin": 270, "xmin": 30, "ymax": 482, "xmax": 301}
+  },
+  {
+    "lesson_id": "L12",
+    "book_page": 68,
+    "pdf_page": 76,
+    "anchor": "Pour aller à Marseille",
+    "caption": "马赛市区地图（旧港与主要景点）",
+    "box": {"ymin": 505, "xmin": 0, "ymax": 704, "xmax": 348}
+  },
+  {
+    "lesson_id": "L12",
+    "book_page": 68,
+    "pdf_page": 76,
+    "anchor": "Autour de Marseille",
+    "caption": "伊夫堡照片（马赛周边海上游览）",
+    "box": {"ymin": 756, "xmin": 0, "ymax": 880, "xmax": 300}
+  },
+  {
+    "lesson_id": "L12",
+    "book_page": 68,
+    "pdf_page": 76,
+    "anchor": "Autour de Marseille",
+    "caption": "马赛小海湾风景照",
+    "box": {"ymin": 745, "xmin": 676, "ymax": 876, "xmax": 983}
+  },
+  {
+    "lesson_id": "L12",
+    "book_page": 69,
+    "pdf_page": 77,
+    "anchor": "Notes",
+    "caption": "法国旅游咨询中心（Office de tourisme）标志",
+    "box": {"ymin": 378, "xmin": 349, "ymax": 449, "xmax": 454}
+  },
+  {
+    "lesson_id": "L12",
+    "book_page": 70,
+    "pdf_page": 78,
+    "anchor": "Carte postale",
+    "caption": "奥德蕾寄来的手写明信片",
+    "box": {"ymin": 90, "xmin": 488, "ymax": 395, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L12",
+    "book_page": 70,
+    "pdf_page": 78,
+    "anchor": "APERÇU CULTUREL",
+    "caption": "法国铁路一周典型票价时段示意图（La semaine-type）",
+    "box": {"ymin": 740, "xmin": 360, "ymax": 911, "xmax": 691}
+  },
+  {
+    "lesson_id": "SF3",
+    "book_page": 72,
+    "pdf_page": 80,
+    "anchor": "Comment est l'appartement ?",
+    "caption": "公寓平面图（33 rue du Four, 3e étage）",
+    "box": {"ymin": 272, "xmin": 530, "ymax": 542, "xmax": 926}
+  },
+  {
+    "lesson_id": "SF3",
+    "book_page": 72,
+    "pdf_page": 80,
+    "anchor": "Comment y aller ?",
+    "caption": "斯特拉斯堡市区问路地图",
+    "box": {"ymin": 718, "xmin": 242, "ymax": 954, "xmax": 756}
+  },
+  {
+    "lesson_id": "EV1",
+    "book_page": 73,
+    "pdf_page": 81,
+    "anchor": "COMPRÉHENSION DE L'ORAL",
+    "caption": "听力理解配图 a（红色扶手椅与遥控器）",
+    "box": {"ymin": 222, "xmin": 180, "ymax": 365, "xmax": 430}
+  },
+  {
+    "lesson_id": "EV1",
+    "book_page": 73,
+    "pdf_page": 81,
+    "anchor": "COMPRÉHENSION DE L'ORAL",
+    "caption": "听力理解配图 b（海滩场景）",
+    "box": {"ymin": 224, "xmin": 432, "ymax": 365, "xmax": 681}
+  },
+  {
+    "lesson_id": "EV1",
+    "book_page": 73,
+    "pdf_page": 81,
+    "anchor": "COMPRÉHENSION DE L'ORAL",
+    "caption": "听力理解配图 c（两人握手）",
+    "box": {"ymin": 222, "xmin": 682, "ymax": 365, "xmax": 933}
+  },
+  {
+    "lesson_id": "EV1",
+    "book_page": 73,
+    "pdf_page": 81,
+    "anchor": "COMPRÉHENSION DE L'ORAL",
+    "caption": "听力理解配图 d（试买牛仔裤）",
+    "box": {"ymin": 370, "xmin": 690, "ymax": 498, "xmax": 924}
+  },
+  {
+    "lesson_id": "EV1",
+    "book_page": 73,
+    "pdf_page": 81,
+    "anchor": "COMPRÉHENSION DE L'ORAL",
+    "caption": "听力理解配图 e（街头指路）",
+    "box": {"ymin": 502, "xmin": 694, "ymax": 630, "xmax": 924}
+  },
+  {
+    "lesson_id": "EV1",
+    "book_page": 73,
+    "pdf_page": 81,
+    "anchor": "PRODUCTION ORALE",
+    "caption": "口语表达配图（家庭合照）",
+    "box": {"ymin": 744, "xmin": 582, "ymax": 866, "xmax": 933}
+  },
+  {
+    "lesson_id": "EV1",
+    "book_page": 74,
+    "pdf_page": 82,
+    "anchor": "COMPRÉHENSION DES ÉCRITS",
+    "caption": "阅读理解配图（手机短信与火车站人群照片）",
+    "box": {"ymin": 204, "xmin": 34, "ymax": 424, "xmax": 812}
+  },
+  {
+    "lesson_id": "EV1",
+    "book_page": 74,
+    "pdf_page": 82,
+    "anchor": "PRODUCTION ÉCRITE",
+    "caption": "Côté Sud 餐厅名片及位置地图",
+    "box": {"ymin": 608, "xmin": 54, "ymax": 784, "xmax": 780}
+  }
+]

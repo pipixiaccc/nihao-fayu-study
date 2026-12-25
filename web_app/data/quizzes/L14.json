@@ -1,0 +1,247 @@
+{
+  "lesson_id": "L14",
+  "lesson_code": "Leçon 14",
+  "title_fr": "À Londres",
+  "title_zh": "在伦敦",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与注释 · 伦敦偶遇对话、人物职业与法国文化中心（Dialogue, Découvrez 1 & Notes 2–3）",
+      "prompt": "D'après le dialogue entre Isabelle et Farid, quelle affirmation sur leur rencontre, leurs professions et l'expression « tu vois » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Isabelle est informaticienne à Paris ; Farid travaille comme secrétaire à l'Institut français de Londres.",
+        "Farid et Isabelle se rencontrent par hasard à la gare de Paris, où Farid est en vacances ; « tu vois » signifie « tu viens me voir ».",
+        "Ils se rencontrent par hasard à Londres : Isabelle est secrétaire à l'Institut français, Farid est informaticien et il est à Londres en vacances ; dans « Ben, tu vois, je travaille », « tu vois » sert à souligner une évidence.",
+        "Farid habite et travaille à Londres toute la semaine ; depuis le 1er janvier 2011, l'Institut français s'appelle « centre culturel français »."
+      ],
+      "answer": 2,
+      "explanation": "逐项核对 P.80 对话、注释 2–3 与 P.81《初识 1》：1）对话地点为伦敦（À Londres [a lɔ̃dʁ]，课本配图为伦敦塔桥夜景）；2）人物职业：伊莎贝尔回答“Je suis secrétaire à l'Institut français”（[ʒə sɥi səkʁetɛʁ a lɛ̃stity fʁɑ̃sɛ]），法里德回答“Je suis informaticien.”（[ʒə sɥizɛ̃fɔʁmatisjɛ̃]，注意 suis 与 informaticien 可联诵 [z]）；3）Note 2：ben [bɛ̃] 为回答时表示犹豫的口语语气词，tu vois [ty vwa]（原形 voir [vwaʁ] 看见）在口语中常用来强调显而易见的事实（“你瞧”）；4）Note 3：2011 年 1 月 1 日起，法国政府在海外设立的 centre culturel français 更名为 Institut français（法国文化中心）；5）法里德在巴黎工作、住旺多姆，此行来伦敦是在度假（je suis en vacances）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · 句首 mais 加强语气与感叹形容词 quel(le) 的性数配合（Note 1）",
+      "prompt": "Sachant que « surprise » et « maison » sont féminins singuliers, « appartement » masculin singulier et « vacances » féminin pluriel, quelle proposition sur « mais » en début de phrase et l'adjectif exclamatif « quel(le) » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Mais quel surprise ! » — L'adjectif exclamatif « quel » est invariable et « mais » en début de phrase exprime uniquement l'opposition.",
+        "« Mais quelle surprise ! / Quelle jolie maison ! / Quel joli appartement ! / Quelles bonnes vacances ! » — « Quel(le)(s) » s'accorde en genre et en nombre avec le nom, et « mais » en début de phrase renforce la surprise.",
+        "« Mais quelles surprise ! / Quel jolie maison ! » — « Quel » ne s'accorde pas avec le nom, et dans « Mais c'est Isabelle ! », « mais » exprime la négation.",
+        "« Mais quelle appartement ! / Quels bonnes vacances ! » — « Appartement » est féminin singulier et « vacances » est masculin pluriel."
+      ],
+      "answer": 1,
+      "explanation": "逐条核对 P.80 Note 1：1）mais [mɛ]（词末 s 不发音）除了表示转折“但是”，还常置于句首起承上启下和加强惊讶/疑问语气的作用（如 Mais c'est Isabelle ! / Mais qu'est-ce que tu fais là ?）；2）quel(le) [kɛl] 作感叹形容词（“多么，何等”）直接修饰名词时，必须与名词保持性数一致（四种形式读音均为 [kɛl]）：阳性单数 quel（Quel joli appartement !）、阴性单数 quelle（Mais quelle surprise ! [mɛ kɛl syʁpʁiz] / Quelle jolie maison !）、阳性复数 quels、阴性复数 quelles（Quelles bonnes vacances !，注意 vacances 在此为阴性复数）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释与学会说 · 习惯性时间 le + 星期/时段、tous les jours 与 du... au...（Notes 5–6 & Savoir dire）",
+      "prompt": "Quelle phrase exprime correctement ces habitudes : prendre le TGV chaque jour, travailler du lundi au mercredi, avoir cours chaque vendredi après-midi, partir tôt le matin et rentrer vers 22 heures ?",
+      "prompt_zh": "",
+      "options": [
+        "Je prends le TGV tous les jours, je travaille du lundi au mercredi, j'ai deux heures de français le vendredi après-midi, je pars tôt le matin et je rentre tard le soir, vers 22 heures.",
+        "Je prends le TGV tous jours, je travaille de lundi à mercredi, j'ai deux heures de français au vendredi après-midi, je pars tôt dans matin et je rentre tard à soir, vers 22 heures.",
+        "Je prends le TGV toutes les jours, je travaille du lundi au mercredi, j'ai deux heures de français en vendredi après-midi, je pars tôt le matin et je rentre tard au soir, vers 22 heures.",
+        "Je prends le TGV les tous jours, je travaille à lundi au mercredi, j'ai deux heures de français vendredi après-midi, je pars tôt au matin et je rentre tard le soir, dans 22 heures."
+      ],
+      "answer": 0,
+      "explanation": "逐条核对 P.80 Notes 5–6 与 P.82《Savoir dire》时间定位铁律：1）tous les jours [tu le ʒuʁ]（每天）：泛指形容词 tous（阳性复数，遇复数阴性名词如 semaines 用 toutes [tut]）必须放在名词及其限定词之前（不可漏掉 les 误作 *tous jours，也不可倒置为 *les tous jours）；2）“每周……/每天上午（晚上）”固定使用定冠词 le + 星期或时段（如 le vendredi après-midi [lə vɑ̃dʁədi apʁɛmidi]、le matin [lə matɛ̃]、le soir [lə swaʁ]，绝不可误用 *au vendredi、*en vendredi、*au matin、*au soir）；3）“从周一到周三”用缩合结构 du lundi au mercredi [dy lœ̃di o mɛʁkʁədi]（de + le → du，à + le → au）；4）“大约几点”用介词 vers [vɛʁ]（词末 s 不发音，如 vers 22 heures，不可用 *dans 22 heures）；“每周几天”用 par semaine（deux jours par semaine）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "注释与词汇 · vacances 复数词形与固定搭配 être en vacances（Note 7）",
+      "prompt": "Cette semaine, Farid ne travaille pas à Paris : il est en ___ (période de congés, au pluriel) à Londres.",
+      "prompt_zh": "",
+      "placeholder": "例如：voyage",
+      "acceptable_answers": [
+        "vacances"
+      ],
+      "answer": "vacances",
+      "explanation": "根据本课 P.80 注释 7（Note 7），表示“假期”时必须使用阴性复数形式 vacances [vakɑ̃s]（绝对不可写作单数 *vacance，因为单数 vacance 意为“空额；空缺，空职”）。三大核心搭配（en 后均不加冠词）：être en vacances（在度假/休假中）、prendre ses vacances（休假）、partir / aller en vacances（动身去度假）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法与变位 · 动词 faire 直陈式现在时全变位与读音 [fəzɔ̃]（Grammaire 1 · Conjugaison）",
+      "prompt": "Quelle série présente correctement la conjugaison au présent et la prononciation du verbe « faire » ?",
+      "prompt_zh": "",
+      "options": [
+        "Je fais des photos. / Tu fait quoi ? / Il fais du cinéma. / Nous faisons [fɛzɔ̃] un voyage. / Vous faites du sport. / Elles font du sport.",
+        "Je fais des photos. / Tu fais quoi ? / Il fait du cinéma. / Nous faison [fəzɔ̃] un voyage. / Vous faisez du sport. / Elles font du sport.",
+        "Je fais des photos. / Tu fais quoi ? / Il fait du cinéma. / Nous faisons [fəzɔ̃] un voyage. / Vous faites du sport. / Elles faisent du sport.",
+        "Je fais des photos. / Tu fais quoi ? / Il fait du cinéma. / Nous faisons [fəzɔ̃] un voyage. / Vous faites du sport. / Elles font du sport."
+      ],
+      "answer": 3,
+      "explanation": "动词 faire [fɛʁ]（做，从事）直陈式现在时全变位为：je fais [fɛ]、tu fais [fɛ]、il/elle fait [fɛ]、nous faisons [fəzɔ̃]、vous faites [fɛt]、ils/elles font [fɔ̃]。三大必考陷阱：1）nous faisons 中的字母组合 ai 发短元音 [ə]（读作 [fəzɔ̃]），绝不是 *[fɛzɔ̃]；2）vous 形式为不规则词形 faites [fɛt]，切勿套用第一组词尾误作 *vous faisez；3）ils/elles 形式为不规则词形 font [fɔ̃]，切勿误作 *faisent。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法与变位 · 动词 faire 第二人称复数 vous faites 不规则变位（Grammaire 1 & Savoir dire）",
+      "prompt": "– Qu'est-ce que vous ___ (faire) dans la vie, monsieur ? – Je suis docteur.",
+      "prompt_zh": "",
+      "placeholder": "例如：fais",
+      "acceptable_answers": [
+        "faites"
+      ],
+      "answer": "faites",
+      "explanation": "动词 faire [fɛʁ] 配合主语 vous 时的直陈式现在时变位为不规则词形 faites [fɛt]（如 Qu'est-ce que vous faites dans la vie ? [kɛskə vu fɛt dɑ̃ la vi]），切勿按常规规则误写为 *faisez。对比记忆：je/tu fais [fɛ]、il/elle fait [fɛ]、nous faisons [fəzɔ̃]、vous faites [fɛt]、ils/elles font [fɔ̃]。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 · est-ce que 疑问句的位置、陈述句语序与省音规则 est-ce qu'（Grammaire 2）",
+      "prompt": "Quelle série de questions avec « est-ce que » respecte la place, l'ordre des mots et l'élision ?",
+      "prompt_zh": "",
+      "options": [
+        "Est-ce que travaillez-vous à Londres ? / Comment est-ce que elle trouve cet appartement ?",
+        "Est-ce que tu travailles à Londres ? / Où est-ce que vous habitez ? / Comment est-ce qu'elle trouve cet appartement ? / Combien est-ce qu'il coûte, ce jean ?",
+        "Tu travailles est-ce que à Londres ? / Quand est-ce que pars-tu ? / Combien est-ce que il coûte, ce jean ?",
+        "Est-ce qu'vous êtes français ? / Où est-ce qu'tu habites ? / Comment est-ce qu'elle trouve cet appartement ?"
+      ],
+      "answer": 1,
+      "explanation": "逐条核对 P.81–82 语法 2 三大铁律：1）位置：一般疑问句中 est-ce que [ɛskə] 置于句首（Est-ce que tu travailles à Londres ?），特殊疑问句中置于疑问词之后（Où est-ce que vous habitez ? / Quand est-ce que tu pars ? [kɑ̃tɛskə ty paʁ]，注意 quand 与 est-ce que 之间联诵发 [t]）；2）语序：est-ce que 本身已是疑问标志，其后必须使用“主语 + 谓语”的陈述句语序，绝不可再进行主谓倒装（排除 *Est-ce que travaillez-vous... 和 *Quand est-ce que pars-tu...）；3）省音：est-ce que 仅在元音或哑音 h 开头的词前省音为 est-ce qu'（如 Comment est-ce qu'elle... / Combien est-ce qu'il...），在辅音前不可省音（排除 *Est-ce qu'vous / *est-ce qu'tu）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法与练习 · 疑问句转换：Tu fais quoi... → Qu'est-ce que...（Grammaire 2 转化表）",
+      "prompt": "Reformulez « Tu fais quoi à Londres ? » avec « est-ce que » : ___ tu fais à Londres ?",
+      "prompt_zh": "",
+      "placeholder": "例如：Où est-ce que",
+      "acceptable_answers": [
+        "Qu'est-ce que",
+        "qu'est-ce que"
+      ],
+      "answer": "Qu'est-ce que",
+      "explanation": "根据本课 P.82《疑问句三种句式之间的转化》表，对事物或动作提问“什么”时，口语陈述句语序问句“Tu fais quoi à Londres ?”改写为“+ est-ce que”句式时，必须将疑问代词 quoi 替换为 que 并与 est-ce que 省音，构成固定疑问结构 Qu'est-ce que [kɛskə]（即 Qu'est-ce que tu fais à Londres ?），绝不可误作 *Quoi est-ce que 或 *Que est-ce que。对应的书面语主谓倒装形式为 Que fais-tu à Londres ?。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "语法与练习 · 疑问句三种句式转换与情景问答配对（Grammaire 2 & Entraînez-vous 2–3）",
+      "prompt": "Concernant les trois formes de la question et l'association entre questions et réponses, quelle proposition est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Tu travailles où ? » -> « Où est-ce que tu travailles ? » -> « Où tu travailles-tu ? » ; pour la réponse « En train. », on pose la question « Où est-ce qu'ils vont ? ».",
+        "« Tu fais quoi à Londres ? » -> « Quoi est-ce que tu fais à Londres ? » -> « Quoi fais-tu à Londres ? ».",
+        "« Ils partent à quelle heure ? » -> « À quelle heure est-ce qu'ils partent ? » ; les trois formes sont « Tu fais quoi à Londres ? / Qu'est-ce que tu fais à Londres ? / Que fais-tu à Londres ? » ; « En train. » répond à « Comment est-ce qu'ils vont à Paris ? » et « À six heures. » à « À quelle heure est-ce qu'ils commencent ? ».",
+        "« Tu pars quand ? » -> inversion « Quand tu pars ? » ; « Vous faites quoi, maintenant ? » -> « Qu'est-ce que vous êtes, maintenant ? » ; « Dans ma chambre. » répond à « Comment est-ce qu'ils travaillent ? »."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.82 转换表与练习 2–3：1）三种句式对应：① 口语陈述句语序：Tu travailles à Londres ? / Tu fais quoi à Londres ? / Tu travailles où ? / Tu pars quand ?；② + est-ce que 句式：疑问词（如有）+ est-ce que/qu' + 主语 + 谓语（如 À quelle heure est-ce qu'ils partent ? / Qu'est-ce que tu fais à Londres ? / Où est-ce que tu travailles ? / Quand est-ce que tu pars ?）；③ 书面语主谓倒装：Travailles-tu à Londres ? / Que fais-tu à Londres ?（不可用 *Quoi fais-tu）/ Où travailles-tu ?（不可重复主语作 *Où tu travailles-tu ?）/ Quand pars-tu ?（不可不倒装作 *Quand tu pars ?）；2）练习 3 问答逻辑：À six heures.（具体时刻）→ À quelle heure...；Le vendredi soir.（时间段）→ Quand...；Dans ma chambre.（地点）→ Où...；En train.（交通方式）→ Comment...；Ils travaillent.（动作）→ Qu'est-ce qu'ils font ?。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "学会说与练习 · 职业问答句型、être 后零冠词规则与职业匹配（Savoir dire & Entraînez-vous 4）",
+      "prompt": "Quelle proposition sur les professions (dialogue, accord féminin et définition) est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "– Quel est ton profession ? – Je suis un acteur. / « Je travaille avec des ordinateurs » correspond au féminin à « informaticiene ».",
+        "– Quelle est votre profession ? – Je suis acteur. / – Qu'est-ce qu'elle fait dans la vie ? – Elle est actrice (ou informaticienne). / « Je fais des photos pour un journal » -> photographe ; « Je joue de la guitare dans un groupe de rock » -> musicien(ne).",
+        "– Quelle est ta profession ? – Je suis une secrétaire à l'Institut français. / « Je fais du cinéma » correspond au féminin à « acteuse ».",
+        "– Qu'est-ce que vous faisez dans la vie ? – Je suis informaticien. / « Je fais du cinéma » -> vendeur(euse) ; « Je travaille dans un grand magasin » -> acteur(trice)."
+      ],
+      "answer": 1,
+      "explanation": "逐条核对 P.82《Savoir dire》与练习 4：1）询问职业两大高频句型：Qu'est-ce que tu fais / vous faites dans la vie ? 与 Quelle est ta / votre profession ?（注意 profession [pʁɔfɛsjɔ̃] 为阴性名词，必须用 Quelle [kɛl] 与 ta / votre，不可写作 *Quel est ton profession ?）；2）表达职业时，职业名词直接在 être 后作表语，不加不定冠词（Je suis acteur [ʒə sɥizaktœʁ] / Elle est secrétaire，切勿受英语影响加 un/une 误作 *Je suis un acteur）；3）练习 4 职业匹配与阴阳性变化：Je travaille dans un grand magasin → vendeur/vendeuse；Je travaille dans un bar → serveur/serveuse；Je joue de la guitare [ɡitaʁ] dans un groupe de rock → musicien [myzisjɛ̃] / musicienne [myzisjɛn]；Je travaille avec des ordinateurs → informaticien / informaticienne（以 -ien 结尾变阴性须双写 n 再加 e）；Je fais des photos pour un journal → photographe（男女同形）；Je fais du cinéma → acteur [aktœʁ] / actrice [aktʁis]（-teur 变为 -trice，不可误作 *acteuse）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "交际与词汇 · 日程表（Agenda）信息读取及出行介词 de ... pour ... / à（Communiquez 6）",
+      "prompt": "Voici un agenda de mars : LUNDI 18 : 15 h 00 Réunion avec le directeur commercial ; MARDI 19 : 10 h 30 Rendez-vous à la banque avec M. Henry / 13 h 00 Déjeuner avec M. Yamada (société Nikon) ; MERCREDI 20 : 8 h 30 Départ pour Lille, en TGV / 10 h 30 Rendez-vous avec M. Mauzé (société BTB) / 18 h 30 Départ de Lille pour Paris / 20 h 00 Arrivée à Paris. Quelle synthèse est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Mardi 19 à 10 h 30, rendez-vous à la banque avec M. Yamada (Nikon), et à 13 h 00 réunion avec le directeur commercial.",
+        "Mercredi 20 à 20 h 00, départ de Paris pour Lille en TGV, puis rendez-vous avec M. Mauzé à Lille le soir.",
+        "« Départ de Lille pour Paris » signifie partir de Paris vers Lille, et dans « Arrivée à Paris » on peut remplacer « à » par « pour ».",
+        "Lundi 18 à 15 h 00 : réunion avec le directeur commercial ; mardi 19 : banque avec M. Henry à 10 h 30, déjeuner avec M. Yamada (Nikon) à 13 h 00 ; mercredi 20 : départ en TGV pour Lille à 8 h 30, rendez-vous avec M. Mauzé (BTB) à 10 h 30, départ de Lille pour Paris à 18 h 30 et arrivée à Paris à 20 h 00."
+      ],
+      "answer": 3,
+      "explanation": "逐日核对 P.83《Rendez-vous (Agenda)》日程及商务出行介词：1）Lundi 18（周一 18 号）：15 h 00 与商业总监开会（réunion [ʁeynjɔ̃] n.f. 会议）；2）Mardi 19（周二 19 号）：10 h 30 在银行见 M. Henry，13 h 00 与 Nikon 公司（société [sɔsjete] n.f. 公司）的 M. Yamada 共进午餐；3）Mercredi 20（周三 20 号）：8 h 30 乘高铁出发去里尔（Départ pour Lille, en TGV，介词 pour 引出出行目的地），10 h 30 会见 BTB 公司的 M. Mauzé，18 h 30 从里尔出发去巴黎（Départ de Lille pour Paris：de 表起点“从……”，pour 表目的地“前往……”），20 h 00 抵达巴黎（Arrivée à Paris：抵达某城市用 à + 城市名，不可用 *Arrivée pour Paris）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · 本课易错名词阴阳性与重点词读音规律（Vocabulaire）",
+      "prompt": "Concernant le genre des noms et la prononciation des mots suivants, quelle affirmation est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Agenda » est masculin (« un agenda ») et se prononce [aʒɛ̃da] ; « reste », « institut » et « journal » sont masculins ; on prononce le « c » final de « donc » ([dɔ̃k]), mais les consonnes finales de « tard », « tôt », « vers » et « institut » sont muettes.",
+        "« Agenda » est féminin (*une agenda) et se prononce *[aʒɑ̃da] ; « reste » est aussi féminin (*la reste).",
+        "« Coiffure », « guitare » et « société » sont masculins ; on prononce clairement le « d » de « tard » (*[taʁd]) et le « t » de « institut ».",
+        "Le « c » de « donc » est muet (*[dɔ̃]) ; « -ill- » dans « travailler » se prononce [l] (*[tʁavale]) ; le « s » de « surprise » se prononce [s] (*[syʁpʁis])."
+      ],
+      "answer": 0,
+      "explanation": "本课 P.81《词汇表》五大高频词性与读音考点汇总：1）易错阳性名词（n.m.）：agenda [aʒɛ̃da]（虽以 -a 结尾仍为阳性 un agenda，且教材特别标出 en 发鼻腔元音 [ɛ̃]）、reste [ʁɛst]（虽以 -e 结尾仍为阳性 le reste de la semaine）、institut [ɛ̃stity]（词末 t 不发音）、cabinet [kabinɛ]（词末 t 不发音）、journal [ʒuʁnal]、docteur [dɔktœʁ]、soir [swaʁ]；2）阴性名词（n.f.）：coiffure [kwafyʁ]、guitare [ɡitaʁ]（gu 在 i 前发 [ɡ]）、réunion [ʁeynjɔ̃]、semaine [səmɛn]、société [sɔsjete]、surprise [syʁpʁiz]（元音间单 s 发浊音 [z]）、vie [vi]；3）词末辅音发音规律：donc [dɔ̃k] 词尾 c 发 [k] 音；而 tard [taʁ]（d 不发音）、tôt [to]（t 不发音，注意长音符 ô）、vers [vɛʁ]（s 不发音）、mais [mɛ]（s 不发音）、Londres [lɔ̃dʁ]（s 不发音）词末辅音均不发音；4）travailler [tʁavaje] 中元音后的 -ill- 发半元音 [j]。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力与语音 · 三个鼻腔元音与名词/形容词阴性去鼻化辨听（060.mp3 · Prononcez）",
+      "prompt": "Écoutez l'audio. Lequel des deux mots est au féminin et quelle est la règle de prononciation ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "060.mp3",
+        "start": 63.5,
+        "end": 68.15
+      },
+      "transcript": "musicienne, musicien",
+      "options": [
+        "Le premier mot (musicienne [myzisjɛn]) est au féminin et le second (musicien [myzisjɛ̃]) au masculin : le masculin a une voyelle nasale [ɛ̃], le féminin se prononce [ɛn].",
+        "Le second mot (musicien) est au féminin et le premier (musicienne) au masculin : la voyelle nasale [ɛ̃] marque le féminin.",
+        "Le premier mot (musicienne) est au féminin et le second (musicien) au masculin : les deux mots gardent la voyelle nasale [ɛ̃].",
+        "Le second mot (musicien) est au féminin, car le « n » final ne se prononce jamais au féminin."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 “musicienne, musicien” [myzisjɛn, myzisjɛ̃]（先读阴性，后读阳性）。结合本课 P.83 语音训练《Les trois voyelles nasales（三个鼻腔元音）》核心规律：1）现代法语三大主要鼻腔元音为 [ɑ̃]（如 rend [ʁɑ̃]、argentin [aʁʒɑ̃tɛ̃]）、[ɔ̃]（如 bon [bɔ̃]、son [sɔ̃]）、[ɛ̃]（如 fin [fɛ̃]、cubain [kybɛ̃]、pain [pɛ̃]、musicien [myzisjɛ̃]）；2）去鼻化铁律：当鼻腔元音结尾的词变为阴性、在 n 后加上元音 e（或双写 nn 加 e）时，鼻腔元音消失（去鼻化）并清晰发出辅音 [n]，如 musicien [myzisjɛ̃] → musicienne [myzisjɛn]、informaticien [ɛ̃fɔʁmatisjɛ̃] → informaticienne [ɛ̃fɔʁmatisjɛn]、cubain [kybɛ̃] → cubaine [kybɛn]、américain [ameʁikɛ̃] → américaine [ameʁikɛn]、argentin [aʁʒɑ̃tɛ̃] → argentine [aʁʒɑ̃tin]、son [sɔ̃] → sonne [sɔn]。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 电话预约门诊时间、时段满员与最终约定时刻（058.mp3 · Communiquez 5）",
+      "prompt": "Écoutez cet appel téléphonique pour prendre rendez-vous. Quelle information est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "058.mp3",
+        "start": 15.6,
+        "end": 38.7
+      },
+      "transcript": "– Cabinet du Docteur Renoir, bonjour. – Oui, bonjour madame. Je voudrais un rendez-vous mercredi. Mercredi matin, c'est possible ? – Non, désolée, tout est complet le matin. – Et dans l'après-midi ? – Alors, il a rendez-vous à 14 h 30 et à 16 h 15. Donc 15 h 30, c'est possible pour vous ? – Oui, d'accord.",
+      "options": [
+        "Le patient veut un rendez-vous mardi matin ; le médecin est libre et ils fixent le rendez-vous mardi à 10 h 30.",
+        "Le patient veut un rendez-vous mercredi matin, mais c'est complet ; l'après-midi, le médecin est occupé seulement à 15 h 30, donc ils fixent le rendez-vous à 16 h 15.",
+        "Le patient veut un rendez-vous vendredi après-midi ; ils fixent le rendez-vous vendredi à 14 h 30.",
+        "Le patient veut un rendez-vous mercredi ; le matin est complet et le médecin est occupé à 14 h 30 et 16 h 15, donc ils fixent le rendez-vous mercredi à 15 h 30."
+      ],
+      "answer": 3,
+      "explanation": "录音逐句解码：1）接听身份：“Cabinet du Docteur Renoir, bonjour.”（雷诺阿医生诊所/事务所 [kabinɛ dy dɔktœʁ ʁənwaʁ]，注意 cabinet 词末 t 不发音）；2）来电请求：“Je voudrais un rendez-vous mercredi. Mercredi matin, c'est possible ?”（想约周三上午）；3）上午已满：“Non, désolée, tout est complet le matin.”（[tut‿ɛ kɔ̃plɛ lə matɛ̃] 周三上午全约满了）；4）下午空档与最终确认：“Alors, il a rendez-vous à 14 h 30 et à 16 h 15. Donc 15 h 30, c'est possible pour vous ? – Oui, d'accord.”（医生下午 14:30 和 16:15 已有预约，因此双方敲定周三 15:30，即 quinze heures trente）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 双城通勤安排、作息时刻与来伦敦原因（057.mp3 · Dialogue）",
+      "prompt": "Écoutez le dialogue. Quelle affirmation décrit correctement la vie quotidienne de Farid et son séjour à Londres ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "057.mp3",
+        "start": 35.8,
+        "end": 63.65
+      },
+      "transcript": "– Je travaille à Paris, mais j'habite à Vendôme. Je prends le TGV pour aller travailler. – Ah ? Tous les jours ? – Non, je vais à Paris du lundi au mercredi seulement. Le reste de la semaine, je travaille à la maison. – Et tu pars à quelle heure le matin ? – Très tôt. À 6 h 30. Et je rentre tard le soir, vers 21 h, 21 h 30. Mais c'est seulement trois jours par semaine, ça va. – Qu'est-ce que tu fais à Londres, alors ? – Ah ! là, je suis en vacances.",
+      "options": [
+        "Il habite à Paris et travaille à Vendôme tous les jours ; il part à 6 h 30, rentre vers 21 h et il est à Londres pour une réunion.",
+        "Il habite à Vendôme et travaille à Paris du lundi au jeudi ; il rentre vers 22 h et il est à Londres pour son travail.",
+        "Il habite à Vendôme et travaille à Paris en TGV du lundi au mercredi seulement (le reste de la semaine à la maison) ; il part à 6 h 30, rentre vers 21 h-21 h 30 et il est à Londres en vacances.",
+        "Il travaille à Londres et habite à Vendôme ; il travaille à la maison du lundi au mercredi, part à 9 h 30, rentre à 18 h 30 et visite Isabelle à Londres."
+      ],
+      "answer": 2,
+      "explanation": "录音逐句解码：1）双城通勤：“Je travaille à Paris, mais j'habite à Vendôme. Je prends le TGV pour aller travailler.”（住在旺多姆 [vɑ̃dom]，在巴黎工作，乘 TGV 上班）；2）每周频率：“Non, je vais à Paris du lundi au mercredi seulement. Le reste de la semaine, je travaille à la maison.”（仅周一至周三去巴黎，一周其余时间 le reste de la semaine [lə ʁɛst də la səmɛn] 在家办公，故周四 le jeudi 在家工作）；3）早晚时刻：“Très tôt. À 6 h 30. Et je rentre tard le soir, vers 21 h, 21 h 30. Mais c'est seulement trois jours par semaine, ça va.”（早上 6:30 出门 très tôt [tʁɛ to]，晚上约 21:00–21:30 回家 tard le soir [taʁ lə swaʁ]）；4）来伦敦目的：“– Qu'est-ce que tu fais à Londres, alors ? – Ah ! là, je suis en vacances.”（在伦敦度假 [ɑ̃ vakɑ̃s]）。"
+    }
+  ]
+}

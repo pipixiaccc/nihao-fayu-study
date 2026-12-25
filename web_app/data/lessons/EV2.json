@@ -1,0 +1,292 @@
+{
+  "id": "EV2",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 6 · Vivre avec les autres",
+  "unit_zh": "与人相处",
+  "code": "Évaluation 2",
+  "title_fr": "DELF A1",
+  "title_zh": "仿真模拟 2",
+  "book_pages": [
+    129,
+    130
+  ],
+  "page_images": [
+    {
+      "book_page": 129,
+      "pdf_page": 137,
+      "label": "P.129"
+    },
+    {
+      "book_page": 130,
+      "pdf_page": 138,
+      "label": "P.130"
+    }
+  ],
+  "audio_refs": [
+    "083",
+    "084"
+  ],
+  "pages": [
+    {
+      "book_page": 129,
+      "pdf_page": 137,
+      "label": "P.129 · 听力理解 / 口语表达",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "COMPRÉHENSION DE L'ORAL · Objectif 1 : Comprendre l'emploi du temps d'une personne",
+          "title_zh": "听力理解 · 目标 1：理解个人时间安排",
+          "audio_files": [
+            "083.mp3"
+          ],
+          "paragraphs": [
+            "Lisez les questions puis écoutez l'enregistrement deux fois. Répondez aux questions. 读问题，听两遍录音，回答问题。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "À quelle heure est-ce que cet homme se lève ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "À quelle heure est-ce qu'il prend son petit déjeuner ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Entre 11 heures et midi, il :",
+              "zh": "",
+              "subitems": [
+                "a écrit.",
+                "b déjeune.",
+                "c lit les journaux."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Entre 16 heures et 19-20 heures, il :",
+              "zh": "",
+              "subitems": [
+                "a écrit.",
+                "b se promène.",
+                "c fait du sport."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Le soir, il regarde la télé.",
+              "zh": "",
+              "subitems": [
+                "a Vrai.",
+                "b Faux.",
+                "c On ne sait pas."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "COMPRÉHENSION DE L'ORAL · Objectif 2 : Comprendre des horaires",
+          "title_zh": "听力理解 · 目标 2：理解时间信息",
+          "audio_files": [
+            "084.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "a",
+              "fr": "Écoutez les dialogues. Associez les dessins et les dialogues.",
+              "zh": "听录音，找出与各图片相对应的对话。",
+              "subitems": []
+            },
+            {
+              "num": "b",
+              "fr": "Écoutez à nouveau les dialogues et notez les heures.",
+              "zh": "再听一遍对话录音，记下时间信息。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/EV2_p129_1.jpg",
+              "caption": "时间理解听力练习插图（医院、电影院、火车站、餐厅）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Comprendre des horaires — Grille d'écoute",
+          "color": "purple",
+          "headers": [
+            "1 (Hôpital)",
+            "2 (Cinéma)",
+            "3 (Train)",
+            "4 (Restaurant)"
+          ],
+          "rows": [
+            [
+              "Dialogue n° ...",
+              "Dialogue n° ...",
+              "Dialogue n° ...",
+              "Dialogue n° ..."
+            ],
+            [
+              "Heure : ...",
+              "Heure : ...",
+              "Heure : ...",
+              "Heure : ..."
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "PRODUCTION ORALE · Objectif 1 : Demander des informations",
+          "title_zh": "口语表达 · 目标 1：询问信息",
+          "audio_files": [],
+          "paragraphs": [
+            "À partir des mots ci-dessous, posez cinq questions à votre voisin(e). 根据下列单词，向邻座同学提五个问题。",
+            "Puis inversez les rôles. (Utilisez cinq autres mots.) 然后互换角色。（使用另外的五个词。）",
+            "heure ? | activités ? | fête ? | famille ? | anniversaire ? | couleur ? | pays ? | téléphone ? | restaurant ? | courses ?"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "PRODUCTION ORALE · Objectif 1 : Faire des courses",
+          "title_zh": "口语表达 · 目标 1：购物",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous êtes au marché. Vous faites les courses pour préparer un dîner avec des amis. Vous posez des questions sur les produits (quantité, prix...) et vous achetez. 你在集市上买东西，准备晚上请朋友们到家里吃饭。你就商品提出问题（数量、价格等），并采购。",
+            "Jouez la scène avec votre voisin(e) (le/la client(e) et le/la vendeur/vendeuse). Puis inversez les rôles. 和邻座同学一起表演该场景（两人分别饰演顾客和店主）。然后互换角色。",
+            "Étiquettes de prix : 2€/kg (tomates) | 2,10€/kg (pommes) | 20€/kg (fromage) | 17€/kg (poissons)"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/EV2_p129_2.jpg",
+              "caption": "市场购物练习插图（西红柿、青苹果、奶酪、鱼及价格标签）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 130,
+      "pdf_page": 138,
+      "label": "P.130 · 阅读理解 / 书面表达",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "COMPRÉHENSION DES ÉCRITS · Objectif : Comprendre un récit simple",
+          "title_zh": "阅读理解 · 目标：理解一个简单的故事",
+          "audio_files": [],
+          "paragraphs": [
+            "Lisez l'e-mail de Romain et répondez aux questions. 读罗曼的邮件并回答问题。",
+            "De: rom1@wanakoo.fr\nÀ: micha@telecom.ch\nObjet: Vacances",
+            "Salut Michaël,\nLes vacances, c'est fini. Nous sommes rentrés dimanche soir de Marrakech. Notre avion est arrivé vers neuf heures à Marseille. Ahmed et moi, nous sommes restés une semaine chez ses parents : ils ont une très belle maison à côté de la place Djema El Fna. Nous sommes arrivés lundi dernier là-bas. Mardi, nous avons fait des courses dans la Médina et nous avons visité les jardins Majorelle. Mercredi et vendredi, nous sommes allés à la piscine toute la journée. Jeudi, nous avons pris un bus et nous avons passé la journée à Essaouira, une petite ville sur la côte Atlantique. Et samedi, nous avons visité la Koutoubia et acheté des vêtements à Guéliz. Nous avons passé une excellente semaine ! Et toi, où es-tu allé pour les vacances ? Est-ce que tu es resté en Suisse ?\nJe t'appelle demain. À bientôt !\nRomain"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Romain est parti en vacances :",
+              "zh": "",
+              "subitems": [
+                "a avec Ahmed.",
+                "b avec Michaël.",
+                "c seul."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Pour ses vacances, il est allé :",
+              "zh": "",
+              "subitems": [
+                "a en Suisse.",
+                "b à Marseille.",
+                "c à Marrakech."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Il est arrivé là-bas :",
+              "zh": "",
+              "subitems": [
+                "a dimanche.",
+                "b lundi.",
+                "c jeudi."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Il est parti en vacances :",
+              "zh": "",
+              "subitems": [
+                "a cinq jours.",
+                "b une semaine.",
+                "c un mois."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "PRODUCTION ÉCRITE · Objectif 1 : Parler d'événements passés",
+          "title_zh": "书面表达 · 目标 1：讲述过去的事件",
+          "audio_files": [],
+          "paragraphs": [
+            "Envoyez un e-mail à un(e) ami(e) pour lui raconter vos dernières vacances. 给你的朋友写一封邮件，描述刚刚结束的假期。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "PRODUCTION ÉCRITE · Objectif 2 : Refuser une proposition",
+          "title_zh": "书面表达 · 目标 2：拒绝邀请",
+          "audio_files": [],
+          "paragraphs": [
+            "Lisez le message et écrivez une réponse (vous ne pouvez pas aller à la fête). 读留言条并回复（你不能去派对）。",
+            "Chère Clara, cher Xavier,\nAlexandra et moi, nous faisons une fête pour notre anniversaire de mariage, le 1er juin, à la maison.\nQu'est-ce que vous faites ce jour-là ?\nEst-ce que vous pouvez venir ?\nÀ bientôt !\nFabien"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/EV2_p130_1.jpg",
+              "caption": "手写花体邀请留言条（婚庆派对邀请）"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "083.mp3",
+      "label": "083 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "084.mp3",
+      "label": "084 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

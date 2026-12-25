@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L36",
+  "lesson_code": "Leçon 36",
+  "title_fr": "Le pain, mangez-en !",
+  "title_zh": "面包，吃吧！",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.180–182《Document 1–2》与《Découvrez 1–2》文体判定、核心内容与数据事实",
+      "prompt": "À propos des deux documents sur le pain et la boulangerie en France, quelle affirmation est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le premier document est un article de journal qui dit que les Français mangeaient 58 kg de pain par an en 1900 contre 328 kg aujourd'hui ; le second indique que 83 % des Français n'achètent que des baguettes et qu'il y a 34 000 boulangers.",
+        "Le premier document est une petite annonce pour des fruits tropicaux ; le second indique que le supermarché est le commerce préféré des Français et que 74 % vont à la boulangerie chaque jour.",
+        "Le premier document est une publicité qui compare la consommation de pain en 1900 (328 kg par personne et par an) et aujourd'hui (58 kg en moyenne) pour inciter à manger du pain ; le second indique que la boulangerie est le commerce préféré des Français, que 74 % des pains achetés sont des baguettes, que 83 % des Français mangent du pain tous les jours et qu'il y a 34 000 boulangeries en France.",
+        "Les deux documents conseillent de manger moins de pain pour la santé ; 74 % représente la part des Français qui mangent du pain chaque jour et 34 000 la production de baguettes en 1900."
+      ],
+      "answer": 2,
+      "explanation": "全面核对 P.180–182 课文与《Découvrez 1–2》核心事实：1）**材料①体裁（Découvrez 1.1）**：选 **`c. une publicité`**（一则宣传广告，并非 `une petite annonce` 分类小广告或 `un article` 新闻报道）；2）**材料①主旨与对比（Découvrez 1.2）**：1900 年每人每年吃 **328 kg** 面包，今天平均只有 **58 kg**（`en moyenne`）；若不吃面包，也许有一天会没有面包师（`il n'y aura plus de boulangers`），孩子们也将无从知晓长棍面包奇妙的味道（`ne connaîtront pas le goût fantastique de la baguette`），甚至总有一天再也吃不到面包（`il n'y en aura plus`）；3）**材料②三大统计数据（Découvrez 1.3）**：`La boulangerie [bulɑ̃ʒʁi]`（面包店）是法国人最喜欢的商店；**`74 %`** = 所购面包中长棍面包（`baguettes [baɡɛt]`）占比；**`83 %`** = 每天都吃面包的法国人比例；**`34 000`** = 如今法国**面包店（`boulangeries`）**的总数（注意不是面包师 `boulangers` 的人数）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 1 · P.180《Notes 1》同时使用副代词 y 与 en 的语序铁律与位置规则",
+      "prompt": "Quelle proposition explique et illustre correctement l'ordre des pronoms « y » et « en » employés ensemble ?",
+      "prompt_zh": "",
+      "options": [
+        "Quand on emploie « y » et « en » ensemble, « en » se place toujours avant « y » (*Elle en y a mis. / *il n'en y aura plus.) ou après l'auxiliaire (*Elle a y en mis.).",
+        "Quand on emploie « y » et « en » ensemble, « y » se place toujours avant « en » (« y en »), devant le verbe (ou l'auxiliaire / l'infinitif), sauf à l'impératif affirmatif : Elle y en a mis. / Il n'y en aura plus. / Elle va y en mettre.",
+        "On peut placer « y » entre l'auxiliaire et le participe passé (*Elle a y mis du sel.), mettre « en » à la fin (*Elle y a mis en.) ou les séparer (*Elle y a en mis.).",
+        "On peut remplacer « du sel » par « le » après « y » (*Elle y l'a mis.), et le participe passé s'accorde avec « en » (*Elle y en a mise.)."
+      ],
+      "answer": 1,
+      "explanation": "精准落实 P.180《Notes 1》核心语法规则：1）**`y` 与 `en` 共现黄金语序**：当句中同时出现替代地点/处所的 **`y`** `[i]`（如 `dans une assiette [asjɛt]`）和替代“部分冠词/不定冠词/数词 + 名词”的 **`en`** `[ɑ̃]`（如 `du sel [dy sɛl]` 或 `de pain [də pɛ̃]`）时，**永远是 `y` 在前、`en` 在后**，组成固定顺序 **`y en`**（绝不可颠倒为 `*en y`）；2）**在句子中的位置**：通常整体置于相关动词前（肯定命令式除外；简单时态与复合时态中置于变位动词/助动词前，最近将来时中置于不定式前），如 `Elle y en a mis.` `[ɛl jɑ̃n‿a mi / ɛl i ɑ̃n‿a mi]`、`il n'y en aura plus` `[il njɑ̃n‿oʁa ply]`、`Elle va y en mettre.`；3）**发音与配合铁律**：独立读 `[i]` 的 `y` 在元音开头的 `en` 前快语流中通常半元音化为 **`[j]`**（如 `[ɛl jɑ̃n‿a mi]`、`[il njɑ̃n‿oʁa ply]`，慢读亦可作 `[ɛl i ɑ̃n‿a mi]`），且 `en` 与元音开头的助动词 `a / aura` 之间必须**强制联诵 `[n]`**；`en` 作为副代词**永不引起过去分词性数配合**（绝不可写 `*mise`）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "knowledge_point": "注释 1 主动产出 · 双副代词 y 与 en 连用语序（y en）",
+      "prompt": "Remplacez les compléments par « y » et « en » dans le bon ordre (2 mots) : Elle a mis du sel dans une assiette. → Elle ___ a mis.",
+      "prompt_zh": "",
+      "placeholder": "例如：en y",
+      "acceptable_answers": [
+        "y en"
+      ],
+      "answer": "y en",
+      "explanation": "本题出自 P.180 注释 1 标准例句：`Elle a mis du sel dans une assiette. → Elle y en a mis.`（她在盘子里撒了一点盐）。解析：1）副代词 **`y`** 替代地点状语 `dans une assiette`；2）副代词 **`en`** 替代带部分冠词的直接宾语 `du sel`；3）两词连用时必须遵守**`y` 在前、`en` 在后**的固定语序，且在复合过去时中一并置于助动词 `a` 之前。读音提醒：`Elle y en a mis` 读作 `[ɛl jɑ̃n‿a mi / ɛl i ɑ̃n‿a mi]`（`y` 在元音 `en` 前常半元音化为 `[j]`，`en` 与 `a` 强制联诵 `[n]`；`sel` 读 `[sɛl]` 末 `l` 发音；`assiette` 读 `[asjɛt]`，双写 `ss` 发清音 `[s]`，词尾 `-tte` 中的 `t` 清晰发音、末 `e` 静音）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "注释 2–3 · P.180《Notes 2–3》中性代词 le、委婉语气未完成过去时（Le saviez-vous ?）及 en 作数量词补语",
+      "prompt": "Quelle analyse de « Le saviez-vous ? » et « ils en mangent 58 kg en moyenne » est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « Le saviez-vous ? », « le » est un pronom neutre invariable qui remplace toute la phrase suivante (comme dans « Il est malade, tu le sais ? »), et l'imparfait « saviez » sert à atténuer la question ; dans « ils en mangent 58 kg en moyenne », « en » remplace « de pain » comme complément de la quantité « 58 kg ».",
+        "Comme « la boulangerie » est féminin, il faut écrire *La saviez-vous ? ; de plus, « saviez » renvoie obligatoirement à l'année 1900.",
+        "Dans « Aujourd'hui, ils en mangent 58 kg en moyenne. », « en » remplace « 58 kg », il faut donc ajouter « de » après « 58 kg » (*ils en mangent 58 kg de en moyenne.).",
+        "On peut remplacer « de pain » par « les » (*ils les mangent 58 kg) ; dans « Elle est malade, tu le sais ? », il faut remplacer « le » par « la » (*tu la sais ?)."
+      ],
+      "answer": 0,
+      "explanation": "全面掌握 P.180《Notes 2–3》三大高频考点：1）**中性代词 `le` `[lə]`（Note 2）**：指代前文或后文**一整句话/一件事**（非单个名词），永远不变阴阳性或单复数，如 `Le saviez-vous ?`（代替 `La boulangerie est le commerce préféré des Français.`）与 `Il est malade, tu le sais ?`（代替 `Il est malade`，即使主语改为女性 `Elle est malade`，依然说 `tu le sais ?`）；2）**委婉语气的未完成过去时（Note 2）**：`le saviez-vous [lə savje vu]` 在此等价于 `le savez-vous`，未完成过去时失去其表示“过去时间”的功能，仅作礼貌缓和语气的表达（常用于科普栏目标题“您知道吗？”）；3）**`en` 作数量词补语（Note 3）**：`ils en mangent 58 kg en moyenne` 中 `en` 代替 **`de pain`**，作为数量词 `58 kg`（`cinquante-huit kilos`）的补语，数量词保留在动词后，且绝对不可在 `58 kg` 后多加 `de` 或改用直宾代词 `les`。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "注释 4 · P.181《Notes 4》connaître（感性认识）与 savoir（理性知识）语义及搭配辨析",
+      "prompt": "Quelle proposition distingue correctement l'emploi de « connaître » et de « savoir » ?",
+      "prompt_zh": "",
+      "options": [
+        "« savoir » s'emploie pour l'expérience directe d'un lieu ou d'un goût : *Tu sais la ville de Lyon ? / *Sais-tu le goût de ce fruit tropical ?.",
+        "« connaître » signifie maîtriser parfaitement une leçon ou une langue : *connaître sa leçon / connaître deux langues étrangères (au sens de maîtriser parfaitement).",
+        "« connaître » et « savoir » sont toujours interchangeables : « connaître deux langues étrangères » et « savoir deux langues étrangères » ont exactement le même sens.",
+        "« connaître » s'emploie pour une expérience ou une familiarité avec un nom (personne, lieu, goût) : « Tu connais la ville de Lyon ? », « Connais-tu le goût de ce fruit tropical ? » ; « savoir » renvoie à une connaissance apprise ou maîtrisée : « savoir sa leçon », « savoir deux langues étrangères » (maîtriser, alors que « connaître » indique une maîtrise plus limitée)."
+      ],
+      "answer": 3,
+      "explanation": "牢记 P.181《Notes 4》`connaître` vs `savoir` 核心分工：1）**`connaître` `[kɔnɛtʁ]`（感性认识、亲历体验、有所耳闻）**：后直接接**名词**（人、地、物、味道等），如 `Tu connais la ville de Lyon ?`（了解/去过里昂吗？）、`Connais-tu le goût de ce fruit tropical ?`（知道/尝过这种热带水果的味道吗？）、课文 `vos enfants ne connaîtront pas le goût fantastique de la baguette`（亲身体会过法棍的味道）；2）**`savoir` `[savwaʁ]`（理性知识、熟记、精通、知晓事实）**：如 `savoir sa leçon`（熟记课文 `ləsɔ̃`）、`savoir deux langues étrangères [lɑ̃ɡz‿etʁɑ̃ʒɛʁ]`（**精通**两门外语，对比 `connaître deux langues étrangères` 仅表掌握程度有限的“会”），以及接事实从句/中性代词 `le`（`Le saviez-vous ?` / `tu le sais ?`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "动词变位与课文主动产出 · 动词 connaître 第三人称复数简单将来时（保留长音符 î）",
+      "prompt": "Mettez le verbe au futur simple : Si vous ne mangez pas de pain, un jour, vos enfants ne ___ pas le goût fantastique de la baguette. (connaître)",
+      "prompt_zh": "",
+      "placeholder": "例如：mangeront",
+      "acceptable_answers": [
+        "connaîtront"
+      ],
+      "answer": "connaîtront",
+      "explanation": "本题出自 P.181 课文材料①原句：`et vos enfants ne connaîtront pas le goût fantastique de la baguette.`（你的孩子们也将无从知晓长棍面包奇妙的味道了）。核心拼写与变位要点：1）**`-re` 动词简单将来时规则**：以 `-re` 结尾的第三组动词变简单将来时须**去掉原形词尾字母 `e`**，再加词尾 `-ai, -as, -a, -ons, -ez, -ont`，主语 `vos enfants` 对应第三人称复数词尾 **`-ont`**；2）**长音符 `î` 铁律**：在传统法语拼写规范中，`connaître` 的字母 `î` 在位于字母 **`t` 前面**时必须保留长音符（如不定式 `connaître`、三单现在时 `il connaît` 以及简单将来时全套词形 `je connaîtrai ... ils connaîtront`），不可漏写。发音提醒：`vos enfants ne connaîtront pas` 读作 `[voz‿ɑ̃fɑ̃ nə kɔnɛtʁɔ̃ pa]`（`vos enfants` 强制联诵 `[z]`，词末 `-t` 静音）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "标题与语法整合 · 本课标题《Le pain, mangez-en !》命令式加 en、否定句省略冠词及过去分词性数配合",
+      "prompt": "Choisissez la série où l'impératif avec « en », la négation et l'accord du participe passé sont tous corrects.",
+      "prompt_zh": "",
+      "options": [
+        "Le pain, en mangez ! / Ne mangez-en pas ! / Si vous ne mangez pas du pain, un jour, il n'y aura plus des boulangers. / 74 % des pains acheté sont des baguettes.",
+        "Le pain, mangez-en ! / N'en mangez pas ! / Si vous ne mangez pas de pain, un jour, il n'y aura plus de boulangers. / 74 % des pains achetés sont des baguettes !",
+        "Le pain, mangez en ! (sans trait d'union) / Si vous ne mangez pas de le pain, un jour, il n'y aura plus de les boulangers. / 74 % des pains achetées sont des baguettes.",
+        "Le pain, ne mangez-en pas ! / Il n'y aura plus des écoles. / 74 % des pains sont achetées des baguettes."
+      ],
+      "answer": 1,
+      "explanation": "全面整合本课标题与课文三大核心语法规则：1）**肯定命令式 vs 否定命令式中的 `en`**：标题 **`Le pain, mangez-en !`** `[lə pɛ̃ | mɑ̃ʒez‿ɑ̃]` 为肯定命令式，副代词 `en` 必须置于动词**之后**并加**连字符 `-`**，且 `mangez` 词末 `z` 与 `en` 强制联诵读作 `[z]`；而在**否定命令式**中，`en` 必须回到动词**之前**并取消连字符，写作 **`N'en mangez pas !`** `[nɑ̃ mɑ̃ʒe pa]`；2）**否定直接宾语省略冠词（`ne... pas de` / `ne... plus de`）**：否定句中部分冠词（`du pain`）与复数不定冠词（`des boulangers` / `des écoles`）均须改用介词 **`de / d'`**（`Si vous ne mangez pas de pain`、`il n'y aura plus de boulangers`、`il n'y aura plus d'écoles`），注意可数复数名词 `boulangers` / `écoles` 仍保留复数 `-s`；3）**过去分词作形容词性数配合**：`pain` 为阳性名词，`des pains` 为阳性复数，故过去分词 `acheté` 须配合加 `-s`，写作 **`74 % des pains achetés`** `[de pɛ̃ aʃte]`。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "动词变位主动产出 · -ger 动词 manger 未完成过去时拼写加 e 规则（mangeaient）",
+      "prompt": "Mettez le verbe à l'imparfait : En 1900, les Français ___ 328 kg de pain par personne et par an. (manger)",
+      "prompt_zh": "",
+      "placeholder": "例如：avaient",
+      "acceptable_answers": [
+        "mangeaient"
+      ],
+      "answer": "mangeaient",
+      "explanation": "本题出自 P.181 课文材料①首句：`En 1900, les Français mangeaient 328 kg de pain par personne et par an.`（在 1900 年，法国人每人每年吃 328 公斤面包）。核心考点：1）时间标志 `En 1900` 描述过去长期的消费习惯，用未完成过去时；2）**`-ger` 结尾动词拼写铁律**：为了在元音字母 `a` 前保持字母 `g` 的软音 `[ʒ]`（舌叶浊擦音）读音（避免 `ga` 发成硬音 `[ɡa]`），以 `-ger` 结尾的动词（如 `manger`）在未完成过去时单数及第三人称复数词尾 `-ais / -ais / -ait / -aient` 前**必须加写哑音字母 `e`**，写作 **`mangeaient`**（切勿漏写 `e` 错拼为 `*mangaient`，也不可写成现在时 `mangent`）。发音提醒：`mangeaient` 读作 `[mɑ̃ʒɛ]`（`e` 不单独发音，`-aient` 发 `[ɛ]`，与单数 `mangeais / mangeait` 完全同音）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "初识与交际 · P.182《Découvrez 3 & Communiquez 4》未来展望句式、泛指表达与可能性评价",
+      "prompt": "Choisissez la série où toutes les phrases sur le futur et l'expression de l'opinion sont grammaticalement correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Un jour peut-être, tout le monde parleront la même langue. / Il y aura une télé dans tous les pièces de la maison. / Dans toutes les pays du monde, il y aura assez à manger.",
+        "On n'allera plus au cinéma, et il n'y aura plus des écoles. / – Je crois que tout le monde parlera la même langue, un jour. Tu veras. – Eh bien, moi, je suis sûr de non.",
+        "Un jour peut-être, tout le monde parlera la même langue, il y aura une télé dans toutes les pièces de la maison, on n'ira plus au cinéma, il n'y aura plus d'écoles, et dans tous les pays du monde, il y aura assez à manger. / – Qu'en pensez-vous ? – Je crois que tout le monde parlera la même langue, un jour. Tu verras. → Eh bien, moi, je suis sûr(e) que non. Ça n'arrivera pas...",
+        "Qu'y pensez-vous ? / Tout le monde parlera le même langue. / Il y aura une télé dans tout les pièces de la maison. / Je suis certain de non, ça n'arrivera pas."
+      ],
+      "answer": 2,
+      "explanation": "全面梳理 P.182《Découvrez 3》与《Communiquez 4》核心语言点：1）**`tout le monde` `[tu lə mɔ̃d]`**：恒搭配**第三人称单数**动词，故写作 **`tout le monde parlera`**（不可写作 `*parleront`）；2）**`même` 与词性搭配**：`langue`（`n.f.`）与 `pièce`（`n.f.`）均为阴性，`pays`（`n.m.`）为阳性，故须写作 **`la même langue`**、**`toutes les pièces`** `[tut le pjɛs]`、**`tous les pays`** `[tu le pei]`（注意 `toutes` 末 `tes` 发 `[t]`，`tous` 在 `les` 前末 `s` 静音读 `[tu]`）；3）**不规则简单将来时与否定**：`aller` 简单将来时为 **`on n'ira plus au cinéma`**（非 `*allera`）；`voir` 须双写 `rr` 作 **`Tu verras`** `[ty vɛʁa]`；`il n'y aura plus d'écoles` 中否定后用 `d'` + 复数 `écoles`（不用 `*des écoles`）；4）**交际询问与判断**：用副代词 **`en`** 提问“您对此怎么看？”写作 **`Qu'en pensez-vous ?`** `[kɑ̃ pɑ̃se vu]`（因 `penser de qch.` 用 `de`，故不可用 `y`）；肯定或否定某项猜测的固定说法为 **`je suis sûr(e) que oui / que non`**（用连词 `que` 不用介词 `de`），按确定度分为 `peu probable`（不太可能）、`probable`（很有可能）、`certain`（肯定会发生）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "词汇与词法 · P.181《Vocabulaire》全部新词词义、阴阳性、形容词规律及固定短语搭配",
+      "prompt": "Quelle proposition indique correctement le genre, le sens et l'emploi de ces mots ?",
+      "prompt_zh": "",
+      "options": [
+        "Sont masculins : commerce, document, goût, nombre ; sont féminins : boulangerie, moyenne (en moyenne), page, publicité ; sont invariables en genre au singulier : fantastique, même, probable.",
+        "« commerce » et « nombre » sont féminins (*une commerce, *une nombre) ; « page » est masculin comme les autres noms en -age (*un page).",
+        "« goût » et « document » sont féminins (*une goût, *une document) ; « publicité » est masculin (*le publicité) ; au féminin, on écrit *fantastiquese et *probablle.",
+        "« boulangerie » désigne la personne qui fait le pain ; « commerce » signifie « publicité » ; « publicité » signifie « magasin » ; on doit dire *en la moyenne."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.181《Vocabulaire》全部 12 个词条（含 1 个短语）：1）**易错阳性名词（`n.m.`）**：**`commerce`** `[kɔmɛʁs]`（以 `-e` 结尾仍为阳性，`le commerce préféré`；一词多义：买卖/交易/商业/贸易/商店店铺）、**`nombre`** `[nɔ̃bʁ]`（以 `-e` 结尾仍为阳性，`le nombre de + 无冠词复数名词`）、**`document`** `[dɔkymɑ̃]`、**`goût`** `[gu]`（带长音符 `û`）；2）**易错阴性名词（`n.f.`）**：**`page`** `[paʒ]`（虽然法语 `-age` 结尾多为阳性如 `nuage / reportage`，但 **`page`、`plage`、`image`** 均属高频阴性例外，即 `une page`）、**`boulangerie`** `[bulɑ̃ʒʁi]`（注意“面包店”`boulangerie` `n.f.` vs“面包师”`boulanger` `n.m.`）、**`moyenne`** `[mwajɛn]`（短语 **`en moyenne`** 不加冠词）、**`publicité`** `[pyblisite]`（`-té` 结尾抽象名词呈阴性 `une publicité`）；3）**形容词（`adj.`）**：`fantastique [fɑ̃tastik]`、`même [mɛm]`、`probable [pʁɔbabl]` 均以 `-e` 结尾，单数男女同形，复数直接加 `-s`。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇拼读与语音 · P.181《Vocabulaire》及课文高频词标准 IPA、静音字母与联诵规则",
+      "prompt": "Quelle proposition présente correctement la prononciation, les lettres muettes, les liaisons et les enchaînements de ces mots ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « commerce », « om » est nasal (*[kɔ̃mɛʁs]) ; le « t » final de « goût » et « document » se prononce (*[gut], *[dɔkymɑ̃t]) ; le « r » final de « boulanger » se prononce (*[bulɑ̃ʒɛʁ]).",
+        "Dans « baguette », « gu » se prononce [ʒ] (*[baʒɛt]) ; dans « assiette », « ss » se prononce [z] (*[azjɛt]) ; « mangeaient » se prononce *[mɑ̃ʒɛɑ̃].",
+        "Dans « mangez-en ! », le « z » est muet (*[mɑ̃ʒe ɑ̃]) ; pas de liaison entre « en » et « a » dans « Elle y en a mis. » (*[ɛl i ɑ̃ a mi]) ; on prononce le « t » de « et » (*[ɛt]) et on fait la liaison dans *et‿un.",
+        "boulangerie [bulɑ̃ʒʁi], boulanger [bulɑ̃ʒe], commerce [kɔmɛʁs] (pas de nasalisation devant « mm »), document [dɔkymɑ̃], fantastique [fɑ̃tastik], goût [gu], même [mɛm], nombre [nɔ̃bʁ], page [paʒ], publicité [pyblisite], sel [sɛl], assiette [asjɛt], baguette [baɡɛt] ; liaisons obligatoires dans « mangez-en » [mɑ̃ʒez‿ɑ̃], « Elle y en a mis » [ɛl jɑ̃n‿a mi], « ils en mangent » [ilz‿ɑ̃ mɑ̃ʒ], « vos enfants » [voz‿ɑ̃fɑ̃] ; jamais de liaison après « et » [e], et enchaînement dans « par personne et par an » [paʁ pɛʁsɔn‿e paʁ‿ɑ̃]."
+      ],
+      "answer": 3,
+      "explanation": "全面攻克本课 14 大拼读、联诵与连音难点：1）**非鼻化 vs 鼻化对比**：`commerce [kɔmɛʁs]` 中双写 `mm` 阻止 `o` 鼻化（发口元音 `[ɔ]`），而 `nombre [nɔ̃bʁ]` 中 `om` 在单个 `b` 前正常鼻化为 `[ɔ̃]`；2）**静音尾音 vs 发音尾音**：`goût [gu]`、`document [dɔkymɑ̃]`、`fantastique`（末 `e` 静音，仅发 `[fɑ̃tastik]`）、`boulanger [bulɑ̃ʒe]`（`-er` 末 `r` 静音）vs **`sel [sɛl]`**（末 `l` 发音）、**`assiette [asjɛt]`**（`ss` 保持清音 `[s]`，词尾 `-tte` 中的 `t` 清晰发音、末 `e` 静音）；3）**核心辅音与元音音素**：`baguette [baɡɛt]`（`gu` 在 `e` 前发硬音 `[ɡ]`）；`publicité [pyblisite]`（`u=[y]`、`c` 在 `i` 前发 `[s]`）；`page [paʒ]`（`g` 在 `e` 前发 `[ʒ]`）；`même [mɛm]`（`ê=[ɛ]`）；4）**强制联诵 vs 禁止联诵与连音**：`mangez-en [mɑ̃ʒez‿ɑ̃]`（命令式动代联诵 `[z]`）、`Elle y en a mis [ɛl jɑ̃n‿a mi / ɛl i ɑ̃n‿a mi]`（`en` 后强制联诵 `[n]`）、`ils en mangent [ilz‿ɑ̃ mɑ̃ʒ]`（主代动词联诵 `[z]` 且词尾 `-ent` 静音）、`vos enfants [voz‿ɑ̃fɑ̃]`（强制联诵 `[z]`）；连词 `et` `[e]` 词末 `t` 永不发音，即使后面遇到元音或哑音 `h` 开头的词（如 `et un / et il`）也**永远禁止联诵**；而在 `par personne et par an [paʁ pɛʁsɔn‿e paʁ‿ɑ̃]` 中，`par` 以辅音 `[p]` 开头并不存在联诵环境，此处实际发生的是 `personne et [pɛʁsɔn‿e]` 与 `par an [paʁ‿ɑ̃]` 的**连音（enchaînement）**。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "文化一瞥与视频 · P.182–183《Aperçu culturel · 法国的地理与行政划分》及《VIDÉO · Les petits boulots》",
+      "prompt": "À propos de la géographie et de l'organisation administrative de la France, quelle affirmation est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "La France métropolitaine (543 965 km², l'Hexagone) a huit pays voisins et borde la mer du Nord, la Manche, l'océan Atlantique et la Méditerranée ; ses frontières montagneuses incluent les Alpes (avec le mont Blanc) et les Pyrénées, la Corse est sa plus grande île et ses quatre grands fleuves sont la Loire, la Seine, le Rhône et la Garonne ; son découpage classique compte 22 régions et 96 départements métropolitains (Paris 75, Lyon 69, Marseille 13), la Corse et 5 régions d'outre-mer (Guadeloupe, Guyane, Martinique, Réunion, Mayotte), avec un code postal à 5 chiffres commençant par le numéro du département (69001, 75019).",
+        "Le relief de la France est plus élevé au nord-ouest qu'au sud-est et les montagnes couvrent les deux tiers du pays ; les Pyrénées séparent la France de l'Italie, le mont Blanc est à la frontière espagnole, et la France n'a que six voisins.",
+        "Selon ce découpage, Paris porte le numéro 69 et Lyon le numéro 75 ; les codes postaux français comptent six chiffres et se terminent par le numéro du département (190075 pour Paris 19e) ; il n'y a que 4 régions d'outre-mer.",
+        "La Corse se situe dans l'océan Atlantique ; la Guadeloupe et la Martinique ne sont pas des régions d'outre-mer ; le mont Blanc se trouve dans les Pyrénées."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.182–183《Aperçu culturel · 法国的地理与行政划分》与《VIDÉO》全部核心信息：1）**位置、面积与轮廓**：欧洲西部，本土面积 **543 965 km²**（西欧最大），对称的六边形 **`l'hexagone [lɛɡzaɡɔn]`**（`hexagone` 单独读作 `[ɛɡzaɡɔn]`）；2）**8 个陆地邻国**：比利时（`Belgique`）、卢森堡（`Luxembourg`）、瑞士（`Suisse`）、德国（`Allemagne`）、意大利（`Italie`）、西班牙（`Espagne`）、安道尔（`Andorre`）、摩纳哥（`Monaco`）；3）**4 大海域与山河**：北海（`mer du Nord`）、芒什海峡/英吉利海峡（`la Manche [mɑ̃ʃ]`）、大西洋（`océan Atlantique`）、地中海（`la Méditerranée [meditɛʁane]`）；**平原占 2/3**，**东南高西北低**；界山为**阿尔卑斯山脉（`les Alpes [alp]`）**（法与意、瑞）与**比利牛斯山脉（`les Pyrénées [piʁene]`）**（法与西）；四大河流为**卢瓦尔河（`la Loire [lwaʁ]`）、塞纳河（`la Seine [sɛn]`）、罗纳河（`le Rhône [ʁon]`）、加龙河（`la Garonne [ɡaʁɔn]`）**；欧洲最高峰为法意边境**勃朗峰（`le mont Blanc` 4 810.90 m）**；最大岛屿为地中海**科西嘉岛（`la Corse [kɔʁs]`）**；4）**行政划分（教材 22 大区、96 省体系）**：`région [ʁeʒjɔ̃]` → `département [depaʁtəmɑ̃]` → `arrondissement [aʁɔ̃dismɑ̃]` → `canton [kɑ̃tɔ̃]` → `commune [kɔmyn]`；巴黎 **75** 省（法兰西岛大区首府 `chef-lieu [ʃɛfljø]`）、里昂 **69** 省罗讷省省会（`préfecture [pʁefɛktyʁ]`）、马赛 **13** 省罗讷河口省省会；科西嘉为特别行政区；**5 个海外大区**（均属大区一级）：**DROM** 4 个（`la Guadeloupe, la Guyane, la Martinique, la Réunion`）+ **DOM** 1 个（`Mayotte [majɔt]`）；5）**5 位数邮编**：前两位省份码 + 后三位区域码（如里昂 1 区 **`69001`**、巴黎 19 区 **`75019`**）；6）**VIDÉO**：`Reportage > Les petits boulots [le p(ə)ti bulo]`（打零工）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 词汇表原声《moyenne, en moyenne》读音（oy=[waj]）、双写 nn、阴阳性及无冠词短语（Lecon 36 Vocabulaire.mp3）",
+      "prompt": "Écoutez le mot et l'expression. Quelle information sur leur genre, leur construction et leur prononciation est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 36 Vocabulaire.mp3",
+        "start": 14.8,
+        "end": 18.25
+      },
+      "transcript": "moyenne, en moyenne",
+      "options": [
+        "« moyenne / en moyenne » : « moyenne » est un nom féminin, on dit « en moyenne » sans article, « oy » se prononce [waj] et « enne » se prononce [ɛn].",
+        "« moyenne / en moyenne » : « moyenne » est un nom masculin, « oy » se prononce [ɔj] et « e » devant « nn » est nasal.",
+        "« moyenne / en moyenne » : il faut toujours ajouter un article après « en » et dire « en la moyenne » ou « en une moyenne ».",
+        "« nombre / en nombre » : « nombre » est un nom féminin et le « e » final doit se prononcer clairement."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.181《Vocabulaire》词条：“`moyenne, en moyenne`” **`[mwajɛn, ɑ̃ mwajɛn]`**。三大听辨与词法要点：1）**`oy` 拆分读音 `[waj]`**：与 `voyage [vwajaʒ]` 一样，两个元音间的字母 `y` 等于 `i + i`，因此 `moyenne` 先由 `o + i` 组成 `[wa]`，再由第二个 `i` 提供半元音 `[j]`，读作 **`[mwajɛn]`**（绝不可直觉错读为 `*[mɔjɛn]`）；2）**双写 `nn` 阻止鼻化**：词尾双写 `nn` 使前面的 `e` 保持非鼻化开元音 `[ɛ]`（`[ɛn]`），并因末尾加 `-e` 而清晰发出 `[n]` 音；3）**词性与短语铁律**：`moyenne` 为**阴性名词（`n.f.`）**；短语 **`en moyenne`**（平均）遵循“介词 `en` + 名词一般不加冠词”铁律，绝不可写作 `*en la moyenne` 或 `*en une moyenne`。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 课文原声 Document 1《Le pain...》面包消耗对比与假设后果细节解码（Lecon 36.mp3）",
+      "prompt": "Écoutez l'extrait sur la consommation de pain en France. Quelle information est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 36.mp3",
+        "start": 7.58,
+        "end": 36.65
+      },
+      "transcript": "En 1900, les Français mangeaient 328 kg de pain par personne et par an. Aujourd'hui, ils en mangent 58 kg en moyenne. Et demain ? Si vous ne mangez pas de pain, un jour, peut-être, il n'y aura plus de boulangers et vos enfants ne connaîtront pas le goût fantastique de la baguette.",
+      "options": [
+        "En 1900, les Français mangeaient 58 kg de pain par an contre 328 kg aujourd'hui ; sans pain, ils devront acheter plus de baguettes.",
+        "En 1900, les Français mangeaient 328 kg de pain par personne et par an contre 58 kg aujourd'hui ; si on ne mange plus de pain, il n'y aura peut-être plus de boulangers et les enfants ne connaîtront pas le goût de la baguette.",
+        "En 1900, les Français mangeaient 328 kg de pain par mois contre 83 kg aujourd'hui ; les boulangers continueront toujours à faire des baguettes.",
+        "En 1900, les Français mangeaient 328 kg de baguettes par an contre 74 kg aujourd'hui ; si on ne mange pas de pain aujourd'hui, il n'y en aura plus dès demain."
+      ],
+      "answer": 1,
+      "explanation": "逐句精听解码 P.181 课文材料①（`Lecon 36.mp3`）：1）**1900 年消耗量**：`En 1900 [ɑ̃ mil nœf sɑ̃], les Français mangeaient [mɑ̃ʒɛ] 328 kilos`（`trois cent vingt-huit kilos`）`de pain par personne et par an [paʁ pɛʁsɔn‿e paʁ‿ɑ̃].`（1900 年法国人每人每年吃 **328 公斤**面包，注意 `kg` 在音频中读作 `kilos [kilo]`，`personne et` 与 `par an` 发生连音，`et [e]` 词末 `t` 静音）；2）**当今消耗量**：`Aujourd'hui, ils en mangent [ilz‿ɑ̃ mɑ̃ʒ] 58 kilos`（`cinquante-huit kilos`）`en moyenne.`（如今每人每年平均只吃 **58 公斤**）；3）**未来假设与后果**：`Et demain ? Si vous ne mangez pas de pain, un jour, peut-être [pøtɛtʁ], il n'y aura plus de boulangers [bulɑ̃ʒe] et vos enfants [voz‿ɑ̃fɑ̃] ne connaîtront pas [kɔnɛtʁɔ̃ pa] le goût fantastique de la baguette.`（如果不吃面包，也许有一天面包师就会消失，孩子们也将无从知晓法棍奇妙的味道）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 课文原声 Document 2《Le saviez-vous ?》数字（74 % / 83 % / 34 000）与法国面包店事实解码（Lecon 36.mp3）",
+      "prompt": "Écoutez cet extrait informatif. Quels chiffres et informations correspondent exactement à l'audio ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 36.mp3",
+        "start": 38.38,
+        "end": 63.65
+      },
+      "transcript": "Le saviez-vous ? La boulangerie est le commerce préféré des Français. 74 % des pains achetés sont des baguettes ! 83 % des Français mangent du pain tous les jours. 34 000. C'est le nombre de boulangeries en France, aujourd'hui.",
+      "options": [
+        "La pharmacie est le commerce préféré des Français ; 83 % des pains achetés sont des baguettes, 74 % des Français mangent du pain tous les jours et il y a 34 000 boulangers.",
+        "La boulangerie est le commerce préféré des Français ; 74 % des pains sont achetés au supermarché, 83 % des Français mangent du pain le week-end et il y a 3 400 boulangeries.",
+        "La boulangerie est le commerce préféré des Français ; 74 % des pains achetés sont des baguettes, 83 % des Français mangent du pain tous les jours et il y a 34 000 boulangeries en France aujourd'hui.",
+        "La boulangerie est le commerce préféré des Français ; 64 % des pains achetés sont des baguettes, 93 % des Français mangent du pain tous les jours et les 34 000 boulangeries ont fermé."
+      ],
+      "answer": 2,
+      "explanation": "逐句精听解码 P.181 课文材料②（`Lecon 36.mp3`），重点训练 TCF 高频复合数字听辨：1）**委婉提问与首选商店**：`Le saviez-vous [lə savje vu] ? La boulangerie est le commerce préféré des Français.`（面包店是法国人最喜欢的商店）；2）**`74 %`**：`soixante-quatorze pour cent` `[swasɑ̃t katɔʁz puʁ sɑ̃]`（注意 70 系以 `soixante + 14` 构成，与 64 `soixante-quatre` 严格区分）`des pains achetés [de pɛ̃ aʃte] sont des baguettes !`（所购面包中有 **74 %** 是长棍面包）；3）**`83 %`**：`quatre-vingt-trois pour cent` `[katʁəvɛ̃ tʁwa puʁ sɑ̃]`（注意 80 系 `quatre-vingt` + `3`，与 93 `quatre-vingt-treize` 严格区分）`des Français mangent du pain tous les jours [tu le ʒuʁ].`（**83 %** 的法国人每天吃面包）；4）**`34 000`**：`trente-quatre mille` `[tʁɑ̃t katʁ mil]`（`mille` 永不加 `-s`）。`C'est le nombre de boulangeries [nɔ̃bʁ də bulɑ̃ʒʁi] en France, aujourd'hui.`（这是如今全法**面包店**的数量）。"
+    }
+  ]
+}

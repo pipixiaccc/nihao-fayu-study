@@ -1,0 +1,50 @@
+[
+  {
+    "lesson_id": "L06",
+    "book_page": 42,
+    "pdf_page": 50,
+    "anchor": "Portrait-robot",
+    "caption": "模拟画像对话插图（目击者向警察描述1号、2号嫌疑人）",
+    "box": {"ymin": 0, "xmin": 635, "ymax": 405, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L06",
+    "book_page": 43,
+    "pdf_page": 51,
+    "anchor": "1. Ils sont grands ? petits ?",
+    "caption": "模拟画像插图（3号、4号、5号嫌疑人）",
+    "box": {"ymin": 0, "xmin": 0, "ymax": 285, "xmax": 440}
+  },
+  {
+    "lesson_id": "L06",
+    "book_page": 45,
+    "pdf_page": 53,
+    "anchor": "5. À qui sont les vêtements ?",
+    "caption": "晾衣绳上的六色T恤插图（blanc, vert, noir, jaune, bleu, rouge）",
+    "box": {"ymin": 305, "xmin": 75, "ymax": 498, "xmax": 455}
+  },
+  {
+    "lesson_id": "L07",
+    "book_page": 46,
+    "pdf_page": 54,
+    "anchor": "Shopping",
+    "caption": "服装店购物场景照片（货架与折叠衣物展示台）",
+    "box": {"ymin": 0, "xmin": 545, "ymax": 405, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L07",
+    "book_page": 47,
+    "pdf_page": 55,
+    "anchor": "Shopping",
+    "caption": "服装店挂架衣物照片",
+    "box": {"ymin": 0, "xmin": 0, "ymax": 290, "xmax": 515}
+  },
+  {
+    "lesson_id": "L07",
+    "book_page": 49,
+    "pdf_page": 57,
+    "anchor": "5. Quel est le prix ?",
+    "caption": "Boutique.net 购物网站商品目录示意图（家具、手机、皮具）",
+    "box": {"ymin": 202, "xmin": 55, "ymax": 528, "xmax": 485}
+  }
+]

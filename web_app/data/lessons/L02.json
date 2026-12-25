@@ -1,0 +1,1291 @@
+{
+  "id": "L02",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 1 · Rencontres",
+  "unit_zh": "相遇",
+  "code": "Leçon 2",
+  "title_fr": "Qui est-ce ?",
+  "title_zh": "这是谁？",
+  "book_pages": [
+    24,
+    27
+  ],
+  "page_images": [
+    {
+      "book_page": 24,
+      "pdf_page": 32,
+      "label": "P.24"
+    },
+    {
+      "book_page": 25,
+      "pdf_page": 33,
+      "label": "P.25"
+    },
+    {
+      "book_page": 26,
+      "pdf_page": 34,
+      "label": "P.26"
+    },
+    {
+      "book_page": 27,
+      "pdf_page": 35,
+      "label": "P.27"
+    }
+  ],
+  "audio_refs": [
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020"
+  ],
+  "pages": [
+    {
+      "book_page": 24,
+      "pdf_page": 32,
+      "label": "P.24 · 对话 / 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue 1",
+          "audio_file": "015.mp3",
+          "lines": [
+            {
+              "id": "L02_D1_1",
+              "fr": "– Qui est-ce ?",
+              "zh": "– 这是谁？",
+              "start": 5.95,
+              "end": 12.68
+            },
+            {
+              "id": "L02_D1_2",
+              "fr": "– C'est Naoko, non ?",
+              "zh": "– 这是直子，不是吗？",
+              "start": 13.14,
+              "end": 14.22
+            },
+            {
+              "id": "L02_D1_3",
+              "fr": "– Naoko ?",
+              "zh": "– 直子？",
+              "start": 14.32,
+              "end": 15.08
+            },
+            {
+              "id": "L02_D1_4",
+              "fr": "– Oui, Naoko Yamada. Elle est étudiante.",
+              "zh": "– 是的，山田直子。她是大学生。",
+              "start": 14.86,
+              "end": 18.78
+            },
+            {
+              "id": "L02_D1_5",
+              "fr": "– Elle est sympa ?",
+              "zh": "– 她人好吗？",
+              "start": 18.9,
+              "end": 19.9
+            },
+            {
+              "id": "L02_D1_6",
+              "fr": "– Oui. Elle est dans le cours de français, elle est japonaise.",
+              "zh": "– 是的。她在法语班上。她是日本人。",
+              "start": 20.14,
+              "end": 23.92
+            },
+            {
+              "id": "L02_D1_7",
+              "fr": "– Elle habite en France ou au Japon ?",
+              "zh": "– 她住在法国还是日本？",
+              "start": 23.7,
+              "end": 25.64
+            },
+            {
+              "id": "L02_D1_8",
+              "fr": "– Elle habite en Suisse, à Genève.",
+              "zh": "– 她住在瑞士，在日内瓦。",
+              "start": 25.92,
+              "end": 27.86
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L02_p024_1.jpg",
+              "caption": "场景照片：三名大学生在广场草地上交谈"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Elle est étudiante. 她是大学生。",
+              "paragraphs": [
+                "名词étudiante做表语，说明主语“她elle”的职业身份，这时名词前面不使用冠词。类似的还有：",
+                "请注意：以ce为主语的判断句，要保留句中的冠词。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Il est professeur.",
+                  "zh": "他是老师。",
+                  "mark": ""
+                },
+                {
+                  "fr": "C'est une étudiante.",
+                  "zh": "这是一位女大学生。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Ce sont des médecins.",
+                  "zh": "这几位是医生。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "C'est Naoko, non ? 这是直子，不是吗？",
+              "paragraphs": [
+                "non在这里不是表示否定，而是一种反问，表示不确定自己的回答。这种用法在口语中很常见。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "– Naoko est dans le cours de français, non ?",
+                  "zh": "直子在法语班上，不是吗？",
+                  "mark": ""
+                },
+                {
+                  "fr": "– Oui.",
+                  "zh": "是的。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 02 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L02_V01",
+              "word": "à",
+              "speak": "à",
+              "pos": "prép.",
+              "zh": "在；向，到；给……",
+              "start": 1.71,
+              "end": 2.65
+            },
+            {
+              "id": "L02_V02",
+              "word": "ah",
+              "speak": "ah",
+              "pos": "interj.",
+              "zh": "啊！唉！",
+              "start": 3.61,
+              "end": 4.55
+            },
+            {
+              "id": "L02_V03",
+              "word": "assistant(e)",
+              "speak": "assistant, assistante",
+              "pos": "n.",
+              "zh": "助理，助手，副手",
+              "start": 5.73,
+              "end": 8.23
+            },
+            {
+              "id": "L02_V04",
+              "word": "belge",
+              "speak": "belge",
+              "pos": "adj.",
+              "zh": "比利时的",
+              "start": 11.73,
+              "end": 12.67
+            },
+            {
+              "id": "L02_V05",
+              "word": "Belge",
+              "speak": "Belge",
+              "pos": "n.",
+              "zh": "比利时人",
+              "start": 14.09,
+              "end": 15.03
+            },
+            {
+              "id": "L02_V06",
+              "word": "café",
+              "speak": "café",
+              "pos": "n.m.",
+              "zh": "咖啡；咖啡馆",
+              "start": 15.53,
+              "end": 16.47
+            },
+            {
+              "id": "L02_V07",
+              "word": "chinois(e)",
+              "speak": "chinois, chinoise",
+              "pos": "adj.",
+              "zh": "中国的",
+              "start": 22.19,
+              "end": 25.07
+            },
+            {
+              "id": "L02_V08",
+              "word": "Chinois(e)",
+              "speak": "Chinois, Chinoise",
+              "pos": "n.",
+              "zh": "中国人",
+              "start": 26.17,
+              "end": 28.47
+            },
+            {
+              "id": "L02_V09",
+              "word": "cours",
+              "speak": "cours",
+              "pos": "n.m.",
+              "zh": "课，课程",
+              "start": 28.87,
+              "end": 30.39
+            },
+            {
+              "id": "L02_V10",
+              "word": "dans",
+              "speak": "dans",
+              "pos": "prép.",
+              "zh": "在……里；处于……",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L02_V11",
+              "word": "directeur (trice)",
+              "speak": "directeur, directrice",
+              "pos": "n.",
+              "zh": "经理",
+              "start": 34.87,
+              "end": 38.41
+            },
+            {
+              "id": "L02_V12",
+              "word": "en",
+              "speak": "en",
+              "pos": "prép.",
+              "zh": "在……（指地点）",
+              "start": 38.87,
+              "end": 40.35
+            },
+            {
+              "id": "L02_V13",
+              "word": "espagnol(e)",
+              "speak": "espagnol, espagnole",
+              "pos": "adj.",
+              "zh": "西班牙的",
+              "start": 40.87,
+              "end": 42.75
+            },
+            {
+              "id": "L02_V14",
+              "word": "Espagnol(e)",
+              "speak": "Espagnol, Espagnole",
+              "pos": "n.",
+              "zh": "西班牙人",
+              "start": 42.51,
+              "end": 44.31
+            },
+            {
+              "id": "L02_V15",
+              "word": "français",
+              "speak": "français",
+              "pos": "n.m.",
+              "zh": "法语",
+              "start": 48.87,
+              "end": 50.43
+            },
+            {
+              "id": "L02_V16",
+              "word": "France",
+              "speak": "France",
+              "pos": "n.f.",
+              "zh": "法国",
+              "start": 50.87,
+              "end": 52.55
+            },
+            {
+              "id": "L02_V17",
+              "word": "Genève",
+              "speak": "Genève",
+              "pos": "",
+              "zh": "日内瓦（瑞士）",
+              "start": 52.87,
+              "end": 55.17
+            },
+            {
+              "id": "L02_V18",
+              "word": "habiter",
+              "speak": "habiter",
+              "pos": "v.",
+              "zh": "居住（在）",
+              "start": 54.93,
+              "end": 57.31
+            },
+            {
+              "id": "L02_V19",
+              "word": "Japon",
+              "speak": "Japon",
+              "pos": "n.m.",
+              "zh": "日本",
+              "start": 57.07,
+              "end": 59.55
+            },
+            {
+              "id": "L02_V20",
+              "word": "japonais(e)",
+              "speak": "japonais, japonaise",
+              "pos": "adj.",
+              "zh": "日本的",
+              "start": 59.31,
+              "end": 61.17
+            },
+            {
+              "id": "L02_V21",
+              "word": "Japonais(e)",
+              "speak": "Japonais, Japonaise",
+              "pos": "n.",
+              "zh": "日本人",
+              "start": 61.67,
+              "end": 63.23
+            },
+            {
+              "id": "L02_V22",
+              "word": "ou",
+              "speak": "ou",
+              "pos": "conj.",
+              "zh": "或，或者，还是（表示选择）",
+              "start": 66.97,
+              "end": 69.17
+            },
+            {
+              "id": "L02_V23",
+              "word": "professeur",
+              "speak": "professeur",
+              "pos": "n.m.",
+              "zh": "中学教师；大学教授；教员，教练",
+              "start": 72.37,
+              "end": 73.31
+            },
+            {
+              "id": "L02_V24",
+              "word": "rendez-vous",
+              "speak": "rendez-vous",
+              "pos": "n.m.",
+              "zh": "约会，预约",
+              "start": 73.77,
+              "end": 76.31
+            },
+            {
+              "id": "L02_V25",
+              "word": "sur rendez-vous",
+              "speak": "sur rendez-vous",
+              "pos": "",
+              "zh": "（医生接待）预约就诊（的病人）",
+              "start": 76.07,
+              "end": 78.87
+            },
+            {
+              "id": "L02_V26",
+              "word": "secrétaire",
+              "speak": "secrétaire",
+              "pos": "n.",
+              "zh": "秘书",
+              "start": 78.63,
+              "end": 79.57
+            },
+            {
+              "id": "L02_V27",
+              "word": "s'il vous plaît",
+              "speak": "s'il vous plaît",
+              "pos": "loc.",
+              "zh": "请，请您，请问",
+              "start": 81.27,
+              "end": 83.41
+            },
+            {
+              "id": "L02_V28",
+              "word": "Suisse",
+              "speak": "Suisse",
+              "pos": "n.f.",
+              "zh": "瑞士",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L02_V29",
+              "word": "sympa",
+              "speak": "sympa",
+              "pos": "adj.inv.",
+              "zh": "〈俗〉给人好感的，讨人喜欢的",
+              "start": 86.91,
+              "end": 87.95
+            },
+            {
+              "id": "L02_V30",
+              "word": "téléphone",
+              "speak": "téléphone",
+              "pos": "n.m.",
+              "zh": "电话；电话机",
+              "start": 88.69,
+              "end": 89.63
+            },
+            {
+              "id": "L02_V31",
+              "word": "thé",
+              "speak": "thé",
+              "pos": "n.m.",
+              "zh": "（泡好的）茶；茶叶",
+              "start": 90.67,
+              "end": 91.61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 25,
+      "pdf_page": 33,
+      "label": "P.25 · 初识 / 语法",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. À l'institut",
+          "title_zh": "在学院",
+          "audio_files": [
+            "015.mp3",
+            "016.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez le dialogue 1(p.24) et dites si c'est vrai ou faux. (▶ 15)",
+              "zh": "听第24页对话1的录音，并说出下列句子是否符合事实。",
+              "subitems": [
+                "a Naoko est une femme.",
+                "b Elle est française.",
+                "c Elle est professeur.",
+                "d Elle habite en France.",
+                "e Elle est sympa."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Regardez le badge et rejouez le dialogue 1.",
+              "zh": "观察下面的胸卡，按照对话1的模式，表演对话。",
+              "subitems": [
+                "Nom : Valli",
+                "Prénom : Giulia",
+                "Nationalité : italienne"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Écoutez le dialogue 2 et associez les personnes aux professions. (▶ 16)",
+              "zh": "听对话2的录音，找出与每个人物相对应的职业。",
+              "subitems": [
+                "a M. Devaux — 1 professeur",
+                "b Émilie Constant — 2 secrétaire",
+                "c Pierre — 3 assistante",
+                "d Mme Moreno — 4 étudiante",
+                "e Anna — 5 directeur"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L02_p025_1.jpg",
+              "caption": "胸卡（Giulia Valli）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1. L'article défini (1)",
+          "title_zh": "定冠词（1）",
+          "audio_files": [],
+          "paragraphs": [
+            "定冠词用在名词前面，类似英语的the，用以表示该名词的确指性；不同的是，法语的定冠词既有单复数的区分，又有阴阳性的区分，这是因为定冠词的性、数必须与它所限定的名词保持一致。"
+          ],
+          "items": [
+            {
+              "num": "请注意",
+              "fr": "le和la在以元音和哑音h开头的名词前，要变成l'的形式。",
+              "zh": "例如：",
+              "subitems": [
+                "le étudiant → l'étudiant 大学生",
+                "la étudiante → l'étudiante 女大学生",
+                "le homme → l'homme 人，男人",
+                "la héroïne → l'héroïne 女英雄；女主人公"
+              ]
+            },
+            {
+              "num": "用法",
+              "fr": "",
+              "zh": "定冠词基本用法：",
+              "subitems": [
+                "表示前面已经提到过的人或事物。例如：C'est une belle voiture. La voiture est à M. Dupont. 这是一辆漂亮的车，是杜邦先生的。",
+                "表示谈话双方皆知的人或事物。例如：– Vous n'avez pas de cours ce matin ? 你们今天上午没课吗？ – Non. Le professeur est malade. 没有。老师病了。",
+                "用在受其他成分限定的名词前。例如：Anne est la petite sœur de Paul. 安娜是保罗的小妹妹。",
+                "表示人或事物的总体概念。例如：J'aime beaucoup le café. 我很喜欢咖啡。",
+                "表示独一无二的事物。例如：La Terre est ronde. 地球是圆的。"
+              ]
+            }
+          ],
+          "tips": [
+            "➜ 复数形式的定冠词见第5课语法❶。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "L'article défini (1) 定冠词（1）",
+          "color": "orange",
+          "headers": [
+            "Masculin 阳性",
+            "Féminin 阴性"
+          ],
+          "rows": [
+            [
+              "le (l')",
+              "la (l')"
+            ],
+            [
+              "le cours",
+              "la femme"
+            ],
+            [
+              "l'étudiant",
+              "l'étudiante"
+            ],
+            [
+              "l'homme",
+              "l'héroïne"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "2. La forme féminine des noms 名词的阴性形式",
+          "color": "purple",
+          "headers": [
+            "规则类别",
+            "词尾变化",
+            "Masculin 阳性",
+            "Féminin 阴性"
+          ],
+          "rows": [
+            [
+              "Cas général 基本规则",
+              "+ e",
+              "étudiant",
+              "étudiante"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-teur → -trice",
+              "directeur",
+              "directrice"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-eur → -euse",
+              "danseur",
+              "danseuse"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-er → -ère",
+              "boulanger",
+              "boulangère"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-f → -ve",
+              "juif",
+              "juive"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-ien → -ienne",
+              "informaticien",
+              "informaticienne"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2. La forme féminine des noms (suite)",
+          "title_zh": "名词的阴性形式（注意事项）",
+          "audio_files": [],
+          "paragraphs": [
+            "请注意："
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "有些阳性名词以字母e结尾，其阴性词形与阳性词形相同。例如：",
+              "subitems": [
+                "le secrétaire → la secrétaire （女）秘书",
+                "le photographe → la photographe （女）摄影师"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 26,
+      "pdf_page": 34,
+      "label": "P.26 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2. La forme féminine des noms (suite)",
+          "title_zh": "名词的阴性形式（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "由于历史原因，一些表示职业的名词只有阳性形式；为了指称从事该职业的女性，可在这些名词前加上单词femme。例如：",
+              "subitems": [
+                "le professeur → la femme professeur （女）教师",
+                "le médecin → la femme médecin （女）医生"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "",
+              "zh": "有些名词的阳性词形和阴性词形完全不同，甚至可以说是两个不同的单词。例如：",
+              "subitems": [
+                "un homme（男人）→ une femme（女人）",
+                "un garçon（男孩）→ une fille（女孩）"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "3. La forme féminine des adjectifs 形容词的阴性形式",
+          "color": "orange",
+          "headers": [
+            "规则类别",
+            "词尾变化",
+            "Masculin 阳性",
+            "Féminin 阴性"
+          ],
+          "rows": [
+            [
+              "Cas général 基本规则",
+              "+ e",
+              "japonais",
+              "japonaise"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "=",
+              "facile",
+              "facile"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-ien → -ienne",
+              "italien",
+              "italienne"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-ain → -aine",
+              "américain",
+              "américaine"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-ier → -ière",
+              "familier",
+              "familière"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-f → -ve",
+              "neuf",
+              "neuve"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-er → -ère",
+              "cher",
+              "chère"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-x → -se",
+              "heureux",
+              "heureuse"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "4. Préposition + nom de pays & 5. Préposition + nom de ville",
+          "title_zh": "介词+国别名词 / 介词+城市名",
+          "audio_files": [],
+          "paragraphs": [
+            "➜ 形容词beau的阴阳性变化形式见第18课语法❸。",
+            "4. Préposition + nom de pays 介词+国别名词：法语的国别名词有的是阴性，有的是阳性，还有一些必须使用复数形式。例如："
+          ],
+          "items": [
+            {
+              "num": "国别词性",
+              "fr": "",
+              "zh": "常见国别名词：",
+              "subitems": [
+                "阳性国名：le Japon 日本 / le Canada 加拿大 / l'Iran 伊朗",
+                "阴性国名：la France 法国 / la Chine 中国 / l'Italie 意大利",
+                "复数国名：les États-Unis 美国 / les Pays-Bas 荷兰 / les Philippines 菲律宾"
+              ]
+            },
+            {
+              "num": "en 的用法",
+              "fr": "",
+              "zh": "en + 阴性单数国名或以元音开头的阳性单数国名（省略冠词）：",
+              "subitems": [
+                "en + 阴性单数国名（省略冠词）：J'habite en France. 我住在法国。 / J'habite en Italie. 我住在意大利。",
+                "en + 以元音开头的阳性单数国名（省略冠词）：Elle habite en Iran. 她住在伊朗。"
+              ]
+            },
+            {
+              "num": "à 的用法",
+              "fr": "",
+              "zh": "au / aux 与阳性单数及复数国名搭配：",
+              "subitems": [
+                "au + 以辅音开头的阳性单数国名（au = à + le）：J'habite au Japon. 我住在日本。 / J'habite au Canada. 我住在加拿大。",
+                "aux + 复数国名（aux = à + les）：J'habite aux États-Unis. 我住在美国。 / J'habite aux Philippines. 我住在菲律宾。"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Préposition + nom de ville",
+              "zh": "介词 + 城市名",
+              "subitems": [
+                "通常情况下，法语的城市名没有阴阳性之分，因此前面也没有冠词，例如：Paris, Rome, Tokyo。",
+                "一般与介词à搭配：Il habite à Paris. 他住在巴黎。 / Il habite à Rome. 他住在罗马。",
+                "个别城市名有阴阳性之分，如 le Caire（开罗），遇到介词à时，介词要与定冠词缩合：Il habite au Caire.（他住在开罗。au = à + le）"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 02 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Identifier une personne",
+              "heading_zh": "说出某人的身份",
+              "lines": [
+                {
+                  "fr": "– Qui est-ce ?",
+                  "zh": "",
+                  "start": 6.27,
+                  "end": 8.17
+                },
+                {
+                  "fr": "– C'est Mario/Claudia.",
+                  "zh": "",
+                  "start": 9.29,
+                  "end": 10.17
+                },
+                {
+                  "fr": "– Il/Elle s'appelle...",
+                  "zh": "",
+                  "start": 12.95,
+                  "end": 14.53
+                },
+                {
+                  "fr": "– Il/Elle est français(e).",
+                  "zh": "",
+                  "start": 17.39,
+                  "end": 18.87
+                },
+                {
+                  "fr": "– Il/Elle est photographe.",
+                  "zh": "",
+                  "start": 19.43,
+                  "end": 20.21
+                },
+                {
+                  "fr": "– Il/Elle est étudiant(e).",
+                  "zh": "",
+                  "start": 26.65,
+                  "end": 28.41
+                },
+                {
+                  "fr": "– Il/Elle habite à Paris, en France.",
+                  "zh": "",
+                  "start": 31.27,
+                  "end": 34.81
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "2. Homme ou femme ?",
+          "title_zh": "是男还是女？",
+          "audio_files": [
+            "017.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et dites si la phrase est au masculin ou au féminin. (▶ 17)",
+            "听录音，说出每句话出现的代词或形容词是阳性还是阴性。"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 27,
+      "pdf_page": 35,
+      "label": "P.27 · 练习 / 交际 / 发音 / 听力与译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "3. Cartes de visite & 4. Pays et nationalités",
+          "title_zh": "名片 / 国家与国籍",
+          "audio_files": [
+            "018.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Cartes de visite — Écoutez et associez une carte de visite à un dialogue. (▶ 18)",
+              "zh": "名片 — 听录音，找出与每段对话相对应的名片。",
+              "subitems": [
+                "a Francis Monge | dentiste | sur rendez-vous | téléphone : 01 47 52 40 36",
+                "b Amélie Moulin | photographe | ameliem@orange.fr",
+                "c STF | Lise Poirot | directrice commerciale | 7, rue de la Liberté | 1000 Bruxelles"
+              ]
+            },
+            {
+              "num": "4.1",
+              "fr": "Pays et nationalités — Complétez les phrases avec en ou au.",
+              "zh": "国家与国籍 — 用en或au补充下列句子。",
+              "subitems": [
+                "a Jun habite à Tokyo ... Japon. (le Japon)",
+                "b François habite à Bruxelles ... Belgique. (la Belgique)",
+                "c Carlos habite à Madrid ... Espagne. (l'Espagne)",
+                "d Claudia habite à Vienne ... Autriche. (l'Autriche)"
+              ]
+            },
+            {
+              "num": "4.2",
+              "fr": "Mettez les phrases au masculin.",
+              "zh": "变换阳性词形。",
+              "subitems": [
+                "a Satoko est japonaise. Jun est...",
+                "b Françoise est belge. François...",
+                "c Clara est espagnole. Carlos...",
+                "d Claudia est autrichienne. Karl..."
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L02_p027_1.jpg",
+              "caption": "三张名片（a / b / c）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "5. Au téléphone & 6. À vous !",
+          "title_zh": "打电话 / 到你了！",
+          "audio_files": [
+            "019.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Au téléphone — Écoutez et relevez les numéros du bureau et du poste téléphonique. (▶ 19)",
+              "zh": "打电话 — 听录音，记下办公室房间号和电话分机号码。",
+              "subitems": []
+            },
+            {
+              "num": "6",
+              "fr": "À vous ! — Demandez à votre voisin(e)... Exemple : Vous êtes professeur ? → Non, je suis étudiant(e).",
+              "zh": "到你了！ — 向邻座同学提问：",
+              "subitems": [
+                "1 Vous êtes photographe ?",
+                "2 Vous êtes français(e) ?",
+                "3 Vous habitez en France ?",
+                "4 Vous êtes dans le cours d'italien ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Les syllabes",
+          "title_zh": "音节",
+          "audio_files": [
+            "020.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et lisez. Détachez les syllabes puis prononcez normalement. (▶ 20)",
+            "听录音并读出下列句子。第一遍将音节拆开来读，然后按正常的节奏再读一遍。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Voi/là/le/bu/reau. / Voilà le bureau.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Vou/sêtes/é/tu/dian/te. / Vous êtes étudiante.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Vou/sêtes/Co/ra/lie ? / Vous êtes Coralie ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Je/suis/Mar/ti/na/mar. / Je suis Martine Amar.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO pistes 10 à 13 / ▶ ACTIVITÉS 3 à 5"
+          ]
+        },
+        {
+          "type": "transcription",
+          "title": "Dialogue 2 听力文本",
+          "audio_file": "016.mp3",
+          "lines": [
+            {
+              "fr": "– Café ? Thé ?",
+              "zh": "– （您喝）咖啡还是茶？",
+              "start": 6.93,
+              "end": 8.27
+            },
+            {
+              "fr": "– Café, s'il vous plaît. Qui est-ce ?",
+              "zh": "– 请来一杯咖啡。这是谁？",
+              "start": 8.05,
+              "end": 11.19
+            },
+            {
+              "fr": "– Ah ! c'est Émilie Constant, l'assistante de M. Devaux, le directeur. Et elle, c'est la secrétaire, Mme Moreno.",
+              "zh": "– 啊！是艾米丽·贡斯当，德沃经理的助理。她嘛，是秘书莫雷诺夫人。",
+              "start": 11.33,
+              "end": 18.73
+            },
+            {
+              "fr": "– Et lui, qui est-ce ?",
+              "zh": "– 他呢？他是谁？",
+              "start": 18.93,
+              "end": 20.11
+            },
+            {
+              "fr": "– C'est Pierre, il est professeur. Elle*, c'est Anna. Elle est étudiante et elle est belge. Luigi, lui*, il est italien. Carlos est espagnol et Lin est chinoise…",
+              "zh": "– 是皮埃尔，他是教师。她呢，是安娜。她是大学生，比利时人。路易吉呢，他是意大利人。卡洛斯是西班牙人，琳是中国人……",
+              "start": 20.31,
+              "end": 32.85
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "注释（Dialogue 2）",
+          "items": [
+            {
+              "num": "*",
+              "title": "elle / lui 重读人称代词",
+              "paragraphs": [
+                "* elle和lui分别是主语人称代词elle和il的重读形式，因此被称为重读人称代词，在这里做主语的同位语，用以强调主语，它们的作用类似于英语中的人称代词宾格her和him。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "002.mp3",
+      "label": "002 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "015.mp3",
+      "label": "015 · 在学院",
+      "kind": "numbered"
+    },
+    {
+      "file": "016.mp3",
+      "label": "016 · 听力文本",
+      "kind": "numbered"
+    },
+    {
+      "file": "017.mp3",
+      "label": "017 · 是男还是女？",
+      "kind": "numbered"
+    },
+    {
+      "file": "018.mp3",
+      "label": "018 · 名片 / 国家与国籍",
+      "kind": "numbered"
+    },
+    {
+      "file": "019.mp3",
+      "label": "019 · 打电话 / 到你了！",
+      "kind": "numbered"
+    },
+    {
+      "file": "020.mp3",
+      "label": "020 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 02 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 02 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "à": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 1.71,
+      "end": 2.65,
+      "source": "vocab"
+    },
+    "ah": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 3.61,
+      "end": 4.55,
+      "source": "vocab"
+    },
+    "assistant": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 5.73,
+      "end": 8.23,
+      "source": "vocab"
+    },
+    "assistante": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 5.73,
+      "end": 8.23,
+      "source": "vocab"
+    },
+    "belge": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 14.09,
+      "end": 15.03,
+      "source": "vocab"
+    },
+    "café": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 15.53,
+      "end": 16.47,
+      "source": "vocab"
+    },
+    "chinois": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 26.17,
+      "end": 28.47,
+      "source": "vocab"
+    },
+    "chinoise": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 26.17,
+      "end": 28.47,
+      "source": "vocab"
+    },
+    "cours": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 28.87,
+      "end": 30.39,
+      "source": "vocab"
+    },
+    "directeur": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 34.87,
+      "end": 38.41,
+      "source": "vocab"
+    },
+    "directrice": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 34.87,
+      "end": 38.41,
+      "source": "vocab"
+    },
+    "en": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 38.87,
+      "end": 40.35,
+      "source": "vocab"
+    },
+    "espagnole": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 42.51,
+      "end": 44.31,
+      "source": "vocab"
+    },
+    "espagnol": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 42.51,
+      "end": 44.31,
+      "source": "vocab"
+    },
+    "français": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 48.87,
+      "end": 50.43,
+      "source": "vocab"
+    },
+    "france": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 50.87,
+      "end": 52.55,
+      "source": "vocab"
+    },
+    "genève": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 52.87,
+      "end": 55.17,
+      "source": "vocab"
+    },
+    "habiter": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 54.93,
+      "end": 57.31,
+      "source": "vocab"
+    },
+    "japon": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 57.07,
+      "end": 59.55,
+      "source": "vocab"
+    },
+    "japonaise": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 61.67,
+      "end": 63.23,
+      "source": "vocab"
+    },
+    "japonais": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 61.67,
+      "end": 63.23,
+      "source": "vocab"
+    },
+    "ou": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 66.97,
+      "end": 69.17,
+      "source": "vocab"
+    },
+    "professeur": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 72.37,
+      "end": 73.31,
+      "source": "vocab"
+    },
+    "rendez-vous": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 73.77,
+      "end": 76.31,
+      "source": "vocab"
+    },
+    "sur rendez-vous": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 76.07,
+      "end": 78.87,
+      "source": "vocab"
+    },
+    "secrétaire": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 78.63,
+      "end": 79.57,
+      "source": "vocab"
+    },
+    "s'il vous plaît": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 81.27,
+      "end": 83.41,
+      "source": "vocab"
+    },
+    "il vous plaît": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 81.27,
+      "end": 83.41,
+      "source": "vocab"
+    },
+    "sympa": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 86.91,
+      "end": 87.95,
+      "source": "vocab"
+    },
+    "téléphone": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 88.69,
+      "end": 89.63,
+      "source": "vocab"
+    },
+    "thé": {
+      "track": "Lecon 02 Vocabulaire.mp3",
+      "start": 90.67,
+      "end": 91.61,
+      "source": "vocab"
+    }
+  }
+}

@@ -1,0 +1,792 @@
+{
+  "schema_version": "1.0",
+  "id": "yaoxuan_tcf_pr_roadmap_2026_2028",
+  "title": "Yaoxuan 法语双 5 → 四 7 极限冲刺与移民联动总控表",
+  "updated_at": "2026-12-15",
+  "start_date": "2026-12-12",
+  "current_phase_id": "phase_a",
+  "current_book_progress": "Unité 1 Leçon 4",
+  "key_deadlines": [
+    {
+      "id": "dl_nclc5_stretch",
+      "label": "阶段一极限目标：TCF 听说双 NCLC 5",
+      "date": "2027-01-18",
+      "type": "exam_stretch",
+      "target_desc": "CO ≥ 369/699 且 EO ≥ 6/20（安全目标 380+ / 7+）"
+    },
+    {
+      "id": "dl_job_start",
+      "label": "启动 BC 外部全职求职（SOWP 先上车攒 CEC）",
+      "date": "2027-02-01",
+      "type": "immigration",
+      "target_desc": "TEER 0–3 合规全职 ≥30h/周，不需等法语考完"
+    },
+    {
+      "id": "dl_nclc7_target",
+      "label": "阶段二目标：TCF 四项 NCLC 7（EE 法语定向）",
+      "date": "2027-05-15",
+      "type": "exam_target",
+      "target_desc": "CO ≥ 458 / CE ≥ 453 / EO ≥ 10 / EE ≥ 10"
+    },
+    {
+      "id": "dl_c16_checkpoint",
+      "label": "C16 双 5 & 外部雇主硬检查点（Plan B 决策窗）",
+      "date": "2027-05-31",
+      "type": "decision",
+      "target_desc": "确认双 5 成绩单 + 雇主配合 C16；否则评估境外 FSW Plan B"
+    },
+    {
+      "id": "dl_sowp_expiry",
+      "label": "硬死线：配偶开放工签（SOWP）到期",
+      "date": "2027-09-01",
+      "type": "hard_deadline",
+      "target_desc": "务必在到期前境内递交 C16 封闭工签（享维持身份不断档）"
+    }
+  ],
+  "nclc_score_table": {
+    "CO": [
+      {
+        "nclc": 4,
+        "min": 331,
+        "max": 368
+      },
+      {
+        "nclc": 5,
+        "min": 369,
+        "max": 397
+      },
+      {
+        "nclc": 6,
+        "min": 398,
+        "max": 457
+      },
+      {
+        "nclc": 7,
+        "min": 458,
+        "max": 502
+      },
+      {
+        "nclc": 8,
+        "min": 503,
+        "max": 522
+      },
+      {
+        "nclc": 9,
+        "min": 523,
+        "max": 548
+      },
+      {
+        "nclc": 10,
+        "min": 549,
+        "max": 699
+      }
+    ],
+    "CE": [
+      {
+        "nclc": 4,
+        "min": 342,
+        "max": 374
+      },
+      {
+        "nclc": 5,
+        "min": 375,
+        "max": 405
+      },
+      {
+        "nclc": 6,
+        "min": 406,
+        "max": 452
+      },
+      {
+        "nclc": 7,
+        "min": 453,
+        "max": 498
+      },
+      {
+        "nclc": 8,
+        "min": 499,
+        "max": 523
+      },
+      {
+        "nclc": 9,
+        "min": 524,
+        "max": 548
+      },
+      {
+        "nclc": 10,
+        "min": 549,
+        "max": 699
+      }
+    ],
+    "EO": [
+      {
+        "nclc": 4,
+        "min": 4,
+        "max": 5
+      },
+      {
+        "nclc": 5,
+        "min": 6,
+        "max": 6
+      },
+      {
+        "nclc": 6,
+        "min": 7,
+        "max": 9
+      },
+      {
+        "nclc": 7,
+        "min": 10,
+        "max": 11
+      },
+      {
+        "nclc": 8,
+        "min": 12,
+        "max": 13
+      },
+      {
+        "nclc": 9,
+        "min": 14,
+        "max": 15
+      },
+      {
+        "nclc": 10,
+        "min": 16,
+        "max": 20
+      }
+    ],
+    "EE": [
+      {
+        "nclc": 4,
+        "min": 4,
+        "max": 5
+      },
+      {
+        "nclc": 5,
+        "min": 6,
+        "max": 6
+      },
+      {
+        "nclc": 6,
+        "min": 7,
+        "max": 9
+      },
+      {
+        "nclc": 7,
+        "min": 10,
+        "max": 11
+      },
+      {
+        "nclc": 8,
+        "min": 12,
+        "max": 13
+      },
+      {
+        "nclc": 9,
+        "min": 14,
+        "max": 15
+      },
+      {
+        "nclc": 10,
+        "min": 16,
+        "max": 20
+      }
+    ]
+  },
+  "daily_templates": [
+    {
+      "id": "tpl_phase_a",
+      "name": "阶段 A 词汇起飞档（5.0h｜12/16–12/22 先破 500 词起飞线 + 清空《你好法语 1》）",
+      "target_hours": 5.0,
+      "blocks": [
+        {
+          "id": "blk_a1",
+          "title": "主力推进 2–3 课《你好法语 1》可理解听说",
+          "minutes": 150,
+          "detail": "1.25× 看视频抓语法 + 电子书先看原文听懂再切盲听跟读；完结 1 单元必做 D_conjugaison 和 D_listening_dialogues（100%用刚学过的词，可理解度最高！）。",
+          "quick_action": "open_reader"
+        },
+        {
+          "id": "blk_a2",
+          "title": "暴力扩词：每天 40–50 个 A1 基础词（两步法）",
+          "minutes": 90,
+          "detail": "先刷原有生词本 + 紧接其后的【A1 起飞 300 词】：新词用【👀看字+听音】混脸熟，次日复习再切【🎧盲听】；7 天冲破 500 词起飞线！",
+          "quick_action": "open_tcf_srs"
+        },
+        {
+          "id": "blk_a3",
+          "title": "A0 零基础可理解听力（暂停 TV5MONDE 7 天）",
+          "minutes": 30,
+          "detail": "复听学过的《你好法语 1》MP3 + YouTube 搜 French Comprehensible Input (A0 Absolute Beginner) 或 Alice Ayel Season 1（看图听故事，保证听懂 70%+）。",
+          "quick_action": "none"
+        },
+        {
+          "id": "blk_a4",
+          "title": "极简开口（暂停 T1 12 复杂追问 7 天）",
+          "minutes": 30,
+          "detail": "只练 100% 看得懂的 6 句超简自我介绍 + 当天《你好法语 1》Savoir dire 3 句跟读录音 + 顺手重刷待攻克错题。",
+          "quick_action": "open_mistakes"
+        }
+      ]
+    },
+    {
+      "id": "tpl_phase_bc",
+      "name": "阶段 B/C 冲双 5 真题档（5.0h｜12/25–01/18 听读机经 + 口语 T2/T3）",
+      "target_hours": 5.0,
+      "blocks": [
+        {
+          "id": "blk_bc1",
+          "title": "TCF 听力真题前 25 题精刷（每日 1–2 套）",
+          "minutes": 120,
+          "detail": "Plan B（Réussir TCF Canada）或 Plan A（YouTube 免费套题）：盲听做题 → 看原文查转折陷阱 → 遮原文循环复听错题。",
+          "quick_action": "none"
+        },
+        {
+          "id": "blk_bc2",
+          "title": "口语 T2 场景提问 / T3 观点论述计时演练",
+          "minutes": 90,
+          "detail": "阶段 B 每天 3 套 T2 场景（3.5m 提 8 问）；阶段 C 每天 2 题 T3（4.5m）+ 完整 12 分钟 T1+T2+T3 连考。",
+          "quick_action": "open_tcf_speaking_t2"
+        },
+        {
+          "id": "blk_bc3",
+          "title": "B1 急救语法 / 错题盲听二刷",
+          "minutes": 45,
+          "detail": "巩固 Passé composé / Imparfait / Futur proche / 条件式 + 错题同义替换复盘。",
+          "quick_action": "open_mistakes"
+        },
+        {
+          "id": "blk_bc4",
+          "title": "听觉 SRS 闪卡清空到期",
+          "minutes": 30,
+          "detail": "纯音频盲听清空全部到期卡片 + 保持 160 核心句块 90%+ 听音秒懂。",
+          "quick_action": "open_tcf_srs"
+        },
+        {
+          "id": "blk_bc5",
+          "title": "纠音校准 / 外教模考复盘",
+          "minutes": 15,
+          "detail": "记录当日模考 CO/EO 估分与 Top 3 弱点，考前 10 天穿插 3–4 节 italki 真实考官模考。",
+          "quick_action": "open_tcf_roadmap"
+        }
+      ]
+    },
+    {
+      "id": "tpl_phase_d",
+      "name": "阶段 D 冲四 7 脱产档（5.0h｜双 5 到手后全面攻坚 B2 听说读写）",
+      "target_hours": 5.0,
+      "blocks": [
+        {
+          "id": "blk_d1",
+          "title": "TCF 听力全套 39 题精刷（主攻 21–35 题 B2）",
+          "minutes": 90,
+          "detail": "每日 1 套全真计时 + 新闻/访谈同义替换复盘，目标稳冲 480+。",
+          "quick_action": "none"
+        },
+        {
+          "id": "blk_d2",
+          "title": "TCF 阅读全套 39 题限时（55 分钟）",
+          "minutes": 75,
+          "detail": "先看题干回文定位，目标稳冲 470+。",
+          "quick_action": "none"
+        },
+        {
+          "id": "blk_d3",
+          "title": "TCF 写作 T1+T2+T3 限时写 / AI 逐句升 B2",
+          "minutes": 60,
+          "detail": "60 分钟三篇连写（练法语键盘特殊字符）→ 交私教 AI 批改并沉淀高分句型。",
+          "quick_action": "none"
+        },
+        {
+          "id": "blk_d4",
+          "title": "口语 T3 B2 社会辩论高阶训练",
+          "minutes": 45,
+          "detail": "每天 2 道高频 B2 辩论题，强制加入虚拟式/条件式/双面让步，目标稳冲 11–12/20。",
+          "quick_action": "open_tcf_speaking_t3"
+        },
+        {
+          "id": "blk_d5",
+          "title": "B2 词汇拼写（此时可启用 Lingvist）+ 听觉复习",
+          "minutes": 30,
+          "detail": "补齐 B2 书面/议论高频词拼写（如 Lucas B2 词表）与错题清零。",
+          "quick_action": "open_tcf_srs"
+        }
+      ]
+    },
+    {
+      "id": "tpl_working",
+      "name": "在职降速档（2.5h｜入职 BC 外部全职后自动切换）",
+      "target_hours": 2.5,
+      "blocks": [
+        {
+          "id": "blk_w1",
+          "title": "通勤/午休：听觉 SRS 闪卡 + 泛听",
+          "minutes": 40,
+          "detail": "利用碎片时间纯耳朵刷完到期卡片 + 1 期法语慢速新闻/播客。",
+          "quick_action": "open_tcf_srs"
+        },
+        {
+          "id": "blk_w2",
+          "title": "晚间核心：听力或阅读 1 套真题（隔日交替）",
+          "minutes": 70,
+          "detail": "单日刷 CO + 精听复盘，双日刷 CE + 精读复盘。",
+          "quick_action": "none"
+        },
+        {
+          "id": "blk_w3",
+          "title": "晚间输出：口语 1 题或写作 1 篇（周末做全真连考）",
+          "minutes": 40,
+          "detail": "保持每天开口/动笔不断电，周末补足 2 套全真模考。",
+          "quick_action": "open_tcf_speaking_t3"
+        }
+      ]
+    }
+  ],
+  "daily_sprint_plan": [
+    {
+      "day": 4,
+      "date": "2026-12-15",
+      "phase": "phase_a",
+      "title": "U1 收尾 + U2 启动（L5–L6）",
+      "tasks": [
+        "完成 U1 专项 D01（变位）与 D04（双人盲听）≥80%",
+        "推进《你好法语 1》U2 L5–L6 听说",
+        "听觉 SRS 刷完 01_听力转折与逻辑陷阱（20张）",
+        "查大温 TCF Canada 2027-01下/02初 考位"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-12-16",
+      "phase": "phase_a",
+      "title": "U2 收官（L7–L8）+ U3 启动（L9）",
+      "tasks": [
+        "推进 U2 L7–L8 + U3 L9 听说跟读",
+        "完成 U2 专项 D05 & D08 ≥80%",
+        "听觉 SRS 刷完 02_高频动作与B1核心动词（20张）",
+        "录 1 遍 Tâche 1 个人弹药库 + 练 Q1–Q4 追问"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-12-17",
+      "phase": "phase_a",
+      "title": "U3 收官（L10–L12）",
+      "tasks": [
+        "推进 U3 L10–L12 听说跟读",
+        "完成 U3 专项 D09 & D12 ≥80%",
+        "听觉 SRS 刷完 03_租房与居住（20张）",
+        "TV5MONDE A1 真实听力精听 45 分钟"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-18",
+      "phase": "phase_a",
+      "title": "U4 速通（L13–L15）+ Week 1 小验收",
+      "tasks": [
+        "推进 U4 L13–L15 听说跟读",
+        "听觉 SRS 刷完 04_求职与职场（20张）",
+        "Tâche 1 完整 12 题随机追问全真模拟（2分钟不断片）",
+        "检查本周发音 Top 3 错坑并记入错题本"
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-12-19",
+      "phase": "phase_a",
+      "title": "U4 收官（L16）+ U5 启动（L17–L18）",
+      "tasks": [
+        "推进 U4 L16 + U5 L17–L18 听说",
+        "完成 U4 专项 D13 & D16 ≥80%",
+        "听觉 SRS 刷完 05_出行交通与旅行（20张）",
+        "TV5MONDE A1→A2 过渡精听 45 分钟"
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2026-12-20",
+      "phase": "phase_a",
+      "title": "U5 收官（L19–L20）+ U6 启动（L21）",
+      "tasks": [
+        "推进 U5 L19–L20 + U6 L21 听说",
+        "完成 U5 专项 D17 & D20 ≥80%",
+        "听觉 SRS 刷完 06_消费客服与生活办事（20张）",
+        "开始浏览 Tâche 2 七大万能提问维度（vous/tu）"
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2026-12-21",
+      "phase": "phase_a",
+      "title": "U6 收官（L22–L24）",
+      "tasks": [
+        "推进 U6 L22–L24 听说",
+        "完成 U6 专项 D21 & D24 ≥80%",
+        "听觉 SRS 刷完 07_健康运动与日常休闲（20张）",
+        "练 Tâche 2 场景 S01（租房）& S02（报法语班）"
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2026-12-22",
+      "phase": "phase_a",
+      "title": "U7 速通（L25–L28）",
+      "tasks": [
+        "推进 U7 L25–L28 听说",
+        "完成 U7 专项 D25 & D28 ≥80%",
+        "听觉 SRS 刷完 08_科技环保与社会观点（20张，160张全部解锁！）",
+        "练 Tâche 2 场景 S03（求职）& S04（健身房）"
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2026-12-23",
+      "phase": "phase_a",
+      "title": "U8 速通（L29–L32）",
+      "tasks": [
+        "推进 U8 L29–L32 听说",
+        "完成 U8 专项 D29 & D32 ≥80%",
+        "听觉 SRS 160 张全量进入滚动复习",
+        "TV5MONDE A2 精听 60 分钟"
+      ]
+    },
+    {
+      "day": 13,
+      "date": "2026-12-24",
+      "phase": "phase_a",
+      "title": "🎯 Gate 1：U9 收官（L33–L36）&《你好法语 1》通关",
+      "tasks": [
+        "推进 U9 L33–L36 + 完成 D33 & D36 ≥80%",
+        "验收：9 套双人盲听对话平均 ≥80% + T1 流畅过关",
+        "按表现做一次动态调速（正常进阶段 B 或补 1 天弱项）"
+      ]
+    },
+    {
+      "day": 14,
+      "date": "2026-12-25",
+      "phase": "phase_b",
+      "title": "B1 急救语法 1：复合过去时（Passé composé）",
+      "tasks": [
+        "跟私教 AI 打通 Passé composé（avoir/être + 高频 30 过去分词）",
+        "练用过去时讲 5 句个人真实经历",
+        "刷 Tâche 2 场景 S05（合租）& S06（旅行团）"
+      ]
+    },
+    {
+      "day": 15,
+      "date": "2026-12-26",
+      "phase": "phase_b",
+      "title": "B1 急救语法 2：未完成过去时（Imparfait）+ 近将来时",
+      "tasks": [
+        "打通 Imparfait 与 Passé composé 配合 + Futur proche",
+        "练 Tâche 2 场景 S07（买二手）& S08（志愿者）",
+        "清空当日到期 SRS 闪卡"
+      ]
+    },
+    {
+      "day": 16,
+      "date": "2026-12-27",
+      "phase": "phase_b",
+      "title": "B1 急救语法 3：礼貌条件式 + 万能提问与逻辑连词",
+      "tasks": [
+        "打通 Je voudrais / J'aimerais / Pourriez-vous / Il faudrait",
+        "练 Tâche 2 场景 S09（新城市）& S10（订酒店）",
+        "准备明日切入 TCF 听力真题库（Plan B 建议开 Réussir TCF）"
+      ]
+    },
+    {
+      "day": 17,
+      "date": "2026-12-28",
+      "phase": "phase_b",
+      "title": "TCF 听力真题开刷 Day 1 + T2 场景收尾",
+      "tasks": [
+        "精刷 TCF 听力真题 Set 1–2（重点吃透第 1–25 题）",
+        "练 Tâche 2 场景 S11（看病）& S12（社区工作坊）",
+        "把听错的转折词/数字陷阱记入错题本"
+      ]
+    },
+    {
+      "day": 18,
+      "date": "2026-12-29",
+      "phase": "phase_b",
+      "title": "TCF 听力真题 Set 3–4 + T2 陌生抽题限时",
+      "tasks": [
+        "精刷 TCF 听力 Set 3–4（盲听→查原文→错题循环复听）",
+        "随机抽 3 个 T2 场景完整跑“2m 准备 + 3.5m 提问”",
+        "SRS 闪卡复习"
+      ]
+    },
+    {
+      "day": 19,
+      "date": "2026-12-30",
+      "phase": "phase_b",
+      "title": "TCF 听力真题 Set 5–6 + 盲听错题二刷",
+      "tasks": [
+        "精刷 TCF 听力 Set 5–6（前 25 题）",
+        "二刷 Set 1–4 所有错题音频至脱稿秒懂",
+        "T1 + T2 连考模拟 2 轮"
+      ]
+    },
+    {
+      "day": 20,
+      "date": "2026-12-31",
+      "phase": "phase_b",
+      "title": "TCF 听力真题 Set 7–8 + 语音纠偏",
+      "tasks": [
+        "精刷 TCF 听力 Set 7–8",
+        "纠音专项：集中消灭连诵漏读与鼻化音问题",
+        "复盘全年/本周战绩"
+      ]
+    },
+    {
+      "day": 21,
+      "date": "2027-01-01",
+      "phase": "phase_b",
+      "title": "🎯 Gate 2：首套完整 39 题 TCF 听力模考 + T2 验收",
+      "tasks": [
+        "严格限时 35 分钟完整做 1 套 TCF 听力 39 题（目标前 20 题对 ≥13 题，总分 320+）",
+        "任意陌生 T2 场景 3.5 分钟提出 ≥7 个合规问题",
+        "录入成绩并决定阶段 C 火力分配"
+      ]
+    },
+    {
+      "day": 22,
+      "date": "2027-01-02",
+      "phase": "phase_c",
+      "title": "TCF 口语 Tâche 3 启动：五段框架 + 12 万能理由",
+      "tasks": [
+        "背熟 T3 五段保命结构与 12 万能理由积木",
+        "实战 T3 话题 01–03（远程办公/手机/免费公交）",
+        "精刷 TCF 听力 Set 9–10"
+      ]
+    },
+    {
+      "day": 23,
+      "date": "2027-01-03",
+      "phase": "phase_c",
+      "title": "T3 高频辩论 04–07 + 听力 Set 11–12",
+      "tasks": [
+        "实战 T3 话题 04–07（网购/城乡/AI/长学制）各录 1 遍 3.5–4.5m",
+        "精刷 TCF 听力 Set 11–12（重点攻 11–25 题）",
+        "错题音频循环盲听"
+      ]
+    },
+    {
+      "day": 24,
+      "date": "2027-01-04",
+      "phase": "phase_c",
+      "title": "T3 高频辩论 08–11 + 听力 Set 13–14",
+      "tasks": [
+        "实战 T3 话题 08–11（旅行/健康/环保/多语）",
+        "精刷 TCF 听力 Set 13–14",
+        "约好 01/08–01/12 的 3–4 节 italki 真实 TCF 外教模考"
+      ]
+    },
+    {
+      "day": 25,
+      "date": "2027-01-05",
+      "phase": "phase_c",
+      "title": "T3 高频辩论 12–15 + 听力 Set 15–16",
+      "tasks": [
+        "实战 T3 话题 12–15（社交网络/换工作/广告/网课）",
+        "精刷 TCF 听力 Set 15–16",
+        "首次完整 12 分钟 T1+T2+T3 无中断计时连考"
+      ]
+    },
+    {
+      "day": 26,
+      "date": "2027-01-06",
+      "phase": "phase_c",
+      "title": "全真高压模考 Day 1（CO ×2 + EO 12m ×2）",
+      "tasks": [
+        "限时做 2 套完整 TCF 听力（Set 17–18）并精析错题",
+        "完成 2 轮完整 12 分钟 T1+T2+T3 模拟",
+        "SRS 闪卡全部清零"
+      ]
+    },
+    {
+      "day": 27,
+      "date": "2027-01-07",
+      "phase": "phase_c",
+      "title": "全真高压模考 Day 2（CO ×2 + EO 12m ×2）",
+      "tasks": [
+        "限时做 2 套完整 TCF 听力（Set 19–20）并精析错题",
+        "完成 2 轮完整 12 分钟口语模拟",
+        "集中复听前 20 套全部历史错题音频"
+      ]
+    },
+    {
+      "day": 28,
+      "date": "2027-01-08",
+      "phase": "phase_c",
+      "title": "外教实弹模考 #1 + 听力 Set 21–22",
+      "tasks": [
+        "上 italki 做第 1 次真实 12 分钟 TCF 口语打分模考",
+        "根据外教扣分点当天定点修复",
+        "精刷 TCF 听力 Set 21–22"
+      ]
+    },
+    {
+      "day": 29,
+      "date": "2027-01-09",
+      "phase": "phase_c",
+      "title": "针对性补洞 + 听力 Set 23–24",
+      "tasks": [
+        "主攻外教模考 #1 暴露的语法/连诵/T3 结构短板",
+        "精刷 TCF 听力 Set 23–24",
+        "完整 12 分钟口语自测 2 轮"
+      ]
+    },
+    {
+      "day": 30,
+      "date": "2027-01-10",
+      "phase": "phase_c",
+      "title": "外教实弹模考 #2 + 听力全真模考",
+      "tasks": [
+        "上 italki 做第 2 次真实 12 分钟口语打分模考（目标 ≥7/20）",
+        "限时做 1 套全新 TCF 听力模考（目标 ≥380/699）"
+      ]
+    },
+    {
+      "day": 31,
+      "date": "2027-01-11",
+      "phase": "phase_c",
+      "title": "错题总清零 + 高频机经复听",
+      "tasks": [
+        "不贪多新题，只盲听历史高频错题与 160 句块薄弱卡",
+        "口语 T1/T2/T3 万能衔接词脱口过一遍"
+      ]
+    },
+    {
+      "day": 32,
+      "date": "2027-01-12",
+      "phase": "phase_c",
+      "title": "🎯 Gate 3：外教模考 #3 & 首考双 5 终极决策日",
+      "tasks": [
+        "外教终极摸底模考 #3 + 1 套全真 CO 模考",
+        "达标线：CO 稳 ≥380 & EO 稳 ≥7/20 → 直接上 1 月下旬考场收割双 5！",
+        "若 CO 在 330–365 → 启动 2–3 周听力补强缓冲包，2 月上中旬稳过双 5"
+      ]
+    }
+  ],
+  "long_term_phases": [
+    {
+      "id": "phase_a",
+      "title": "阶段 A：10 天极速清空《你好法语 1》听说骨架",
+      "date_range": "2026-12-15 ～ 2026-12-24",
+      "kpi": "U1–U9 听说通关 · 9 套双人盲听 ≥80% · 160 听觉 SRS 句块解锁 · T1 流畅",
+      "status": "in_progress"
+    },
+    {
+      "id": "phase_b",
+      "title": "阶段 B：A1 → B1 听说跃迁 + T2 爆破 + 真题听力入门",
+      "date_range": "2026-12-25 ～ 2027-01-01",
+      "kpi": "打通过去/将来/条件式 · 12 个 T2 场景稳提 8 问 · 首套 CO 模考 320+",
+      "status": "pending"
+    },
+    {
+      "id": "phase_c",
+      "title": "阶段 C：T3 爆破 + 25 套真题机经 + 首战听说双 NCLC 5",
+      "date_range": "2027-01-02 ～ 2027-01-18",
+      "kpi": "CO ≥ 380（稳过 369）· 外教 EO ≥ 7/20（稳过 6）· 拿下 C16 门票",
+      "status": "pending"
+    },
+    {
+      "id": "phase_d",
+      "title": "阶段 D：四项 NCLC 7（B2）终极冲刺 + BC 外部全职求职",
+      "date_range": "2027-01 下旬 ～ 2027-05",
+      "kpi": "CO ≥ 458 / CE ≥ 453 / EO ≥ 10 / EE ≥ 10 + 同步入职合规 TEER 0–3 雇主",
+      "status": "pending"
+    },
+    {
+      "id": "phase_e",
+      "title": "阶段 E：递交 C16 工签 + 雅思 G 类 + EE 法语定向拿 PR",
+      "date_range": "2027-06 ～ 2028 上半年",
+      "kpi": "2027-09 前递交 C16 不断档 · 满 12 个月 CEC + 雅思 CLB 5–7（+50分）→ PR 获邀",
+      "status": "pending"
+    }
+  ],
+  "immigration_milestones": [
+    {
+      "id": "im_01",
+      "date": "2026-12-12",
+      "category": "WES 认证",
+      "title": "提交 QC 材料 + 克莱蒙教务处加速邮件",
+      "done": true,
+      "note": "已完成，持续跟进学校回复与 WES 正式报告（目标 Master's = 135 分）"
+    },
+    {
+      "id": "im_02",
+      "date": "2026-12-18",
+      "category": "抢考位",
+      "title": "锁定大温 TCF Canada 首考考位（2027-01下 / 02初）",
+      "done": false,
+      "note": "查 Alliance Française Vancouver / Ashton 等考点"
+    },
+    {
+      "id": "im_03",
+      "date": "2027-01-18",
+      "category": "法语首战",
+      "title": "考出 TCF 听说双 NCLC 5（CO ≥ 369, EO ≥ 6）",
+      "done": false,
+      "note": "C16 工签核心门槛（不看读写）"
+    },
+    {
+      "id": "im_04",
+      "date": "2027-01-31",
+      "category": "决策点 1",
+      "title": "评估 WES 正式报告 & 是否需要 Plan C 1年制硕士",
+      "done": false,
+      "note": "若 WES 与法语双 5 顺利，通常无需走 Plan C"
+    },
+    {
+      "id": "im_05",
+      "date": "2027-02-01",
+      "category": "BC 求职",
+      "title": "借现有 SOWP 启动 BC 外部全职求职（TEER 0–3）",
+      "done": false,
+      "note": "拿 SaaS 当作品集；签 Offer 留意 Prior Inventions 豁免"
+    },
+    {
+      "id": "im_06",
+      "date": "2027-05-15",
+      "category": "法语终战",
+      "title": "考出 TCF 四项 NCLC 7（CO≥458 CE≥453 EO≥10 EE≥10）",
+      "done": false,
+      "note": "解锁 EE 法语定向低分通道（成绩 2 年有效）"
+    },
+    {
+      "id": "im_07",
+      "date": "2027-05-31",
+      "category": "决策点 2",
+      "title": "C16 雇主与双 5 硬检查点（评估是否触发 Plan B）",
+      "done": false,
+      "note": "确认外部雇主配合 Employer Portal 交 $230 拿 Offer 号"
+    },
+    {
+      "id": "im_08",
+      "date": "2027-08-01",
+      "category": "递交 C16",
+      "title": "在 2027-09 SOWP 到期前境内递交 C16 封闭工签",
+      "done": false,
+      "note": "审批期间自动享 Maintained Status 合法工作"
+    },
+    {
+      "id": "im_09",
+      "date": "2027-10-01",
+      "category": "英语加分",
+      "title": "考雅思 G 类（目标 CLB 5–7 解锁双语 +50 分）",
+      "done": false,
+      "note": "四 7 落地后再花 2–3 周突击英语即可"
+    },
+    {
+      "id": "im_10",
+      "date": "2028-03-01",
+      "category": "EE 获邀",
+      "title": "满 12 个月 CEC + 四 7 入池走 EE 法语定向拿 PR",
+      "done": false,
+      "note": "最终收官目标"
+    }
+  ]
+}

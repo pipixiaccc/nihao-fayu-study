@@ -1,0 +1,345 @@
+{
+  "id": "D09_u3_conjugaison",
+  "order": 9,
+  "category": "grammar",
+  "unit": "Unité 3",
+  "title": "动词变位闪击营 · prendre / partir / 命令式与泛指代词 on",
+  "subtitle": "专攻 Unité 3 高频不规则变位、tu 命令式去 -s 与 on 配合单三",
+  "description": "打乱六大人称，在真实 Unité 3 问路、租房与旅行短句中高频盲填 prendre、partir、命令式（含 être/avoir 特殊形式）及 on 作主语变位，提交后可一键听标准发音。",
+  "lesson_ids": [
+    "L09",
+    "L10",
+    "L11",
+    "L12"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "动词变位 · prendre (je)",
+      "prompt": "Je ___ le métro pour aller au musée du Louvre.",
+      "prompt_zh": "请用动词 prendre（搭乘）配合主语 je 的直陈式现在时填空",
+      "placeholder": "输入 prendre 的 je 变位",
+      "acceptable_answers": [
+        "prends"
+      ],
+      "answer": "prends",
+      "speak_text": "Je prends le métro pour aller au musée du Louvre.",
+      "explanation": "prendre [pʁɑ̃dʁ]（搭乘；选取路线；拿）配合第一人称单数 je 变位为 prends：Je prends [ʒə pʁɑ̃]（词尾 -ds 不发音）。全人称速记：je prends, tu prends, il/elle prend, nous prenons, vous prenez, ils/elles prennent。注意介词 pour 后动词须用原形 aller [ale]。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "动词变位 · prendre (il/elle)",
+      "prompt": "Ma sœur ___ la rue Scribe et tourne à gauche devant la banque.",
+      "prompt_zh": "请用动词 prendre（选取路线）配合主语 ma sœur（第三人称单数）的现在时填空",
+      "placeholder": "输入 prendre 的 il/elle 变位",
+      "acceptable_answers": [
+        "prend"
+      ],
+      "answer": "prend",
+      "speak_text": "Ma sœur prend la rue Scribe et tourne à gauche devant la banque.",
+      "explanation": "prendre 配合第三人称单数主语 ma sœur（elle）变位为 prend [pʁɑ̃]：词尾只有字母 -d，千万不能像 je / tu 那样加 -s！同时提醒：连词 et [e] 后面绝不与任何词联诵。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "动词变位 · prendre (nous)",
+      "prompt": "Maintenant, nous ___ le bus au coin de l'avenue.",
+      "prompt_zh": "请用动词 prendre 配合主语 nous 的直陈式现在时填空（注意词干单写 n）",
+      "placeholder": "输入 prendre 的 nous 变位",
+      "acceptable_answers": [
+        "prenons"
+      ],
+      "answer": "prenons",
+      "speak_text": "Maintenant, nous prenons le bus au coin de l'avenue.",
+      "explanation": "prendre 配合 nous 去掉词干中的 d 并单写 n，写作 prenons [pʁənɔ̃]（绝不能双写为 *prennons！）。发音提醒：词尾 -s 在辅音开头的 le 前不发音；bus [bys] 词末字母 s 必须清晰发音。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "动词变位 · prendre (vous)",
+      "prompt": "Vous ___ le train à la gare pour aller à Marseille ?",
+      "prompt_zh": "请用动词 prendre 配合主语 vous 的直陈式现在时填空（注意词干单写 n）",
+      "placeholder": "输入 prendre 的 vous 变位",
+      "acceptable_answers": [
+        "prenez"
+      ],
+      "answer": "prenez",
+      "speak_text": "Vous prenez le train à la gare pour aller à Marseille ?",
+      "explanation": "prendre 配合 vous 变位为 prenez [pʁəne]（同样为单写 n，-ez 读作 [e]）。注意 vous 遇到辅音 p 开头的 prenez 时不发生联诵。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L12",
+      "lesson_code": "Leçon 12",
+      "knowledge_point": "动词变位 · prendre (ils/elles)",
+      "prompt": "Paul et Claire ___ le TGV pour aller à Marseille.",
+      "prompt_zh": "请用动词 prendre 配合复数主语 Paul et Claire（ils）的现在时填空（注意双写 n）",
+      "placeholder": "输入 prendre 的 ils/elles 变位",
+      "acceptable_answers": [
+        "prennent"
+      ],
+      "answer": "prennent",
+      "speak_text": "Paul et Claire prennent le TGV pour aller à Marseille.",
+      "explanation": "prendre 配合第三人称复数 Paul et Claire（ils）时，词干必须双写 n 并加不发音词尾 -ent，写作 prennent [pʁɛn]（元音由 nous prenons 的 [ə] 变为开口 [ɛ]，且清晰发出 [n] 音）。缩略词 TGV 读作 [teʒeve]。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "动词变位 · partir (je)",
+      "prompt": "Ce week-end, je ___ à Nice en train avec mon mari.",
+      "prompt_zh": "请用动词 partir（出发，离开）配合主语 je 的直陈式现在时填空（注意单数词干去 t）",
+      "placeholder": "输入 partir 的 je 变位",
+      "acceptable_answers": [
+        "pars"
+      ],
+      "answer": "pars",
+      "speak_text": "Ce week-end, je pars à Nice en train avec mon mari.",
+      "explanation": "partir [paʁtiʁ]（出发，离开）单数人称变位必须去掉词干字母 t：je pars [ʒə paʁ]（词尾 -s 不发音，且动词 pars 与介词 à 之间禁止联诵）。全人称速记：je pars, tu pars, il/elle part, nous partons, vous partez, ils/elles partent。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "动词变位 · partir (il/elle)",
+      "prompt": "Le premier jour, mon frère ___ de Paris en avion.",
+      "prompt_zh": "请用动词 partir 配合主语 mon frère（第三人称单数）的现在时填空",
+      "placeholder": "输入 partir 的 il/elle 变位",
+      "acceptable_answers": [
+        "part"
+      ],
+      "answer": "part",
+      "speak_text": "Le premier jour, mon frère part de Paris en avion.",
+      "explanation": "partir 配合第三人称单数 mon frère（il）变位为 part [paʁ]（词尾 -t 不发音，绝不能误写成 *pars 或 *parte）。连音与联诵提醒：en avion 必须联诵读作 [ɑ̃navjɔ̃]。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "动词变位 · partir (nous)",
+      "prompt": "Nous ___ au bord de la mer avec nos deux enfants.",
+      "prompt_zh": "请用动词 partir 配合主语 nous 的直陈式现在时填空（注意复数词干恢复 t）",
+      "placeholder": "输入 partir 的 nous 变位",
+      "acceptable_answers": [
+        "partons"
+      ],
+      "answer": "partons",
+      "speak_text": "Nous partons au bord de la mer avec nos deux enfants.",
+      "explanation": "partir 变为复数人称时词干恢复字母 t（part-），配合 nous 加 -ons 写作 partons [paʁtɔ̃]。重要语音规则：partons 词末 -s 在介词 au 前禁止联诵（partons // au bord）；而 deux enfants 必须联诵读作 [døzɑ̃fɑ̃]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "动词变位 · partir (vous)",
+      "prompt": "Vous ___ de l'hôtel à pied ou en taxi ?",
+      "prompt_zh": "请用动词 partir 配合主语 vous 的直陈式现在时填空",
+      "placeholder": "输入 partir 的 vous 变位",
+      "acceptable_answers": [
+        "partez"
+      ],
+      "answer": "partez",
+      "speak_text": "Vous partez de l'hôtel à pied ou en taxi ?",
+      "explanation": "partir 配合 vous 恢复词干 t 并加 -ez，写作 partez [paʁte]。注意 l'hôtel [lotɛl] 词首 h 为哑音 h，故定冠词 le 省音为 l'；pied [pje] 词末 d 不发音。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "动词变位 · partir (ils/elles)",
+      "prompt": "Mes deux voisines ___ en voyage dans le sud de la France.",
+      "prompt_zh": "请用动词 partir 配合复数主语 mes deux voisines（elles）的现在时填空",
+      "placeholder": "输入 partir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "partent"
+      ],
+      "answer": "partent",
+      "speak_text": "Mes deux voisines partent en voyage dans le sud de la France.",
+      "explanation": "partir 配合第三人称复数 mes deux voisines（elles）恢复词干 t 并加 -ent，写作 partent [paʁt]。辨音关键：虽然词尾 -ent 不发音，但恢复的 t 必须读出清晰的 [t] 音，借此区别于单数 elle part [paʁ]。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "命令式 · 第一组动词 (-er) tu 形式去 -s (traverser)",
+      "prompt": "Lucas, ___ ce boulevard et continue tout droit jusqu'à la poste !",
+      "prompt_zh": "请用动词 traverser（穿过）对应第二人称单数（tu）的命令式现在时填空",
+      "placeholder": "输入 traverser 的 tu 命令式",
+      "acceptable_answers": [
+        "traverse"
+      ],
+      "answer": "traverse",
+      "speak_text": "Lucas, traverse ce boulevard et continue tout droit jusqu'à la poste !",
+      "explanation": "对好友 Lucas 使用第二人称单数（tu）命令式（后文 continue 同样为 tu 形式）。铁律：以 -er 结尾的第一组动词构成 tu 命令式时，必须去掉直陈式词尾的 -s（tu traverses → traverse [tʁavɛʁs]）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "命令式 · aller 的 tu 形式去 -s (va)",
+      "prompt": "___ au coin de l'avenue, il y a une banque à droite.",
+      "prompt_zh": "请用动词 aller（去）对应第二人称单数（tu）的命令式现在时填空（句首大小写均可）",
+      "placeholder": "输入 aller 的 tu 命令式",
+      "acceptable_answers": [
+        "Va",
+        "va"
+      ],
+      "answer": "Va",
+      "speak_text": "Va au coin de l'avenue, il y a une banque à droite.",
+      "explanation": "动词 aller 虽是不规则动词，但因以 -er 结尾，其第二人称单数（tu）命令式同样遵守去 -s 规则（tu vas → Va [va]，绝不能误写成 *Vas！）。对比：vous 命令式为 Allez [ale]。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "命令式 · 动词 prendre 的 tu 形式保留 -s",
+      "prompt": "C'est très loin à pied : ___ le métro jusqu'à l'Opéra !",
+      "prompt_zh": "请用动词 prendre（搭乘）对应第二人称单数（tu）的命令式现在时填空（注意保留 -s）",
+      "placeholder": "输入 prendre 的 tu 命令式",
+      "acceptable_answers": [
+        "prends"
+      ],
+      "answer": "prends",
+      "speak_text": "C'est très loin à pied : prends le métro jusqu'à l'Opéra !",
+      "explanation": "以 -er 结尾的第一组动词及 aller 在 tu 命令式中须去掉词尾 -s；而 prendre 等词形对应直陈式且非 -e 结尾的第三组动词保留词尾 -s，写作 prends [pʁɑ̃]（绝不能写成 *prend）。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "命令式 · 不规则动词 être (soyez)",
+      "prompt": "Bonjour, madame et monsieur ! ___ les bienvenus à l'hôtel La Marina.",
+      "prompt_zh": "请用动词 être 对应“您/你们（vous）”的命令式现在时填空（句首大小写均可）",
+      "placeholder": "输入 être 的 vous 命令式",
+      "acceptable_answers": [
+        "Soyez",
+        "soyez"
+      ],
+      "answer": "Soyez",
+      "speak_text": "Bonjour, madame et monsieur ! Soyez les bienvenus à l'hôtel La Marina.",
+      "explanation": "être 的命令式属于特殊不规则变化（不能用直陈式 *êtes）：tu → sois [swa]，vous → soyez [swaje]。此处问候两位客人 madame et monsieur，须用复数形式 Soyez les bienvenus [swaje le bjɛ̃vny]（欢迎您/你们）。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "命令式 · 不规则动词 avoir (aie)",
+      "prompt": "___ du courage, mon ami ! Le musée n'est pas loin.",
+      "prompt_zh": "请用动词 avoir 对应“你（tu）”的命令式现在时填空（句首大小写均可）",
+      "placeholder": "输入 avoir 的 tu 命令式",
+      "acceptable_answers": [
+        "Aie",
+        "aie"
+      ],
+      "answer": "Aie",
+      "speak_text": "Aie du courage, mon ami ! Le musée n'est pas loin.",
+      "explanation": "avoir 的命令式为特殊不规则变化（不可写成 *as 或 *aies）：tu → aie [ɛ]（如 Aie de la patience ! / Aie du courage !），vous → ayez [ɛje]（部分词典亦记作 [eje]）。对单数好友 mon ami [mɔ̃nami]（联诵）使用 tu 形式，故填 Aie。"
+    },
+    {
+      "id": "Q16",
+      "type": "fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "泛指代词与变位 · on + 第三人称单数 (visiter)",
+      "prompt": "Les amis, on ___ le Vieux-Port en bateau ce week-end ?",
+      "prompt_zh": "请用动词 visiter（参观，游览）配合泛指人称代词 on 的现在时填空",
+      "placeholder": "输入 visiter 配合 on 的变位",
+      "acceptable_answers": [
+        "visite"
+      ],
+      "answer": "visite",
+      "speak_text": "Les amis, on visite le Vieux-Port en bateau ce week-end ?",
+      "explanation": "泛指人称代词 on [ɔ̃] 在口语中代替 nous 提出建议时，语法上动词必须严格采用第三人称单数变位！第一组动词 visiter 配合 on 写作 visite [vizit]（绝不能受“咱们”语义影响误写成 *visitons）。注意 visiter 为直接及物动词，直接接景点，不加 à。"
+    },
+    {
+      "id": "Q17",
+      "type": "fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "动词变位 · louer (nous)",
+      "prompt": "Mon amie et moi, nous ___ un appartement récent et clair près du centre.",
+      "prompt_zh": "请用动词 louer（租用，出租）配合主语 nous 的直陈式现在时填空",
+      "placeholder": "输入 louer 的 nous 变位",
+      "acceptable_answers": [
+        "louons"
+      ],
+      "answer": "louons",
+      "speak_text": "Mon amie et moi, nous louons un appartement récent et clair près du centre.",
+      "explanation": "louer [lwe]（租用；出租）为第一组规则动词，去掉 -er 后保留词干 lou-，配合 nous 加 -ons 写作 louons [lwɔ̃]。语音提醒：un appartement 须联诵作 [œ̃napaʁtəmɑ̃]，而连词 et [e] 后面绝对禁止联诵，且形容词 récent 在 et 前也不联诵。"
+    },
+    {
+      "id": "Q18",
+      "type": "fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "动词变位 · se trouver 复数倒装 (trouvent)",
+      "prompt": "Pardon, monsieur, où se ___ la poste et la banque, s'il vous plaît ?",
+      "prompt_zh": "请用代动词 se trouver（位于）配合复数主语 la poste et la banque 的现在时动词部分填空",
+      "placeholder": "只需填 se 后的动词变位",
+      "acceptable_answers": [
+        "trouvent"
+      ],
+      "answer": "trouvent",
+      "speak_text": "Pardon, monsieur, où se trouvent la poste et la banque, s'il vous plaît ?",
+      "explanation": "句子主语是并列的两个单数名词 la poste et la banque（合称相当于第三人称复数 elles），因此代动词 se trouver 必须使用第三人称复数变位 trouvent [tʁuv]（词尾 -ent 完全不发音，读音与单数 trouve 相同，拼写切勿漏掉 -nt）。"
+    },
+    {
+      "id": "Q19",
+      "type": "choice",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "易混辨析 · tu 命令式三大铁律（去 -s vs 留 -s vs 不规则 sois）",
+      "prompt": "Vous donnez un itinéraire à un ami (avec « tu ») : aller tout droit, traverser la rue, prendre le métro et faire attention. Quelle phrase à l'impératif est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Continues tout droit, traverses la rue, prend le métro et sois prudent !",
+        "Continue tout droit, traverse la rue, prends le métro et sois prudent !",
+        "Continue tout droit, traverse la rue, prend le métro et es prudent !",
+        "Continue tout droit, traverses la rue, prends le métro et sois prudent !"
+      ],
+      "answer": 1,
+      "speak_text": "Continue tout droit, traverse la rue, prends le métro et sois prudent !",
+      "explanation": "tu 命令式三大铁律：① 以 -er 结尾的第一组动词（及 aller）须去掉词尾 -s：continue [kɔ̃tiny]（非 *continues）、traverse [tʁavɛʁs]（非 *traverses）；② prendre 等词形对应直陈式且非 -e 结尾的第三组动词保留词尾 -s：prends [pʁɑ̃]（非 *prend）；③ être 的 tu 命令式为特殊不规则形式 sois [swa]（非直陈式 es）。"
+    },
+    {
+      "id": "Q20",
+      "type": "choice",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "易混辨析 · on 配合单三与 partir / prendre 复数词干",
+      "prompt": "Quelle phrase conjugue correctement le pronom « on » ainsi que les verbes « partir », « prendre » et « visiter » ?",
+      "prompt_zh": "",
+      "options": [
+        "On partons de Paris ce week-end et on prennent le bus à l'aéroport.",
+        "À Nice, on parle français et on visitent le vieux quartier à pied.",
+        "On part de Paris en train et on visite le Vieux-Port à Marseille ; nos amis prennent aussi le TGV.",
+        "On pars à l'ouest de l'île ; vous prenez le bateau et ils part à la mer."
+      ],
+      "answer": 2,
+      "speak_text": "On part de Paris en train et on visite le Vieux-Port à Marseille ; nos amis prennent aussi le TGV.",
+      "explanation": "① 泛指代词 on 无论语义是“我们”还是“人们”，动词永远使用第三人称单数变位：on part [ɔ̃ paʁ]（非 *on partons / *on pars）、on visite [ɔ̃ vizit]（非 *on visitent）；② nos amis 为第三人称复数，prendre 须双写 n 写作 prennent [pʁɛn]；③ partir 第三人称复数须恢复词干 t 并加 -ent，写作 ils partent（非 *ils part）。"
+    }
+  ]
+}

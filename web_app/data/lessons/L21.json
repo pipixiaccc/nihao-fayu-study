@@ -1,0 +1,924 @@
+{
+  "id": "L21",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 6 · Vivre avec les autres",
+  "unit_zh": "与人相处",
+  "code": "Leçon 21",
+  "title_fr": "C'est interdit !",
+  "title_zh": "这是被禁止的！",
+  "book_pages": [
+    112,
+    115
+  ],
+  "page_images": [
+    {
+      "book_page": 112,
+      "pdf_page": 120,
+      "label": "P.112"
+    },
+    {
+      "book_page": 113,
+      "pdf_page": 121,
+      "label": "P.113"
+    },
+    {
+      "book_page": 114,
+      "pdf_page": 122,
+      "label": "P.114"
+    },
+    {
+      "book_page": 115,
+      "pdf_page": 123,
+      "label": "P.115"
+    }
+  ],
+  "audio_refs": [
+    "073",
+    "074",
+    "075",
+    "076"
+  ],
+  "pages": [
+    {
+      "book_page": 112,
+      "pdf_page": 120,
+      "label": "P.112 · 对话 / 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue 1",
+          "audio_file": "073.mp3",
+          "lines": [
+            {
+              "id": "L21_D1_1",
+              "fr": "– Excusez-moi, madame, il est interdit de fumer dans le restaurant.",
+              "zh": "– 夫人，请原谅。本餐厅禁止吸烟。",
+              "start": 14.73,
+              "end": 18.17
+            },
+            {
+              "id": "L21_D1_2",
+              "fr": "– Où est-ce que je peux fumer, alors ?",
+              "zh": "– 那我在哪儿能吸烟呢？",
+              "start": 18.33,
+              "end": 19.73
+            },
+            {
+              "id": "L21_D1_3",
+              "fr": "– Vous pouvez fumer sur la terrasse.",
+              "zh": "– 您可以在露天就餐位吸烟。",
+              "start": 20.13,
+              "end": 22.23
+            },
+            {
+              "id": "L21_D1_4",
+              "fr": "– Sur la terrasse ? Alors, ça ! Non merci !",
+              "zh": "– 在露天就餐位！居然这样！谢谢，我不去！",
+              "start": 22.01,
+              "end": 24.01
+            },
+            {
+              "id": "L21_D1_5",
+              "fr": "– Madame, s'il vous plaît ! Ne fumez pas ici !",
+              "zh": "– 夫人，请不要在这里吸烟！",
+              "start": 29.48,
+              "end": 32.06
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "num": "2",
+          "title": "Dialogue 2",
+          "audio_file": "074.mp3",
+          "lines": [
+            {
+              "id": "L21_D2_1",
+              "fr": "– Je voudrais une chambre, s'il vous plaît. Pour une personne.",
+              "zh": "– 我想要一个房间。单人的。",
+              "start": 6.86,
+              "end": 9.86
+            },
+            {
+              "id": "L21_D2_2",
+              "fr": "– Pour une personne... D'accord. Donnez-moi votre passeport, s'il vous plaît... Ah ! Vous avez un chien ?",
+              "zh": "– 单人间，好。请给我您的护照……啊！您带了一只狗？",
+              "start": 10.12,
+              "end": 18.93
+            },
+            {
+              "id": "L21_D2_3",
+              "fr": "– Oui.",
+              "zh": "– 是啊。",
+              "start": 19.01,
+              "end": 19.39
+            },
+            {
+              "id": "L21_D2_4",
+              "fr": "– Je suis désolée, monsieur, mais vous ne pouvez pas prendre votre chien avec vous dans la chambre.",
+              "zh": "– 十分抱歉，先生，但是您不能把狗带进房间。",
+              "start": 19.57,
+              "end": 23.31
+            },
+            {
+              "id": "L21_D2_5",
+              "fr": "– Mais comment ça ? !",
+              "zh": "– 啊，怎么这样啊！？",
+              "start": 23.39,
+              "end": 24.17
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L21_p112_2.jpg",
+              "caption": "旅馆前台禁止带狗入住对话插图"
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "num": "3",
+          "title": "Dialogue 3",
+          "audio_file": "075.mp3",
+          "lines": [
+            {
+              "id": "L21_D3_1",
+              "fr": "– Pardon, madame, vous ne pouvez pas utiliser votre portable.",
+              "zh": "– 请原谅，夫人，您不能使用手机。",
+              "start": 6.88,
+              "end": 10.32
+            },
+            {
+              "id": "L21_D3_2",
+              "fr": "– Comment ça, je ne peux pas ! Mais je téléphone à mon fils ! C'est très important !",
+              "zh": "– 怎么回事，我不能用手机！我给我儿子打电话呢！这很重要！",
+              "start": 10.38,
+              "end": 14.24
+            },
+            {
+              "id": "L21_D3_3",
+              "fr": "– Non madame, je suis désolée. Ce n'est pas possible. On ne peut pas téléphoner dans l'avion. Téléphonez-lui à l'aéroport, à l'arrivée.",
+              "zh": "– 不行，夫人，十分抱歉。这绝对不行，不能在飞机上打电话。请到达机场后再给他打电话吧。",
+              "start": 14.46,
+              "end": 21.78
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L21_p112_1.jpg",
+              "caption": "飞机机舱内禁止使用手机对话插图"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "C'est interdit ! 这是被禁止的！",
+              "paragraphs": [
+                "这是一个简单判断句，在对话双方都知道所指何事的语境下使用。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "excusez-moi 请原谅。",
+              "paragraphs": [
+                "这是一个命令式，是对“您”或者“你们”发出的请求；对象为“你”时，则为excuse-moi。其中，moi是直接宾语人称代词。",
+                "直接宾语人称代词见第23课语法❷。",
+                "这是一个礼貌用语，用以在妨碍对方时表示抱歉，在拒绝或反对对方意愿时表示遗憾等。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "il est interdit de fumer dans le restaurant 本餐厅禁止吸烟。",
+              "paragraphs": [
+                "“il est interdit de + 动词不定式”意为“禁止做某事”。这是一个无人称句式，il不代表任何人，是形式主语。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Il est interdit de fumer dans la classe.",
+                  "zh": "教室里禁止吸烟。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 21 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L21_V01",
+              "word": "arrivée",
+              "speak": "arrivée",
+              "pos": "n.f.",
+              "zh": "到达",
+              "start": 2.38,
+              "end": 4.06
+            },
+            {
+              "id": "L21_V02",
+              "word": "chien(ne)",
+              "speak": "chien, chienne",
+              "pos": "n.",
+              "zh": "狗",
+              "start": 4.38,
+              "end": 7.56
+            },
+            {
+              "id": "L21_V03",
+              "word": "chocolat",
+              "speak": "chocolat",
+              "pos": "n.m.",
+              "zh": "巧克力",
+              "start": 8.38,
+              "end": 9.96
+            },
+            {
+              "id": "L21_V04",
+              "word": "classe",
+              "speak": "classe",
+              "pos": "n.f.",
+              "zh": "班级；教室",
+              "start": 10.38,
+              "end": 11.92
+            },
+            {
+              "id": "L21_V05",
+              "word": "donner",
+              "speak": "donner",
+              "pos": "v.t.",
+              "zh": "给",
+              "start": 12.38,
+              "end": 14.18
+            },
+            {
+              "id": "L21_V06",
+              "word": "excuser",
+              "speak": "excuser",
+              "pos": "v.t.",
+              "zh": "原谅，宽恕",
+              "start": 13.94,
+              "end": 16.8
+            },
+            {
+              "id": "L21_V07",
+              "word": "interdit(e)",
+              "speak": "interdit, interdite",
+              "pos": "adj.",
+              "zh": "被禁止的",
+              "start": 18.3,
+              "end": 22.4
+            },
+            {
+              "id": "L21_V08",
+              "word": "important(e)",
+              "speak": "important, importante",
+              "pos": "adj.",
+              "zh": "重要的",
+              "start": 22.16,
+              "end": 26.42
+            },
+            {
+              "id": "L21_V09",
+              "word": "médecin",
+              "speak": "médecin",
+              "pos": "n.m.",
+              "zh": "医生",
+              "start": 26.18,
+              "end": 28.68
+            },
+            {
+              "id": "L21_V10",
+              "word": "permis(e)",
+              "speak": "permis, permise",
+              "pos": "adj.",
+              "zh": "被容许的",
+              "start": 28.44,
+              "end": 32.16
+            },
+            {
+              "id": "L21_V11",
+              "word": "place",
+              "speak": "place",
+              "pos": "n.f.",
+              "zh": "（演出场地的）座位",
+              "start": 32.44,
+              "end": 34.22
+            },
+            {
+              "id": "L21_V12",
+              "word": "portable",
+              "speak": "portable",
+              "pos": "n.m.",
+              "zh": "手机；笔记本电脑",
+              "start": 33.98,
+              "end": 36.74
+            },
+            {
+              "id": "L21_V13",
+              "word": "pouvoir",
+              "speak": "pouvoir",
+              "pos": "v.t.",
+              "zh": "能，会；可以",
+              "start": 39.86,
+              "end": 40.8
+            },
+            {
+              "id": "L21_V14",
+              "word": "voiture",
+              "speak": "voiture",
+              "pos": "n.f.",
+              "zh": "（火车）车厢",
+              "start": 42.16,
+              "end": 43.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 113,
+      "pdf_page": 121,
+      "label": "P.113 · 初识 / 语法",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "Découvrez",
+          "title_zh": "初识",
+          "audio_files": [
+            "073.mp3",
+            "074.mp3",
+            "075.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Où est-ce qu'ils sont ?\nÉcoutez les dialogues et dites où se trouvent les différentes personnes.",
+              "zh": "他们在哪儿呢？\n听对话录音，说出各个人物所处的场所。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Qu'est-ce qu'ils ne peuvent pas faire ?\nÉcoutez à nouveau et dites ce que les personnes ne peuvent pas faire.",
+              "zh": "他们不可以做什么事儿？\n再听一遍录音，说出他们不可以做什么事情。",
+              "subitems": [
+                "Dialogue 1 : Elle ne peut pas...",
+                "Dialogue 2 : Il ne peut pas...",
+                "Dialogue 3 : Elle ne peut pas..."
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L21_p113_1.jpg",
+              "caption": "餐厅内禁止吸烟对话插图"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Grammaire",
+          "title_zh": "语法",
+          "audio_files": [
+            "Lecon 21 Conjugaison.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Le verbe pouvoir au présent",
+              "zh": "动词 pouvoir 的现在时变位",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "Le verbe pouvoir au présent 动词 pouvoir 的现在时变位",
+          "color": "purple",
+          "audio_file": "Lecon 21 Conjugaison.mp3",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re",
+              "je peux",
+              "nous pouvons"
+            ],
+            [
+              "2e",
+              "tu peux",
+              "Vous pouvez"
+            ],
+            [
+              "3e",
+              "il/elle peut",
+              "ils/elles peuvent"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Grammaire（2–3）",
+          "title_zh": "语法（2–3）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "La négation de l'impératif",
+              "zh": "命令式的否定形式",
+              "subitems": [
+                "在命令式的否定形式中，ne... pas分别位于变位动词的前后两边，例如：",
+                "N'entrons pas. （咱们）别进去。",
+                "Ne fais pas de bruit, il dort. 别出声，他在睡觉。"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Les pronoms compléments d'objet indirect (pronom COI)",
+              "zh": "间接宾语人称代词",
+              "subitems": [
+                "间接宾语人称代词用来代替以介词à或pour引导的指人的间接宾语，有六种形式："
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "Les pronoms compléments d'objet indirect (COI) 间接宾语人称代词",
+          "color": "orange",
+          "headers": [
+            "单数",
+            "COI",
+            "复数",
+            "COI"
+          ],
+          "rows": [
+            [
+              "我",
+              "me (moi, m')",
+              "我们",
+              "nous"
+            ],
+            [
+              "你",
+              "te (toi, t')",
+              "你们",
+              "vous"
+            ],
+            [
+              "他/她",
+              "lui",
+              "他们/她们",
+              "leur"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Emploi du pronom COI",
+          "title_zh": "间接宾语人称代词用法",
+          "audio_files": [],
+          "paragraphs": [
+            "间接宾语人称代词原则上应位于相关动词的前面；表示否定时，ne提到间接宾语人称代词的前面，例如：",
+            "Nous disons bonjour à Sophie. 我们向索菲问好。 → Nous lui disons bonjour. 我们向她问好。",
+            "Il ne parle pas à ses parents. 他不和父母说话。 → Il ne leur parle pas. 他不和他们说话。"
+          ],
+          "items": [],
+          "tips": [
+            "请注意：如果me和te后面的词以元音或哑音h开头，它们要变为省音形式的m'和t'。"
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 114,
+      "pdf_page": 122,
+      "label": "P.114 · 语法（续） / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Le pronom COI au passé composé et à l'impératif",
+          "title_zh": "复合过去时与命令式中的间接宾语人称代词",
+          "audio_files": [],
+          "paragraphs": [
+            "在复合过去时中，相关动词变成了由助动词和该动词的过去分词两部分构成的复合形式，间接宾语人称代词位于助动词的前面；表示否定时，ne也应提到间接宾语人称代词的前面，例如：",
+            "Paul a téléphoné à sa copine hier matin. 保罗昨天上午给女朋友打电话了。 → Paul lui a téléphoné hier matin. 保罗昨天上午给她打电话了。",
+            "Je n'ai pas acheté ce livre pour mes enfants. 我没有给孩子们买这本书。 → Je ne leur ai pas acheté ce livre. 我没有给他们买这本书。",
+            "根据肯定形式和否定形式的区别，命令式中的间接宾语人称代词的词形和位置各有独特的规则。",
+            "在肯定形式的命令式中，间接宾语人称代词位于相关动词的后面，通过连字符“-”与该动词连接，其中第一人称的me改为moi，第二人称的te改为toi，其他代词的词形不变。例如：",
+            "Raconte-moi cette histoire. （你）给我讲讲这个故事吧。",
+            "Présente-nous ton ami. 给我们介绍一下你的朋友。",
+            "Téléphonez-lui. （您/你们）给他/她打个电话吧。",
+            "Donnons-leur notre adresse. （咱们）把自己的地址给他们/她们吧。",
+            "在否定形式的命令式中，间接宾语人称代词位于相关动词的前面、否定副词ne的后面，代词的词形不需要变化。例如：",
+            "Ne lui parle pas de ça ! （你）别跟他/她说这件事！",
+            "Ne leur donnons pas notre numéro de téléphone. 别把我们的电话号码给他们/她们。"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L21_p114_1.jpg",
+              "caption": "禁止标识看图说话练习（5张插图）"
+            }
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 21 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Demander, donner et refuser une permission",
+              "heading_zh": "请求、给予许可和拒绝",
+              "lines": [
+                {
+                  "fr": "– Où est-ce que je peux fumer ?",
+                  "zh": "",
+                  "start": 9.21,
+                  "end": 11.29
+                },
+                {
+                  "fr": "– Vous pouvez fumer sur la terrasse.",
+                  "zh": "",
+                  "start": 13.09,
+                  "end": 15.67
+                },
+                {
+                  "fr": "– Vous ne pouvez pas prendre votre chien.",
+                  "zh": "",
+                  "start": 16.69,
+                  "end": 19.51
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer des interdictions",
+              "heading_zh": "表达禁令",
+              "lines": [
+                {
+                  "fr": "– Il est interdit de fumer.",
+                  "zh": "",
+                  "start": 24.65,
+                  "end": 26.89
+                },
+                {
+                  "fr": "– On ne peut pas téléphoner dans l'avion.",
+                  "zh": "",
+                  "start": 28.11,
+                  "end": 31.11
+                },
+                {
+                  "fr": "– Ce n'est pas possible.",
+                  "zh": "",
+                  "start": 32.37,
+                  "end": 34.41
+                },
+                {
+                  "fr": "– Ne fumez pas !",
+                  "zh": "",
+                  "start": 35.73,
+                  "end": 37.47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Et ici ?\nIndiquez ce qu'on peut faire ou ne pas faire dans les lieux suivants.",
+              "zh": "这里呢？\n说出在以下地点，什么是可以做的，什么是被禁止的。",
+              "subitems": [
+                "1 Au cinéma.",
+                "2 Dans la salle de classe.",
+                "3 Au restaurant."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Qu'est-ce qui est permis ?\nObservez les dessins. Demandez à votre voisin(e) ce qu'on peut faire ou ne pas faire. Plusieurs réponses sont possibles.\nExemple : Est-ce qu'on peut entrer ?\n→ Non, on ne peut pas entrer/il est interdit d'entrer/il n'est pas permis d'entrer ici./N'entrez pas.",
+              "zh": "什么是可以做的？\n观察图片。问邻座同学什么可以做，什么不可以做。可能有多种回答。",
+              "subitems": [
+                "1 [图1：香烟上画红叉]",
+                "2 [图2：拴绳的狗上画红叉]",
+                "3 [图3：蓝色弯曲箭头上画红叉]",
+                "4 [图4：手机上画红叉]",
+                "5 [图5：交通信号灯与行人通行标志]"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Qu'est-ce qu'ils disent ?\nComplétez les phrases avec moi, toi, lui, nous, vous ou leur.",
+              "zh": "他们说了什么？\n用 moi, toi, lui, nous, vous 和 leur 把句子补充完整。",
+              "subitems": [
+                "1 Patrick, dites-... l'heure du rendez-vous avec M. Chen, s'il vous plaît.",
+                "2 Non, tu n'es pas bien dans ce pull ! Prends-... une autre couleur !",
+                "3 Lucie ! Anna ! Voilà 20 €. Allez, achetez-... un CD.",
+                "4 Sophie arrive ! Montre-... tes photos d'Espagne.",
+                "5 Non, nous ne prenons pas le métro. Appelez-... un taxi.",
+                "6 Ils aiment bien la cuisine italienne : faites-... des pâtes."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 115,
+      "pdf_page": 123,
+      "label": "P.115 · 交际 / 发音 / 对话译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Communiquez",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "6",
+              "fr": "Au régime\nVous allez chez votre médecin. Il/Elle vous indique ce que vous pouvez ou ne pouvez pas manger et ce que vous pouvez faire (aller au travail à pied, faire du sport, etc.). Jouez la scène avec votre voisin(e).",
+              "zh": "特定食谱\n你去看医生。他（她）告诉你该吃和不该吃的食物，以及你可以做的事情（步行去上班，做运动等）。与邻座同学表演该场景。",
+              "subitems": [
+                "CHOLESTÉROL (绿灯 ✓)：le poisson / les pâtes / les légumes / les fruits",
+                "CHOLESTÉROL (红灯 ✓)：le beurre / les pommes de terre / le chocolat / l'alcool"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L21_p115_1.jpg",
+              "caption": "胆固醇饮食红绿灯指导卡（CHOLESTÉROL）"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "补充词汇",
+          "items": [
+            {
+              "id": "L21_V15",
+              "word": "cholestérol",
+              "speak": "cholestérol",
+              "pos": "n.m.",
+              "zh": "胆固醇",
+              "start": null,
+              "end": null
+            }
+          ],
+          "audio_file": "Lecon 21 Vocabulaire.mp3"
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Prononcez",
+          "title_zh": "发音",
+          "audio_files": [
+            "076.mp3"
+          ],
+          "paragraphs": [
+            "Opposer [ʃ] et [ʒ]  区别[ʃ]和[ʒ]",
+            "Dites si vous entendez [ʃ] ou [ʒ].  说出你听到的是[ʃ]还是[ʒ]。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Elle a le choix.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Ils sont chez eux.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "J(e) peux l(e) faire.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "J(e) veux partir.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "C'est léger.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "6",
+              "fr": "J(e) sais pas.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "7",
+              "fr": "Ce n'est pas la joie !",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "8",
+              "fr": "J(e) prends le train.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "021.mp3",
+      "label": "021 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "073.mp3",
+      "label": "073 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "074.mp3",
+      "label": "074 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "075.mp3",
+      "label": "075 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "076.mp3",
+      "label": "076 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 21 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 21 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 21 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "arrivée": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 2.38,
+      "end": 4.06,
+      "source": "vocab"
+    },
+    "chien": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 4.38,
+      "end": 7.56,
+      "source": "vocab"
+    },
+    "chienne": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 4.38,
+      "end": 7.56,
+      "source": "vocab"
+    },
+    "chocolat": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 8.38,
+      "end": 9.96,
+      "source": "vocab"
+    },
+    "classe": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 10.38,
+      "end": 11.92,
+      "source": "vocab"
+    },
+    "donner": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 12.38,
+      "end": 14.18,
+      "source": "vocab"
+    },
+    "excuser": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 13.94,
+      "end": 16.8,
+      "source": "vocab"
+    },
+    "interdite": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 18.3,
+      "end": 22.4,
+      "source": "vocab"
+    },
+    "interdit": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 18.3,
+      "end": 22.4,
+      "source": "vocab"
+    },
+    "importante": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 22.16,
+      "end": 26.42,
+      "source": "vocab"
+    },
+    "important": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 22.16,
+      "end": 26.42,
+      "source": "vocab"
+    },
+    "médecin": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 26.18,
+      "end": 28.68,
+      "source": "vocab"
+    },
+    "permise": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 28.44,
+      "end": 32.16,
+      "source": "vocab"
+    },
+    "permis": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 28.44,
+      "end": 32.16,
+      "source": "vocab"
+    },
+    "place": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 32.44,
+      "end": 34.22,
+      "source": "vocab"
+    },
+    "portable": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 33.98,
+      "end": 36.74,
+      "source": "vocab"
+    },
+    "pouvoir": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 39.86,
+      "end": 40.8,
+      "source": "vocab"
+    },
+    "voiture": {
+      "track": "Lecon 21 Vocabulaire.mp3",
+      "start": 42.16,
+      "end": 43.1,
+      "source": "vocab"
+    }
+  }
+}

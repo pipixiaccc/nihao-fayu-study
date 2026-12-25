@@ -1,0 +1,229 @@
+{
+  "lesson_id": "L01",
+  "lesson_code": "Leçon 1",
+  "title_fr": "Bienvenue !",
+  "title_zh": "欢迎！",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "称谓礼仪 · tu 与 vous",
+      "prompt": "Vous rencontrez M. Doucet pour la première fois. Quelle formulation respecte le mieux les règles de politesse (tu / vous) ?",
+      "prompt_zh": "",
+      "options": [
+        "Bonjour, monsieur. Vous êtes français ?",
+        "Bonjour, monsieur. Tu es français ?",
+        "Bonjour, Yves. Vous êtes français ?",
+        "Bonjour, Doucet. Tu es français ?"
+      ],
+      "answer": 0,
+      "explanation": "正式场合或初次见面时，应使用尊称 vous，并搭配称谓 monsieur / madame（有时带姓氏）；直呼名字（如 Yves、Alice）则通常搭配 tu，两者不可混用（如 Bonjour, Alice. Vous êtes française ? 不符合法语礼仪）。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "knowledge_point": "语法 · 动词 être 变位（vous）",
+      "prompt": "– Vous ___ italien ? – Non, je suis français. (verbe être au présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：suis",
+      "acceptable_answers": [
+        "êtes"
+      ],
+      "answer": "êtes",
+      "explanation": "动词 être（是）的直陈式现在时变位为：je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont。主语为 vous 时必须写作 êtes，切记字母 e 上方的长音符（ê）。发音提醒：vous êtes 必须联诵，读作 [vuzɛt]。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 · 动词 être 复数人称变位",
+      "prompt": "Choisissez la série où le verbe « être » au présent est correctement conjugué au pluriel.",
+      "prompt_zh": "",
+      "options": [
+        "nous êtes / ils sommes",
+        "nous sommes / ils sont",
+        "nous sont / ils sommes",
+        "nous est / ils êtes"
+      ],
+      "answer": 1,
+      "explanation": "动词 être 的复数人称变位为：nous sommes（第一人称复数）、vous êtes（第二人称复数）、ils/elles sont（第三人称复数）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法 · 代动词 s'appeler 变位（vous）",
+      "prompt": "– Vous vous ___ comment ? – Je m'appelle Nicole Falco. (verbe s'appeler au présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：appelle",
+      "acceptable_answers": [
+        "appelez"
+      ],
+      "answer": "appelez",
+      "explanation": "代动词 s'appeler 的现在时变位为：je m'appelle, tu t'appelles, il/elle s'appelle, nous nous appelons, vous vous appelez, ils/elles s'appellent。注意：nous 和 vous 变位时只写一个 l（appelons / appelez），其余人称双写 l。发音提醒：vous vous appelez 读作 [vu vuzaple]（联诵），je m'appelle 读作 [ʒə mapɛl]。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 · 代动词 s'appeler 人称与自反代词配合",
+      "prompt": "Quelle phrase avec le verbe « s'appeler » est grammaticalement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Tu s'appelles Giacomo ?",
+        "Elle s'appelles Nicole.",
+        "Il s'appelle Aldo.",
+        "Je s'appelle Yves."
+      ],
+      "answer": 2,
+      "explanation": "代动词 s'appeler 的自反代词和词尾必须随主语变化：je m'appelle、tu t'appelles、il/elle s'appelle。Tu s'appelles 与 Je s'appelle 自反代词错误，Elle s'appelles 第三人称单数多写了词尾 s（应为 Elle s'appelle）。只有 Il s'appelle Aldo. 完全正确。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 · 阴阳性配合与国籍词大小写",
+      "prompt": "Quelle phrase respecte l'accord en genre et l'usage de la majuscule pour la nationalité ?",
+      "prompt_zh": "",
+      "options": [
+        "C'est une Française.",
+        "C'est un Française.",
+        "C'est une française.",
+        "Alice est français."
+      ],
+      "answer": 0,
+      "explanation": "表示“某国人”并带冠词作专有名词使用时，首字母必须大写，且冠词与名词须保持阴阳性一致：C'est une Française.（这是一个法国女人），故 C'est une française. 首字母未大写、C'est un Française. 冠词阴阳性错误。而作表语形容词时首字母小写且需配合主语阴阳性，应为 Alice est française.。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 · 一般疑问句的三种形式",
+      "prompt": "Pour transformer « Vous êtes italien. » en question, quelle forme est INCORRECTE ?",
+      "prompt_zh": "",
+      "options": [
+        "Vous êtes italien ?",
+        "Est-ce que vous êtes italien ?",
+        "Êtes-vous italien ?",
+        "Est-ce que êtes-vous italien ?"
+      ],
+      "answer": 3,
+      "explanation": "法语一般疑问句有三种基本形式：1）陈述句加问号且句末升调（口语：Vous êtes italien ?）；2）Est-ce que + 陈述句（口语/书面语：Est-ce que vous êtes italien ?）；3）谓语动词 + 连字符 + 主语代词（书面语：Êtes-vous italien ?）。使用 Est-ce que 后不可再进行主谓倒装。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法 · 疑问词 qui 及复数答法",
+      "prompt": "Vous montrez deux camarades, Aldo et Giacomo, et vous demandez qui ils sont. Quel dialogue est correct ?",
+      "prompt_zh": "",
+      "options": [
+        "– Qui est-ce ? – Ce sont Aldo et Giacomo.",
+        "– Qui sont-ce ? – Ce sont Aldo et Giacomo.",
+        "– Qui est-ce ? – Il est Aldo et Giacomo.",
+        "– Qui êtes-vous ? – Ce sont Aldo et Giacomo."
+      ],
+      "answer": 0,
+      "explanation": "提问“这是谁？”时，Qui est-ce ?（读作 [ki ɛs]）中的动词 être 永远使用第三人称单数 est-ce，即使对象是复数；而回答包含多个人时，用 Ce sont...（Ce sont Aldo et Giacomo.）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "词汇与交际 · 姓名与家庭称谓",
+      "prompt": "Lisez cette présentation : « Bonjour, je m'appelle Yves Doucet. Voici ma femme, Alice. » Quelle affirmation est vraie ?",
+      "prompt_zh": "",
+      "options": [
+        "Yves est son nom de famille et Doucet est son prénom.",
+        "Doucet est son nom de famille et Yves est son prénom.",
+        "Alice est son mari.",
+        "Yves est la femme d'Alice."
+      ],
+      "answer": 1,
+      "explanation": "法语姓名习惯“名在前、姓在后”：prénom 指名字（Yves），nom 指姓氏（Doucet）。voici 意为“这是”，ma femme 意为“我的妻子”，mon mari 意为“我的丈夫”。发音提醒：femme 读作 [fam]（字母 e 在此处发 [a]，不要读成 [fɛm]）。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 阳性和阴性",
+      "prompt": "Écoutez l'audio. La personne décrite est-elle un homme (masculin) ou une femme (féminin) ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "013.mp3",
+        "start": 32.6,
+        "end": 34.5
+      },
+      "transcript": "Tu es française.",
+      "options": [
+        "Un homme (masculin)",
+        "Une femme (féminin)"
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “Tu es française.”（你是法国人）。虽然主语 tu 不分男女，但阴性形容词 française 词尾发出了清晰的 /z/ 音（[fʁɑ̃sɛz]），而阳性 français 结尾的 s 不发音（[fʁɑ̃sɛ]），因此主语是女性（阴性）。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 肯定句与疑问句语调",
+      "prompt": "Écoutez l'audio. Selon l'intonation, s'agit-il d'une phrase affirmative ou d'une question ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "014.mp3",
+        "start": 30.8,
+        "end": 33.2
+      },
+      "transcript": "Alberto est italien ?",
+      "options": [
+        "Une phrase affirmative (intonation descendante)",
+        "Une question (intonation montante)"
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “Alberto est italien ?”（阿尔贝托是意大利人吗？）。句末 italien 语调明显上扬，这是法语口语中最常用的升调一般疑问句。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 对话身份与国籍",
+      "prompt": "Écoutez le dialogue. Quelle est la nationalité d'Aldo et de Nicole ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "011.mp3",
+        "start": 20.7,
+        "end": 35.0
+      },
+      "transcript": "– Qui est-ce ? – C'est Aldo. Aldo Falco. – Aldo ? Il est italien ? – Oui, et elle, c'est Nicole, elle est française.",
+      "options": [
+        "Aldo est italien et Nicole est française.",
+        "Aldo est français et Nicole est italienne.",
+        "Aldo et Nicole sont tous les deux italiens.",
+        "Aldo et Nicole sont tous les deux français."
+      ],
+      "answer": 0,
+      "explanation": "对话中确认了 Aldo 的国籍（Il est italien ? – Oui.），随后用 et elle 引出 Nicole 并说明她是法国人（Et elle, c'est Nicole, elle est française.）。"
+    },
+    {
+      "id": "Q13",
+      "type": "choice",
+      "knowledge_point": "语法 · 主有形容词 mon 与 ma 的阴阳性配合",
+      "prompt": "Quelle phrase utilise correctement l'adjectif possessif « mon » ou « ma » ?",
+      "prompt_zh": "",
+      "options": [
+        "C'est ma mari, Aldo.",
+        "Voici mon femme, Alice.",
+        "Voici ma femme, Alice.",
+        "Ma prénom est Yves."
+      ],
+      "answer": 2,
+      "explanation": "法语主有形容词需与后面名词的阴阳性保持一致：mon [mɔ̃] 用于单数阳性名词前（如 mon mari [mɔ̃ maʁi] 我的丈夫、mon nom [mɔ̃ nɔ̃] 我的姓氏、mon prénom [mɔ̃ pʁenɔ̃] 我的名字）；ma [ma] 用于单数阴性名词前（如 ma femme [ma fam] 我的妻子）。"
+    },
+    {
+      "id": "Q14",
+      "type": "choice",
+      "knowledge_point": "语法 · 国籍形容词阴性变化（italien → italienne）",
+      "prompt": "Quelle phrase indique correctement la nationalité italienne de Carla (genre et majuscule) ?",
+      "prompt_zh": "",
+      "options": [
+        "Carla est italien.",
+        "Carla est italiene.",
+        "Carla est italienne.",
+        "Carla est une italienne."
+      ],
+      "answer": 2,
+      "explanation": "国籍形容词 italien [italjɛ̃] 变为阴性时需双写 n 再加 e，写作 italienne [italjɛn]（发音由鼻化元音 [ɛ̃] 变为清晰的 [ɛn]）。在 être 后直接作表语形容词时首字母小写（Carla est italienne.）；若前面带冠词作专有名词，首字母须大写（C'est une Italienne.）。"
+    }
+  ]
+}

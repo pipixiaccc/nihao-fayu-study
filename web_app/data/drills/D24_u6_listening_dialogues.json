@@ -1,0 +1,394 @@
+{
+  "id": "D24_u6_listening_dialogues",
+  "order": 24,
+  "category": "listening",
+  "unit": "Unité 6",
+  "title": "课外全新情景短对话 · TCF 盲听实战（Unité 6）",
+  "subtitle": "男女双人声自然对话 · 脱离课文死记硬背，专攻禁令规则、求职面试、送礼规划与职场建议",
+  "description": "10 段全新编排的 Unité 6 男女双人日常情景对话（6 道盲听理解 + 4 道听音关键空填空），涵盖火车车厢禁令、医生饮食建议、酒店接待员电话应聘、搬迁计划（futur proche）、生日礼物挑选以及面试准备细节，交卷后展开完整双人文本。",
+  "lesson_ids": [
+    "L21",
+    "L22",
+    "L23",
+    "L24"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "课外对话盲听 · 请求许可、拒绝禁令与替代场所 (dans la voiture)",
+      "prompt": "Écoutez le dialogue. Que veut faire la femme dans le train et que répond l'employé ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q01.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Excusez-moi, monsieur, est-ce que je peux téléphoner dans cette voiture ?"
+        ],
+        [
+          "M",
+          "Je suis désolé, madame, il est interdit d'utiliser votre portable ici. Il ne faut pas faire de bruit."
+        ],
+        [
+          "F",
+          "Où est-ce que je peux téléphoner, alors ? C'est très important !"
+        ],
+        [
+          "M",
+          "Vous pouvez aller entre les deux voitures. Là-bas, c'est permis."
+        ]
+      ],
+      "transcript": "👩 – Excusez-moi, monsieur, est-ce que je peux téléphoner dans cette voiture ?\n👨 – Je suis désolé, madame, il est interdit d'utiliser votre portable ici. Il ne faut pas faire de bruit.\n👩 – Où est-ce que je peux téléphoner, alors ? C'est très important !\n👨 – Vous pouvez aller entre les deux voitures. Là-bas, c'est permis.",
+      "explanation": "女乘客问能否在车厢里打电话（téléphoner dans cette voiture），男乘务员礼貌拒绝并告知车厢内禁止使用手机且不能制造噪音（il est interdit d'utiliser votre portable ici. Il ne faut pas faire de bruit.），同时告诉她可以去两节车厢之间（entre les deux voitures）拨打电话，那里是允许的（c'est permis）。",
+      "options": [
+        "Elle veut voyager avec son chien, et l'employé lui conseille d'aller au wagon-restaurant.",
+        "Elle veut téléphoner dans la voiture ; l'employé lui dit que le portable et le bruit sont interdits ici, mais qu'elle peut aller entre les deux voitures.",
+        "Elle veut fumer dans la voiture, et l'employé refuse en disant que c'est interdit dans tout le train.",
+        "Elle veut descendre pour téléphoner à l'aéroport, mais l'employé lui dit d'attendre l'arrivée."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q02",
+      "type": "listening",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "课外对话盲听 · 看医生饮食禁忌与生活运动建议 (Au régime)",
+      "prompt": "Écoutez le dialogue. Quels conseils le médecin donne-t-il à la femme pour son alimentation et le sport ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q02.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Docteur, avec mon problème de cholestérol, qu'est-ce que je peux manger ?"
+        ],
+        [
+          "M",
+          "Mangez du poisson, des légumes et des fruits. Mais ne mangez pas de beurre et ne buvez pas d'alcool !"
+        ],
+        [
+          "F",
+          "D'accord. Et qu'est-ce que je peux faire comme sport ?"
+        ],
+        [
+          "M",
+          "Allez au travail à pied et faites de la natation deux fois par semaine."
+        ]
+      ],
+      "transcript": "👩 – Docteur, avec mon problème de cholestérol, qu'est-ce que je peux manger ?\n👨 – Mangez du poisson, des légumes et des fruits. Mais ne mangez pas de beurre et ne buvez pas d'alcool !\n👩 – D'accord. Et qu'est-ce que je peux faire comme sport ?\n👨 – Allez au travail à pied et faites de la natation deux fois par semaine.",
+      "explanation": "女患者因胆固醇问题询问饮食（avec mon problème de cholestérol, qu'est-ce que je peux manger ?）。医生建议她吃鱼、蔬菜和水果（du poisson, des légumes et des fruits），忌食黄油和酒类（ne mangez pas de beurre et ne buvez pas d'alcool），并且步行上班（à pied）、每周游泳两次（de la natation deux fois par semaine）。",
+      "options": [
+        "Manger plus de beurre et de pommes de terre, moins de poisson et de légumes, et aller au travail en voiture.",
+        "Manger seulement des fruits sans poisson, boire un peu de vin blanc et jouer au tennis le week-end.",
+        "Manger du poisson, des légumes et des fruits, éviter le beurre et l'alcool, aller au travail à pied et nager deux fois par semaine.",
+        "Manger du beurre et du chocolat sans pâtes, et faire de la gymnastique une fois par semaine."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q03",
+      "type": "listening",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "课外对话盲听 · 招聘电话咨询、语言能力 (savoir) 与工作必须条件 (il faut)",
+      "prompt": "Écoutez le dialogue. Quelle information sur Julien et le poste de réceptionniste est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q03.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Bonjour, madame, je m'appelle Julien. Je téléphone pour votre petite annonce de réceptionniste. J'ai travaillé deux ans dans un hôtel à Marseille."
+        ],
+        [
+          "F",
+          "Très bien. Quelles langues parlez-vous ? Ici, l'anglais est indispensable et il faut parfois travailler le week-end."
+        ],
+        [
+          "M",
+          "Je sais parler anglais et italien, mais je ne sais pas parler espagnol. Et je peux travailler le samedi et le dimanche."
+        ],
+        [
+          "F",
+          "C'est parfait ! Est-ce que vous voulez venir pour un entretien jeudi matin ?"
+        ]
+      ],
+      "transcript": "👨 – Bonjour, madame, je m'appelle Julien. Je téléphone pour votre petite annonce de réceptionniste. J'ai travaillé deux ans dans un hôtel à Marseille.\n👩 – Très bien. Quelles langues parlez-vous ? Ici, l'anglais est indispensable et il faut parfois travailler le week-end.\n👨 – Je sais parler anglais et italien, mais je ne sais pas parler espagnol. Et je peux travailler le samedi et le dimanche.\n👩 – C'est parfait ! Est-ce que vous voulez venir pour un entretien jeudi matin ?",
+      "explanation": "男应聘者 Julien 在马赛的酒店工作过两年（deux ans dans un hôtel à Marseille），会讲英语和意大利语但不会西班牙语（je ne sais pas parler espagnol）；招聘方强调这里英语不可或缺且有时周末必须上班（l'anglais est indispensable et il faut parfois travailler le week-end），他表示周六日都可以上班，最终获邀周四上午来面试。",
+      "options": [
+        "Il a travaillé deux ans à Nice, il parle anglais et espagnol, mais il refuse de travailler le week-end.",
+        "Il a travaillé deux ans dans un hôtel à Marseille, il parle anglais et italien (pas espagnol), il accepte de travailler le week-end et il a un entretien jeudi matin.",
+        "Il n'a aucune expérience en hôtel, mais il parle couramment espagnol et italien ; l'espagnol est indispensable pour le poste.",
+        "Il a été serveur deux ans dans un restaurant à Marseille ; il ne parle pas anglais, mais il est libre le week-end."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q04",
+      "type": "listening",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "课外对话盲听 · 最近将来时 (futur proche)、时间介词 dans 与副代词 y",
+      "prompt": "Écoutez le dialogue. Quelle information sur le départ de Thomas à Bordeaux est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q04.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Thomas, tu pars bientôt à Bordeaux ?"
+        ],
+        [
+          "M",
+          "Oui, je vais quitter Paris dans deux semaines pour mon nouveau travail. Je vais y rester trois ans."
+        ],
+        [
+          "F",
+          "Et tu as déjà trouvé un appartement ?"
+        ],
+        [
+          "M",
+          "Non, pas encore ! Je vais prendre le train samedi matin pour visiter deux appartements près du centre."
+        ]
+      ],
+      "transcript": "👩 – Thomas, tu pars bientôt à Bordeaux ?\n👨 – Oui, je vais quitter Paris dans deux semaines pour mon nouveau travail. Je vais y rester trois ans.\n👩 – Et tu as déjà trouvé un appartement ?\n👨 – Non, pas encore ! Je vais prendre le train samedi matin pour visiter deux appartements près du centre.",
+      "explanation": "Thomas 说两周后离开巴黎去波尔多开始新工作，计划在那里待三年（Je vais y rester trois ans.）；他还没有找到公寓（Non, pas encore !），这周六早上将坐火车去市中心附近看两套公寓（visiter deux appartements près du centre）。",
+      "options": [
+        "Il a quitté Bordeaux pour Paris il y a deux ans et il a déjà acheté un appartement en centre-ville.",
+        "Il va prendre l'avion samedi prochain pour passer trois jours de vacances à Bordeaux, et il a déjà loué un logement.",
+        "Il va quitter Paris dans deux semaines pour travailler trois ans à Bordeaux ; il n'a pas encore d'appartement et va en visiter deux samedi matin en train.",
+        "Il va quitter Bordeaux en train dans deux jours pour retourner travailler trois ans à Paris."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q05",
+      "type": "listening",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "课外对话盲听 · 礼物提议与取舍 (pourquoi pas / COI lui / sur)",
+      "prompt": "Écoutez le dialogue. Pourquoi Claire et son ami trouvent-ils qu'un livre d'art sur la photo est une bonne idée de cadeau pour Paul ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q05.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Claire, c'est l'anniversaire de Paul samedi. Qu'est-ce qu'on lui offre ?"
+        ],
+        [
+          "F",
+          "Je ne sais pas quoi acheter. Tu connais bien ses goûts : qu'est-ce qu'il aime ?"
+        ],
+        [
+          "M",
+          "Il adore la musique classique et la photo. Pourquoi pas un livre d'art sur la photo ?"
+        ],
+        [
+          "F",
+          "Ah, bonne idée ! Ses parents lui achètent déjà un CD, donc un livre est une idée très originale."
+        ]
+      ],
+      "transcript": "👨 – Claire, c'est l'anniversaire de Paul samedi. Qu'est-ce qu'on lui offre ?\n👩 – Je ne sais pas quoi acheter. Tu connais bien ses goûts : qu'est-ce qu'il aime ?\n👨 – Il adore la musique classique et la photo. Pourquoi pas un livre d'art sur la photo ?\n👩 – Ah, bonne idée ! Ses parents lui achètent déjà un CD, donc un livre est une idée très originale.",
+      "explanation": "男方知道 Paul 很喜欢古典音乐和摄影（la musique classique et la photo），于是提议买一本摄影艺术书（un livre d'art sur la photo）；Claire 觉得是好主意，因为 Paul 的父母已经给他买唱片了（Ses parents lui achètent déjà un CD），所以送书不会重复且很有创意（très originale）。",
+      "options": [
+        "Parce que Paul part à la retraite samedi et qu'il aime seulement la peinture, pas la photo.",
+        "Parce que Paul adore la photo et que ses parents lui achètent déjà un CD, donc un livre est une idée originale.",
+        "Parce qu'ils savent que le directeur va acheter un CD et ils ne veulent offrir ni fleurs ni livre.",
+        "Parce qu'ils ne savent pas quoi acheter et veulent offrir ce livre aux parents de Paul."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q06",
+      "type": "listening",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "课外对话盲听 · 面试准备与现场注意事项 (rechercher / avec)",
+      "prompt": "Écoutez le dialogue. Quels conseils Lucas donne-t-il à son amie pour son entretien de demain ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q06.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Lucas, j'ai un entretien très important demain matin dans une grande entreprise."
+        ],
+        [
+          "M",
+          "Tu as déjà recherché des informations sur cette entreprise ?"
+        ],
+        [
+          "F",
+          "Oui, bien sûr ! Et demain, je vais arriver à l'heure, je vais rester calme et souriante."
+        ],
+        [
+          "M",
+          "Parfait ! Écoute avec attention, réponds avec des phrases courtes et ne parle pas de ta vie privée."
+        ]
+      ],
+      "transcript": "👩 – Lucas, j'ai un entretien très important demain matin dans une grande entreprise.\n👨 – Tu as déjà recherché des informations sur cette entreprise ?\n👩 – Oui, bien sûr ! Et demain, je vais arriver à l'heure, je vais rester calme et souriante.\n👨 – Parfait ! Écoute avec attention, réponds avec des phrases courtes et ne parle pas de ta vie privée.",
+      "explanation": "注意区分谁说了什么！女士自己已经查了公司信息（Oui, bien sûr !）并打算准时到场、保持冷静微笑；而**男方（Lucas）**在最后一句话提出的具体建议是：认真倾听（Écoute avec attention）、用简短的句子回答（réponds avec des phrases courtes），以及不要谈论私生活（ne parle pas de ta vie privée）。",
+      "options": [
+        "De ne pas chercher d'informations sur l'entreprise et de parler librement avec un langage familier.",
+        "De parler surtout de sa famille et de ses problèmes personnels avec de longues phrases.",
+        "D'écouter avec attention, de répondre avec des phrases courtes et de ne pas parler de sa vie privée.",
+        "De ne pas poser de questions pendant l'entretien et de faire attention seulement à ses vêtements et à sa coiffure."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "课外对话听写 · 听出动词 pouvoir 复数变位 (ils peuvent)",
+      "prompt": "– Mes parents arrivent à l'aéroport à 18 heures, mais je travaille encore. – Pas de problème ! Ils ___ prendre un taxi pour venir chez nous. – Oui, c'est vrai, je vais leur téléphoner maintenant.",
+      "prompt_zh": "听对话，填入男声第二句中动词 pouvoir 的第三人称复数变位（注意听出词尾的 [v] 音）",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q07.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Mes parents arrivent à l'aéroport à 18 heures, mais je travaille encore."
+        ],
+        [
+          "M",
+          "Pas de problème ! Ils peuvent prendre un taxi pour venir chez nous."
+        ],
+        [
+          "F",
+          "Oui, c'est vrai, je vais leur téléphoner maintenant."
+        ]
+      ],
+      "transcript": "👩 – Mes parents arrivent à l'aéroport à 18 heures, mais je travaille encore.\n👨 – Pas de problème ! Ils peuvent prendre un taxi pour venir chez nous.\n👩 – Oui, c'est vrai, je vais leur téléphoner maintenant.",
+      "explanation": "男声说 “Ils peuvent prendre un taxi pour venir chez nous.” [il pœv pʁɑ̃dʁ œ̃ taksi]。听到 [pœv] 清晰的词尾浊擦音 [v]，对应 pouvoir 的第三人称复数 peuvent；同时注意女声结尾的 je vais leur téléphoner（最近将来时中 COI 代词 leur 置于不定式 téléphoner 前）。",
+      "placeholder": "输入听到的动词变位",
+      "acceptable_answers": [
+        "peuvent"
+      ],
+      "answer": "peuvent"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "课外对话听写 · 听出 vouloir 礼貌条件式变位 (je voudrais)",
+      "prompt": "– Bonjour, madame. Je ___ réserver une chambre pour deux personnes, s'il vous plaît. – Bien sûr, monsieur. Vous arrivez quand ? – Vendredi soir, et nous partons dimanche matin.",
+      "prompt_zh": "听对话，填入男声第一句中表示礼貌请求的动词（vouloir 的条件式现在时）",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q08.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Bonjour, madame. Je voudrais réserver une chambre pour deux personnes, s'il vous plaît."
+        ],
+        [
+          "F",
+          "Bien sûr, monsieur. Vous arrivez quand ?"
+        ],
+        [
+          "M",
+          "Vendredi soir, et nous partons dimanche matin."
+        ]
+      ],
+      "transcript": "👨 – Bonjour, madame. Je voudrais réserver une chambre pour deux personnes, s'il vous plaît.\n👩 – Bien sûr, monsieur. Vous arrivez quand ?\n👨 – Vendredi soir, et nous partons dimanche matin.",
+      "explanation": "男声第一句为 “Bonjour, madame. Je voudrais réserver une chambre pour deux personnes, s'il vous plaît.”。听到 [ʒə vudʁɛ]，即 Leçon 22 重点学习的礼貌请求形式 voudrais（注意词尾 -s 不发音）。",
+      "placeholder": "输入听到的法语动词",
+      "acceptable_answers": [
+        "voudrais"
+      ],
+      "answer": "voudrais"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "课外对话听写 · 听辨指人直接宾语代词 COD (la)",
+      "prompt": "– Tu connais bien la nouvelle collègue, Sophie ? – Oui, je ___ connais bien. Elle est très dynamique et souriante. – Et elle part déjà ? – Non, elle reste dans notre entreprise.",
+      "prompt_zh": "听对话，填入男声回答中指代 Sophie 的直接宾语人称代词（区分 COD 与 COI）",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q09.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Tu connais bien la nouvelle collègue, Sophie ?"
+        ],
+        [
+          "M",
+          "Oui, je la connais bien. Elle est très dynamique et souriante."
+        ],
+        [
+          "F",
+          "Et elle part déjà ?"
+        ],
+        [
+          "M",
+          "Non, elle reste dans notre entreprise."
+        ]
+      ],
+      "transcript": "👩 – Tu connais bien la nouvelle collègue, Sophie ?\n👨 – Oui, je la connais bien. Elle est très dynamique et souriante.\n👩 – Et elle part déjà ?\n👨 – Non, elle reste dans notre entreprise.",
+      "explanation": "男声回答 “Oui, je la connais bien.” [wi, ʒə la kɔnɛ bjɛ̃]。因为动词 connaître 直接及物（不带介词 à），所以代替阴性单数 Sophie 必须使用直接宾语人称代词 la，绝不能混用间接宾语代词 lui。",
+      "placeholder": "输入听到的法语代词",
+      "acceptable_answers": [
+        "la"
+      ],
+      "answer": "la"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "课外对话听写 · 听辨 faire 的 vous 命令式与连音 (faites attention)",
+      "prompt": "– Paul et Julie, ___ attention à vos vêtements et arrivez à l'heure demain ! – Oui, madame ! Nous allons aussi poser des questions sur l'entreprise.",
+      "prompt_zh": "听对话，填入女声第一句中动词 faire 对 vous 的命令式形式（注意与 attention 连音读作 [fɛt‿atɑ̃sjɔ̃]）",
+      "audio": {
+        "source": "drill",
+        "file": "D24_Q10.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Paul et Julie, faites attention à vos vêtements et arrivez à l'heure demain !"
+        ],
+        [
+          "M",
+          "Oui, madame ! Nous allons aussi poser des questions sur l'entreprise."
+        ]
+      ],
+      "transcript": "👩 – Paul et Julie, faites attention à vos vêtements et arrivez à l'heure demain !\n👨 – Oui, madame ! Nous allons aussi poser des questions sur l'entreprise.",
+      "explanation": "女声说 “Paul et Julie, faites attention à vos vêtements et arrivez à l'heure demain !”。听到清晰的连音（enchaînement）[fɛt‿atɑ̃sjɔ̃]：faire 对 vous 的命令式为不规则的 faites [fɛt]（词尾 [t] 本身发音并在 attention 前连音，绝非 *faisez）。",
+      "placeholder": "输入听到的命令式动词",
+      "acceptable_answers": [
+        "faites"
+      ],
+      "answer": "faites"
+    }
+  ]
+}

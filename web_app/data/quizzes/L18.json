@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L18",
+  "lesson_code": "Leçon 18",
+  "title_fr": "Il est comment ?",
+  "title_zh": "它是什么样的？",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · 《Il est comment ?》前半段对话、滑雪购物与 P.99 短信判断（Dialogue 1 & Découvrez 1）",
+      "prompt": "À propos du message de Fabien et de ses achats pour le ski, quelle affirmation est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "C'est une carte postale adressée à sa sœur Clara ; il a acheté des chaussures de ski et un manteau, et le message précise qu'il a déjeuné dans un bon restaurant (vrai).",
+        "C'est un SMS envoyé à une amie (Clara) : il a acheté des vêtements et part ce week-end faire du ski à Val d'Isère (vrai), mais le message ne dit pas s'il a déjeuné dans un bon restaurant (on ne sait pas) ; hier, il a fait les magasins et a acheté des chaussures de ski et un beau pull très chaud.",
+        "C'est un e-mail ; Fabien part samedi faire du ski à Lyon, ses chaussures de ski ont coûté très cher, et son nouveau pull est joli mais pas chaud.",
+        "C'est un SMS envoyé à un ami nommé Clara (faux) ; Fabien n'est pas allé faire les magasins hier, il a commandé un pantalon et une robe sur Internet."
+      ],
+      "answer": 1,
+      "explanation": "逐一核对 P.98 对话前半段与 P.99《初识 1》：1）体裁与信息判断：右图手机界面为一条短信（un sms [œ̃ ɛsɛmɛs]），法比安发给女性朋友 Clara（a 句 vrai），买了鞋子与套头衫（b 句 vrai，属于衣物 vêtements），周日去阿尔卑斯山（les Alpes）滑雪（d 句 vrai）；而 c 句“Il a déjeuné dans un bon restaurant.”短信只字未提，应判为 on ne sait pas（且 P.98 对话中也明确是吃晚饭 j'ai dîné，而非午饭 déjeuné）；2）P.98 对话前半段：法比安说昨天去逛了商店（j'ai fait les magasins），因为周日要去 Val d'Isère 滑雪；他买了滑雪鞋（des chaussures de ski [de ʃosyʁ də ski]），朋友夸“Elles sont très jolies !”，他又顺带买了一件套头衫（un pull [œ̃ pyl]），朋友赞“c'est un beau pull !”，法比安补充“Il est très chaud. [il ɛ tʁɛ ʃo]”。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · faire les magasins、Val d'Isère、c'est tout、tiens/tenez、à côté de chez moi 与 toute la journée（Notes 1–6）",
+      "prompt": "Quelle série d'explications sur les expressions et le vocabulaire de la leçon est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "On dit « faire des magasins » au sens général et « Nous avons fait sept les magasins » ; « c'est tout » signifie « tout est très cher » ; on écrit « la toute journée ».",
+        "« Tiens » et « tenez » viennent du verbe « être » et servent uniquement à dire au revoir ; Val d'Isère est une station balnéaire de Normandie ; « à côté de chez moi » signifie « loin de chez moi ».",
+        "« Faire les magasins » s'emploie au sens général et un nombre remplace « les » (« Nous avons fait sept magasins ce matin. ») ; Val d'Isère est une célèbre station de ski de Savoie ; « c'est tout » sert à rester modeste après un compliment ; « tiens / tenez » (de « tenir ») peut exprimer l'offre, l'interpellation ou la surprise ; « à côté de chez moi » signifie « tout près de chez moi » ; dans « toute la journée », « toute » se place avant « la ».",
+        "On peut omettre l'article dans « faire magasins » ; l'adjectif « tout » est invariable (« tout la journée ») ; « Tiens ! C'est Paul ! » signifie « Attrape Paul ! »."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.98 Notes 1–6：1）Note 1：faire les magasins [fɛʁ le maɡazɛ̃] 表泛指“逛商店”；指明具体商店数目时，用基数词直接替换 les（Nous avons fait sept magasins ce matin.）；2）Note 2：Val d'Isère [val dizɛʁ] 为法国罗纳-阿尔卑斯大区萨瓦省（la Savoie）的知名滑雪度假胜地（station de ski）；3）Note 3：c'est tout [sɛ tu]（末 t 不发音）在回应他人夸奖时表示“如此而已，没什么特别的”；4）Note 4：tiens [tjɛ̃] / tenez [təne] 原为 tenir [təniʁ] 的第二人称变位，单独作语气词有三大功能：递物“喏，拿着”、唤起注意“喂，噢”、惊叹“啊，瞧”；5）Note 5：à côté de chez moi [a kote də ʃe mwa]“在我家旁边”；6）Note 6：toute [tut]（词末 t 须发音）修饰阴性单数名词 journée，且一般置于定冠词或主有形容词等限定词之前（toute la journée [tut la ʒuʁne]）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 · 复合过去时（1）构成、否定句 ne... pas 位置与副词位置（Grammaire 1 & TIPS）",
+      "prompt": "Quelle série de phrases et de règles sur le passé composé avec « avoir » (négation et place de l'adverbe) est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le passé composé se forme avec l'auxiliaire « avoir » au présent + participe passé ; « ne ... pas » encadre l'auxiliaire (« Ils n'ont pas parlé. / Je n'ai pas pris de dessert. ») ; les adverbes courts comme « aussi », « toujours », « beaucoup », « trop » et « bien » se placent entre l'auxiliaire et le participe passé (« J'ai beaucoup travaillé ce week-end. / Tu as bien mangé ? / J'ai aussi pris un pull. »).",
+        "À la forme négative, « ne ... pas » se place après le participe passé (« Ils ont ne parlé pas. / Je n'ai pris pas de dessert. ») et « beaucoup » se met après le participe passé (« J'ai travaillé beaucoup ce week-end. »).",
+        "À la forme négative, on conserve l'article partitif (« Je n'ai pas pris du dessert. ») et les adverbes « bien » et « aussi » se placent après le participe passé (« Tu as mangé bien ? / J'ai pris aussi un pull. »).",
+        "Au passé composé, le verbe qui suit « avoir » reste à l'infinitif : « Ils n'ont pas parler. / J'ai beaucoup travailler. / Tu as bien manger ? »."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.99 语法 1 三大核心规则：1）构成：助动词 avoir（直陈式现在时：ai, as, a, avons, avez, ont）+ 过去分词（participe passé）；2）否定语序：ne [nə]（元音前省音为 n'）与 pas [pa] 必须夹住“助动词”，过去分词紧跟在 pas 之后（Ils n'ont pas parlé. / Je n'ai pas pris de dessert.，注意第 17 课所学的否定句零数量用 de 代替 du/des 在复合过去时中同样生效）；3）P.99 TIPS 副词位置：aussi（也）、toujours（总是）、beaucoup（很多）、trop（太）、bien（好）等修饰动词的常用短副词，必须夹在“助动词与过去分词之间”（J'ai beaucoup travaillé ce week-end. / Tu as bien mangé ? [ty a bjɛ̃ mɑ̃ʒe] / J'ai aussi pris un pull.），切忌放在过去分词之后或直接把过去分词误写成不定式 -er。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法与变位 · 不规则动词 avoir 的过去分词 eu [y]（Grammaire 2）",
+      "prompt": "Hier, tu as ___ un beau cadeau ? (avoir, participe passé)",
+      "prompt_zh": "",
+      "placeholder": "例如：été",
+      "acceptable_answers": [
+        "eu"
+      ],
+      "answer": "eu",
+      "explanation": "不规则动词 avoir [avwaʁ] 的过去分词为 eu，它是法语中最容易读错的过去分词之一：拼写虽为字母组合 eu，但读音既不是 *[ø] 也不是 *[œ]，而是圆唇前高元音 [y]（例如：tu as eu [ty a y]、j'ai eu [ʒe y]）。本句意为“昨天你收到（得到）了一件漂亮的礼物吗？”。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法与变位 · 第一/二组规则动词（含 aller）及非 -u 组不规则过去分词（Grammaire 2）",
+      "prompt": "Quelle liste de participes passés (verbes en -er, -ir et verbes irréguliers) est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "dîner -> dîner, manger -> mangé, aller -> allu ; finir -> fini, choisir -> choisi ; faire -> faisé, prendre -> prendu.",
+        "dîner -> dîné, acheter -> acheté, aller -> allé ; finir -> finit, choisir -> choisit ; dormir -> dormu, sortir -> sortu, être -> êté, faire -> faite.",
+        "dîner -> dîné [dine], manger -> mangé [mɑ̃ʒe], acheter -> acheté [aʃte], aller -> allé [ale] ; finir -> fini [fini], choisir -> choisi [ʃwazi] ; être -> été [ete], faire -> fait [fɛ], dormir -> dormi [dɔʁmi], sortir -> sorti [sɔʁti], prendre -> pris [pʁi].",
+        "manger -> mangé, aller -> allé ; finir -> finé, choisir -> choisé ; être -> étré, faire -> fait, dormir -> dormi, sortir -> sorti, prendre -> prendi."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.99–100 过去分词构成：1）第一组规则动词（-er）：去词尾 -er 加 -é，读作 [e]（dîné [dine]、mangé [mɑ̃ʒe]、acheté [aʃte]；教材 P.99 特别指出 aller → allé [ale]）；2）第二组规则动词（-ir）：去词尾 -ir 加 -i，读作 [i]（fini [fini]、choisi [ʃwazi]，切勿误加 -t 或 -é）；3）本组不规则过去分词：être → été [ete]、faire → fait [fɛ]（词末 t 不发音）、dormir → dormi [dɔʁmi]、sortir → sorti [sɔʁti]、prendre → pris [pʁi]（词尾 -is，末 s 不发音）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法与练习 · -u 组不规则过去分词（avoir / boire / lire / vendre / voir / vivre）与短文转过去时（Grammaire 2 & Entraînez-vous 3）",
+      "prompt": "Quelle option donne tous les bons participes passés en « -u » et la bonne transposition au passé composé du texte commençant par « Hier » ?",
+      "prompt_zh": "",
+      "options": [
+        "avoir -> eu, boire -> boivu, lire -> lisu, vendre -> vendu, voir -> vu, vivre -> vivu ; Hier, j'ai fait les courses... J'ai acheté un sac... Ensuite, j'ai déjeuné avec Anne. J'ai pris le train...",
+        "avoir -> avu, boire -> bu, lire -> lu, vendre -> vendeu, voir -> voiru, vivre -> vivé ; Hier, j'ai fais les courses... J'ai acheté un sac... J'ai prendu le train pour Lyon à 15 heures.",
+        "avoir -> eu [y], boire -> bu [by], lire -> lu [ly], vendre -> vendu [vɑ̃dy], voir -> vu [vy], vivre -> vécu [veky] ; Hier, j'acheté un sac... J'ai pris le train... Et le soir, j'ai dîner chez ma mère.",
+        "avoir -> eu [y], boire -> bu [by], lire -> lu [ly], vendre -> vendu [vɑ̃dy], voir -> vu [vy], vivre -> vécu [veky] ; Hier, j'ai fait les courses... J'ai acheté un sac pour Mathieu et un tee-shirt pour Alex. Ensuite, j'ai déjeuné avec Anne. J'ai pris le train pour Lyon à 15 heures. Et le soir, j'ai dîné chez ma mère."
+      ],
+      "answer": 3,
+      "explanation": "逐条核对 P.100 不规则 -u 组过去分词与练习 3.2 改写：1）六大高频 -u 过去分词（全部发前圆唇高元音 [y]）：avoir → eu [y]、boire → bu [by]、lire → lu [ly]、vendre → vendu [vɑ̃dy]、voir → vu [vy]、vivre → vécu [veky]（注意 vivre 词干特殊变化为 véc-，绝非 *vivu）；2）练习 3.2 复合过去时改写：所有句子均以第一人称 je + 助动词 ai 构成：je fais → j'ai fait [ʒe fɛ]、j'achète → j'ai acheté [ʒe aʃte]、je déjeune → j'ai déjeuné [ʒe deʒœne]、je prends → j'ai pris [ʒe pʁi]、je dîne → j'ai dîné [ʒe dine]。切记助动词 ai 绝不可省略，且过去分词必须与不定式 -er 区分拼写。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 · 形容词 beau 的性数配合（beau / bel / belle / beaux / belles）及复数前 des → de 规则（Grammaire 3）",
+      "prompt": "Quelle série sur l'accord de l'adjectif « beau » et l'article au pluriel est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Masculin singulier : un beau pull, un bel ami / un bel homme (devant voyelle ou h muet) ; féminin singulier : une belle maison / une belle fille ; masculin pluriel : de beaux vêtements / de beaux appartements / de beaux hôtels (liaison [z] devant voyelle ou h muet) ; féminin pluriel : de belles fleurs / de belles chaussures (« des » devient « de » devant un adjectif placé avant un nom pluriel).",
+        "Masculin singulier : un beau pull / un beau ami / un beau homme ; féminin singulier : une belle maison / une belle fille ; masculin pluriel : des beaux vêtements / des beaux hôtels ; féminin pluriel : des belles chaussures.",
+        "Masculin singulier : un belle homme / un bel pull ; féminin singulier : une bel maison / une belle fille ; masculin pluriel : de beaus appartements / de belles vêtements ; féminin pluriel : de belles fleurs / de belles chaussures.",
+        "Masculin singulier : un beau pull / un bel ami ; féminin singulier : une belle maison ; masculin pluriel : de bels hôtels / de bels appartements ; féminin pluriel : des belles fleurs (« des » ne change jamais)."
+      ],
+      "answer": 0,
+      "explanation": "全面掌握 P.100 形容词 beau 的配合铁律：1）单数：阳性辅音/嘘音 h 前用 beau [bo]（un beau pull）；阳性元音/哑音 h 前用 bel [bɛl]（un bel ami [œ̃ bɛl‿ami]、un bel homme [œ̃ bɛl‿ɔm]，连音自然）；阴性一律用 belle [bɛl]（une belle maison）；2）复数：阳性复数一律用 beaux [bo]（无 *bels 一词！但在元音或哑音 h 开头名词前须强制联诵 [z]：de beaux‿appartements [də boz‿apaʁtəmɑ̃]、de beaux‿hôtels [də boz‿otɛl]）；阴性复数一律用 belles [bɛl]（de belles fleurs、de belles chaussures）；3）前置冠词缩减规则：复数名词前若有前置品质形容词（如 beaux、belles），原复数不定冠词 des 必须变为 de（不可写作 *des beaux vêtements 或 *des belles chaussures）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法 · 形容词 beau 在哑音 h 开头阳性单数名词前的形式 bel（Grammaire 3）",
+      "prompt": "C'est un ___ homme ! (beau)",
+      "prompt_zh": "",
+      "placeholder": "例如：beau",
+      "acceptable_answers": [
+        "bel"
+      ],
+      "answer": "bel",
+      "explanation": "形容词 beau [bo] 修饰以元音或哑音 h 开头的阳性单数名词时，必须改用第二种阳性单数形式 bel [bɛl]，以便形成自然连音，即 un bel homme [œ̃ bɛl‿ɔm]（同理：un bel ami [œ̃ bɛl‿ami]）。注意 bel 虽然与阴性单数 belle 同音（均读 [bɛl]），但此处修饰的是阳性单数名词 homme，绝不可拼写为 *belle。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "学会说与练习 4–5 · 复述过去事件、表达观点看法及问答配对（Savoir dire & Entraînez-vous 4–5）",
+      "prompt": "Quelle série de phrases pour raconter des faits passés, donner son avis et associer questions et réponses est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "– J'ai fait les magasins. – Qu'est-ce que tu as acheter ? / Ce restaurant est très bien. La cuisine est bon. Tes chaussures sont très joli. / – Comment trouvez-vous mon tiramisu ? – Elle est excellente.",
+        "– J'ai fait les magasins. – Qu'est-ce que tu as acheté ? / Ce restaurant est très bien. La cuisine est bonne. C'est un beau pull. Tes chaussures sont très jolies. / « Qu'est-ce qu'elle a fait ? » -> « Elle a fait les magasins. » ; « Vous avez mangé au restaurant ? » -> « Non, nous avons mangé à la maison. » ; « Qu'est-ce qu'il a bu au restaurant ? » -> « Il a bu un café au restaurant. » / – Comment trouvez-vous mon tiramisu ? – Il est excellent !",
+        "« Qu'est-ce qu'elle a acheté ? » -> « Elle a fait les magasins. » ; « Où avez-vous mangé ? » -> « Non, nous avons mangé à la maison. » ; C'est une beau pull.",
+        "– J'ai fait les magasins. – Qu'est-ce que tu as faites ? / Tes chaussures est très jolies. La cuisine est bons. / « Qu'est-ce qu'il a mangé ? » -> « Il a bu un café au restaurant. »"
+      ],
+      "answer": 1,
+      "explanation": "逐条核对 P.100《Savoir dire》与练习 4–5：1）复述过去事件：J'ai fait les magasins. / Qu'est-ce que tu as acheté ?（[kɛskə ty a aʃte]，过去分词 acheté 不可误作不定式 *acheter）；2）表达观点评价：Ce restaurant est très bien.（[sə ʁɛstoʁɑ̃ ɛ tʁɛ bjɛ̃]）、La cuisine est bonne.（[la kɥizin ɛ bɔn]，cuisine 为阴性单数，形容词须作 bonne）、C'est un beau pull.、Tes chaussures sont très jolies.（[te ʃosyʁ sɔ̃ tʁɛ ʒɔli]，chaussures 为阴性复数，故主谓一致用 sont 且形容词作 jolies）；3）练习 4 问答逻辑：对动作提问用 Qu'est-ce qu'elle a fait ? / Qu'est-ce qu'il a bu ?；以 Oui / Non 开头的答句（如 Non, nous avons mangé à la maison.）必须对应一般疑问句（Vous avez mangé au restaurant ?），而不能对应特殊疑问句（*Où...）；4）练习 5：tiramisu [tiʁamisy] 为阳性单数名词，故用阳性代词 il 与形容词 excellent [ɛksɛlɑ̃]。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "语法 · 复数前置形容词前的冠词降格规则 des → de（Grammaire 3 · 请注意）",
+      "prompt": "Elle a acheté ___ belles chaussures de ski. (article indéfini)",
+      "prompt_zh": "",
+      "placeholder": "例如：des",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "explanation": "根据 P.100 语法 3《请注意》铁律：当品质形容词（如 belles、beaux、jolies、petits 等）位于复数名词之前时，该名词所带的不定冠词 des 必须变为 de（若形容词以元音或哑音 h 开头则省音为 d'）。因此“漂亮的滑雪鞋”必须写作 de belles chaussures [də bɛl ʃosyʁ]，切忌写作 *des belles chaussures。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · 本课词汇阴阳性、特殊复数及高频易错读音规则（Vocabulaire）",
+      "prompt": "Quelle série d'informations sur le genre, le pluriel et la prononciation du vocabulaire est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le pluriel de « cadeau » est « cadeaus » ; « dessert » se prononce [dezɛʁ] ; le « r » final de « hier » est muet ([jɛ]) ; « pâtes » est un nom masculin singulier (« un pâtes »).",
+        "« Pizza » est masculin (« un pizza »), « magasin » est féminin (« la magasin ») et se prononce [maɡasɛ̃] ; le féminin d'« inspecteur » est « inspecteuse » ; dans « c'est tout », on prononce le « t » final ([tut]).",
+        "Dans « chaud », le « d » final se prononce ([ʃod]) ; « seul » se prononce [søl] ; dans « excellent », « xc » se prononce [k] ; « ouais » appartient au registre très soutenu.",
+        "« Cadeau » [kado] (n. m.) fait « cadeaux » au pluriel ; « dessert » [desɛʁ] (n. m., « ss » = [s], « t » muet) ; « hier » [jɛʁ] (h muet, « r » prononcé) ; « inspecteur » / « inspectrice » ; « magasin » [maɡazɛ̃] (n. m., « s » = [z]) et « maison » [mɛzɔ̃] (n. f.) ; « pâtes » [pɑt] (n. f. pl.), « pizza » [pidza] (n. f.) ; « seul(e) » [sœl], « chaud » [ʃo] / « chaude » [ʃod], « excellent(e) » [ɛksɛlɑ̃ / ɛksɛlɑ̃t] ; « toute » [tut] dans « toute la journée », mais « tout » [tu] dans « c'est tout » ; « ouais » [wɛ] (familier) et « waouh » [wau]."
+      ],
+      "answer": 3,
+      "explanation": "全面核对 P.99《词汇表》五大高频考点：1）特殊复数：-eau 结尾的阳性名词 cadeau 复数加 -x 写作 cadeaux [kado]（同 beau → beaux）；2）清浊辅音与词末哑音：dessert [desɛʁ] 双写 ss 发清音 [s] 且末 t 不发音（注意勿与 désert [dezɛʁ] 沙漠混淆）；magasin [maɡazɛ̃] 与 maison [mɛzɔ̃] 的元音间单 s 均发浊音 [z]；chaud [ʃo] 末 d 不发音，变阴性 chaude [ʃod] 才读出 [d]；hier [jɛʁ] 词末 r 必须清晰发音；3）词性与阴性变化：pâtes [pɑt] 为阴性复数（des pâtes），pizza [pidza] 为阴性（une pizza），inspecteur [ɛ̃spɛktœʁ] 阴性作 inspectrice [ɛ̃spɛktʁis]；4）闭音节元音与 xc：seul(e) [sœl] 因词尾辅音 [l] 发音而发开音 [œ]；excellent [ɛksɛlɑ̃] 中 xc 在 e 前发 [ks]；5）tout(e) 区分：作形容词（toute la journée [tut la ʒuʁne]）时阴性 toute 发 [tut]；作中性泛指代词（c'est tout [sɛ tu]）时末 t 不发音。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音与交际 · 强调重音（l'accent d'insistance）音节定位与《L'alibi》不在场证明场景（Prononcez & Communiquez 7）",
+      "prompt": "Quelle analyse de l'accent d'insistance et de l'expression d'un alibi au passé est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Pour mettre en relief un mot important, l'accent d'insistance tombe sur sa première syllabe ou sur le mot mis en valeur : « ex-cel-len-te » (ex), « belle », « très », « soi-xan-te-douze » (soi), « en-core » (en), « i-ta-lien » (i) ; pour un alibi (« hier entre 17 heures et 21 heures »), on répond au passé composé : « À 17 heures, j'ai fait des courses. » et l'inspecteur demande : « Et qu'est-ce que vous avez acheté ? ».",
+        "L'accent d'insistance tombe toujours sur la toute dernière syllabe de la phrase (« journée », « robe », « beau », « euros ») ; pour indiquer une tranche horaire, on dit « hier de 17 heures et 21 heures ».",
+        "L'accent d'insistance tombe sur « lente » (ex-cel-len-te), « douze » (soi-xan-te-douze), « core » (en-core) et « lien » (i-ta-lien) ; pour interroger un suspect sur hier, on emploie le présent : « Qu'est-ce que vous faites hier entre 17 heures et 21 heures ? ».",
+        "Dans « C'est une belle robe ! », l'accent d'insistance tombe sur « C'est » ; dans « Le manteau noir est très beau ! », il tombe sur « Le » ; pour dire à quelle heure on a fait des courses, on dit « Dans 17 heures, j'ai fait des courses. »."
+      ],
+      "answer": 0,
+      "explanation": "逐条核对 P.101《Prononcez》与 P.100–101《Communiquez 7》：1）强调重音（l'accent d'insistance）：法语一般词重音在末尾，但若表达赞叹、惊讶或突出某个关键修饰词/限定信息，会在重要词的首音节（如 ex-cel-len-te 的 ex、soi-xan-te-douze 的 soi、en-core 的 en、i-ta-lien 的 i）或单音节强调词（belle、très）上加强读音；2）《L'alibi》情景交际：时间段用 entre ... et ...（entre 17 heures et 21 heures [ɑ̃tʁ disɛt‿œʁ e vɛ̃teyn‿œʁ]），提问昨天行为须用复合过去时（Qu'est-ce que vous avez fait hier... ?），说明具体时刻发生的动作使用 à + 时刻 + 复合过去时（À 17 heures, j'ai fait des courses.），不可误用 *dans 17 heures 或现在时 *faites hier。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 联诵、数字 72 与强调重音位置听辨（069.mp3 · Prononcez 3）",
+      "prompt": "Écoutez l'audio. Quelle phrase et quelle remarque sur la prononciation correspondent à l'enregistrement ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "069.mp3",
+        "start": 28.1,
+        "end": 31.25
+      },
+      "transcript": "Elles ont coûté soixante-douze euros !",
+      "options": [
+        "Elles ont coûté soixante-deux euros ! (62 €) — L'accent d'insistance tombe sur « deux ».",
+        "Elles ont coûté soixante-douze euros ! (72 €) — On fait la liaison « elles‿ont » ([ɛlzɔ̃]) et l'accent d'insistance tombe sur « soi » dans « soixante-douze ».",
+        "Elles ont coûté quatre-vingt-douze euros ! (92 €) — Il n'y a pas de liaison entre « elles » et « ont ».",
+        "Elle a coûté soixante-douze euros ! (72 €, au singulier) — L'accent d'insistance tombe sur « ros » dans « euros »."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “Elles ont coûté soixante-douze euros !” [ɛlzɔ̃ kute swasɑ̃t duz‿øʁo]（它们花了 72 欧元！）。三大听力辨音要点：1）复数主谓联诵：elles 与 ont 之间必须强制联诵读出 [z]（[ɛlzɔ̃]），借此直接听出主语是复数 elles（而非单数 elle a [ɛla]）；2）数字解码：soixante-douze [swasɑ̃t duz] = 60 + 12 = 72（注意字母 x 在 soixante 中发清音 [s]，douze 与 euros 发生连音 [duz‿øʁo]）；3）强调重音：句中明显加重了 soi-xan-te-douze 的首音节 soi，突出“竟然要七十二欧元”的感叹语气。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 《Il est comment ?》昨晚晚餐详情与两人对照（067.mp3 · Dialogue 1 后半段）",
+      "prompt": "Écoutez le dialogue. Quelle information sur la soirée d'hier est exacte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "067.mp3",
+        "start": 40.45,
+        "end": 63.6
+      },
+      "transcript": "– Et hier soir, qu'est-ce que tu as fait ? – J'ai dîné dans un petit restaurant italien à côté de chez moi, avec ma sœur. – Il est bien, ce restaurant ? – Très bien. Il est simple, mais la cuisine est bonne. Ma sœur a pris des pâtes et, moi, j'ai mangé une pizza. – Et pour le dessert ? – Nous n'avons pas pris de dessert. – Eh bien, moi, j'ai travaillé toute la journée et j'ai dîné seul !",
+      "options": [
+        "Fabien a dîné seul dans un restaurant français loin de chez lui, où il a pris des pâtes et un dessert ; son ami s'est reposé toute la journée.",
+        "Fabien et sa sœur ont tous les deux pris une pizza et un dessert dans un restaurant chic, mais la cuisine n'était pas bonne.",
+        "Fabien a dîné avec sa sœur dans un petit restaurant italien simple et bon près de chez lui : elle a pris des pâtes, lui une pizza, sans dessert ; son ami a travaillé toute la journée et a dîné seul.",
+        "Fabien a travaillé toute la journée et a dîné seul ; son ami a mangé une pizza et un dessert avec sa sœur dans un restaurant italien."
+      ],
+      "answer": 2,
+      "explanation": "录音逐句解码：1）地点与同伴：“J'ai dîné dans un petit restaurant italien à côté de chez moi, avec ma sœur.” [ʒe dine dɑ̃zœ̃ pəti ʁɛstoʁɑ̃ italjɛ̃ a kote də ʃe mwa avɛk ma sœʁ]（和妹妹/姐姐在自家旁的意大利小餐馆吃晚饭）；2）评价与点餐：“Il est simple, mais la cuisine est bonne. Ma sœur a pris des pâtes et, moi, j'ai mangé une pizza.”（餐馆简朴 simple [sɛ̃pl]，但菜肴好吃 la cuisine est bonne [la kɥizin ɛ bɔn]；妹妹/姐姐选了面条 des pâtes [de pɑt]，法比安吃了比萨饼 une pizza [yn pidza]）；3）甜点否定：“Nous n'avons pas pris de dessert.” [nu navɔ̃ pa pʁi də desɛʁ]（我们没要甜点）；4）朋友对照：“Eh bien, moi, j'ai travaillé toute la journée et j'ai dîné seul !” [e bjɛ̃ mwa ʒe tʁavaje tut la ʒuʁne e ʒe dine sœl]（我干了一整天活，还自己一个人吃的晚饭！）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 昨晚 20 点至 23 点行程核查（068.mp3 · Communiquez 6）",
+      "prompt": "Écoutez le dialogue. Qu'est-ce que l'homme a fait hier soir entre 20 h et 23 h, dans l'ordre ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "068.mp3",
+        "start": 10.1,
+        "end": 44.0
+      },
+      "transcript": "– Alors, qu'est-ce que vous avez fait hier entre 20 h et 23 h ? – Euh... Alors, vers 20 h, j'ai... J'ai téléphoné à ma mère, et après, j'ai... J'ai dîné chez ma voisine. C'est une amie. – Comment est-ce qu'elle s'appelle ? – Anne. Anne Barrow. – Et ensuite ? – Ensuite, eh bien... Nous avons pris un verre au café de la gare, un café à côté de la maison. – Au café de la gare ? – Oui. Oui, pourquoi ?",
+      "options": [
+        "Vers 20 h, il a dîné seul chez lui, puis il a téléphoné à sa mère, et enfin il est allé au restaurant en centre-ville avec des amis.",
+        "Vers 20 h, il est allé chercher sa mère à la gare, puis il a pris un café chez sa voisine Anne Barrow.",
+        "Vers 20 h, il a téléphoné à sa voisine Anne Barrow, puis il a dîné chez sa mère, et enfin il est parti prendre le train à la gare.",
+        "Vers 20 h, il a téléphoné à sa mère, puis il a dîné chez sa voisine et amie Anne Barrow, et ensuite ils ont pris un verre au café de la gare, à côté de la maison."
+      ],
+      "answer": 3,
+      "explanation": "录音逐句解码（典型 TCF 听力时间线与地点核查题）：1）第一件事（约 20 点）：“Alors, vers 20 h, j'ai téléphoné à ma mère” [vɛʁ vɛ̃t‿œʁ ʒe telefɔne a ma mɛʁ]（20 点左右给母亲打了电话）；2）第二件事（之后）：“et après, j'ai dîné chez ma voisine. C'est une amie. – Comment est-ce qu'elle s'appelle ? – Anne. Anne Barrow.”（去女邻居兼朋友 Anne Barrow 家吃晚饭，注意 voisine [vwazin] 表“女邻居”，c'est une amie [sɛtynami]）；3）第三件事（再之后）：“Ensuite... Nous avons pris un verre au café de la gare, un café à côté de la maison.” [nuzavɔ̃ pʁi œ̃ vɛʁ o kafe də la ɡaʁ]（两人一起去家附近的“火车站咖啡馆”喝了一杯，prendre un verre 意为“喝一杯/小酌”）。"
+    }
+  ]
+}

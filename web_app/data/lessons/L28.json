@@ -1,0 +1,723 @@
+{
+  "id": "L28",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 7 · Un peu, beaucoup, passionnément...",
+  "unit_zh": "一点儿，非常，特别……",
+  "code": "Leçon 28",
+  "title_fr": "Les Français en vacances",
+  "title_zh": "法国人过假期",
+  "book_pages": [
+    144,
+    147
+  ],
+  "page_images": [
+    {
+      "book_page": 144,
+      "pdf_page": 152,
+      "label": "P.144"
+    },
+    {
+      "book_page": 145,
+      "pdf_page": 153,
+      "label": "P.145"
+    },
+    {
+      "book_page": 146,
+      "pdf_page": 154,
+      "label": "P.146"
+    },
+    {
+      "book_page": 147,
+      "pdf_page": 155,
+      "label": "P.147"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 144,
+      "pdf_page": 152,
+      "label": "P.144 · 调查问卷 / 注释",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "ENQUÊTE",
+          "title_zh": "民意调查",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "à la mer 53 / à la campagne 34 / à la montagne 20 / en ville 19",
+              "zh": "",
+              "subitems": [
+                "à la mer 53",
+                "à la campagne 34",
+                "à la montagne 20",
+                "en ville 19"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "en France 74 / à l'étranger 26",
+              "zh": "",
+              "subitems": [
+                "en France 74",
+                "à l'étranger 26"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "en famille ou chez des amis 34 / en location 19 / en camping 17 / à l'hôtel 13 / en résidence secondaire 11 / autres 6",
+              "zh": "",
+              "subitems": [
+                "en famille ou chez des amis 34",
+                "en location 19",
+                "en camping 17",
+                "à l'hôtel 13",
+                "en résidence secondaire 11",
+                "autres 6"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "en juillet ou en août 80 / pendant les autres mois 20",
+              "zh": "",
+              "subitems": [
+                "en juillet ou en août 80",
+                "pendant les autres mois 20"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L28_p144_1.jpg",
+              "caption": "海滨度假风景照片（à la mer）"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "",
+              "paragraphs": [
+                "法国的民意调查行业诞生于二战前夕。1938年10月，法国社会学家让·施特策尔（Jean Stoetzel）发起一项调查，研究法国民众是否支持政府支援波兰反击德国侵略，这成为法国历史上的第一次民意调查。当年12月，施特策尔创立法国第一家专业民意调查机构IFOP。如今，已经走过七十多年历程的法国民意调查行业日趋成熟，成为法国社会的风向标。在公众、市场、政府、行业协会等多层监督力量的作用下，这一风向标的独立公正性有了较全面的保障，从而得到法国舆论和民众的普遍信赖。",
+                "目前，法国存在不少民意调查机构，其中较为权威的有：",
+                "IFOP : Institut français de l'opinion publique 法国民意测验所",
+                "BVA : Institut d'études de marché et d'opinion 法国市场与民意研究所",
+                "Harris interactive : 哈里斯互动",
+                "IPSOS : 益普索市场研究集团"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "Chiffres donnés en pourcentages. 给出的数据均为百分比率。",
+              "paragraphs": [
+                "donné是动词donner的过去分词，可被视为形容词（“给出的”），因此应与所修饰的名词chiffres保持性、数一致。",
+                "介词en引导的短语表示“以……的方式/形式”。本课出现了en的多种含义，但有一个共同的特点：en的宾语名词无论单复数，均不带冠词。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 145,
+      "pdf_page": 153,
+      "label": "P.145 · 调查问卷 / 词汇表",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "ENQUÊTE (suite)",
+          "title_zh": "民意调查（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "Chiffres donnés en pourcentages. • Plusieurs réponses sont possibles.",
+            "D'après un sondage BVA pour le ministère du Tourisme, mai 2007."
+          ],
+          "items": [
+            {
+              "num": "5",
+              "fr": "pour retrouver ma famille 36 / pour le soleil 20 / pour la mer 17 / pour les activités culturelles 14 / pour les activités sportives 9 / pour voir des amis 6",
+              "zh": "",
+              "subitems": [
+                "pour retrouver ma famille 36",
+                "pour le soleil 20",
+                "pour la mer 17",
+                "pour les activités culturelles 14",
+                "pour les activités sportives 9",
+                "pour voir des amis 6"
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "en famille 37 / à deux, en couple 24 / seul 12 / avec des amis 9 / en couple et avec des amis 6 / en groupe organisé 2 / autres 10",
+              "zh": "",
+              "subitems": [
+                "en famille 37",
+                "à deux, en couple 24",
+                "seul 12",
+                "avec des amis 9",
+                "en couple et avec des amis 6",
+                "en groupe organisé 2",
+                "autres 10"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L28_p145_1.jpg",
+              "caption": "雪山滑雪照片（à la montagne）"
+            },
+            {
+              "src": "/assets/crops/L28_p145_2.jpg",
+              "caption": "运河游船照片（en famille）"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 28 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L28_V01",
+              "word": "août [u(t)]",
+              "speak": "août",
+              "pos": "n.m.",
+              "zh": "八月",
+              "start": 1.49,
+              "end": 2.85
+            },
+            {
+              "id": "L28_V02",
+              "word": "chiffre",
+              "speak": "chiffre",
+              "pos": "n.m.",
+              "zh": "数字",
+              "start": 3.75,
+              "end": 4.83
+            },
+            {
+              "id": "L28_V03",
+              "word": "couple",
+              "speak": "couple",
+              "pos": "n.m.",
+              "zh": "一对夫妇；一对情侣",
+              "start": 6.01,
+              "end": 6.61
+            },
+            {
+              "id": "L28_V04",
+              "word": "culturel(le)",
+              "speak": "culturel, culturelle",
+              "pos": "adj.",
+              "zh": "文化的",
+              "start": 7.97,
+              "end": 8.95
+            },
+            {
+              "id": "L28_V05",
+              "word": "en",
+              "speak": "en",
+              "pos": "prép.",
+              "zh": "在……（状态、处境）；在……时候（多为月份、年份和季节等）；以……（方式、形式）",
+              "start": 11.51,
+              "end": 11.91
+            },
+            {
+              "id": "L28_V06",
+              "word": "mai",
+              "speak": "mai",
+              "pos": "n.m.",
+              "zh": "五月",
+              "start": 14.69,
+              "end": 15.67
+            },
+            {
+              "id": "L28_V07",
+              "word": "ministère",
+              "speak": "ministère",
+              "pos": "n.m.",
+              "zh": "内阁；（政府的）部委",
+              "start": 17.05,
+              "end": 17.87
+            },
+            {
+              "id": "L28_V08",
+              "word": "montagne",
+              "speak": "montagne",
+              "pos": "n.f.",
+              "zh": "山",
+              "start": 19.15,
+              "end": 19.89
+            },
+            {
+              "id": "L28_V09",
+              "word": "organisé(e)",
+              "speak": "organisé, organisée",
+              "pos": "adj.",
+              "zh": "有组织的",
+              "start": 20.65,
+              "end": 22.31
+            },
+            {
+              "id": "L28_V10",
+              "word": "plusieurs",
+              "speak": "plusieurs",
+              "pos": "adj.indéf.",
+              "zh": "几个，好几个",
+              "start": 23.71,
+              "end": 25.35
+            },
+            {
+              "id": "L28_V11",
+              "word": "point de vue",
+              "speak": "point de vue",
+              "pos": "n.m.",
+              "zh": "观点，视角",
+              "start": 25.11,
+              "end": 27.27
+            },
+            {
+              "id": "L28_V12",
+              "word": "pourcentage",
+              "speak": "pourcentage",
+              "pos": "n.m.",
+              "zh": "百分比，百分率",
+              "start": 28.49,
+              "end": 29.91
+            },
+            {
+              "id": "L28_V13",
+              "word": "pratique",
+              "speak": "pratique",
+              "pos": "adj.",
+              "zh": "好用的，方便的",
+              "start": 31.23,
+              "end": 31.83
+            },
+            {
+              "id": "L28_V14",
+              "word": "principalement",
+              "speak": "principalement",
+              "pos": "adv.",
+              "zh": "主要地",
+              "start": 33.43,
+              "end": 34.51
+            },
+            {
+              "id": "L28_V15",
+              "word": "rencontrer",
+              "speak": "rencontrer",
+              "pos": "v.t.",
+              "zh": "碰见，遇见，结识",
+              "start": 35.47,
+              "end": 36.57
+            },
+            {
+              "id": "L28_V16",
+              "word": "réponse",
+              "speak": "réponse",
+              "pos": "n.f.",
+              "zh": "回答，答复；回信；答案",
+              "start": 36.33,
+              "end": 38.51
+            },
+            {
+              "id": "L28_V17",
+              "word": "résidence",
+              "speak": "résidence",
+              "pos": "n.f.",
+              "zh": "住所，住处，寓所",
+              "start": 39.39,
+              "end": 41.09
+            },
+            {
+              "id": "L28_V18",
+              "word": "résultat",
+              "speak": "résultat",
+              "pos": "n.m.",
+              "zh": "结果",
+              "start": 42.49,
+              "end": 43.49
+            },
+            {
+              "id": "L28_V19",
+              "word": "retrouver",
+              "speak": "retrouver",
+              "pos": "v.t.",
+              "zh": "找回；再见到",
+              "start": 44.53,
+              "end": 45.57
+            },
+            {
+              "id": "L28_V20",
+              "word": "sondage",
+              "speak": "sondage",
+              "pos": "n.m.",
+              "zh": "抽样调查，民意测验",
+              "start": 46.77,
+              "end": 47.69
+            },
+            {
+              "id": "L28_V21",
+              "word": "secondaire",
+              "speak": "secondaire",
+              "pos": "adj.",
+              "zh": "第二的；次要的",
+              "start": 48.81,
+              "end": 49.93
+            },
+            {
+              "id": "L28_V22",
+              "word": "sportif(ive)",
+              "speak": "sportif, sportive",
+              "pos": "adj.",
+              "zh": "有关体育的，运动的",
+              "start": 51.25,
+              "end": 53.55
+            },
+            {
+              "id": "L28_V23",
+              "word": "tranquille",
+              "speak": "tranquille",
+              "pos": "adj.",
+              "zh": "安静的",
+              "start": 54.91,
+              "end": 55.71
+            },
+            {
+              "id": "L28_V24",
+              "word": "voir",
+              "speak": "voir",
+              "pos": "v.t.",
+              "zh": "看望",
+              "start": null,
+              "end": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 146,
+      "pdf_page": 154,
+      "label": "P.146 · 初识 / 交际",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Quelles sont les questions ? Lisez les résultats de l'enquête. Retrouvez les six questions posées aux Français.",
+              "zh": "问题是什么？读调查的结果，找出问卷中的六个问题。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Vrai ou faux ? Lisez le texte. Corrigez les affirmations fausses.",
+              "zh": "是真是假？阅读文章，修改其中与前面调查结果不符的说法。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "POINT DE VUE / par Michel Kling · Des vacances, oui... mais alors tranquilles !",
+          "title_zh": "观点",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous aimez être tranquille en vacances ? Alors, ne partez pas en juin et en juillet. Ou bien partez à la montagne, il n'y a pas trop de monde. Eh oui ! les Français partent principalement pendant ces deux mois de l'année, en famille, et préfèrent aller à la mer : c'est comme ça, ils détestent la campagne et adorent la plage.",
+            "Autre conseil. Dormez à l'hôtel : les Français dorment en général dans des campings... Ils trouvent ça pratique et pas cher.",
+            "Et à l'étranger ? Vous ne voulez pas rencontrer trop de Français ? Là, pas trop de problèmes : beaucoup d'entre eux restent en France pour les vacances."
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L28_p146_1.jpg",
+              "caption": "夏日海滩人群与遮阳伞照片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Et vous ? Avec votre voisin(e), répondez aux questions posées aux Français sur leurs vacances. Justifiez vos réponses.",
+              "zh": "那你呢？和邻座同学一组，回答调查问卷中提给法国人的关于度假的问题，并说出理由。",
+              "subitems": [
+                "→ En général, je vais en vacances à la mer parce que j'aime la plage, j'adore me baigner..."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Portrait · À partir des réponses données, faites le portrait de votre voisin(e) à l'écrit.",
+              "zh": "画像 · 根据邻座同学的回答，写下他的度假习惯。",
+              "subitems": [
+                "→ Il/Elle va en vacances..."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Devinettes · Lisez les portraits écrits par les autres étudiant(e)s et dites de qui il s'agit.",
+              "zh": "谜语 · 读其他同学所做的度假习惯描述，猜猜写的是哪一位同学。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 147,
+      "pdf_page": 155,
+      "label": "P.147 · 文化一瞥 / 视频",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL",
+          "title_zh": "文化一瞥 · 法国的名胜古迹",
+          "audio_files": [],
+          "paragraphs": [
+            "法国是世界旅游大国，其悠久的历史、丰富的文化内涵和迷人的自然风光吸引着不计其数的游客。2007年赴法国观光的世界各国游客达8 200万人次（来自INSEE的调查报告）。法国已有30多处风景名胜被联合国教科文组织（UNESCO: Organisation des Nations Unies pour l'éducation, la science et la culture）列为世界文化与自然遗产（patrimoine culturel et naturel）。",
+            "首都巴黎是法国最重要的旅游区，拥有众多的名胜古迹（les sites et les monuments historiques），还有70多所博物馆（les musées）。埃菲尔铁塔（la Tour Eiffel）高达324米，是世界上第一座钢铁结构的高塔，被视为巴黎的标志。卢浮宫（le musée du Louvre）是世界上最著名的博物馆之一，藏品中有被誉为“世界三宝”的油画《蒙娜丽莎》（La Joconde, ou Portrait de Mona Lisa）以及雕像《维纳斯》（la Vénus de Milo）和《胜利女神》（La Victoire）。由“太阳王”路易十四（Louis XIV, le Roi Soleil）下令兴建的凡尔赛宫（le château de Versailles）位于巴黎近郊，以其奢华富丽和充满想象力的建筑设计闻名于世。此外，巴黎圣母院（Notre-Dame de Paris）、凯旋门（l'Arc de triomphe）、歌剧院（l'Opéra de Paris）、协和广场（la Place de la Concorde）、香榭丽舍大街（l'Avenue des Champs-Élysées）等，都是广大旅行爱好者神往的地方。",
+            "除了巴黎，法国其他地区的名胜古迹同样数不胜数：卢瓦尔河谷（la vallée de la Loire）的城堡群，马赛的老港（le Vieux-Port de Marseille）、圣母大教堂（la cathédrale de la Major ou la basilique de Sainte-Marie-Majeure）、伊夫堡（le château d'If），里昂的老城区（le Vieux Lyon），斯特拉斯堡的大教堂（la cathédrale Notre-Dame de Strasbourg），阿维尼翁的教皇宫（le Palais des papes d'Avignon）和断桥（le pont d'Avignon）……",
+            "不同的地区有不同的文化，不同的季节有不同的风光。春天，可以到诺曼底（la Normandie）吉维尼小镇的莫奈故居（la maison de Monet à Giverny）找寻那片安静的睡莲；夏天，可以在蓝色海岸（la Côte d'Azur）上享受阳光和沙滩，在地中海（la Méditerranée）的碧波间畅游；秋天，可以踩着枫丹白露（Fontainebleau）森林里厚厚的落叶体味静谧的秋意；冬天，可以去白雪皑皑的阿尔卑斯山（les Alpes）体验高山滑雪的乐趣……",
+            "祝你旅途愉快！Bon voyage!"
+          ],
+          "items": [],
+          "tips": [
+            "Le mont Saint-Michel"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L28_p147_1.jpg",
+              "caption": "圣米歇尔山风景照片（Le mont Saint-Michel）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "VIDÉO · Reportage > La région Languedoc-Roussillon",
+          "title_zh": "朗格多克-鲁西永大区",
+          "audio_files": [],
+          "paragraphs": [
+            "Reportage > La région Languedoc-Roussillon",
+            "朗格多克-鲁西永大区"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "028.mp3",
+      "label": "028 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 28 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "août [u]": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 1.49,
+      "end": 2.85,
+      "source": "vocab"
+    },
+    "août": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 1.49,
+      "end": 2.85,
+      "source": "vocab"
+    },
+    "chiffre": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 3.75,
+      "end": 4.83,
+      "source": "vocab"
+    },
+    "couple": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 6.01,
+      "end": 6.61,
+      "source": "vocab"
+    },
+    "culturelle": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 7.97,
+      "end": 8.95,
+      "source": "vocab"
+    },
+    "culturel": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 7.97,
+      "end": 8.95,
+      "source": "vocab"
+    },
+    "en": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 11.51,
+      "end": 11.91,
+      "source": "vocab"
+    },
+    "mai": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 14.69,
+      "end": 15.67,
+      "source": "vocab"
+    },
+    "ministère": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 17.05,
+      "end": 17.87,
+      "source": "vocab"
+    },
+    "montagne": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 19.15,
+      "end": 19.89,
+      "source": "vocab"
+    },
+    "organisée": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 20.65,
+      "end": 22.31,
+      "source": "vocab"
+    },
+    "organisé": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 20.65,
+      "end": 22.31,
+      "source": "vocab"
+    },
+    "plusieurs": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 23.71,
+      "end": 25.35,
+      "source": "vocab"
+    },
+    "point de vue": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 25.11,
+      "end": 27.27,
+      "source": "vocab"
+    },
+    "pourcentage": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 28.49,
+      "end": 29.91,
+      "source": "vocab"
+    },
+    "pratique": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 31.23,
+      "end": 31.83,
+      "source": "vocab"
+    },
+    "principalement": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 33.43,
+      "end": 34.51,
+      "source": "vocab"
+    },
+    "rencontrer": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 35.47,
+      "end": 36.57,
+      "source": "vocab"
+    },
+    "réponse": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 36.33,
+      "end": 38.51,
+      "source": "vocab"
+    },
+    "résidence": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 39.39,
+      "end": 41.09,
+      "source": "vocab"
+    },
+    "résultat": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 42.49,
+      "end": 43.49,
+      "source": "vocab"
+    },
+    "retrouver": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 44.53,
+      "end": 45.57,
+      "source": "vocab"
+    },
+    "sondage": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 46.77,
+      "end": 47.69,
+      "source": "vocab"
+    },
+    "secondaire": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 48.81,
+      "end": 49.93,
+      "source": "vocab"
+    },
+    "sportive": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 51.25,
+      "end": 53.55,
+      "source": "vocab"
+    },
+    "sportif": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 51.25,
+      "end": 53.55,
+      "source": "vocab"
+    },
+    "sportifive": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 51.25,
+      "end": 53.55,
+      "source": "vocab"
+    },
+    "tranquille": {
+      "track": "Lecon 28 Vocabulaire.mp3",
+      "start": 54.91,
+      "end": 55.71,
+      "source": "vocab"
+    }
+  }
+}

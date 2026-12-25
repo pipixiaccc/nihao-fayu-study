@@ -1,0 +1,271 @@
+{
+  "id": "D07_u2_listening_dictation",
+  "order": 7,
+  "category": "listening",
+  "unit": "Unité 2",
+  "title": "课外精听微听写 · 复数冠词 / 立体方位 / 衣物与静音词尾",
+  "subtitle": "100% 课文外全新法语句 · 盲听抓关键词填空，打通耳脑拼写",
+  "description": "12 句完全脱离课本原句的全新法语音频（男女双声线交替），专攻 des 复数辨音、au-dessus vs au-dessous、blanches / grise / sculptrice 词尾与 leurs 联诵陷阱。",
+  "lesson_ids": [
+    "L05",
+    "L06",
+    "L07",
+    "L08"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening_fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "课外精听 · 复数冠词听辨单复数 (des chapeaux)",
+      "tts_voice": "F",
+      "prompt": "Sur la grande table, il y a ___ chapeaux noirs.",
+      "prompt_zh": "听录音，填入你听到的复数不定冠词（chapeaux 词尾 -x 不发音，须靠冠词判断单复数）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q01.mp3"
+      },
+      "transcript": "Sur la grande table, il y a des chapeaux noirs.",
+      "acceptable_answers": [
+        "des"
+      ],
+      "answer": "des",
+      "explanation": "录音为 “Sur la grande table, il y a des chapeaux noirs.”。chapeau 与 chapeaux 均读作 [ʃapo]，noirs [nwaʁ] 词尾 s 也不发音；听辨复数的核心标志就是不定冠词 des [de]。"
+    },
+    {
+      "id": "Q02",
+      "type": "listening_fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "课外精听 · 立体方位词辨音 (au-dessus vs au-dessous)",
+      "tts_voice": "M",
+      "prompt": "La grande photo de Paris est ___ du lit.",
+      "prompt_zh": "听录音，填入你听到的立体方位短语（注意区分 [y] 与 [u]，带连字符）",
+      "placeholder": "听录音后输入法语短语",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q02.mp3"
+      },
+      "transcript": "La grande photo de Paris est au-dessus du lit.",
+      "acceptable_answers": [
+        "au-dessus"
+      ],
+      "answer": "au-dessus",
+      "explanation": "录音为 “La grande photo de Paris est au-dessus du lit.”。关键辨音：au-dessus [odsy]（在……上面）含前圆唇元音 [y]，而 au-dessous [odsu]（在……下面）含后圆唇元音 [u]。"
+    },
+    {
+      "id": "Q03",
+      "type": "listening_fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "课外精听 · 房间家具名词听写 (fauteuil)",
+      "tts_voice": "F",
+      "prompt": "Le chat blanc est sur le ___ à côté de la fenêtre.",
+      "prompt_zh": "听录音，填入你听到的家具名词（注意 -euil 拼写）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q03.mp3"
+      },
+      "transcript": "Le chat blanc est sur le fauteuil à côté de la fenêtre.",
+      "acceptable_answers": [
+        "fauteuil"
+      ],
+      "answer": "fauteuil",
+      "explanation": "录音为 “Le chat blanc est sur le fauteuil à côté de la fenêtre.”。fauteuil 读作 [fotœj]（au 发 [o]，euil 发 [œj]），意为“扶手椅”，为阳性名词。"
+    },
+    {
+      "id": "Q04",
+      "type": "listening_fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "课外精听 · 否定零概念 (de lunettes)",
+      "tts_voice": "M",
+      "prompt": "L'homme grand et blond ne porte pas ___ lunettes.",
+      "prompt_zh": "听录音，填入否定句中替代不定冠词的词",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q04.mp3"
+      },
+      "transcript": "L'homme grand et blond ne porte pas de lunettes.",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "explanation": "录音为 “L'homme grand et blond ne porte pas de lunettes.” [nə pɔʁt pa də lynɛt]。表示“不戴眼镜（零概念）”的否定句中，不定冠词 des 必须替换为 de。"
+    },
+    {
+      "id": "Q05",
+      "type": "listening_fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "课外精听 · 颜色形容词阴性复数尾音 (blanches)",
+      "tts_voice": "F",
+      "prompt": "Ma sœur aime beaucoup ces chaussures ___.",
+      "prompt_zh": "听录音，填入你听到的颜色形容词（注意阴性复数配合）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q05.mp3"
+      },
+      "transcript": "Ma sœur aime beaucoup ces chaussures blanches.",
+      "acceptable_answers": [
+        "blanches"
+      ],
+      "answer": "blanches",
+      "explanation": "录音为 “Ma sœur aime beaucoup ces chaussures blanches.”。词尾清晰发出 [ʃ] 音 [blɑ̃ʃ]，且修饰阴性复数名词 chaussures [ʃosyʁ]，须拼写为阴性复数 blanches。"
+    },
+    {
+      "id": "Q06",
+      "type": "listening_fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "课外精听 · 颜色形容词阴性尾音辨听 (grise)",
+      "tts_voice": "M",
+      "prompt": "Ce matin, Paul porte une chemise ___.",
+      "prompt_zh": "听录音，填入你听到的颜色形容词（注意听词尾浊辅音 [z] 与阴性配合）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q06.mp3"
+      },
+      "transcript": "Ce matin, Paul porte une chemise grise.",
+      "acceptable_answers": [
+        "grise"
+      ],
+      "answer": "grise",
+      "explanation": "录音为 “Ce matin, Paul porte une chemise grise.”。chemise [ʃəmiz] 为阴性名词，阳性 gris [ɡʁi] 词尾 s 不发音，而阴性 grise [ɡʁiz] 清晰发出浊音 [z]。"
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "课外精听 · 主有形容词联诵辨单复数 (leurs affiches)",
+      "tts_voice": "F",
+      "prompt": "Lucas et Thomas cherchent ___ affiches dans la chambre.",
+      "prompt_zh": "听录音，根据是否有 [z] 音联诵填入正确的主有形容词（leur / leurs）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q07.mp3"
+      },
+      "transcript": "Lucas et Thomas cherchent leurs affiches dans la chambre.",
+      "acceptable_answers": [
+        "leurs"
+      ],
+      "answer": "leurs",
+      "explanation": "录音为 “Lucas et Thomas cherchent leurs affiches dans la chambre.”。听到清晰的 [z] 音联诵 [lœʁzafiʃ]，说明后面的 affiches 为复数，须填写带 -s 的 leurs。"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "课外精听 · 指示形容词元音前连读 (Cet ordinateur)",
+      "tts_voice": "M",
+      "prompt": "___ ordinateur noir coûte deux cents euros.",
+      "prompt_zh": "听录音，在句首填入你听到的指示形容词（提示：ordinateur 为阳性单数名词）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q08.mp3"
+      },
+      "transcript": "Cet ordinateur noir coûte deux cents euros.",
+      "acceptable_answers": [
+        "Cet",
+        "cet"
+      ],
+      "answer": "Cet",
+      "explanation": "录音为 “Cet ordinateur noir coûte deux cents euros.”。ordinateur [ɔʁdinatœʁ] 为元音开头的阳性单数名词，前面须用 Cet，并与词首元音连读为 [sɛtɔʁdinatœʁ]。同时注意 deux cents euros [dø sɑ̃zøʁo] 中的 [z] 音联诵。"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "课外精听 · 不规则动词 faire 听写 (faites)",
+      "tts_voice": "F",
+      "prompt": "Bonjour, madame ! Qu'est-ce que vous ___ dans la vie ?",
+      "prompt_zh": "听录音，填入你听到的动词 faire 的变位形式",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q09.mp3"
+      },
+      "transcript": "Bonjour, madame ! Qu'est-ce que vous faites dans la vie ?",
+      "acceptable_answers": [
+        "faites"
+      ],
+      "answer": "faites",
+      "explanation": "录音为 “Bonjour, madame ! Qu'est-ce que vous faites dans la vie ?”。听到清晰的 [fɛt] 音，对应 faire 配合 vous 的特殊变位 faites（而非 *-ez 形式）。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "课外精听 · 购物尺码名词听写 (taille)",
+      "tts_voice": "M",
+      "prompt": "S'il vous plaît, vous avez ce jean bleu en ___ 40 ?",
+      "prompt_zh": "听录音，填入你听到的表示“尺码”的法语名词",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q10.mp3"
+      },
+      "transcript": "S'il vous plaît, vous avez ce jean bleu en taille 40 ?",
+      "acceptable_answers": [
+        "taille"
+      ],
+      "answer": "taille",
+      "explanation": "录音为 “S'il vous plaît, vous avez ce jean bleu en taille 40 ?”。taille 读作 [taj]（aill 发 [aj] 音），意为“（成衣的）尺码”，为阴性名词。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening_fill",
+      "lesson_id": "L08",
+      "lesson_code": "Leçon 8",
+      "knowledge_point": "课外精听 · 职业词静音 p 听写 (sculptrice)",
+      "tts_voice": "F",
+      "prompt": "Mon amie Claire est ___ à Paris.",
+      "prompt_zh": "听录音，填入你听到的阴性职业名词（注意拼写中含有一个不发音的字母 p）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q11.mp3"
+      },
+      "transcript": "Mon amie Claire est sculptrice à Paris.",
+      "acceptable_answers": [
+        "sculptrice"
+      ],
+      "answer": "sculptrice",
+      "explanation": "录音为 “Mon amie Claire est sculptrice à Paris.”。sculpteur [skyltœʁ] 与阴性 sculptrice [skyltʁis] 中的字母 p 均完全不发音！同时掌握 -teur → -trice 的变化规律。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening_fill",
+      "lesson_id": "L08",
+      "lesson_code": "Leçon 8",
+      "knowledge_point": "课外精听 · 缩合冠词辨音 (du bureau)",
+      "tts_voice": "M",
+      "prompt": "La petite chaise rouge est à droite ___ bureau.",
+      "prompt_zh": "听录音，填入你听到的缩合冠词（区分 du [dy] 与 de [də]）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D07_Q12.mp3"
+      },
+      "transcript": "La petite chaise rouge est à droite du bureau.",
+      "acceptable_answers": [
+        "du"
+      ],
+      "answer": "du",
+      "explanation": "录音为 “La petite chaise rouge est à droite du bureau.”。听到圆唇元音 [dy] → du（= de + le，因 bureau 为阳性单数名词 le bureau）。"
+    }
+  ]
+}

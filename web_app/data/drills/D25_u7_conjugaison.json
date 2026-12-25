@@ -1,0 +1,345 @@
+{
+  "id": "D25_u7_conjugaison",
+  "order": 25,
+  "category": "grammar",
+  "unit": "Unité 7",
+  "title": "动词变位闪击营 · préférer / vivre / s'ennuyer 变音与代动词命令式、复合过去时",
+  "subtitle": "专治 préférer (é→è) / vivre / s'ennuyer (y→i) 变位、代动词命令式与复合过去时配合",
+  "description": "打乱人称、语式与时态，在 Unité 7 休闲调查、迁居乡村、假期规划与度假调查短句中高频盲填 préférer、vivre、comprendre、connaître (tout le monde)、attendre（命令式）、s'ennuyer、voir、dormir，以及代词式动词与直接宾语代词在命令式、复合过去时中的变位与配合规则。",
+  "lesson_ids": [
+    "L25",
+    "L26",
+    "L27",
+    "L28"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "动词变位 · préférer (je，第二个音节 é → è)",
+      "prompt": "Le soir après le travail, je ___ lire un roman tranquille à la maison.",
+      "prompt_zh": "请用第 25 课核心动词 préférer（更喜欢）配合主语 je 的直陈式现在时填空（注意两个重音符号的变化）",
+      "placeholder": "输入 préférer 的 je 变位",
+      "acceptable_answers": [
+        "préfère"
+      ],
+      "answer": "préfère",
+      "speak_text": "Le soir après le travail, je préfère lire un roman tranquille à la maison.",
+      "explanation": "动词 préférer [pʁefeʁe] 在“靴子人称”（je, tu, il/elle, ils/elles）的直陈式现在时中，第二个音节的闭音符 é 必须变为开音符 è（读开元音 [ɛ]），而第一音节仍保留 é：je préfère [ʒə pʁefɛʁ], tu préfères, il/elle préfère, ils/elles préfèrent（切勿写成 *préfére 或 *prèfère）。全人称速记：je préfère, tu préfères, il/elle préfère, nous préférons, vous préférez, ils/elles préfèrent。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "动词变位 · préférer (nous，保留两个 é)",
+      "prompt": "Pour les vacances, ma femme et moi, nous ___ la mer à la montagne.",
+      "prompt_zh": "请用动词 préférer（更喜欢）配合主语 nous 的直陈式现在时填空（注意第二个音节的重音符号）",
+      "placeholder": "输入 préférer 的 nous 变位",
+      "acceptable_answers": [
+        "préférons"
+      ],
+      "answer": "préférons",
+      "speak_text": "Pour les vacances, ma femme et moi, nous préférons la mer à la montagne.",
+      "explanation": "与单数人称不同，préférer 在第一、二人称复数（nous, vous）中第二个音节保持闭音符 é（读闭元音 [e]），写作 nous préférons [nu pʁefeʁɔ̃]、vous préférez [vu pʁefeʁe]（切勿误写成 *préfèrons）。同时回顾 L25 注释 2：表达“喜欢 A 胜过 B”结构为 préférer A à B（la mer à la montagne）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "动词变位 · préférer (ils/elles，é → è 并加 -ent)",
+      "prompt": "Mes collègues n'aiment pas le théâtre : ils ___ aller au cinéma le samedi soir.",
+      "prompt_zh": "请用动词 préférer 配合复数主语 ils 的直陈式现在时填空（注意重音符号与词尾）",
+      "placeholder": "输入 préférer 的 ils/elles 变位",
+      "acceptable_answers": [
+        "préfèrent"
+      ],
+      "answer": "préfèrent",
+      "speak_text": "Mes collègues n'aiment pas le théâtre : ils préfèrent aller au cinéma le samedi soir.",
+      "explanation": "第三人称复数 ils / elles 属于“靴子人称”，因此第二个 é 必须改为 è 并加不发音词尾 -ent，写作 ils préfèrent [il pʁefɛʁ]。注意：il préfère 与 ils préfèrent 读音完全相同，均收尾在 [ʁ]。另外 théâtre [teɑtʁ] 注意保留 ê；th 不送气。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "动词变位 · vivre (il/elle，单数词干只有 1 个 v)",
+      "prompt": "Paul aime le calme et la nature : maintenant, il ___ à la campagne près d'Albi.",
+      "prompt_zh": "请用第 26 课变位重点动词 vivre（生活，居住）配合主语 il 的直陈式现在时填空（注意单数词干与词尾）",
+      "placeholder": "输入 vivre 的 il/elle 变位",
+      "acceptable_answers": [
+        "vit"
+      ],
+      "answer": "vit",
+      "speak_text": "Paul aime le calme et la nature : maintenant, il vit à la campagne près d'Albi.",
+      "explanation": "不规则动词 vivre [vivʁ]（生活）在单数直陈式现在时中只保留一个字母 v（词干 vi-）：je vis [vi], tu vis [vi], il/elle vit [vi]（词末 s 和 t 均不发音，切忌多写 v 作 *vivt）。注意：在朗读 il vit à la campagne 时，vit 词末 t 在标准口语中通常不联诵，读作 [il vi a la kɑ̃paɲ]；Albi 读作 [albi]。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "动词变位 · vivre (ils/elles，复数词干恢复第二个 v)",
+      "prompt": "En ville, mes deux sœurs ___ dans un immeuble calme près d'un espace vert.",
+      "prompt_zh": "请用动词 vivre（生活，居住）配合复数主语 mes deux sœurs（elles）的直陈式现在时填空（注意词干中字母 v 的数量）",
+      "placeholder": "输入 vivre 的 ils/elles 变位",
+      "acceptable_answers": [
+        "vivent"
+      ],
+      "answer": "vivent",
+      "speak_text": "En ville, mes deux sœurs vivent dans un immeuble calme près d'un espace vert.",
+      "explanation": "vivre 在复数三人称（nous, vous, ils/elles）时恢复词干 viv-（两个 v）：nous vivons [nu vivɔ̃], vous vivez [vu vive], ils/elles vivent [il/ɛl viv]（切勿丢掉第二个 v 误拼为 *vient）。听力辨音核心：单数 elle vit [ɛl vi] 收尾在元音 [i]，而复数 elles vivent [ɛl viv] 清晰读出词尾浊擦音 [v]。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "动词变位 · comprendre (ils/elles，去 d 双写 n)",
+      "prompt": "Mes parents ne ___ pas pourquoi nous quittons Paris pour la campagne.",
+      "prompt_zh": "请用第 26 课动词 comprendre（理解）配合复数主语 mes parents（ils）的直陈式现在时填空（注意是否保留 d 及双写 n）",
+      "placeholder": "输入 comprendre 的 ils/elles 变位",
+      "acceptable_answers": [
+        "comprennent"
+      ],
+      "answer": "comprennent",
+      "speak_text": "Mes parents ne comprennent pas pourquoi nous quittons Paris pour la campagne.",
+      "explanation": "comprendre [kɔ̃pʁɑ̃dʁ] 与 prendre 同族，全人称直陈式现在时为：je comprends, tu comprends, il/elle comprend, nous comprenons, vous comprenez, ils/elles comprennent [kɔ̃pʁɛn]。三大易错点：① 复数三人称一律去掉词干中的 d；② 第三人称复数 ils/elles 必须双写 n 并加 -ent，且鼻化元音 [ɑ̃] 变为开元音加鼻辅音 [ɛn]（切勿写成 *comprendent 或 *comprenent）；③ com- 读鼻化元音 [kɔ̃]。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "集合主语单数配合 · tout le monde + connaître (il/elle，长音符 î)",
+      "prompt": "Dans notre quartier très calme, tout le monde se ___ et parle ensemble.",
+      "prompt_zh": "请用动词 connaître（认识）配合集合主语 tout le monde 的直陈式现在时填空（注意 tout le monde 的单复数及字母 i 上的长音符）",
+      "placeholder": "输入 connaître 的对应变位",
+      "acceptable_answers": [
+        "connaît"
+      ],
+      "answer": "connaît",
+      "speak_text": "Dans notre quartier très calme, tout le monde se connaît et parle ensemble.",
+      "explanation": "根据 Leçon 26 注释 2，集合短语 tout le monde [tu lə mɔ̃d]（人人，大家）在句中作主语时，动词必须使用**第三人称单数**变位（切勿按“大家”的复数语感误填 *connaissent）。connaître 配合第三人称单数写作 connaît [kɔnɛ]（i 上带长音符 ^，词末 t 不发音）。另注意连词 et [e] 后绝不联诵。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "动词命令式 · attendre (tu，-dre 动词保留词尾 -s)",
+      "prompt": "Tu pars déjà à la gare ? ___-moi cinq minutes, je prends mon sac et j'arrive !",
+      "prompt_zh": "请用第 26 课注释 1 动词 attendre（等待）对 tu 的肯定命令式填空（注意 -dre 动词是否保留词尾 -s）",
+      "placeholder": "输入 attendre 的 tu 命令式",
+      "acceptable_answers": [
+        "Attends",
+        "attends"
+      ],
+      "answer": "Attends",
+      "speak_text": "Tu pars déjà à la gare ? Attends-moi cinq minutes, je prends mon sac et j'arrive !",
+      "explanation": "根据 Leçon 26 注释 1，以 -dre 结尾的第三组动词（如 attendre、prendre、répondre）在对 tu 发肯定命令式时，**必须保留词尾 -s**，写作 Attends [atɑ̃]（即 Attends-moi [atɑ̃ mwa]，切勿类推第一组规则去掉 -s 误写作 *Attend-moi）。只有以 -er 结尾的第一组动词（及按 -er 变位的 offrir 等）才在 tu 命令式中去掉 -s。语音提醒：cinq minutes 在现代法语口语及听力（含 TCF 常见发音）中通常读作 [sɛ̃k minyt]，传统保守读法在辅音前也可省读 -q 作 [sɛ̃ minyt]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "动词变位 · s'ennuyer (je，-uyer 动词 y → i)",
+      "prompt": "Je n'aime pas du tout la plage : il fait trop chaud et je ___ toujours là-bas !",
+      "prompt_zh": "请用第 27 课变位原声代动词 s'ennuyer（感到无聊/厌倦）配合主语 je 的直陈式现在时完整形式填空（含自反代词，注意字母 y 变为 i）",
+      "placeholder": "例如：m'...",
+      "acceptable_answers": [
+        "m'ennuie"
+      ],
+      "answer": "m'ennuie",
+      "speak_text": "Je n'aime pas du tout la plage : il fait trop chaud et je m'ennuie toujours là-bas !",
+      "explanation": "以 -uyer 结尾的第一组动词（如 s'ennuyer [sɑ̃nɥije]）在哑音词尾前（je, tu, il/elle, ils/elles“靴子人称”）必须把词干中的字母 y 变为 i：je m'ennuie [ʒə mɑ̃nɥi], tu t'ennuies, il/elle s'ennuie, ils/elles s'ennuient。注意：en- 在双写 n 前仍读鼻化元音 [ɑ̃]（与第二个 n 连读成 [ɑ̃nɥi]），不可读成 *[ɛn]；且 me 在元音前省音为 m'。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "动词变位 · s'ennuyer (vous，保留字母 y)",
+      "prompt": "Dans ce petit hôtel tranquille sans télévision, vous ne vous ___ pas le soir ?",
+      "prompt_zh": "请填入代动词 s'ennuyer 配合 vous 的直陈式现在时动词变位部分（注意保留 y 还是改为 i）",
+      "placeholder": "输入 s'ennuyer 的 vous 变位部分",
+      "acceptable_answers": [
+        "ennuyez"
+      ],
+      "answer": "ennuyez",
+      "speak_text": "Dans ce petit hôtel tranquille sans télévision, vous ne vous ennuyez pas le soir ?",
+      "explanation": "s'ennuyer 在第一、二人称复数（nous, vous）中词尾 [-ɔ̃] / [-e] 发音，因此**必须保留字母 y**，读作半元音 [j]：nous nous ennuyons [nu nuz‿ɑ̃nɥijɔ̃]、vous vous ennuyez [vu vuz‿ɑ̃nɥije]（切勿误拼为 *ennuiez）。注意第二个 vous 与 ennuyez 之间必须强制联诵 [z]。另外 tranquille 读作 [tʁɑ̃kil]（词中 -ill- 读 [il] 而非 [ij]）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "代词式动词肯定命令式 · se reposer (tu，去掉 -s 并改 te → toi)",
+      "prompt": "Tu as beaucoup travaillé cette semaine : ___ bien pendant ces vacances à la mer !",
+      "prompt_zh": "请用代词式动词 se reposer（休息）对 tu 的肯定命令式完整形式填空（含连字符与重读自反代词，注意去掉 -s）",
+      "placeholder": "例如：repose-...",
+      "acceptable_answers": [
+        "repose-toi",
+        "Repose-toi"
+      ],
+      "answer": "repose-toi",
+      "speak_text": "Tu as beaucoup travaillé cette semaine : repose-toi bien pendant ces vacances à la mer !",
+      "explanation": "根据 Leçon 27 语法 1：在代词式动词的**肯定命令式**中，自反代词放在动词之后并用连字符“-”连接，且第二人称单数 te 必须改为重读形式 **toi**。因为 se reposer 是第一组 -er 动词，tu 的肯定命令式必须去掉词尾 -s，写作 repose-toi [ʁəpoz twa]（切勿写作 *reposes-toi 或 *repose-te）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "代词式动词否定命令式 · se lever (tu，ne te ... pas 与 è)",
+      "prompt": "Tu es en vacances maintenant : ne ___ pas à 6 heures du matin !",
+      "prompt_zh": "请用代词式动词 se lever（起床）对 tu 的否定命令式补全句子（含自反代词，注意变音符 è 与是否保留 -s）",
+      "placeholder": "例如：te l...",
+      "acceptable_answers": [
+        "te lève"
+      ],
+      "answer": "te lève",
+      "speak_text": "Tu es en vacances maintenant : ne te lève pas à 6 heures du matin !",
+      "explanation": "根据 Leçon 27 语法 1 与 Prononcez：在代词式动词的**否定命令式**中，自反代词放回动词之前、否定副词 ne 之后，且**保持基本形式 te**（绝不改写为 *toi），即 ne te lève pas [nə tə lɛv pa]。同时 se lever 对 tu 的命令式要将倒数第二个 e 改为带抑音符的 è（读开元音 [ɛ]）并遵循 -er 规则**去掉词尾 -s**（切勿写作 *te lèves）。另注意 6 heures 须联诵读作 [siz‿œʁ]。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "命令式中的直接宾语代词 COD · appeler + moi (tu，双写 l 去 -s)",
+      "prompt": "Tu prends le train pour Arcachon ce soir ? ___ quand tu arrives à l'hôtel !",
+      "prompt_zh": "请用动词 appeler（给……打电话）对 tu 的肯定命令式加上直宾代词“我”填空（含连字符，注意双写 l 与是否保留 -s）",
+      "placeholder": "例如：Appelle-...",
+      "acceptable_answers": [
+        "Appelle-moi",
+        "appelle-moi"
+      ],
+      "answer": "Appelle-moi",
+      "speak_text": "Tu prends le train pour Arcachon ce soir ? Appelle-moi quand tu arrives à l'hôtel !",
+      "explanation": "结合 Leçon 27 语法 2 与 Prononcez：① appeler（直接及物动词，区别于 téléphoner à）在“靴子人称”及 tu 命令式中必须双写字母 l 并去掉词尾 -s，写作 Appelle [apɛl]；② 在肯定命令式中，直接宾语人称代词置于动词之后并用连字符连接，且 me 必须改写为 **moi**，即 Appelle-moi [apɛl mwa]（切忌写作 *Appelles-moi 或 *Appelle-me）。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "代词式动词复合过去时配合 · s'amuser (COD 自反代词，性数配合)",
+      "prompt": "Pendant les vacances en Sicile, Claire et Virginie se sont bien ___ à la plage.",
+      "prompt_zh": "请填入代词式动词 s'amuser（玩得开心）的过去分词（注意与阴性复数主语 Claire et Virginie 的配合）",
+      "placeholder": "输入带配合的过去分词",
+      "acceptable_answers": [
+        "amusées"
+      ],
+      "answer": "amusées",
+      "speak_text": "Pendant les vacances en Sicile, Claire et Virginie se sont bien amusées à la plage.",
+      "explanation": "根据 Leçon 27 语法 1：所有代词式动词的复合过去时一律用 **être** 作助动词。amuser quelqu'un 是直接及物动词，此处自反代词 se 充当**直接宾语（COD）**，因此过去分词必须与主语（Claire et Virginie，阴性复数）进行性数配合，加 -es 写作 amusées [amyze]（词尾 -es 不发音）。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "代词式动词复合过去时不配合 · se parler (COI 自反代词)",
+      "prompt": "Hier soir, Alice et Sophie se sont ___ au téléphone pendant une heure.",
+      "prompt_zh": "请填入代词式动词 se parler（互相交谈）的过去分词（注意自反代词 se 为间接宾语 COI，判断过去分词是否配合）",
+      "placeholder": "输入过去分词",
+      "acceptable_answers": [
+        "parlé"
+      ],
+      "answer": "parlé",
+      "speak_text": "Hier soir, Alice et Sophie se sont parlé au téléphone pendant une heure.",
+      "explanation": "Leçon 27 语法核心陷阱！尽管主语 Alice et Sophie 是阴性复数且助动词是 sont，但因为“与某人交谈”是 parler **à** quelqu'un，所以此处的自反代词 se 相当于 **à elles（间接宾语 COI）**。间接宾语代词**绝不**引起过去分词的性数配合，故必须保持基本形式 parlé [paʁle]（切勿受主语影响误写作 *parlées）。"
+    },
+    {
+      "id": "Q16",
+      "type": "fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "代词式动词复合过去时不配合 · se laver les mains (已有句尾直宾)",
+      "prompt": "Avant de manger des glaces, Claire et Léa se sont ___ les mains.",
+      "prompt_zh": "请填入代词式动词 se laver（洗）的过去分词（注意句尾已有直接宾语 les mains，判断过去分词是否配合）",
+      "placeholder": "输入过去分词",
+      "acceptable_answers": [
+        "lavé"
+      ],
+      "answer": "lavé",
+      "speak_text": "Avant de manger des glaces, Claire et Léa se sont lavé les mains.",
+      "explanation": "与 Leçon 27 表格例句“Elle s'est lavé les mains”完全一致：当身体部位名词（les mains）在动词之后充当真正的**直接宾语（COD）**时，自反代词 se 退居为**间接宾语（COI = à elles-mêmes）**，因此过去分词 lavé [lave] **不需要**与主语 Claire et Léa 进行性数配合（对比无后续直宾的“Claire et Léa se sont lavées.”则必须配合）。"
+    },
+    {
+      "id": "Q17",
+      "type": "fill",
+      "lesson_id": "L28",
+      "lesson_code": "Leçon 28",
+      "knowledge_point": "动词变位 · voir (ils/elles，-oy- 变为 -oi-)",
+      "prompt": "En août, mes amis ___ beaucoup de monde sur les plages de Sicile.",
+      "prompt_zh": "请用第 28 课词汇动词 voir（看见）配合复数主语 mes amis（ils）的直陈式现在时填空",
+      "placeholder": "输入 voir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "voient"
+      ],
+      "answer": "voient",
+      "speak_text": "En août, mes amis voient beaucoup de monde sur les plages de Sicile.",
+      "explanation": "不规则动词 voir [vwaʁ] 全人称直陈式现在时为：je vois, tu vois, il/elle voit, nous voyons [nu vwajɔ̃], vous voyez [vu vwaje], ils/elles voient [il/ɛl vwa]。第三人称复数以 -oi- 接不发音的 -ent，写作 voient [vwa]（读音与单数 voit 完全相同，切勿受 voyons 影响误拼为 *voyent）。另外注意 en août 读作 [ɑ̃n‿u] 或 [ɑ̃n‿ut]（août 字母 a 不发音）。"
+    },
+    {
+      "id": "Q18",
+      "type": "fill",
+      "lesson_id": "L28",
+      "lesson_code": "Leçon 28",
+      "knowledge_point": "动词变位 · dormir (ils/elles，复数恢复词干辅音 m)",
+      "prompt": "Pendant leurs vacances à la campagne, les Français ___ souvent en camping.",
+      "prompt_zh": "请用动词 dormir（睡觉）配合复数主语 les Français（ils）的直陈式现在时填空（注意词干辅音 m）",
+      "placeholder": "输入 dormir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "dorment"
+      ],
+      "answer": "dorment",
+      "speak_text": "Pendant leurs vacances à la campagne, les Français dorment souvent en camping.",
+      "explanation": "第三组动词 dormir [dɔʁmiʁ]（同 partir、sortir 规律）在单数三人称中去掉词干末尾的辅音字母 m（je dors, tu dors, il/elle dort [dɔʁ]），而在复数三人称中**必须恢复字母 m**：nous dormons [nu dɔʁmɔ̃], vous dormez [vu dɔʁme], ils/elles dorment [il/ɛl dɔʁm]（清晰读出尾音 [m]，切勿漏写 m 作 *dorent）。"
+    },
+    {
+      "id": "Q19",
+      "type": "choice",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "易混辨析 · [ɛ]/[ə] 与 -uyer/-oir 动词词干交替 (préférer / se lever / appeler / s'ennuyer / voir)",
+      "prompt": "Quelle phrase conjugue correctement « préférer », « se lever », « appeler », « s'ennuyer » et « voir » au présent ?",
+      "prompt_zh": "",
+      "options": [
+        "Nous préfèrons le théâtre, vous vous lèvez tôt, ils appelent Paul et nous nous ennuions le soir.",
+        "Nous préférons le théâtre, vous vous levez tôt, ils appellent Paul et nous nous ennuyons le soir.",
+        "Ils préférent le théâtre, je me leve tôt, nous appellons Paul et mes amis voyent ce film.",
+        "Je préfère le théâtre, nous nous lèvons tôt, vous vous ennuyez ici et elle s'ennuye à la plage."
+      ],
+      "answer": 1,
+      "speak_text": "Nous préférons le théâtre, vous vous levez tôt, ils appellent Paul et nous nous ennuyons le soir.",
+      "explanation": "全面检验 Unité 7“靴子人称（je, tu, il/elle, ils/elles）vs nous/vous”的交替铁律：① préférer：boot 人称变为 è（je préfère, ils préfèrent，非 *préférent），而 nous/vous 保持 **é**（nous préférons，非 *préfèrons）；② se lever：boot 人称变为 è（je me lève，非 *leve），而 nous/vous 保持不带重音的 **e**（nous nous levons / vous vous levez，非 *lèvons / *lèvez）；③ appeler：boot 人称双写 l（ils appellent，非 *appelent），而 nous/vous 单写 l（nous appelons，非 *appellons）；④ s'ennuyer 与 voir：boot 人称用 **i**（elle s'ennuie / ils voient，非 *ennuye / *voyent），而 nous/vous 保留 **y**（nous nous ennuyons / vous vous ennuyez，非 *ennuions）。"
+    },
+    {
+      "id": "Q20",
+      "type": "choice",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "易混辨析 · 代词式动词与 COD 命令式位置及代词式动词复合过去时配合综合",
+      "prompt": "Dans quelle série l'impératif avec pronoms et le passé composé des verbes pronominaux sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Couches-toi tôt ! / Ne toi couche pas tard ! / Écoutes-moi ! / Claire et Sophie se sont parlées hier.",
+        "Couche-toi tôt ! / Ne te couche pas tard ! / Ne prends-le pas ! / Elle s'est lavée les mains.",
+        "Couche-toi tôt ! / Ne te couche pas tard ! / Écoute-moi et ne la crois pas ! / Claire et Sophie se sont amusées, mais elles se sont parlé au téléphone.",
+        "Repose-te bien ! / Ne vous promenez pas ! / Appelle-me ce soir ! / Claire et Léa se sont lavé à 8 heures."
+      ],
+      "answer": 2,
+      "speak_text": "Couche-toi tôt ! Ne te couche pas tard ! Écoute-moi et ne la crois pas ! Claire et Sophie se sont amusées, mais elles se sont parlé au téléphone.",
+      "explanation": "逐一拆解三大考点：① 肯定命令式：自反代词与 COD 代词置于动词后加连字符，me/te 变为 **moi/toi**，且第一组 -er 动词 tu 命令式必须去掉 -s（Couche-toi ! / Écoute-moi ! / Appelle-moi !，排除 *Couches-toi / *Écoutes-moi / *Repose-te / *Appelle-me）；② 否定命令式：代词放回 ne 之后、动词之前，保持 me/te（Ne te couche pas ! / Ne la crois pas ! / Ne le prends pas !，排除 *Ne toi couche pas / *Ne prends-le pas）；③ 代词式动词复合过去时：自反代词为直接宾语 COD 时配合（Claire et Sophie se sont amusées / elles se sont lavées），但自反代词为间接宾语 COI 时**不配合**（se sont parlé，因 parler à qn；s'est lavé les mains，因已有直宾 les mains）。"
+    }
+  ]
+}

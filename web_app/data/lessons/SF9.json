@@ -1,0 +1,131 @@
+{
+  "id": "SF9",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 9 · On verra bien !",
+  "unit_zh": "走着瞧吧！",
+  "code": "Savoir-faire",
+  "title_fr": "Savoir-faire 9",
+  "title_zh": "学以致用",
+  "book_pages": [
+    184,
+    184
+  ],
+  "page_images": [
+    {
+      "book_page": 184,
+      "pdf_page": 192,
+      "label": "P.184"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 184,
+      "pdf_page": 192,
+      "label": "P.184 · Savoir-faire 学以致用",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "1. Projets",
+          "title_zh": "计划",
+          "audio_files": [],
+          "paragraphs": [
+            "Lisez l'e-mail. Écrivez une réponse à Andreas. 阅读安德列斯的邮件并回复。",
+            "De : andyjonas@wahoo.ch",
+            "À : alessandro15@befree.it",
+            "Objet : Mes projets",
+            "Salut Alessandro,",
+            "C'est bon. J'ai terminé hier mon travail à Antibes. C'était une bonne expérience mais c'est bien d'arrêter. Je vais rentrer chez mes parents et me reposer. Je commence dans deux semaines un cours de français, en France. Je vais rester deux mois là-bas, en octobre et en novembre. Après, je commencerai à chercher du travail en France ou peut-être en Suisse. On verra. Si je trouve un travail à Lausanne ou à Genève, on pourra se voir le week-end. Ce sera bien !",
+            "Et toi, est-ce que tu as arrêté ton travail à Bergame ? Qu'est-ce tu vas faire maintenant ? Est-ce que tu vas rester en Italie ou est-ce qu'on pourra se voir bientôt ?",
+            "J'attends de tes nouvelles.",
+            "Andreas"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "2. Rendez-vous",
+          "title_zh": "约会",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous appelez un(e) ami(e) pour le/la voir demain. Vous travaillez tous/toutes les deux de 9 heures à 12 heures et de 14 heures à 17 heures. 你给一位朋友打电话，约他/她明天见面。你们两人9点到12点和14点到17点之间都要工作。",
+            "Avec votre voisin(e), choisissez chacun un emploi du temps (A ou B). 和邻座同学一起练习，每人选择一个日程安排（A或B）。",
+            "Jouez le dialogue au téléphone. 模拟打电话的场景。"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF9_p184_1.jpg",
+              "caption": "日程安排手写便签（A与B）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "A",
+          "color": "blue",
+          "headers": [
+            "Heure",
+            "Activité"
+          ],
+          "rows": [
+            [
+              "12 h 30",
+              "Rendez-vous chez le médecin"
+            ],
+            [
+              "13 h 00",
+              "Déjeuner avec maman"
+            ],
+            [
+              "17 h 00",
+              "Aller chercher les enfants à l'école"
+            ],
+            [
+              "18 h 00",
+              "Courses au supermarché"
+            ],
+            [
+              "21 h 00",
+              "Dîner chez les Maurin"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "B",
+          "color": "blue",
+          "headers": [
+            "Heure",
+            "Activité"
+          ],
+          "rows": [
+            [
+              "12 h 00",
+              "Déjeuner"
+            ],
+            [
+              "13 h 00",
+              "Magasins"
+            ],
+            [
+              "18 h 30",
+              "Cours de yoga"
+            ],
+            [
+              "20 h 00",
+              "Dîner en famille"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [],
+  "word_audio_map": {}
+}

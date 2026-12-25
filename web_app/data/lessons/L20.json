@@ -1,0 +1,864 @@
+{
+  "id": "L20",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 5 · La vie de tous les jours",
+  "unit_zh": "日常生活",
+  "code": "Leçon 20",
+  "title_fr": "Les fêtes",
+  "title_zh": "节日",
+  "book_pages": [
+    106,
+    109
+  ],
+  "page_images": [
+    {
+      "book_page": 106,
+      "pdf_page": 114,
+      "label": "P.106"
+    },
+    {
+      "book_page": 107,
+      "pdf_page": 115,
+      "label": "P.107"
+    },
+    {
+      "book_page": 108,
+      "pdf_page": 116,
+      "label": "P.108"
+    },
+    {
+      "book_page": 109,
+      "pdf_page": 117,
+      "label": "P.109"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 106,
+      "pdf_page": 114,
+      "label": "P.106 · 课文",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Les fêtes",
+          "audio_file": "Lecon 20.mp3",
+          "lines": [
+            {
+              "id": "L20_D1_1",
+              "fr": "Pour le 14 juillet, la Saint-Valentin ou pour Noël, qu'est-ce que vous faites ? La fête avec des amis ou un dîner à deux ? Le Nouveau Magazine a fait son enquête.",
+              "zh": "7月14日国庆节、情人节、圣诞节，你们都是怎么度过的？和朋友们一起庆祝，还是两个人共进晚餐？《新杂志》做了一次调查。",
+              "start": 4.34,
+              "end": 20.04
+            },
+            {
+              "id": "L20_D1_2",
+              "fr": "a « Pour le 14 juillet, cette année, je suis allée à Paris, avec deux copines de la fac. Nous avons vu le feu d'artifice à côté de l'Arc de triomphe et ensuite nous sommes allées dans une boîte sur les Champs-Élysées. Et on a fait la fête toute la nuit. »",
+              "zh": "a “今年7月14号，我和大学的朋友们一起去了巴黎。我们在凯旋门旁边看了焰火，然后去了香榭丽舍大街的一间夜总会。我们玩儿了一整夜。”",
+              "start": 22.2,
+              "end": 45.2
+            },
+            {
+              "id": "L20_D1_3",
+              "fr": "b « À Noël, l'année dernière, avec mon mari, nous sommes allés une semaine à Vienne pour fêter nos vingt ans de mariage. Nous avons visité toute la ville à pied. Nous sommes bien sûr allés dans des pâtisseries viennoises ; nous aimons beaucoup les gâteaux ! Nous avons passé des moments magnifiques là-bas. »",
+              "zh": "b “去年圣诞节，我和我丈夫一起去维也纳玩儿了一个礼拜，庆祝结婚二十周年。我们走遍了全城。当然，我们去了维也纳的点心店，我们特别喜欢吃糕点！我们在那儿度过了一段美妙的时光。”",
+              "start": 47.46,
+              "end": 76.57
+            },
+            {
+              "id": "L20_D1_4",
+              "fr": "c « Arthur et moi, nous allons toujours au restaurant pour la Saint-Valentin. Cette année, nous avons mangé sur un bateau, dans un très bon restaurant. C'est romantique, non ? »",
+              "zh": "c “我和亚瑟每年情人节那天都会去餐馆共进晚餐。今年我们去了一家非常棒的船上餐厅！很浪漫，是吧！”",
+              "start": 79.79,
+              "end": 95.62
+            },
+            {
+              "id": "L20_D1_5",
+              "fr": "d « Pour la fête de la Musique, le 21 juin, on a passé la nuit dans les rues à écouter de la musique avec des copains. On a beaucoup marché et on a vu des groupes sympa. Et c'est gratuit ! Je suis rentré à trois heures du matin. »",
+              "zh": "d “6月21号音乐节那天晚上，我和朋友们一起在街上听音乐。我们走了很多路，看了一些很不错的乐队演出。而且还是免费的！我凌晨三点才回家。”",
+              "start": 97.57,
+              "end": 119.48
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L20_p106_1.jpg",
+              "caption": "节日照片 1：雪中圣诞集市（Noël）"
+            },
+            {
+              "src": "/assets/crops/L20_p106_2.jpg",
+              "caption": "节日照片 2：五一劳动节游行横幅（La fête du Travail）"
+            },
+            {
+              "src": "/assets/crops/L20_p106_3.jpg",
+              "caption": "节日照片 3：情人节心形叶片与鲜花（La Saint-Valentin）"
+            },
+            {
+              "src": "/assets/crops/L20_p106_4.jpg",
+              "caption": "节日照片 4：音乐节街头乐队演奏（La fête de la Musique）"
+            },
+            {
+              "src": "/assets/crops/L20_p106_5.jpg",
+              "caption": "节日照片 5：圣蜡节可丽饼（La Chandeleur）"
+            },
+            {
+              "src": "/assets/crops/L20_p106_6.jpg",
+              "caption": "节日照片 6：新年倒计时香槟与时钟（Le nouvel an）"
+            },
+            {
+              "src": "/assets/crops/L20_p106_7.jpg",
+              "caption": "节日照片 7：法国国庆日凯旋门烟花（Le 14 juillet）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 107,
+      "pdf_page": 115,
+      "label": "P.107 · 注释与词汇表",
+      "blocks": [
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "un dîner à deux 两个人共进晚餐",
+              "paragraphs": [
+                "介词à后面加基数词可以用作数量状语，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Ils sont venus à six.",
+                  "zh": "他们来了六个人。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Nous avons fini ça à dix !",
+                  "zh": "我们十个人才完成了这（个工作）。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "dernier(ère)",
+              "paragraphs": [
+                "用于修饰时间名词时，有两种情况：",
+                "■ 位于时间名词之后，表示“（以说话时间为起点的）最近的，上一次的”，如：\nl'année dernière 去年\nla semaine dernière 上星期\nmardi dernier 上周二（或本周已过去的周二）",
+                "■ 位于时间名词之前，表示“最后的”，如："
+              ],
+              "examples": [
+                {
+                  "fr": "Le 31 décembre est le dernier jour de l'année.",
+                  "zh": "十二月三十一号是一年的最后一天。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "la fête de la Musique 音乐节",
+              "paragraphs": [
+                "在法国，每年6月21日是夏季开始的日子。法国前文化部长贾克朗（Jack Lang）决定在这一天举办一个真正属于全民的音乐节。从1982年起直至现在，每年的这一天，所有专业、非专业的音乐人或团体都会走上街头，免费向公众展示自己的音乐艺术。大城小镇都沉浸在风格各异的音乐中，悠扬的乐曲和歌声将一直持续到第二天凌晨。如今，音乐节不仅是最受法国人欢迎的节日之一，而且已扩展到全球五大洲的几百座城市。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "Pour la fête de la Musique, le 21 juin, on a passé la nuit dans les rues à écouter de la musique avec des copains. 6月21号音乐节那天晚上，我和朋友们一起在街上听音乐。",
+              "paragraphs": [
+                "“passer + 时间用语 + à + 动词不定式”意为“用（多少）时间做……”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Il a passé cinq ans à faire ces recherches.",
+                  "zh": "他用了五年时间进行这项研究。",
+                  "mark": ""
+                },
+                {
+                  "fr": "J'ai passé toute ma soirée à regarder la télé.",
+                  "zh": "我看了整整一晚上的电视。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 20 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L20_V01",
+              "word": "arc",
+              "speak": "arc",
+              "pos": "n.m.",
+              "zh": "（建筑术语）拱，法圈",
+              "start": 1.43,
+              "end": 2.89
+            },
+            {
+              "id": "L20_V02",
+              "word": "arc de triomphe",
+              "speak": "arc de triomphe",
+              "pos": "",
+              "zh": "凯旋门",
+              "start": 2.65,
+              "end": 6.05
+            },
+            {
+              "id": "L20_V03",
+              "word": "Bonne année !",
+              "speak": "Bonne année !",
+              "pos": "",
+              "zh": "新年好！",
+              "start": 5.81,
+              "end": 7.79
+            },
+            {
+              "id": "L20_V04",
+              "word": "copain(copine)",
+              "speak": "copain, copine",
+              "pos": "n.",
+              "zh": "〈俗〉朋友，伙伴，同伴",
+              "start": 7.55,
+              "end": 10.93
+            },
+            {
+              "id": "L20_V05",
+              "word": "dernier(ère)",
+              "speak": "dernier, dernière",
+              "pos": "adj.",
+              "zh": "最近的，最新的；最后的",
+              "start": 10.69,
+              "end": 14.19
+            },
+            {
+              "id": "L20_V06",
+              "word": "enquête",
+              "speak": "enquête",
+              "pos": "n.f.",
+              "zh": "调查",
+              "start": 13.95,
+              "end": 16.45
+            },
+            {
+              "id": "L20_V07",
+              "word": "exister",
+              "speak": "exister",
+              "pos": "v.i.",
+              "zh": "存在",
+              "start": 16.21,
+              "end": 18.95
+            },
+            {
+              "id": "L20_V08",
+              "word": "fac",
+              "speak": "fac",
+              "pos": "n.f.",
+              "zh": "〈俗〉大学（faculté的缩写）",
+              "start": 18.71,
+              "end": 20.53
+            },
+            {
+              "id": "L20_V09",
+              "word": "fête",
+              "speak": "fête",
+              "pos": "n.f.",
+              "zh": "节日；晚会",
+              "start": 21.83,
+              "end": 23.93
+            },
+            {
+              "id": "L20_V10",
+              "word": "fêter",
+              "speak": "fêter",
+              "pos": "v.t.",
+              "zh": "庆祝，纪念",
+              "start": 23.69,
+              "end": 26.57
+            },
+            {
+              "id": "L20_V11",
+              "word": "feu",
+              "speak": "feu",
+              "pos": "n.m.",
+              "zh": "火；焰火",
+              "start": 26.33,
+              "end": 27.77
+            },
+            {
+              "id": "L20_V12",
+              "word": "feu d'artifice",
+              "speak": "feu d'artifice",
+              "pos": "",
+              "zh": "焰火",
+              "start": 27.53,
+              "end": 30.17
+            },
+            {
+              "id": "L20_V13",
+              "word": "gâteau",
+              "speak": "gâteau",
+              "pos": "n.m.",
+              "zh": "蛋糕",
+              "start": 29.93,
+              "end": 32.93
+            },
+            {
+              "id": "L20_V14",
+              "word": "groupe",
+              "speak": "groupe",
+              "pos": "n.m.",
+              "zh": "合唱队（团），演奏乐团，小乐队",
+              "start": 32.69,
+              "end": 34.31
+            },
+            {
+              "id": "L20_V15",
+              "word": "juin",
+              "speak": "juin",
+              "pos": "n.m.",
+              "zh": "六月",
+              "start": 34.07,
+              "end": 36.29
+            },
+            {
+              "id": "L20_V16",
+              "word": "juillet",
+              "speak": "juillet",
+              "pos": "n.m.",
+              "zh": "七月",
+              "start": 36.05,
+              "end": 38.31
+            },
+            {
+              "id": "L20_V17",
+              "word": "magazine",
+              "speak": "magazine",
+              "pos": "n.m.",
+              "zh": "杂志",
+              "start": 38.07,
+              "end": 40.25
+            },
+            {
+              "id": "L20_V18",
+              "word": "mariage",
+              "speak": "mariage",
+              "pos": "n.m.",
+              "zh": "结婚",
+              "start": 40.01,
+              "end": 42.81
+            },
+            {
+              "id": "L20_V19",
+              "word": "moment",
+              "speak": "moment",
+              "pos": "n.m.",
+              "zh": "时刻",
+              "start": 42.57,
+              "end": 44.67
+            },
+            {
+              "id": "L20_V20",
+              "word": "muguet",
+              "speak": "muguet",
+              "pos": "n.m.",
+              "zh": "铃兰",
+              "start": 44.43,
+              "end": 47.05
+            },
+            {
+              "id": "L20_V21",
+              "word": "Noël",
+              "speak": "Noël",
+              "pos": "n.m.",
+              "zh": "圣诞节",
+              "start": 46.81,
+              "end": 48.73
+            },
+            {
+              "id": "L20_V22",
+              "word": "nouvel an",
+              "speak": "nouvel an",
+              "pos": "",
+              "zh": "新年",
+              "start": 48.49,
+              "end": 50.77
+            },
+            {
+              "id": "L20_V23",
+              "word": "papa",
+              "speak": "papa",
+              "pos": "n.m.",
+              "zh": "爸爸",
+              "start": 50.53,
+              "end": 52.53
+            },
+            {
+              "id": "L20_V24",
+              "word": "pâtisserie",
+              "speak": "pâtisserie",
+              "pos": "n.f.",
+              "zh": "糕点店",
+              "start": 52.29,
+              "end": 54.77
+            },
+            {
+              "id": "L20_V25",
+              "word": "petit ami",
+              "speak": "petit ami",
+              "pos": "",
+              "zh": "男朋友",
+              "start": 54.53,
+              "end": 56.89
+            },
+            {
+              "id": "L20_V26",
+              "word": "romantique",
+              "speak": "romantique",
+              "pos": "adj.",
+              "zh": "浪漫的，罗曼蒂克的",
+              "start": 56.65,
+              "end": 59.37
+            },
+            {
+              "id": "L20_V27",
+              "word": "Saint-Valentin(la)",
+              "speak": "la Saint-Valentin",
+              "pos": "",
+              "zh": "情人节",
+              "start": 59.13,
+              "end": 61.77
+            },
+            {
+              "id": "L20_V28",
+              "word": "souvenir",
+              "speak": "souvenir",
+              "pos": "n.m.",
+              "zh": "回忆",
+              "start": 61.53,
+              "end": 64.01
+            },
+            {
+              "id": "L20_V29",
+              "word": "triomphe",
+              "speak": "triomphe",
+              "pos": "n.m.",
+              "zh": "胜利，凯旋",
+              "start": 63.77,
+              "end": 67.09
+            },
+            {
+              "id": "L20_V30",
+              "word": "Vienne",
+              "speak": "Vienne",
+              "pos": "",
+              "zh": "维也纳（奥地利）",
+              "start": 66.85,
+              "end": 68.55
+            },
+            {
+              "id": "L20_V31",
+              "word": "viennois(e)",
+              "speak": "viennois, viennoise",
+              "pos": "adj.",
+              "zh": "维也纳的",
+              "start": 68.31,
+              "end": 72.03
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 108,
+      "pdf_page": 116,
+      "label": "P.108 · 初识 / 交际 / 文化一瞥",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Qui dit quoi ? Lisez les textes et dites qui parle.",
+              "zh": "谁说了什么？读文章，找出说话人。",
+              "subitems": [
+                "1 Sylvain, 22 ans.",
+                "2 Magali, 19 ans.",
+                "3 Élisa, 26 ans.",
+                "4 Éva, 42 ans."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Photos de fête",
+              "zh": "节日照片",
+              "subitems": [
+                "1 Associez les quatre textes et les photos correspondantes (p.106). 找出第106页中与该页的四段文字相对应的照片。",
+                "2 Associez les trois autres photos aux fêtes suivantes. 从剩余的三张照片中找出和下面节日相对应的照片。",
+                "a La Chandeleur",
+                "b La fête du Travail",
+                "c Le nouvel an"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Qu'est-ce qu'on fait pour... ? Associez les fêtes et les activités ci-contre.",
+              "zh": "过……节时，人们怎么庆祝？找出与下列节日相对应的习俗。",
+              "subitems": [
+                "1 Au nouvel an,",
+                "2 Pour la Chandeleur,",
+                "3 À la Saint-Valentin,",
+                "4 Pour la fête du Travail,",
+                "5 Pour la fête de la Musique,",
+                "6 Le 14 juillet,",
+                "7 À Noël,",
+                "a on fait des crêpes.",
+                "b on offre du muguet (c'est une fleur).",
+                "c on fait un grand repas en famille et on fait des cadeaux.",
+                "d on regarde le feu d'artifice.",
+                "e on dit bonne année à sa famille et à ses amis.",
+                "f on fait un cadeau à sa femme, à son mari, à son/sa petit(e) ami(e).",
+                "g on va dans la rue et on écoute de la musique."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Et dans votre pays ?",
+              "zh": "在你们国家是什么情况？",
+              "subitems": [
+                "1 Quelles sont les fêtes qui existent aussi dans votre pays ? 在你们国家，你们也庆祝上述这些节日吗？",
+                "2 Quelles sont les fêtes de votre pays qui n'existent pas en France ? 你们国家有哪些法国没有的节日？"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Souvenirs, souvenirs... Racontez par écrit un très bon souvenir de fête en famille ou avec des amis.",
+              "zh": "无尽的回忆 口述并写下和家人或朋友共度佳节的美好回忆。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL",
+          "title_zh": "文化一瞥 · 法国的风味菜肴",
+          "audio_files": [],
+          "paragraphs": [
+            "在法国这个以美食闻名于世的国度里，无论五星级酒店的玉盘珍馐还是一顿典型的乡土菜，都会成为一场味觉的盛宴。英国作家彼得·梅尔（Peter Mayle）的畅销书《普罗旺斯的一年》和《永远的普罗旺斯》，无疑为此观点提供了最鲜活的佐证。",
+            "法餐选料新鲜丰富，制作精美考究，观之美不胜收，食之更令人回味无穷。由于历史、地理、气候等因素和地方物产的差别，法国各地区均拥有自己的烹饪风格和独树一帜的特色菜。下面，我们就依照菜系特点及其地理分布，简要介绍一些风味菜肴：",
+            "勃艮第地区（la Bourgogne）：该地区是法国重要的葡萄酒产区，因此以酒调味的菜肴不胜枚举，例如：红酒烩鸡（le coq au vin）、红酒烩牛肉（le bœuf bourguignon）、红酒煮蛋（les œufs en meurette）、红酒蔬菜炖肉（la potée bourguignonne）……此外，名扬四海的法国蜗牛（les escargots）同样发源于勃艮第。",
+            "诺曼底地区（la Normandie）：该地区环境得天独（接下页）"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 109,
+      "pdf_page": 117,
+      "label": "P.109 · 文化一瞥（续）与视频",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL (suite)",
+          "title_zh": "文化一瞥（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "（接上页）厚，海产品（fruits de mer）种类繁多，当地人以简单朴素的烹调方式来保持食物最本真的鲜美。拉芒什省（La Manche）和卡尔瓦多斯省（Calvados）出产的牡蛎（huître）鲜美异常，是头盘中的佳品。",
+            "阿尔萨斯地区（l'Alsace）：阿尔萨斯的菜品以味道浓郁醇厚而著称，如猪肉烧土豆腌酸菜（la choucroute garnie）。圣诞节时特有的香料蜜糖面包（le pain d'épice）更是风味独特。",
+            "普罗旺斯地区（la Provence）：该地区毗邻地中海，广阔的大海和充足的阳光提供了大量的优质食材——各类蔬菜、水果和鱼鲜。蒜（l'ail）、香料（l'épice）和橄榄（l'olive）是该地三大佐餐调味料。番茄洋葱杂菜煲（la ratatouille）、尼斯沙拉（la salade niçoise）、普罗旺斯鱼汤（la bouillabaisse），橄榄油……普罗旺斯的美食，如其梦幻般的薰衣草花田一样令人难忘。",
+            "祝大家好胃口（Bon appétit）！"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L20_p109_1.jpg",
+              "caption": "法式焗蜗牛美食照片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "VIDÉO",
+          "title_zh": "视频 · 节日装饰",
+          "audio_files": [],
+          "paragraphs": [
+            "Reportage > Décorations de fête 节日装饰"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "020.mp3",
+      "label": "020 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 20 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    },
+    {
+      "file": "Lecon 20.mp3",
+      "label": "本课课文原声",
+      "kind": "课文"
+    }
+  ],
+  "word_audio_map": {
+    "arc": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 1.43,
+      "end": 2.89,
+      "source": "vocab"
+    },
+    "arc de triomphe": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 2.65,
+      "end": 6.05,
+      "source": "vocab"
+    },
+    "bonne année !": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 5.81,
+      "end": 7.79,
+      "source": "vocab"
+    },
+    "copaincopine": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 7.55,
+      "end": 10.93,
+      "source": "vocab"
+    },
+    "copine": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 7.55,
+      "end": 10.93,
+      "source": "vocab"
+    },
+    "copain": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 7.55,
+      "end": 10.93,
+      "source": "vocab"
+    },
+    "dernier": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 10.69,
+      "end": 14.19,
+      "source": "vocab"
+    },
+    "dernière": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 10.69,
+      "end": 14.19,
+      "source": "vocab"
+    },
+    "enquête": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 13.95,
+      "end": 16.45,
+      "source": "vocab"
+    },
+    "exister": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 16.21,
+      "end": 18.95,
+      "source": "vocab"
+    },
+    "fac": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 18.71,
+      "end": 20.53,
+      "source": "vocab"
+    },
+    "fête": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 21.83,
+      "end": 23.93,
+      "source": "vocab"
+    },
+    "fêter": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 23.69,
+      "end": 26.57,
+      "source": "vocab"
+    },
+    "feu": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 26.33,
+      "end": 27.77,
+      "source": "vocab"
+    },
+    "feu d'artifice": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 27.53,
+      "end": 30.17,
+      "source": "vocab"
+    },
+    "gâteau": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 29.93,
+      "end": 32.93,
+      "source": "vocab"
+    },
+    "groupe": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 32.69,
+      "end": 34.31,
+      "source": "vocab"
+    },
+    "juin": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 34.07,
+      "end": 36.29,
+      "source": "vocab"
+    },
+    "juillet": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 36.05,
+      "end": 38.31,
+      "source": "vocab"
+    },
+    "magazine": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 38.07,
+      "end": 40.25,
+      "source": "vocab"
+    },
+    "mariage": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 40.01,
+      "end": 42.81,
+      "source": "vocab"
+    },
+    "moment": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 42.57,
+      "end": 44.67,
+      "source": "vocab"
+    },
+    "muguet": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 44.43,
+      "end": 47.05,
+      "source": "vocab"
+    },
+    "noël": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 46.81,
+      "end": 48.73,
+      "source": "vocab"
+    },
+    "nouvel an": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 48.49,
+      "end": 50.77,
+      "source": "vocab"
+    },
+    "papa": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 50.53,
+      "end": 52.53,
+      "source": "vocab"
+    },
+    "pâtisserie": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 52.29,
+      "end": 54.77,
+      "source": "vocab"
+    },
+    "petit ami": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 54.53,
+      "end": 56.89,
+      "source": "vocab"
+    },
+    "romantique": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 56.65,
+      "end": 59.37,
+      "source": "vocab"
+    },
+    "saint-valentinla": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 59.13,
+      "end": 61.77,
+      "source": "vocab"
+    },
+    "la saint-valentin": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 59.13,
+      "end": 61.77,
+      "source": "vocab"
+    },
+    "saint-valentin": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 59.13,
+      "end": 61.77,
+      "source": "vocab"
+    },
+    "souvenir": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 61.53,
+      "end": 64.01,
+      "source": "vocab"
+    },
+    "triomphe": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 63.77,
+      "end": 67.09,
+      "source": "vocab"
+    },
+    "vienne": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 66.85,
+      "end": 68.55,
+      "source": "vocab"
+    },
+    "viennois": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 68.31,
+      "end": 72.03,
+      "source": "vocab"
+    },
+    "viennoise": {
+      "track": "Lecon 20 Vocabulaire.mp3",
+      "start": 68.31,
+      "end": 72.03,
+      "source": "vocab"
+    }
+  }
+}

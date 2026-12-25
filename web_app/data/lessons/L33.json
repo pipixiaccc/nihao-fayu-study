@@ -1,0 +1,1014 @@
+{
+  "id": "L33",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 9 · On verra bien !",
+  "unit_zh": "走着瞧吧！",
+  "code": "Leçon 33",
+  "title_fr": "Beau fixe",
+  "title_zh": "持续晴天",
+  "book_pages": [
+    168,
+    171
+  ],
+  "page_images": [
+    {
+      "book_page": 168,
+      "pdf_page": 176,
+      "label": "P.168"
+    },
+    {
+      "book_page": 169,
+      "pdf_page": 177,
+      "label": "P.169"
+    },
+    {
+      "book_page": 170,
+      "pdf_page": 178,
+      "label": "P.170"
+    },
+    {
+      "book_page": 171,
+      "pdf_page": 179,
+      "label": "P.171"
+    }
+  ],
+  "audio_refs": [
+    "105",
+    "106",
+    "107"
+  ],
+  "pages": [
+    {
+      "book_page": 168,
+      "pdf_page": 176,
+      "label": "P.168 · 对话 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "105.mp3",
+          "lines": [
+            {
+              "id": "L33_D1_1",
+              "fr": "– Tu peux allumer la radio, s'il te plaît ? Je vais en Bretagne demain et je veux savoir quel temps il fera.",
+              "zh": "– 请把收音机打开好吗？我明天要去布列塔尼，我想知道那边天气怎么样。",
+              "start": 15.21,
+              "end": 20.57
+            },
+            {
+              "id": "L33_D1_2",
+              "fr": "« ... Et maintenant, la météo de demain. Florence Arnaud.",
+              "zh": "“– 现在播出明天的气象预报，有请弗洛伦斯·阿尔诺。",
+              "start": 24.92,
+              "end": 28.36
+            },
+            {
+              "id": "L33_D1_3",
+              "fr": "... Bonjour ! Vous habitez à Strasbourg ou à Lille ? Eh bien, demain, sortez vos parapluies ! Eh oui, il pleuvra toute la journée à l'est et au nord de la France. À l'ouest et au centre du pays, vous aurez du soleil le matin mais l'après-midi, attention : des nuages arriveront par la Bretagne et vous aurez peut-être un peu de pluie. Au sud, vous avez de la chance : le soleil brillera certainement toute la journée. Pour les températures, dans l'après-midi, il fera 15 degrés à Lille, 17 à Paris, 20 à Brest et à La Rochelle, 18 à Saint-Étienne et 23 à Marseille. Bonne journée ! »",
+              "zh": "– 大家好！您住在斯特拉斯堡或里尔吗？那么明天取出您的雨伞吧！是的，明天法国东部和北部地区全天有雨。西部和中部地区上午阳光灿烂，但是下午的时候请注意了，经过布列塔尼地区的云层可能会带来少量降雨。而南方的居民们，你们的运气非常好，一整天都会阳光普照。气温方面，明天下午，里尔15度，巴黎17度，布雷斯特和拉罗歇尔20度，圣艾蒂安18度，马赛23度。祝您度过愉快的一天。”",
+              "start": 28.5,
+              "end": 63.62
+            },
+            {
+              "id": "L33_D1_4",
+              "fr": "– Et voilà ! Oh non !",
+              "zh": "– 瞧瞧！（还真就有雨！）噢，不要啊！",
+              "start": 67.54,
+              "end": 69.14
+            },
+            {
+              "id": "L33_D1_5",
+              "fr": "– Mais ne t'inquiète pas ! Tu verras, je suis certain qu'il ne pleuvra pas.",
+              "zh": "– 别担心，你等着看吧，我肯定不会下雨的。",
+              "start": 69.6,
+              "end": 73.08
+            },
+            {
+              "id": "L33_D1_6",
+              "fr": "– Tu crois qu'il fera beau, toi ?",
+              "zh": "– 你觉得会是好天气么？",
+              "start": 73.16,
+              "end": 74.44
+            },
+            {
+              "id": "L33_D1_7",
+              "fr": "– Mais oui, j'en suis sûr...",
+              "zh": "– 当然是啦，我确定……",
+              "start": 74.52,
+              "end": 76.08
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L33_p168_1.jpg",
+              "caption": "法国明日天气预报地图与气象播报员插图"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "je veux savoir quel temps il fera  我想知道那边天气怎么样。",
+              "paragraphs": [
+                "本句中动词savoir的宾语是一个问题（quel temps il fera），这就是间接疑问句。在间接疑问句中，疑问词之后的主语和谓语不必倒装。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "je suis certain qu'il ne pleuvra pas  我肯定不会下雨的。",
+              "paragraphs": [
+                "形容词certain和sûr都可以用来表示“确信的，肯定的，有把握的”，一般有两种用法：",
+                "■ 后面接由介词de引导的补语短语，即être certain (sûr) de qch. / de faire qch.。例如：",
+                "■ 后面接由连词que引导的补语从句，即être certain (sûr) que...。例如：",
+                "■ 无论是de引导的补语短语还是que引导的补语从句，都可以用副代词en来替代。例如：",
+                "请注意：certain表示“肯定的，一定的”时，可以用作名词的修饰语，必须位于名词的后面。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Nos clients sont certains de la qualité de nos produits.",
+                  "zh": "顾客信得过我们产品的质量。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Ils sont sûrs de gagner la partie.",
+                  "zh": "他们确信他们会赢。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Je suis certain qu'il réussira.",
+                  "zh": "我确信他会成功的。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Je crois qu'il fera beau demain. J'en suis certain (sûr).",
+                  "zh": "明天是晴天。我确信是这样。",
+                  "mark": ""
+                },
+                {
+                  "fr": "C'est une information certaine.",
+                  "zh": "这是一个可靠的消息。",
+                  "mark": "请注意"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 169,
+      "pdf_page": 177,
+      "label": "P.169 · 词汇表 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 33 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L33_V01",
+              "word": "allumer",
+              "speak": "allumer",
+              "pos": "v.t.",
+              "zh": "点亮；〈俗〉打开（暖气、收音机、电视、电脑等）",
+              "start": 1.67,
+              "end": 3.15
+            },
+            {
+              "id": "L33_V02",
+              "word": "beau",
+              "speak": "beau",
+              "pos": "n.m.",
+              "zh": "（天气）晴",
+              "start": 3.61,
+              "end": 5.21
+            },
+            {
+              "id": "L33_V03",
+              "word": "Brest",
+              "speak": "Brest",
+              "pos": "",
+              "zh": "布雷斯特（法国）",
+              "start": 6.53,
+              "end": 7.53
+            },
+            {
+              "id": "L33_V04",
+              "word": "Bretagne",
+              "speak": "Bretagne",
+              "pos": "n.f.",
+              "zh": "布列塔尼（法国西部省份，首府为雷恩Rennes）",
+              "start": 9.01,
+              "end": 9.91
+            },
+            {
+              "id": "L33_V05",
+              "word": "briller",
+              "speak": "briller",
+              "pos": "v.i.",
+              "zh": "发光，闪耀",
+              "start": 10.85,
+              "end": 12.27
+            },
+            {
+              "id": "L33_V06",
+              "word": "certain(e)",
+              "speak": "certain, certaine",
+              "pos": "adj.",
+              "zh": "肯定的，一定的；确信无疑的",
+              "start": 12.53,
+              "end": 16.01
+            },
+            {
+              "id": "L33_V07",
+              "word": "certainement",
+              "speak": "certainement",
+              "pos": "adv.",
+              "zh": "肯定地，一定的；确实地，当然",
+              "start": 16.89,
+              "end": 18.43
+            },
+            {
+              "id": "L33_V08",
+              "word": "chance",
+              "speak": "chance",
+              "pos": "n.f.",
+              "zh": "运气",
+              "start": 19.19,
+              "end": 20.39
+            },
+            {
+              "id": "L33_V09",
+              "word": "croire",
+              "speak": "croire",
+              "pos": "v.t.",
+              "zh": "相信",
+              "start": 21.25,
+              "end": 22.99
+            },
+            {
+              "id": "L33_V10",
+              "word": "degré",
+              "speak": "degré",
+              "pos": "n.m.",
+              "zh": "程度，度",
+              "start": 24.21,
+              "end": 25.07
+            },
+            {
+              "id": "L33_V11",
+              "word": "erreur",
+              "speak": "erreur",
+              "pos": "n.f.",
+              "zh": "错误",
+              "start": 27.67,
+              "end": 29.09
+            },
+            {
+              "id": "L33_V12",
+              "word": "fixe",
+              "speak": "fixe",
+              "pos": "adj.",
+              "zh": "固定的；长久的，持久的",
+              "start": 29.75,
+              "end": 30.91
+            },
+            {
+              "id": "L33_V13",
+              "word": "beau fixe",
+              "speak": "beau fixe",
+              "pos": "",
+              "zh": "持续晴天，连续晴天",
+              "start": 31.81,
+              "end": 33.91
+            },
+            {
+              "id": "L33_V14",
+              "word": "inquiéter(s')",
+              "speak": "s'inquiéter",
+              "pos": "v.pr.",
+              "zh": "担心",
+              "start": 34.49,
+              "end": 35.53
+            },
+            {
+              "id": "L33_V15",
+              "word": "Lille",
+              "speak": "Lille",
+              "pos": "",
+              "zh": "里尔（法国）",
+              "start": 37.19,
+              "end": 37.71
+            },
+            {
+              "id": "L33_V16",
+              "word": "météo",
+              "speak": "météo",
+              "pos": "n.f.",
+              "zh": "气象预报（météorologie的缩写）",
+              "start": 38.47,
+              "end": 40.03
+            },
+            {
+              "id": "L33_V17",
+              "word": "bulletin météo",
+              "speak": "bulletin météo",
+              "pos": "n.m.",
+              "zh": "天气预报",
+              "start": 41.95,
+              "end": 44.89
+            },
+            {
+              "id": "L33_V18",
+              "word": "nuage",
+              "speak": "nuage",
+              "pos": "n.m.",
+              "zh": "云",
+              "start": 45.09,
+              "end": 47.25
+            },
+            {
+              "id": "L33_V19",
+              "word": "pluie",
+              "speak": "pluie",
+              "pos": "n.f.",
+              "zh": "雨",
+              "start": 48.45,
+              "end": 49.45
+            },
+            {
+              "id": "L33_V20",
+              "word": "Rochelle (La)",
+              "speak": "La Rochelle",
+              "pos": "",
+              "zh": "拉罗谢尔（法国）",
+              "start": 50.87,
+              "end": 51.83
+            },
+            {
+              "id": "L33_V21",
+              "word": "Saint-Étienne",
+              "speak": "Saint-Étienne",
+              "pos": "",
+              "zh": "圣艾蒂安（法国）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L33_V22",
+              "word": "sortir",
+              "speak": "sortir",
+              "pos": "v.t.",
+              "zh": "拿出，取出",
+              "start": 54.63,
+              "end": 56.93
+            },
+            {
+              "id": "L33_V23",
+              "word": "Strasbourg",
+              "speak": "Strasbourg",
+              "pos": "",
+              "zh": "斯特拉斯堡（法国阿尔萨斯大区下莱茵省首府，欧洲议会所在地）",
+              "start": 58.59,
+              "end": 59.63
+            },
+            {
+              "id": "L33_V24",
+              "word": "sûr(e)",
+              "speak": "sûr, sûre",
+              "pos": "adj.",
+              "zh": "确信的，肯定的，有把握的",
+              "start": 61.05,
+              "end": 61.81
+            },
+            {
+              "id": "L33_V25",
+              "word": "température",
+              "speak": "température",
+              "pos": "n.f.",
+              "zh": "温度",
+              "start": 64.53,
+              "end": 65.61
+            },
+            {
+              "id": "L33_V26",
+              "word": "temps",
+              "speak": "temps",
+              "pos": "n.m.",
+              "zh": "天气",
+              "start": 67.07,
+              "end": 67.61
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [
+            "105.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Quel temps fera-t-il ?\nÉcoutez le dialogue et regardez les deux cartes de France. Dites quelle carte correspond au temps décrit à la radio.",
+              "zh": "天气将会怎么样？\n听对话录音，观察左侧的两张法国地图。哪一张与录音中的预报相符？",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Repérages",
+              "zh": "定位",
+              "subitems": [
+                "1 Repérez les trois villes suivantes sur la carte de France. 在地图上找出以下三个法国城市。\na Lille\nb Brest\nc Marseille\nÉcoutez à nouveau le dialogue et dites quel temps il fera demain dans ces villes. 再听一遍对话录音。这三个城市明天天气怎么样？",
+                "2 Lisez le dialogue et relevez les verbes utilisés pour faire des prévisions météorologiques. 读对话，找出天气预报会用到的动词。\nÀ quel temps sont-ils : 这些动词使用的是什么时态？\na au présent ?\nb au passé composé ?\nc au futur simple ?"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L33_p169_1.jpg",
+              "caption": "法国天气预报地图（气温与晴雨图标）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [
+            "Lecon 33 Conjugaison.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Le futur simple",
+              "zh": "简单将来时",
+              "subitems": [
+                "■ 简单将来时表示未来的可能性或将来发生的动作、出现的状态。\nIl fera beau demain. 明天晴天。\nElle viendra me voir ce week-end. 她这个周末来看我。\nJ'enverrai cette lettre dans deux jours. 我两天后寄这封信。",
+                "■ 构成原则：根据人称顺序，在动词不定式后面分别添加词尾 -ai, -as, -a, -ons, -ez, -ont。"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "Le futur simple 简单将来时动词变位",
+          "color": "purple",
+          "headers": [
+            "第一组动词 Parler",
+            "第二组动词 Finir",
+            "第三组动词 Prendre"
+          ],
+          "rows": [
+            [
+              "je parlerai",
+              "je finirai",
+              "je prendrai"
+            ],
+            [
+              "tu parleras",
+              "tu finiras",
+              "tu prendras"
+            ],
+            [
+              "il/elle parlera",
+              "il/elle finira",
+              "il/elle prendra"
+            ],
+            [
+              "nous parlerons",
+              "nous finirons",
+              "nous prendrons"
+            ],
+            [
+              "vous parlerez",
+              "vous finirez",
+              "vous prendrez"
+            ],
+            [
+              "ils/elles parleront",
+              "ils/elles finiront",
+              "ils/elles prendront"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 170,
+      "pdf_page": 178,
+      "label": "P.170 · 语法 / 学会说 / 练习 / 交际",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Le futur simple (suite) & Quel temps fait-il ?",
+          "title_zh": "简单将来时（续）& 天气怎么样？",
+          "audio_files": [],
+          "paragraphs": [
+            "请注意：",
+            "■ 以-re结尾的第三组动词变简单将来时形式，要先去掉原形动词词尾的字母e，然后再加上述词尾。例如：mettre → je mettrai, croire → ils croiront。",
+            "■ 大多数第三组动词在简单将来时的变位中，词根有变化，但词尾仍使用-ai, -as, -a, -ons, -ez, -ont。"
+          ],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Quel temps fait-il ?",
+              "zh": "天气怎么样？",
+              "subitems": [
+                "■ 表述天气，多用无人称句。",
+                "■ 主语使用中性人称代词il，仅具有语法意义，不指代任何的人或事物。",
+                "■ 除了无人称动词neiger, pleuvoir，还常常使用faire作为谓语动词，均按照单数第三人称进行变位。",
+                "■ 提问天气状况，疑问词用quel temps。\n– Quel temps fera-t-il demain ? 明天什么天气？\n– Il fait beau / mauvais. 天气晴朗 / 天气不好。\n– Il pleuvra / neigera. 要下雨 / 下雪。\n– Il fera du vent. 要刮风。\n– Il fait du soleil. 阳光灿烂。\n– Il fera très chaud / froid. 天气会很热 / 很冷。\n– Il fera 15 degrés. 气温将是15度。"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L33_p170_1.jpg",
+              "caption": "雨中户外咖啡座撑伞照片"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "第三组常见不规则动词简单将来时变位",
+          "color": "purple",
+          "headers": [
+            "原形",
+            "简单将来时",
+            "原形",
+            "简单将来时"
+          ],
+          "rows": [
+            [
+              "avoir",
+              "j'aurai",
+              "savoir",
+              "je saurai"
+            ],
+            [
+              "être",
+              "je serai",
+              "venir",
+              "je viendrai"
+            ],
+            [
+              "aller",
+              "j'irai",
+              "voir",
+              "je verrai"
+            ],
+            [
+              "faire",
+              "je ferai",
+              "vouloir",
+              "je voudrai"
+            ],
+            [
+              "devoir",
+              "je devrai",
+              "falloir",
+              "il faudra"
+            ],
+            [
+              "pouvoir",
+              "je pourrai",
+              "pleuvoir",
+              "il pleuvra"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 33 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Faire une prévision",
+              "heading_zh": "进行预测",
+              "lines": [
+                {
+                  "fr": "– Il pleuvra toute la journée à l'est et au nord.",
+                  "zh": "",
+                  "start": 7.36,
+                  "end": 11.36
+                },
+                {
+                  "fr": "– Vous aurez du soleil.",
+                  "zh": "",
+                  "start": 13.24,
+                  "end": 14.68
+                },
+                {
+                  "fr": "– Il fera chaud/froid à Lille.",
+                  "zh": "",
+                  "start": 16.4,
+                  "end": 19.14
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer une probabilité",
+              "heading_zh": "表达可能性",
+              "lines": [
+                {
+                  "fr": "– Vous aurez peut-être un peu de pluie.",
+                  "zh": "",
+                  "start": 24.35,
+                  "end": 27.61
+                },
+                {
+                  "fr": "– Je crois qu'il fera beau.",
+                  "zh": "",
+                  "start": 29.38,
+                  "end": 31.12
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer une certitude",
+              "heading_zh": "表达确定性",
+              "lines": [
+                {
+                  "fr": "– Je suis certain qu'il ne pleuvra pas.",
+                  "zh": "",
+                  "start": 35.34,
+                  "end": 39.46
+                },
+                {
+                  "fr": "– Il fera beau, j'en suis sûr.",
+                  "zh": "",
+                  "start": 41.12,
+                  "end": 43.64
+                },
+                {
+                  "fr": "– Le soleil brillera certainement toute la journée.",
+                  "zh": "",
+                  "start": 45.44,
+                  "end": 48.48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Est-ce qu'ils le feront ?\nConjuguez les verbes au futur simple.",
+              "zh": "他们会做吗？\n把动词变为简单将来时形式。",
+              "subitems": [
+                "1 Est-ce que vous ... (avoir) le temps de faire les courses ?",
+                "2 Ils ... (arriver) à la gare avant nous.",
+                "3 Je suis sûr qu'elle ... (faire) bien ce travail.",
+                "4 Mais oui, tu ... (être) amoureuse un jour, ne t'inquiète pas.",
+                "5 Nous ... (finir) certainement très tard."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Tu crois ?\nRépondez aux questions par une probabilité ou une certitude.",
+              "zh": "你相信么？\n给出可能或肯定的回答。",
+              "subitems": [
+                "1 Tu crois qu'ils viendront ?",
+                "2 Tu crois que je pourrai faire ce travail ?",
+                "3 Tu crois qu'elle dira oui ?",
+                "4 Tu crois que nous aurons le temps ?",
+                "5 Tu crois que vous serez à 14 heures au cinéma ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "106.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Vous en êtes sûr ?\nÉcoutez et dites si c'est peu probable, probable ou certain.",
+              "zh": "你确定吗？\n听录音，说说这些事情是不太可能的，很可能的，还是确定的。",
+              "subitems": []
+            },
+            {
+              "num": "6",
+              "fr": "Bulletin météo\nAvec votre voisin(e), dessinez la carte de la météo de votre pays, pour demain.\nÀ deux, présentez la météo à la classe.",
+              "zh": "天气预报\n和邻座同学一起画一张你们地区明天的天气地图。\n然后两人一起在班里作天气预报。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 171,
+      "pdf_page": 179,
+      "label": "P.171 · 发音 / 对话译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ",
+          "title_zh": "发音",
+          "audio_files": [
+            "107.mp3"
+          ],
+          "paragraphs": [
+            "Les consonnes doubles 辅音群\nÉcoutez et répétez. 听录音并重复。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Ils apprennent la grammaire.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Il a trouvé l'appareil par une annonce.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Ils attendent le bulletin météo.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Corrigez vos erreurs.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Classez les mots en deux colonnes.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO piste 49 ▶ ACTIVITÉS 50 et 51"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "033.mp3",
+      "label": "033 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "105.mp3",
+      "label": "105 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "106.mp3",
+      "label": "106 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "107.mp3",
+      "label": "107 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "108.mp3",
+      "label": "108 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "109.mp3",
+      "label": "109 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "110.mp3",
+      "label": "110 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 33 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 33 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 33 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "allumer": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 1.67,
+      "end": 3.15,
+      "source": "vocab"
+    },
+    "beau": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 3.61,
+      "end": 5.21,
+      "source": "vocab"
+    },
+    "brest": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 6.53,
+      "end": 7.53,
+      "source": "vocab"
+    },
+    "bretagne": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 9.01,
+      "end": 9.91,
+      "source": "vocab"
+    },
+    "briller": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 10.85,
+      "end": 12.27,
+      "source": "vocab"
+    },
+    "certain": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 12.53,
+      "end": 16.01,
+      "source": "vocab"
+    },
+    "certaine": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 12.53,
+      "end": 16.01,
+      "source": "vocab"
+    },
+    "certainement": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 16.89,
+      "end": 18.43,
+      "source": "vocab"
+    },
+    "chance": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 19.19,
+      "end": 20.39,
+      "source": "vocab"
+    },
+    "croire": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 21.25,
+      "end": 22.99,
+      "source": "vocab"
+    },
+    "degré": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 24.21,
+      "end": 25.07,
+      "source": "vocab"
+    },
+    "erreur": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 27.67,
+      "end": 29.09,
+      "source": "vocab"
+    },
+    "fixe": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 29.75,
+      "end": 30.91,
+      "source": "vocab"
+    },
+    "beau fixe": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 31.81,
+      "end": 33.91,
+      "source": "vocab"
+    },
+    "s'inquiéter": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 34.49,
+      "end": 35.53,
+      "source": "vocab"
+    },
+    "inquiéter": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 34.49,
+      "end": 35.53,
+      "source": "vocab"
+    },
+    "lille": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 37.19,
+      "end": 37.71,
+      "source": "vocab"
+    },
+    "météo": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 38.47,
+      "end": 40.03,
+      "source": "vocab"
+    },
+    "bulletin météo": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 41.95,
+      "end": 44.89,
+      "source": "vocab"
+    },
+    "nuage": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 45.09,
+      "end": 47.25,
+      "source": "vocab"
+    },
+    "pluie": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 48.45,
+      "end": 49.45,
+      "source": "vocab"
+    },
+    "rochelle": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 50.87,
+      "end": 51.83,
+      "source": "vocab"
+    },
+    "la rochelle": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 50.87,
+      "end": 51.83,
+      "source": "vocab"
+    },
+    "sortir": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 54.63,
+      "end": 56.93,
+      "source": "vocab"
+    },
+    "strasbourg": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 58.59,
+      "end": 59.63,
+      "source": "vocab"
+    },
+    "sûr": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 61.05,
+      "end": 61.81,
+      "source": "vocab"
+    },
+    "sûre": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 61.05,
+      "end": 61.81,
+      "source": "vocab"
+    },
+    "température": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 64.53,
+      "end": 65.61,
+      "source": "vocab"
+    },
+    "temps": {
+      "track": "Lecon 33 Vocabulaire.mp3",
+      "start": 67.07,
+      "end": 67.61,
+      "source": "vocab"
+    }
+  }
+}

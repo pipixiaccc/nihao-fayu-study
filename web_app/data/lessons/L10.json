@@ -1,0 +1,1301 @@
+{
+  "id": "L10",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 3 · Ça se trouve où ?",
+  "unit_zh": "在哪儿呢？",
+  "code": "Leçon 10",
+  "title_fr": "C'est par où ?",
+  "title_zh": "从哪儿走？",
+  "book_pages": [
+    60,
+    63
+  ],
+  "page_images": [
+    {
+      "book_page": 60,
+      "pdf_page": 68,
+      "label": "P.60"
+    },
+    {
+      "book_page": 61,
+      "pdf_page": 69,
+      "label": "P.61"
+    },
+    {
+      "book_page": 62,
+      "pdf_page": 70,
+      "label": "P.62"
+    },
+    {
+      "book_page": 63,
+      "pdf_page": 71,
+      "label": "P.63"
+    }
+  ],
+  "audio_refs": [
+    "041",
+    "042",
+    "043",
+    "044",
+    "045"
+  ],
+  "pages": [
+    {
+      "book_page": 60,
+      "pdf_page": 68,
+      "label": "P.60 · 对话 / 注释 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "041.mp3",
+          "lines": [
+            {
+              "id": "L10_D1_1",
+              "fr": "– Pardon, monsieur. Le musée du Louvre, c'est par où ?",
+              "zh": "– 劳驾，先生，请问去卢浮宫从哪儿走？",
+              "start": 3.78,
+              "end": 15.03
+            },
+            {
+              "id": "L10_D1_2",
+              "fr": "– Oh ! là, là ! Vous êtes loin. Prenez le métro.",
+              "zh": "– 啊呀！那很远啊。您坐地铁去吧。",
+              "start": 15.59,
+              "end": 18.39
+            },
+            {
+              "id": "L10_D1_3",
+              "fr": "– Je n'aime pas le métro.",
+              "zh": "– 我不喜欢坐地铁。",
+              "start": 18.61,
+              "end": 20.01
+            },
+            {
+              "id": "L10_D1_4",
+              "fr": "– Alors, allez-y en bus ou à vélo : il y a des Vélib', au coin de la rue.",
+              "zh": "– 这样啊，那就坐公交车或者骑自行车去吧。街角那边有一个租自行车的地方。",
+              "start": 20.13,
+              "end": 23.75
+            },
+            {
+              "id": "L10_D1_5",
+              "fr": "– Non, non. J'y vais à pied.",
+              "zh": "– 不不，我想走着去。",
+              "start": 23.85,
+              "end": 25.55
+            },
+            {
+              "id": "L10_D1_6",
+              "fr": "– Bien. Alors, passez par là. Traversez le boulevard Haussmann et prenez la rue Scribe en face de vous. Tournez à gauche dans la rue Auber. Passez devant la poste et la banque et vous arrivez place de l'Opéra. Ça va ?",
+              "zh": "– 好吧。那您从这边走。穿过奥斯曼大街，前面就是斯克里布路，沿着这条路到奥贝尔路左转。走过邮局和银行，您就到了歌剧院广场。我说得清楚吗？",
+              "start": 25.85,
+              "end": 40.05
+            },
+            {
+              "id": "L10_D1_7",
+              "fr": "– Oui, oui.",
+              "zh": "– 嗯，嗯。",
+              "start": 39.83,
+              "end": 40.99
+            },
+            {
+              "id": "L10_D1_8",
+              "fr": "– Ensuite, prenez la grande avenue en face et continuez tout droit, jusqu'au bout.",
+              "zh": "– 然后，沿着广场面前的大道走，一直朝前走到头。",
+              "start": 41.41,
+              "end": 45.23
+            },
+            {
+              "id": "L10_D1_9",
+              "fr": "– Hum, hum.",
+              "zh": "– 嗯，嗯。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L10_D1_10",
+              "fr": "– Et après, traversez la rue de Rivoli et entrez dans la cour du Louvre. À droite, vous avez le jardin des Tuileries et à gauche le Louvre. L'entrée du musée est sous la Pyramide.",
+              "zh": "– 然后，穿过里沃利街，进到卢浮宫院里。您的右边是杜伊勒里公园，左边就是卢浮宫博物馆了。入口在金字塔下面。",
+              "start": 45.31,
+              "end": 57.83
+            },
+            {
+              "id": "L10_D1_11",
+              "fr": "– Merci, euh... les Vélib', c'est où ?",
+              "zh": "– 谢谢您，嗯……租自行车的地方在哪儿啊？",
+              "start": 57.97,
+              "end": 61.17
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Pardon, monsieur. Le musée du Louvre, c'est par où ? 劳驾，先生，请问去卢浮宫从哪儿走？",
+              "paragraphs": [
+                "■ pardon 是在打扰别人、请人帮忙、请人重复时经常使用的客套话，意为“劳驾！对不起！请原谅！”。例如：",
+                "■ par où 意为“从什么地方，经过哪儿”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Pardon, monsieur, passez-moi ce livre-là.",
+                  "zh": "劳驾，先生，请把那本书递给我。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Pardon, je vous dérange ?",
+                  "zh": "请原谅，我是否打扰您了？",
+                  "mark": ""
+                },
+                {
+                  "fr": "Pardon ? Pouvez-vous répéter votre question ?",
+                  "zh": "对不起？您能否重复一下您的问题？",
+                  "mark": ""
+                },
+                {
+                  "fr": "Par où comptes-tu passer ?",
+                  "zh": "你打算从哪儿走？",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Vélib' 巴黎自行车自助租用服务",
+              "paragraphs": [
+                "Vélib' = vélos en libre-service à Paris，是巴黎市政府于2007年7月在市区设置的公共自行车租赁服务。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "continuez tout droit, jusqu'au bout 继续一直朝前走到头。",
+              "paragraphs": [
+                "■ 在 tout droit 中，tout 是副词，用在形容词、过去分词或副词前，表示强度或绝对程度，意思是“十分，非常，极其，完全”。例如：",
+                "■ jusque 与介词 à 连用，表示“直到，直至”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Ils sont tout petits.",
+                  "zh": "他们非常小。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle est tout étonnée.",
+                  "zh": "她极为惊讶。",
+                  "mark": ""
+                },
+                {
+                  "fr": "jusqu'à Paris",
+                  "zh": "一直到巴黎",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. C'est par où ?",
+          "title_zh": "从哪边走呢？",
+          "audio_files": [
+            "041.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Regardez le plan et repérez : le musée du Louvre, un grand magasin (les Galeries Lafayette), le jardin des Tuileries, une banque, l'avenue de l'Opéra.",
+              "zh": "看地图找出以下地点：",
+              "subitems": [
+                "➔ Sur le plan, le musée du Louvre est entre la rue de Rivoli et la Seine."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez le dialogue et suivez le chemin indiqué à l'aide du plan.",
+              "zh": "听录音，借助地图指路。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1 L'impératif",
+          "title_zh": "命令式",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 与表示陈述描写的直陈式不同，命令式用于发出指令或提出请求，也可表示建议、邀请、愿望、假设等。",
+            "■ 使用命令式的句子不出现主语，但动词变位对应三个人称：tu（你），vous（您/你们），nous（我们）。本课只讲解第二人称的命令式。",
+            "■ 命令式有两种时态：现在时和过去时。命令式过去时很少见，本课只讲解命令式现在时。",
+            "■ 动词命令式现在时的变位规则与直陈式现在时相同。"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 61,
+      "pdf_page": 69,
+      "label": "P.61 · 地图 / 词汇表 / 语法（命令式续）",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "Plan (p. 61)",
+          "title_zh": "街区地图（第61页）",
+          "audio_files": [],
+          "paragraphs": [
+            "SEINE, PONT, JARDIN DES TUILERIES, COUR DU LOUVRE, MUSÉE DU LOUVRE, PYRAMIDE, RUE DE RIVOLI, PLACE ANDRÉ MALRAUX, PLACE DU PALAIS-ROYAL, PALAIS-ROYAL, RUE SAINT-HONORÉ, PLACE VENDÔME, RUE DE LA PAIX, AVENUE DE L'OPÉRA, RUE DE RICHELIEU, RUE DES PETITS-CHAMPS, BIBLIOTHÈQUE, BD. DES CAPUCINES, BANQUE, POSTE, RUE AUBER, RUE SCRIBE, PLACE DE L'OPÉRA, OPÉRA, GALERIES LAFAYETTE, BD HAUSSMANN, RUE DU QUATRE-SEPTEMBRE, BD. DES ITALIENS"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L10_p061_1.jpg",
+              "caption": "巴黎卢浮宫至歌剧院街区地图"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 10 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L10_V01",
+              "word": "après",
+              "speak": "après",
+              "pos": "adv.",
+              "zh": "然后",
+              "start": 2.01,
+              "end": 2.91
+            },
+            {
+              "id": "L10_V02",
+              "word": "banque",
+              "speak": "banque",
+              "pos": "n.f.",
+              "zh": "银行",
+              "start": 5.43,
+              "end": 7.23
+            },
+            {
+              "id": "L10_V03",
+              "word": "bien sûr",
+              "speak": "bien sûr",
+              "pos": "loc.",
+              "zh": "当然（语气词）",
+              "start": 8.63,
+              "end": 9.37
+            },
+            {
+              "id": "L10_V04",
+              "word": "bus",
+              "speak": "bus",
+              "pos": "n.m.",
+              "zh": "公交车",
+              "start": 10.67,
+              "end": 11.25
+            },
+            {
+              "id": "L10_V05",
+              "word": "continuer",
+              "speak": "continuer",
+              "pos": "v.",
+              "zh": "继续（做）",
+              "start": 12.45,
+              "end": 13.45
+            },
+            {
+              "id": "L10_V06",
+              "word": "direct(e)",
+              "speak": "direct, directe",
+              "pos": "adj.",
+              "zh": "直的；直接的",
+              "start": 14.81,
+              "end": 16.09
+            },
+            {
+              "id": "L10_V07",
+              "word": "droit",
+              "speak": "droit",
+              "pos": "adv.",
+              "zh": "笔直地",
+              "start": 17.91,
+              "end": 18.85
+            },
+            {
+              "id": "L10_V08",
+              "word": "ensuite",
+              "speak": "ensuite",
+              "pos": "adv.",
+              "zh": "然后，接下来",
+              "start": 19.45,
+              "end": 20.83
+            },
+            {
+              "id": "L10_V09",
+              "word": "entrer",
+              "speak": "entrer",
+              "pos": "v.i.",
+              "zh": "进入",
+              "start": 21.59,
+              "end": 23.15
+            },
+            {
+              "id": "L10_V10",
+              "word": "jardin",
+              "speak": "jardin",
+              "pos": "n.m.",
+              "zh": "公园，花园",
+              "start": 24.01,
+              "end": 25.13
+            },
+            {
+              "id": "L10_V11",
+              "word": "jusque",
+              "speak": "jusque",
+              "pos": "prép.",
+              "zh": "直到，直至（与介词连用，可以表示时间和空间限度）",
+              "start": 26.11,
+              "end": 27.27
+            },
+            {
+              "id": "L10_V12",
+              "word": "là",
+              "speak": "là",
+              "pos": "adv.",
+              "zh": "那儿，那里",
+              "start": 28.13,
+              "end": 28.99
+            },
+            {
+              "id": "L10_V13",
+              "word": "ligne",
+              "speak": "ligne",
+              "pos": "n.f.",
+              "zh": "线；运输线路",
+              "start": 29.99,
+              "end": 30.89
+            },
+            {
+              "id": "L10_V14",
+              "word": "loin",
+              "speak": "loin",
+              "pos": "adv.",
+              "zh": "远",
+              "start": 31.99,
+              "end": 32.89
+            },
+            {
+              "id": "L10_V15",
+              "word": "métro",
+              "speak": "métro",
+              "pos": "n.m.",
+              "zh": "地铁",
+              "start": 34.11,
+              "end": 34.89
+            },
+            {
+              "id": "L10_V16",
+              "word": "moto",
+              "speak": "moto",
+              "pos": "n.f.",
+              "zh": "摩托车",
+              "start": 36.25,
+              "end": 36.81
+            },
+            {
+              "id": "L10_V17",
+              "word": "musée",
+              "speak": "musée",
+              "pos": "n.m.",
+              "zh": "博物馆",
+              "start": 38.11,
+              "end": 38.93
+            },
+            {
+              "id": "L10_V18",
+              "word": "opéra",
+              "speak": "opéra",
+              "pos": "n.m.",
+              "zh": "歌剧；歌剧院",
+              "start": 40.25,
+              "end": 40.83
+            },
+            {
+              "id": "L10_V19",
+              "word": "par",
+              "speak": "par",
+              "pos": "prép.",
+              "zh": "经过，通过，从（表示地点）",
+              "start": 40.59,
+              "end": 42.71
+            },
+            {
+              "id": "L10_V20",
+              "word": "pardon",
+              "speak": "pardon",
+              "pos": "n.m.",
+              "zh": "原谅，饶恕，宽恕",
+              "start": 43.27,
+              "end": 44.71
+            },
+            {
+              "id": "L10_V21",
+              "word": "passer",
+              "speak": "passer",
+              "pos": "v.",
+              "zh": "经过；递",
+              "start": 45.27,
+              "end": 46.67
+            },
+            {
+              "id": "L10_V22",
+              "word": "pied",
+              "speak": "pied",
+              "pos": "n.m.",
+              "zh": "脚，足",
+              "start": 47.53,
+              "end": 48.53
+            },
+            {
+              "id": "L10_V23",
+              "word": "place",
+              "speak": "place",
+              "pos": "n.f.",
+              "zh": "广场",
+              "start": 49.79,
+              "end": 50.65
+            },
+            {
+              "id": "L10_V24",
+              "word": "pont",
+              "speak": "pont",
+              "pos": "n.m.",
+              "zh": "桥",
+              "start": 53.77,
+              "end": 55.19
+            },
+            {
+              "id": "L10_V25",
+              "word": "poste",
+              "speak": "poste",
+              "pos": "n.f.",
+              "zh": "邮局",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L10_V26",
+              "word": "prendre",
+              "speak": "prendre",
+              "pos": "v.t.",
+              "zh": "搭乘；选取（道路，路线）；拿",
+              "start": 55.81,
+              "end": 56.59
+            },
+            {
+              "id": "L10_V27",
+              "word": "rollers",
+              "speak": "rollers",
+              "pos": "n.m.pl.",
+              "zh": "轮滑鞋",
+              "start": 57.95,
+              "end": 58.65
+            },
+            {
+              "id": "L10_V28",
+              "word": "tout",
+              "speak": "tout",
+              "pos": "adv.",
+              "zh": "十分，非常，极其，完全",
+              "start": 61.87,
+              "end": 62.21
+            },
+            {
+              "id": "L10_V29",
+              "word": "travail",
+              "speak": "travail",
+              "pos": "n.m.",
+              "zh": "工作",
+              "start": 63.55,
+              "end": 64.15
+            },
+            {
+              "id": "L10_V30",
+              "word": "traverser",
+              "speak": "traverser",
+              "pos": "v.t.",
+              "zh": "穿越，穿过",
+              "start": 63.91,
+              "end": 66.57
+            },
+            {
+              "id": "L10_V31",
+              "word": "vélo",
+              "speak": "vélo",
+              "pos": "n.m.",
+              "zh": "自行车",
+              "start": 66.97,
+              "end": 68.41
+            },
+            {
+              "id": "L10_V32",
+              "word": "voiture",
+              "speak": "voiture",
+              "pos": "n.f.",
+              "zh": "汽车，小轿车",
+              "start": 69.35,
+              "end": 70.35
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "L'impératif 命令式（tu / vous）",
+          "color": "orange",
+          "headers": [
+            "tu（你）",
+            "vous（您，你们）"
+          ],
+          "rows": [
+            [
+              "Tourne à gauche. 向左转。",
+              "Tournez à droite. 向右转。"
+            ],
+            [
+              "Va tout droit. 一直朝前走。",
+              "Allez au coin de la rue. 走到街的拐角。"
+            ],
+            [
+              "Prends le bus. 乘公交车吧。",
+              "Prenez un taxi. 乘出租车吧。"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "L'impératif (suite)",
+          "title_zh": "命令式（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "请注意：",
+            "■ 以 -er 结尾的动词，单数第二人称（tu）的命令式是在直陈式现在时变位词形的基础上去掉词尾字母 s，如："
+          ],
+          "items": [
+            {
+              "num": "",
+              "fr": "Parle français, s'il te plaît !",
+              "zh": "请讲法语！",
+              "subitems": []
+            },
+            {
+              "num": "",
+              "fr": "Entre.",
+              "zh": "请进。",
+              "subitems": []
+            },
+            {
+              "num": "",
+              "fr": "Va à la poste.",
+              "zh": "去邮局。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "动词 être 和 avoir 的命令式形式",
+          "color": "purple",
+          "headers": [
+            "",
+            "être",
+            "avoir"
+          ],
+          "rows": [
+            [
+              "tu（你）",
+              "Sois prudent ! 小心点儿！",
+              "Aie de la patience ! 耐心点儿！"
+            ],
+            [
+              "vous（您，你们）",
+              "Soyez le(s) bienvenu(s) ! 欢迎您（你们）！",
+              "Ayez du courage ! 勇敢点儿！"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 62,
+      "pdf_page": 70,
+      "label": "P.62 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2 Le verbe prendre au présent",
+          "title_zh": "动词 prendre 的现在时变位",
+          "audio_files": [
+            "Lecon 10 Conjugaison.mp3"
+          ],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "Le verbe prendre au présent 动词 prendre 的现在时变位",
+          "color": "orange",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re",
+              "je prends",
+              "nous prenons"
+            ],
+            [
+              "2e",
+              "tu prends",
+              "Vous prenez"
+            ],
+            [
+              "3e",
+              "il/elle prend",
+              "ils/elles prennent"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "3 Prépositions et articles contractés",
+          "title_zh": "介词与缩合冠词",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "à + le → au  |  à + les → aux  |  à + la → à la  |  à + l' → à l'",
+              "zh": "■ 介词 à 与定冠词 le 或 les 连用时，二者缩合生成 au 或 aux；但它与 la 和 l' 连用时则不需要缩合，即：",
+              "subitems": [
+                "Je vais au Canada. 我去加拿大。",
+                "Il habite aux États-Unis. 他住在美国。",
+                "Elle va à la bibliothèque. 她去图书馆。",
+                "Il travaille à l'hôtel. 他在宾馆工作。",
+                "➔ 关于国家名称前介词的用法见第2课语法④。"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "de + le → du  |  de + les → des  |  de + la → de la  |  de + l' → de l'",
+              "zh": "■ 介词 de 与定冠词 le 或 les 连用时，二者缩合为 du 或 des；与定冠词 la 或 l' 连用时则不需要缩合，即：",
+              "subitems": [
+                "C'est le manteau du directeur. 这是经理的大衣。",
+                "Elle vient du bureau des professeurs. 她从教员办公室来。",
+                "Le cinéma se trouve au coin de la rue. 电影院位于街道拐角处。",
+                "Ils se rencontrent sur la place de l'Opéra. 他们是在歌剧院广场相遇的。"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "4 J'y vais comment ?",
+          "title_zh": "我怎么去？",
+          "audio_files": [],
+          "paragraphs": [
+            "谈论交通方式时，多用介词 à 或 en："
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "交通方式介词 à / en",
+          "color": "orange",
+          "headers": [
+            "à",
+            "en"
+          ],
+          "rows": [
+            [
+              "à pied 步行",
+              "en voiture 坐小汽车"
+            ],
+            [
+              "à vélo 骑自行车",
+              "en bus 乘公共汽车"
+            ],
+            [
+              "à bicyclette 骑自行车",
+              "en taxi 乘出租车"
+            ],
+            [
+              "à moto 骑摩托车",
+              "en métro 乘地铁"
+            ],
+            [
+              "à cheval 骑马",
+              "en train 乘火车"
+            ],
+            [
+              "",
+              "en avion 乘飞机"
+            ],
+            [
+              "",
+              "en bateau 乘轮船"
+            ],
+            [
+              "",
+              "en rollers 滑轮滑"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "5 Pronom adverbial y",
+          "title_zh": "副代词 y",
+          "audio_files": [],
+          "paragraphs": [
+            "■ y 代替由 à, dans, en 等介词引导的地点状语，位于相关动词之前。如：",
+            "■ 在否定句中，ne... pas 位于“y + 动词”的两边，如："
+          ],
+          "items": [
+            {
+              "num": "",
+              "fr": "– Comment est-ce que tu vas à la poste ? – J'y vais à pied.",
+              "zh": "– 你怎么去邮局？ – 我走着去。",
+              "subitems": []
+            },
+            {
+              "num": "",
+              "fr": "Elle ouvre le placard et y met la robe.",
+              "zh": "她打开壁橱，把裙子放进去。",
+              "subitems": []
+            },
+            {
+              "num": "",
+              "fr": "– Vous habitez en banlieue ? – Oui, j'y habite.",
+              "zh": "– 您住在郊区吗？ – 是的，我住在哪儿。",
+              "subitems": []
+            },
+            {
+              "num": "",
+              "fr": "Il n'y a pas de métro près de chez moi.",
+              "zh": "我家附近没有地铁。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 10 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Demander son chemin",
+              "heading_zh": "问路",
+              "lines": [
+                {
+                  "fr": "– Le musée du Louvre, c'est par où ?",
+                  "zh": "",
+                  "start": 6.64,
+                  "end": 8.66
+                },
+                {
+                  "fr": "– Pour aller à la gare, s'il vous plaît ?",
+                  "zh": "",
+                  "start": 10.2,
+                  "end": 11.9
+                },
+                {
+                  "fr": "– Pardon, madame, je cherche la poste.",
+                  "zh": "",
+                  "start": 13.34,
+                  "end": 16.68
+                }
+              ]
+            },
+            {
+              "heading_fr": "Indiquer la direction",
+              "heading_zh": "指示方向",
+              "lines": [
+                {
+                  "fr": "– C'est par là/au bout de la rue/à droite...",
+                  "zh": "",
+                  "start": 20.58,
+                  "end": 23.54
+                },
+                {
+                  "fr": "– Allez tout droit./Continuez tout droit.",
+                  "zh": "",
+                  "start": 27.32,
+                  "end": 29.68
+                },
+                {
+                  "fr": "– Prenez l'avenue en face de vous.",
+                  "zh": "",
+                  "start": 31.38,
+                  "end": 33.2
+                }
+              ]
+            },
+            {
+              "heading_fr": "Indiquer le moyen de transport",
+              "heading_zh": "表述交通方式",
+              "lines": [
+                {
+                  "fr": "– Allez-y en métro.",
+                  "zh": "",
+                  "start": 38.14,
+                  "end": 39.34
+                },
+                {
+                  "fr": "– Tu vas au lycée comment ? – J'y vais à pied.",
+                  "zh": "",
+                  "start": 40.92,
+                  "end": 44.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "La bonne direction — Lisez le dialogue et associez.",
+              "zh": "正确的方向 — 阅读对话，把两列词中对应的组合连起来。",
+              "subitems": [
+                "1 Vous arrivez  |  a dans la cour.",
+                "2 Prenez  |  b tout droit.",
+                "3 Passez  |  c devant la poste.",
+                "4 Continuez  |  d à gauche.",
+                "5 Traversez  |  e la rue.",
+                "6 Tournez  |  f le boulevard.",
+                "7 Entrez  |  g place de l'Opéra."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Du vous au tu — Vous donnez ces indications à un(e) ami(e). Transformez comme l'exemple. Exemple : passez ➔ passe. Prenez la rue en face de vous, puis continuez tout droit. Allez jusqu'à la rue de Rivoli. Traversez la rue et passez dans la cour du Louvre. Tournez à gauche : entrez dans le musée sous la Pyramide.",
+              "zh": "从 vous 到 tu — 请将下面的路线信息告诉一位朋友，依照示例转换句子。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 63,
+      "pdf_page": 71,
+      "label": "P.63 · 练习（续） / 交际 / 发音 / 对话译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "4. Vous allez où ?",
+          "title_zh": "您去哪儿？",
+          "audio_files": [],
+          "paragraphs": [
+            "Utilisez y. 使用代词 y。",
+            "Exemple : – Vous allez à la banque ? ➔ – Oui, j'y vais."
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "– Elle est dans le jardin ? – Oui, ...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "– Tu passes à la poste ? – Oui, ...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "– Il entre au musée ? – Oui, ...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "– Vous arrivez au Louvre ? – Oui, ...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "– Vous allez dans ce magasin ? – Oui, ...",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L10_p063_1.jpg",
+              "caption": "交通方式插图（步行、骑摩托车、滑轮滑、骑自行车、乘公交、乘小汽车、乘出租车）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "042.mp3",
+            "043.mp3",
+            "044.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Quel est le moyen de transport ?",
+              "zh": "交通方式是哪种？",
+              "subitems": [
+                "图例：à pied | à moto | en rollers | à vélo | en métro | en bus | en voiture | en taxi",
+                "1 En général, comment allez-vous à l'école ou au travail ? 你上班或上学一般采用哪种交通方式？",
+                "2 Écoutez et dites où ils vont et comment ils y vont. 听录音，说出他们要去哪儿，怎么去。"
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "Quel est le chemin ? Vous êtes devant les Galeries Lafayette. Regardez le plan (p. 61) et indiquez à votre voisin(e) comment aller : à la poste, au jardin des Tuileries, à la bibliothèque, place Vendôme.",
+              "zh": "哪一条路？ 你在老佛爷商场前。观察第61页的地图，告诉邻座同学怎么去邮局、杜伊勒里公园、图书馆、旺多姆广场。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Liaisons et enchaînements",
+          "title_zh": "联诵和连音",
+          "audio_files": [
+            "045.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez et notez les liaisons. Exemple : vous + voyelle : avez ➔ vous‿avez",
+              "zh": "听录音，标出需要联诵的地方。",
+              "subitems": [
+                "a Vous êtes des étudiants.",
+                "b Vous avez des affiches ?",
+                "c Vous allez chez vos amis.",
+                "d Elles ont des euros.",
+                "e Ils entrent dans un hôtel."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez et notez les enchaînements. Exemple : elle + voyelle : a ➔ elle‿a",
+              "zh": "听录音，标出需要连音的地方。",
+              "subitems": [
+                "a Il est à l'hôtel.",
+                "b Elle a un chat.",
+                "c Il y a un musée.",
+                "d Il entre à l'université.",
+                "e Elle habite au troisième étage."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "DVD-Rom",
+          "title_zh": "配套光盘",
+          "audio_files": [],
+          "paragraphs": [
+            "▶ AUDIO pistes 26 et 27",
+            "▶ ACTIVITÉS 15 à 17"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "010.mp3",
+      "label": "010 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "041.mp3",
+      "label": "041 · 从哪边走呢？",
+      "kind": "numbered"
+    },
+    {
+      "file": "042.mp3",
+      "label": "042 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "043.mp3",
+      "label": "043 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "044.mp3",
+      "label": "044 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "045.mp3",
+      "label": "045 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 10 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 10 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 10 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "après": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 2.01,
+      "end": 2.91,
+      "source": "vocab"
+    },
+    "banque": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 5.43,
+      "end": 7.23,
+      "source": "vocab"
+    },
+    "bien sûr": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 8.63,
+      "end": 9.37,
+      "source": "vocab"
+    },
+    "bus": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 10.67,
+      "end": 11.25,
+      "source": "vocab"
+    },
+    "continuer": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 12.45,
+      "end": 13.45,
+      "source": "vocab"
+    },
+    "direct": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 14.81,
+      "end": 16.09,
+      "source": "vocab"
+    },
+    "directe": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 14.81,
+      "end": 16.09,
+      "source": "vocab"
+    },
+    "droit": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 17.91,
+      "end": 18.85,
+      "source": "vocab"
+    },
+    "ensuite": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 19.45,
+      "end": 20.83,
+      "source": "vocab"
+    },
+    "entrer": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 21.59,
+      "end": 23.15,
+      "source": "vocab"
+    },
+    "jardin": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 24.01,
+      "end": 25.13,
+      "source": "vocab"
+    },
+    "jusque": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 26.11,
+      "end": 27.27,
+      "source": "vocab"
+    },
+    "là": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 28.13,
+      "end": 28.99,
+      "source": "vocab"
+    },
+    "ligne": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 29.99,
+      "end": 30.89,
+      "source": "vocab"
+    },
+    "loin": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 31.99,
+      "end": 32.89,
+      "source": "vocab"
+    },
+    "métro": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 34.11,
+      "end": 34.89,
+      "source": "vocab"
+    },
+    "moto": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 36.25,
+      "end": 36.81,
+      "source": "vocab"
+    },
+    "musée": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 38.11,
+      "end": 38.93,
+      "source": "vocab"
+    },
+    "opéra": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 40.25,
+      "end": 40.83,
+      "source": "vocab"
+    },
+    "par": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 40.59,
+      "end": 42.71,
+      "source": "vocab"
+    },
+    "pardon": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 43.27,
+      "end": 44.71,
+      "source": "vocab"
+    },
+    "passer": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 45.27,
+      "end": 46.67,
+      "source": "vocab"
+    },
+    "pied": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 47.53,
+      "end": 48.53,
+      "source": "vocab"
+    },
+    "place": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 49.79,
+      "end": 50.65,
+      "source": "vocab"
+    },
+    "pont": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 53.77,
+      "end": 55.19,
+      "source": "vocab"
+    },
+    "prendre": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 55.81,
+      "end": 56.59,
+      "source": "vocab"
+    },
+    "rollers": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 57.95,
+      "end": 58.65,
+      "source": "vocab"
+    },
+    "tout": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 61.87,
+      "end": 62.21,
+      "source": "vocab"
+    },
+    "travail": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 63.55,
+      "end": 64.15,
+      "source": "vocab"
+    },
+    "traverser": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 63.91,
+      "end": 66.57,
+      "source": "vocab"
+    },
+    "vélo": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 66.97,
+      "end": 68.41,
+      "source": "vocab"
+    },
+    "voiture": {
+      "track": "Lecon 10 Vocabulaire.mp3",
+      "start": 69.35,
+      "end": 70.35,
+      "source": "vocab"
+    }
+  }
+}

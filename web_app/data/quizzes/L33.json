@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L33",
+  "lesson_code": "Leçon 33",
+  "title_fr": "Beau fixe",
+  "title_zh": "持续晴天",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.168《Dialogue》情景与 P.169《Découvrez 2》天气预报时态",
+      "prompt": "À propos de la conversation sur la météo en Bretagne, quelle affirmation est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "On demande d'allumer la radio pour connaître la météo de demain en Bretagne ; l'ami rassure en disant qu'il ne pleuvra pas, et le bulletin utilise le futur simple.",
+        "On demande d'allumer la télévision pour connaître la température à Marseille la semaine prochaine ; l'ami pense qu'il pleuvra toute la journée, et le bulletin utilise le futur proche.",
+        "Une personne part à Lille demain, mais son ami refuse d'allumer la radio ; aucun des deux ne croit au beau temps, et le bulletin utilise le passé composé.",
+        "On demande d'éteindre la radio avant de partir à Strasbourg ; l'ami ne sait pas s'il pleuvra, et le bulletin utilise le présent."
+      ],
+      "answer": 0,
+      "explanation": "核对 P.168 对话与 P.169《Découvrez 2》要点：1）**对话开端**：说话人请求打开收音机（`Tu peux allumer la radio [ʁadjo], s'il te plaît ?`），因次日要去布列塔尼（`Je vais en Bretagne [ɑ̃ bʁətaɲ] demain`），想得知明日天气（`quel temps il fera`）；2）**对话结尾**：听完预报担心降雨时，朋友用代词式动词否定命令式安慰 `Mais ne t'inquiète pas [mɛ nə tɛ̃kjɛt pa] !`（别担心），并肯定表示 `je suis certain qu'il ne pleuvra pas`、`j'en suis sûr`；3）**《Découvrez 2》结论**：天气预报动词（`il pleuvra / vous aurez / arriveront / brillera / il fera`）使用的均是**简单将来时（`le futur simple`）**。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 1 · P.168《Notes 1》间接疑问句语序（quel temps il fera）",
+      "prompt": "Quelle phrase exprime correctement la question indirecte sur la météo de demain ?",
+      "prompt_zh": "",
+      "options": [
+        "Je veux savoir quel temps fera-t-il demain.",
+        "Je veux savoir quel temps est-ce qu'il fera demain.",
+        "Je veux savoir quel temps il fera demain.",
+        "Je veux savoir que quel temps il fera demain."
+      ],
+      "answer": 2,
+      "explanation": "根据 P.168 注释 1：在 `je veux savoir quel temps il fera` 中，动词 `savoir` 的宾语是一个问题（`quel temps il fera`），构成**间接疑问句**。在间接疑问句中：**疑问词之后的主语和谓语不必倒装**（排除 `*fera-t-il`），也不可保留直接疑问结构 `est-ce que`（排除 `*quel temps est-ce qu'il fera`），更不可在疑问形容词 `quel` 前额外添加连词 `que`（排除 `*que quel temps`）。读音对比：直接疑问句 `Quel temps fera-t-il ? [kɛl tɑ̃ fəʁatil]` vs 间接疑问句 `quel temps il fera [kɛl tɑ̃ il fəʁa]`。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 2 · P.168《Notes 2》certain(e) / sûr(e) 的搭配与词位规则",
+      "prompt": "Quelle paire de phrases emploie correctement l'adjectif « certain » (certitude et information fiable) ?",
+      "prompt_zh": "",
+      "options": [
+        "Je suis certain qu'il réussira. C'est une certaine information.",
+        "Je suis certain qu'il réussira. C'est une information certaine.",
+        "Je suis certain de qu'il réussira. C'est une information certaine.",
+        "Je suis certain à réussir. C'est une information certaine."
+      ],
+      "answer": 1,
+      "explanation": "落实 P.168 注释 2 三大核心规则：1）**接补语从句**：用连词 `que` 引导，即 `être certain(e) / sûr(e) que...`（如 `Je suis certain qu'il réussira.`，不可在 `que` 前加插 `de` 作 `*de qu'il`）；2）**接短语或不定式**：用介词 `de` 引导，即 `être certain(e) / sûr(e) de qch. / de faire qch.`（如 `Ils sont sûrs de gagner la partie.`，不可用 `*à réussir`）；3）**名词修饰语位置（请注意）**：`certain` 表示“肯定的、可靠的、一定的”修饰名词时，**必须放在名词之后**（`C'est une information certaine.` `[sɛ tyn ɛ̃fɔʁmasjɔ̃ sɛʁtɛn]`）；若置于名词之前（`une certaine information`），词义会变为“某条/某种消息”，不符合本句“可靠的消息”之义。发音提醒：`certain [sɛʁtɛ̃]`、`certaine [sɛʁtɛn]`、`sûr(e) [syʁ]`。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "注释 2 主动产出 · 副代词 en 替代 être certain / sûr 的补语",
+      "prompt": "Complétez avec le pronom adverbial convenable : – Tu crois qu'il fera beau demain ? – Mais oui, j'___ suis sûr.",
+      "prompt_zh": "",
+      "placeholder": "例如：y",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "explanation": "根据 P.168 注释 2：无论是 `de` 引导的补语短语，还是 `que` 引导的补语从句（`être certain / sûr de...` 或 `que...`），都可以用**副代词 `en`** `[ɑ̃]` 替代并置于变位动词之前，构成 `J'en suis sûr.` `[ʒɑ̃ sɥi syʁ]` 或 `J'en suis certain.` `[ʒɑ̃ sɥi sɛʁtɛ̃]`（注意 `sûr` 带长音符 `û`，区别于介词 `sur`；不可误用 `y` 或直宾代词 `le`）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 1（上）· P.169–170 规则动词及 -re 结尾动词的简单将来时构成",
+      "prompt": "Choisissez la série où toutes les formes au futur simple sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "je parlerai / tu finisseras / il mettra / ils croiront",
+        "je parlrai / tu finiras / il mettra / ils croiront",
+        "je parlerai / tu finiras / il mettera / ils croireront",
+        "je parlerai / tu finiras / il mettra / ils croiront"
+      ],
+      "answer": 3,
+      "explanation": "全面掌握 P.169–170 简单将来时规则变化：1）**基本构成**：在动词不定式后依次加词尾 **`-ai [e], -as [a], -a [a], -ons [ɔ̃], -ez [e], -ont [ɔ̃]`**；2）**第一组（`-er`）**：保留不定式完整词尾，如 `parler → je parlerai [ʒə paʁləʁe]`（不可省去 `-e` 写作 `*parlrai`）；3）**第二组（`-ir`）**：直接由 `finir` 派生，如 `tu finiras [ty finiʁa]`（切勿受未完成过去时影响误插 `-iss-` 作 `*finisseras`）；4）**以 `-re` 结尾的第三组动词（请注意）**：先**去掉原形词尾字母 `e`**，再加简单将来时词尾，如 `mettre → je mettrai / il mettra [il mɛtʁa]`、`croire → ils croiront [il kʁwaʁɔ̃]`、`prendre → je prendrai [ʒə pʁɑ̃dʁe]`（不可保留 `e` 写作 `*mettera / *croireront`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 1（下）· P.170 第三组常见不规则动词简单将来时词干",
+      "prompt": "Choisissez la série où tous les verbes irréguliers au futur simple sont corrects.",
+      "prompt_zh": "",
+      "options": [
+        "aller → j'allerai / faire → je fairai / pouvoir → je pourai / voir → je verai / pleuvoir → il pleuvra",
+        "aller → j'irai / faire → je ferai / pouvoir → je pourrai / voir → je verrai / pleuvoir → il pleuvra",
+        "avoir → j'aurai / devoir → je devrai / savoir → je saurrai / venir → je venirai / falloir → il faudra",
+        "avoir → j'avoirai / être → je serai / vouloir → je voulerai / falloir → il fallera / pleuvoir → il pleuvera"
+      ],
+      "answer": 1,
+      "explanation": "务必熟记 P.170 全表 12 个高频不规则词干（词尾仍为 `-ai, -as, -a, -ons, -ez, -ont`）：1）**双写 `rr` 陷阱**：`pouvoir → je pourrai [ʒə puʁe]`、`voir → je verrai [ʒə vɛʁe]`（及 P.169 例句 `envoyer → j'enverrai [ʒɑ̃vɛʁe]`），切勿少写 `r` 作 `*pourai / *verai`；2）**核心不规则词干**：`aller → j'irai [ʒiʁe]`（非 `*allerai`）、`faire → je ferai [ʒə fəʁe]`（非 `*fairai`）、`avoir → j'aurai [ʒoʁe]`（非 `*avoirai`）、`être → je serai [ʒə səʁe]`、`devoir → je devrai [ʒə dəvʁe]`、`savoir → je saurai [ʒə soʁe]`（仅单个 `r`，非 `*saurrai`）、`venir → je viendrai [ʒə vjɛ̃dʁe]`（非 `*venirai`）、`vouloir → je voudrai [ʒə vudʁe]`（非 `*voulerai`）；3）**无人称动词**：`falloir → il faudra [il fodʁa]`（非 `*fallera`）、`pleuvoir → il pleuvra [il pløvʁa]`（无 `e`，非 `*pleuvera`）。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "语法 1 与练习 3 主动产出 · 不规则动词 être 简单将来时变位（tu seras）",
+      "prompt": "Mettez le verbe au futur simple : Mais oui, tu ___ amoureuse un jour, ne t'inquiète pas. (être)",
+      "prompt_zh": "",
+      "placeholder": "例如：auras",
+      "acceptable_answers": [
+        "seras"
+      ],
+      "answer": "seras",
+      "explanation": "本题出自 P.170《练习 3》第 4 句。动词 `être` 的简单将来时不规则词干为 **`ser-`**（无长音符），配合第二人称单数 `tu` 加词尾 **`-as`**，写作 **`seras`**（`tu seras [ty səʁa]`，词末 `s` 单念静音，在元音开头的 `amoureuse [amuʁøz]` 前可作可选联诵 `[z]`）。切勿受现在时或不定式影响误拼为 `*es`、`*êtras` 或 `*sera`。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法 2 · P.170《Quel temps fait-il ?》天气无人称表达规则",
+      "prompt": "Choisissez la série où toutes les phrases sur la météo et la température sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Quel temps sera-t-il demain ? / Il fera vent. / Il aura 15 degrés. / Il fait neiger.",
+        "Quel temps fera-il demain ? / Il fait du beau. / Il est 15 degrés. / Il sera très froid.",
+        "Quel temps fera-t-il demain ? / Il fera du vent. / Il fera 15 degrés. / Il neigera.",
+        "Quel temps fera-t-il demain ? / Il fera de soleil. / Il fera 15 degré. / Elle pleuvra."
+      ],
+      "answer": 2,
+      "explanation": "全面掌握 P.170 语法 2 天气表达铁律：1）**无人称主语 `il`**：表述天气只用中性代词 `il`（不指代任何具体事物，故不可作 `*Elle pleuvra`），动词一律用单数第三人称；2）**提问天气**：用 `quel temps` 搭配 `faire`，倒装时须加增音字母 `-t-` 写作 **`Quel temps fera-t-il demain ?`** `[kɛl tɑ̃ fəʁatil dəmɛ̃]`（不可漏写 `-t-` 作 `*fera-il`，也不用 `être` 作 `*sera-t-il`）；3）**`faire` + 形容词 / 部分冠词 + 名词 / 温度**：接形容词不加冠词（`Il fait beau / mauvais`、`Il fera très chaud / froid`，不可作 `*Il fait du beau` 或 `*Il sera très froid`）；接自然现象名词须用部分冠词 `du`（`Il fera du vent [dy vɑ̃]`、`Il fait du soleil [dy sɔlɛj]`，肯定句不可省作 `*vent` 或 `*de soleil`）；气温固定用 **`Il fera + 数字 + degrés [dəɡʁe]`**（不用 `être` 或 `avoir`，复数加 `-s`）；4）**专用无人称动词**：`Il pleuvra.` / `Il neigera [il nɛʒ(ə)ʁa].`（不用 `*Il fait neiger`）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "动词变位主动产出 · croire 直陈式现在时复数变位（Lecon 33 Conjugaison.mp3）",
+      "prompt": "Mettez le verbe au présent : Mes amis ___ qu'il fera beau ce week-end. (croire)",
+      "prompt_zh": "",
+      "placeholder": "例如：crois",
+      "acceptable_answers": [
+        "croient"
+      ],
+      "answer": "croient",
+      "explanation": "动词 `croire` `[kʁwaʁ]`（相信）的直陈式现在时变位（见配套《Lecon 33 Conjugaison.mp3》）为：`je crois [ʒə kʁwa]`、`tu crois [ty kʁwa]`、`il/elle croit [il/ɛl kʁwa]`、`nous croyons [nu kʁwajɔ̃]`、`vous croyez [vu kʁwaje]`、`ils/elles croient [il/ɛl kʁwa]`。注意：只有 `nous / vous` 人称把 `i` 变为 `y`，而第三人称复数保留 `i` 并加静音词尾 `-ent`，写作 **`croient`**（与 `il/elle croit` 同音，均读作 `[kʁwa]`；切勿误拼为 `*croyent` 或 `*croivent`）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · P.170《Savoir dire》三大功能句型与《Communiquez 5》确定度分级",
+      "prompt": "Quelle association entre les expressions et leur nuance (probabilité ou certitude) est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Je crois qu'il fera beau. » et « Vous aurez peut-être un peu de pluie. » expriment une probabilité ; « Je suis certain qu'il ne pleuvra pas. » et « Le soleil brillera certainement toute la journée. » expriment une certitude.",
+        "« Je crois qu'il fera beau. » exprime une certitude ; « Il fera beau, j'en suis sûr. » exprime une probabilité.",
+        "« Vous aurez peut-être un peu de pluie. » exprime une certitude ; « Je n'en suis pas sûr. » et « Non, non, je ne crois pas. » expriment aussi une certitude.",
+        "« Il pleuvra toute la journée à l'est et au nord. » et « Le soleil brillera certainement toute la journée. » signifient que c'est peu probable."
+      ],
+      "answer": 0,
+      "explanation": "全面区分本课 P.170《Savoir dire》三大交际功能及《Communiquez 5》确定程度分级：1）**进行预测（`Faire une prévision`）**：直接用简单将来时陈述预报，如 `Il pleuvra toute la journée à l'est et au nord.`、`Vous aurez du soleil.`、`Il fera chaud/froid à Lille.`；2）**表达可能性（`Exprimer une probabilité` / `probable`）**：`Vous aurez peut-être [pøtɛtʁ] un peu de pluie.`、`Je crois qu'il fera beau.`；3）**表达确定性（`Exprimer une certitude` / `certain`）**：`Je suis certain qu'il ne pleuvra pas.`、`Il fera beau, j'en suis sûr.`、`Le soleil brillera certainement [sɛʁtɛnmɑ̃] toute la journée.`；4）**不太可能（`peu probable`）**：如交际练习 5 中的 `Je n'en suis pas sûr.` 与 `Non, non, je ne crois pas.`。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与词法 · P.169《Vocabulaire》核心词性、阴阳性、词义及地名介词搭配",
+      "prompt": "Quelle proposition présente correctement le genre, le sens et l'emploi des mots liés à la météo ?",
+      "prompt_zh": "",
+      "options": [
+        "« nuage » et « bulletin météo » sont féminins (*une nuage, *une bulletin météo) ; « erreur » et « pluie » sont masculins (*un erreur, *un pluie).",
+        "« beau fixe » signifie un indice fixe ; « météo » est masculin (*le météo) ; « sortir » ne peut jamais avoir de complément direct (*sortez vos parapluies est incorrect).",
+        "« Bretagne » est masculin (*au Bretagne) ; on supprime l'article devant « La Rochelle » (*à Rochelle) ; « allumer » signifie « éteindre ».",
+        "Sont masculins : beau (beau fixe = beau temps durable), bulletin météo, degré, nuage, temps ; sont féminins : chance, erreur, météo, pluie, température, Bretagne (en Bretagne) ; « sortir » peut être transitif (« sortez vos parapluies »)."
+      ],
+      "answer": 3,
+      "explanation": "全面核对 P.169《词汇表》易错词性、词义与地名搭配：1）**易错阳性名词（`n.m.`）**：`beau`（本课特指天气“晴”，`beau fixe` 意为“持续晴天，连续晴天”）、`nuage [nɥaʒ]`（`-age` 结尾多为阳性）、`bulletin météo [byltɛ̃ meteo]`（注意 `météo` 单独作名词为阴性 `la météo`，但复合短语 `bulletin météo` 中心词为阳性 `bulletin`）、`degré [dəɡʁe]`、`temps [tɑ̃]`；2）**阴性名词（`n.f.`）**：`météo`（`météorologie` 的缩写）、`pluie [plɥi]`、`erreur [ɛʁœʁ]`（`-eur` 结尾抽象名词多为阴性）、`chance [ʃɑ̃s]`、`température [tɑ̃peʁatyʁ]`、`Bretagne [bʁətaɲ]`（阴性省份，表“去/在布列塔尼”用 **`en Bretagne`**）；3）**城市与动词**：`La Rochelle [la ʁɔʃɛl]` 保留定冠词作 `à La Rochelle`；`allumer [alyme]` 意为“点亮；〈俗〉打开（收音机等电器）”；`sortir` 在第 16 课作不及物动词“出去”（助动词用 `être`），第 29/32 课作及物动词“出版/出产”，本课进一步作及物动词（`v.t.`）意为**“拿出，取出”**（`sortez vos parapluies`）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音与拼读 · P.171《Prononcez》辅音群/双写辅音规律与 P.169 高频词 IPA",
+      "prompt": "Quelle proposition décrit correctement la prononciation des consonnes doubles et des mots suivants ?",
+      "prompt_zh": "",
+      "options": [
+        "Les consonnes doubles se prononcent toujours deux fois (apprennent *[ap-pʁɛn-n]) ; « am » dans « grammaire » et « an » dans « annonce » sont des voyelles nasales (*[ɡʁɑ̃mɛʁ], *[ɑ̃nɔ̃s]).",
+        "Les consonnes doubles pp, tt, nn, mm, rr (apprennent [apʁɛn], grammaire [ɡʁamɛʁ], attendent [atɑ̃d], corrigez [kɔʁiʒe], erreur [ɛʁœʁ], colonne [kɔlɔn]) se prononcent comme une seule consonne et empêchent la nasalisation (annonce [anɔ̃s]) ; « ss » entre voyelles reste [s] (classez [klase]) ; Lille [lil] a [l] mais briller [bʁije] a [j] ; Brest [bʁɛst], Strasbourg [stʁazbuʁ] et temps [tɑ̃].",
+        "« ll » se prononce de la même manière dans « Lille » (*[lij]) et « briller » (*[bʁile]) ; « ss » dans « classez » se prononce [z] (*[klaze]).",
+        "Dans « Brest », « st » final est muet (*[bʁɛ]) ; dans « Strasbourg », le « g » final se prononce (*[stʁasbuʁɡ]) ; dans « temps », le « s » final se prononce (*[tɑ̃s])."
+      ],
+      "answer": 1,
+      "explanation": "系统掌握 P.171《Prononcez》与 P.169 词汇高频语音铁律：1）**双写辅音（`consonnes doubles`）**：`pp / tt / nn / mm / rr` 在拼写中双写但通常**只发单个辅音音素**（`apprennent [apʁɛn]`、`attendent [atɑ̃d]`、`corrigez [kɔʁiʒe]`、`erreur [ɛʁœʁ]`、`colonne [kɔlɔn]`）；且 `mm / nn` 阻止前面元音鼻化，故 `grammaire [ɡʁamɛʁ]`、`annonce [anɔ̃s]` 首音节均发口元音 `[a]`；2）**元音间 `ss`**：双写 `ss` 保持清擦音 **`[s]`**（`classez [klase]`，区别于单 `s` 浊化为 `[z]`）；3）**`ll` vs `ill` 对立**：城市名 **`Lille [lil]`** 中的 `ll` 发舌边音 `[l]`，而 **`briller [bʁije]`** 中的 `ill` 发半元音 `[j]`；4）**易错词尾与清浊同化**：**`Brest [bʁɛst]`** 词末 `st` 均清晰发音；**`Strasbourg [stʁazbuʁ]`** 中的 `s` 受后面浊塞音 `[b]` 影响同化浊读 **`[z]`** 且词末 `g` 静音；**`temps [tɑ̃]`** 词末 `ps` 静音；另注意 **`s'inquiéter [sɛ̃kjete]`** 中 `qu` 读 `[k]`、`fixe [fiks]` 中 `x` 读 `[ks]`、`nuage [nɥaʒ]` 与 `pluie [plɥi]` 中 `u` 发 `[ɥ]`。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.171《Prononcez》双写辅音第 3 句原声辨音与联诵（107.mp3）",
+      "prompt": "Écoutez la phrase. Quelle proposition identifie correctement la phrase, les consonnes doubles et la liaison ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "107.mp3",
+        "start": 21.65,
+        "end": 24.0
+      },
+      "transcript": "Ils attendent le bulletin météo.",
+      "options": [
+        "« Ils apprennent la grammaire. » : la phrase contient les consonnes doubles « pp », « nn » et « mm ».",
+        "« Ils attendent le bulletin météo. » : on prononce deux fois le « t » dans « attendent » et le « ll » de « bulletin » se prononce [j].",
+        "« Ils attendent le bulletin météo. » : on fait la liaison [z] dans « Ils attendent », « tt » se prononce simplement [t] et « ll » dans « bulletin » se prononce [l].",
+        "« Corrigez vos erreurs. » : la phrase travaille le double « r » et la liaison dans « vos erreurs »."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 P.171《Prononcez》第 3 句：`Ils attendent le bulletin météo.` `[ilz‿atɑ̃d lə byltɛ̃ meteo]`（他们在等天气预报）。两大听辨要点：1）**`Ils attendent [ilz‿atɑ̃d]`**：主语人称代词 `Ils` 与元音开头的动词 `attendent` 之间发生**强制联诵 `[z]`**；词中双写 `tt` 只发单个 `[t]` 音；动词第三人称复数词尾 `-ent` 不发音，使得前面的字母 `d` 清晰发出 `[d]`；2）**`bulletin [byltɛ̃]`**：`u` 发前圆唇音 `[y]`，双写 `ll` 只发单个舌边音 **`[l]`**（切勿与 `briller [bʁije]` 中的 `-ill-` 混淆），词尾 `in` 发鼻化元音 `[ɛ̃]`。本课 P.171 配套补充音频提示见 `DVD-Rom ▶ AUDIO piste 49 ▶ ACTIVITÉS 50 et 51`。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解与判断 · P.170《Communiquez 5》可能性表达与 voir 简单将来时解码（106.mp3）",
+      "prompt": "Écoutez le dialogue. Où va la première personne ce soir et quel degré de certitude exprime la deuxième ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "106.mp3",
+        "start": 16.7,
+        "end": 23.65
+      },
+      "transcript": "– Ce soir, je vais au théâtre. – Ah bon, tu verras peut-être Pierre alors, il y va aussi.",
+      "options": [
+        "Elle va au théâtre ; la deuxième personne dit qu'elle verra peut-être Pierre (probabilité).",
+        "Elle va au théâtre ; la deuxième personne dit que Pierre n'ira certainement pas (peu probable).",
+        "Elle va au cinéma ; la deuxième personne est sûre qu'elle verra Pierre (certitude).",
+        "Elle revient du théâtre ; la deuxième personne ne sait pas du tout si Pierre sort ce soir."
+      ],
+      "answer": 0,
+      "explanation": "逐句解码 P.170《Communiquez 5》（`106.mp3` 第 2 题）：1）**去向**：`Ce soir, je vais au théâtre.` `[sə swaʁ | ʒə vɛ o teatʁ]`（今晚我去剧院）；2）**推测与变位**：`Ah bon, tu verras peut-être Pierre alors, il y va aussi.` `[a bɔ̃ | ty vɛʁa pøtɛtʁ pjɛʁ alɔʁ | il i va osi]`（啊是吗，那你也许会见到皮埃尔，他也去那里）。注意关键语法点：① **`tu verras`** 是不规则动词 `voir`（看见）的**简单将来时**第二人称单数（词干双写 `rr`）；② 副词 **`peut-être`**（也许）表示对未来事件“**有可能（`probable`）**”的推测（对应 P.170 `Exprimer une probabilité`）；③ 副代词 **`y`** 替代前句地点状语 `au théâtre`。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.168《Dialogue》完整气象广播预报与各城市气温解码（105.mp3）",
+      "prompt": "Écoutez le bulletin météo. Quelle prévision correspond exactement à l'enregistrement ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "105.mp3",
+        "start": 28.35,
+        "end": 64.15
+      },
+      "transcript": "Bonjour ! Vous habitez à Strasbourg ou à Lille ? Eh bien, demain, sortez vos parapluies ! Eh oui, il pleuvra toute la journée à l'est et au nord de la France. À l'ouest et au centre du pays, vous aurez du soleil le matin mais l'après-midi, attention : des nuages arriveront par la Bretagne et vous aurez peut-être un peu de pluie. Au sud, vous avez de la chance : le soleil brillera certainement toute la journée. Pour les températures, dans l'après-midi, il fera 15 degrés à Lille, 17 à Paris, 20 à Brest et à La Rochelle, 18 à Saint-Étienne et 23 à Marseille. Bonne journée !",
+      "options": [
+        "Soleil toute la journée à l'est et au nord, forte pluie à l'ouest et au centre, nuages au sud ; 18 degrés à Lille, 20 à Paris et 23 à Marseille.",
+        "Pluie toute la journée à l'est et au nord ; soleil le matin puis nuages et peut-être un peu de pluie l'après-midi à l'ouest et au centre ; soleil toute la journée au sud ; l'après-midi, 15 degrés à Lille, 17 à Paris, 20 à Brest et La Rochelle, 18 à Saint-Étienne et 23 à Marseille.",
+        "Pluie seulement le matin à l'est et au nord, soleil l'après-midi à l'ouest, nuages et 15 degrés au sud ; 17 degrés à Brest et à Paris.",
+        "Pluie uniquement à Lille et Paris, forte pluie certaine venant de Bretagne ; température maximale à Saint-Étienne (23 degrés) et minimale à La Rochelle (15 degrés)."
+      ],
+      "answer": 1,
+      "explanation": "完整天气广播（`105.mp3`）逐段精听解码：1）**东部与北部（斯特拉斯堡、里尔）**：`sortez vos parapluies`（拿出雨伞），`il pleuvra toute la journée à l'est et au nord de la France`（全天有雨；注意 `à l'est [a lɛst]` 末 `st` 发音）；2）**西部与中部**：`vous aurez du soleil le matin`（上午有阳光），`mais l'après-midi... des nuages arriveront par la Bretagne et vous aurez peut-être un peu de pluie`（下午云层经布列塔尼到达，**也许**有少量降雨）；3）**南部**：`vous avez de la chance : le soleil brillera certainement toute la journée`（运气好，太阳**肯定**全天闪耀；注意 `brillera [bʁij(ə)ʁa]` 将来时词干仍保留 `ill` 发 `[j]`）；4）**下午气温（`dans l'après-midi`）**：里尔 `15 degrés`（`[kɛ̃z dəɡʁe]`）、巴黎 `17`、布雷斯特（`Brest [bʁɛst]`）和拉罗谢尔（`La Rochelle [la ʁɔʃɛl]`）同为 `20`、圣艾蒂安（`Saint-Étienne [sɛ̃tetjɛn]`）`18`、马赛 `23`。"
+    }
+  ]
+}

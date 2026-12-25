@@ -1,0 +1,398 @@
+{
+  "id": "D28_u7_listening_dialogues",
+  "order": 28,
+  "category": "listening",
+  "unit": "Unité 7",
+  "title": "课外全新情景短对话 · TCF 盲听实战（Unité 7）",
+  "subtitle": "男女双人声自然对话 · 脱离课文死记硬背，专攻休闲调查、迁居理由、观点评价与度假安排",
+  "description": "10 段全新编排的 Unité 7 男女双人日常情景对话（6 道盲听理解 + 4 道听音关键空填空），涵盖街头周末调查（ne... plus 与偏好）、超市备货与数量代词 en、搬离里昂迁居乡下、评价新经理与新方案（penser de + 人/物）、七月西西里与山地露营度假计划以及法国人五月错峰出游对比，交卷后展开完整双人文本。",
+  "lesson_ids": [
+    "L25",
+    "L26",
+    "L27",
+    "L28"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "课外对话盲听 · 周末频率、否定 ne... plus 与休闲偏好对比",
+      "prompt": "Écoutez le dialogue. Quelle information sur les habitudes et les goûts de l'homme le week-end est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q01.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Excusez-moi, monsieur. Le week-end, vous sortez beaucoup avec vos amis ?"
+        ],
+        [
+          "M",
+          "Non, pas du tout ! J'ai trop de travail cette année, donc je ne sors plus le soir."
+        ],
+        [
+          "F",
+          "Et à la maison, qu'est-ce que vous préférez faire : regarder la télé ou lire ?"
+        ],
+        [
+          "M",
+          "Je n'aime pas la télévision : je préfère lire des romans, et je fais aussi un peu de cuisine."
+        ]
+      ],
+      "transcript": "👩 – Excusez-moi, monsieur. Le week-end, vous sortez beaucoup avec vos amis ?\n👨 – Non, pas du tout ! J'ai trop de travail cette année, donc je ne sors plus le soir.\n👩 – Et à la maison, qu'est-ce que vous préférez faire : regarder la télé ou lire ?\n👨 – Je n'aime pas la télévision : je préfère lire des romans, et je fais aussi un peu de cuisine.",
+      "explanation": "男士先用 “Non, pas du tout ! ... je ne sors plus le soir.” 说明因今年工作太多，晚上不再出门了；接着明确表示 “Je n'aime pas la télévision : je préfère lire des romans, et je fais aussi un peu de cuisine.”（不喜欢看电视，更喜欢读小说，也会做一点儿饭）。",
+      "options": [
+        "Il sort souvent le soir avec ses amis le week-end et il aime beaucoup regarder la télévision.",
+        "Il ne sort plus le soir parce qu'il a trop de travail ; à la maison, il n'aime pas la télé et préfère lire des romans et faire un peu de cuisine.",
+        "Il a peu de travail cette année et il va souvent au cinéma et au restaurant le week-end.",
+        "Il adore faire la cuisine, mais il n'aime pas du tout lire."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q02",
+      "type": "listening",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "课外对话盲听 · 副代词 en、数量保留与否定 ne... plus de",
+      "prompt": "Écoutez le dialogue. Que doit acheter l'homme au supermarché et de quoi n'a-t-il pas besoin ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q02.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Léa, je vais au supermarché pour le dîner. On a encore des œufs et du lait ?"
+        ],
+        [
+          "F",
+          "Des œufs, oui, on en a encore six. Mais il n'y a plus de lait dans la cuisine."
+        ],
+        [
+          "M",
+          "D'accord. Et du café, il en faut aussi ?"
+        ],
+        [
+          "F",
+          "Non, j'en ai déjà acheté hier ! Achète seulement un litre de lait et un peu de beurre."
+        ]
+      ],
+      "transcript": "👨 – Léa, je vais au supermarché pour le dîner. On a encore des œufs et du lait ?\n👩 – Des œufs, oui, on en a encore six. Mais il n'y a plus de lait dans la cuisine.\n👨 – D'accord. Et du café, il en faut aussi ?\n👩 – Non, j'en ai déjà acheté hier ! Achète seulement un litre de lait et un peu de beurre.",
+      "explanation": "女声 Léa 清楚说明：鸡蛋还有六个（on en a encore six），咖啡昨天已经买了（j'en ai déjà acheté hier），都不需要再买；厨房里没有牛奶了（il n'y a plus de lait），所以只需买一升牛奶和一点儿黄油（Achète seulement un litre de lait et un peu de beurre.）。",
+      "options": [
+        "Il doit acheter six œufs et du café, mais il n'a pas besoin de lait ni de beurre.",
+        "Il doit acheter du café, du beurre et six œufs ; il reste encore un litre de lait à la maison.",
+        "Il doit acheter un litre de lait et un peu de beurre ; il n'a pas besoin d'œufs (il en reste six) ni de café (Léa en a acheté hier).",
+        "Il doit acheter seulement du beurre, car ils ont déjà du lait, des œufs et du café."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q03",
+      "type": "listening",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "课外对话盲听 · 搬离大城市的因果表达 (pourquoi / parce que / trop de / pas assez de)",
+      "prompt": "Écoutez le dialogue. Pourquoi Thomas et sa femme décident-ils de quitter Lyon pour habiter près d'Albi ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q03.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Thomas, c'est vrai ? Ta femme et toi, vous quittez Lyon pour habiter à la campagne ?"
+        ],
+        [
+          "M",
+          "Oui ! Nous avons acheté une petite maison très calme près d'Albi. On part dans deux semaines."
+        ],
+        [
+          "F",
+          "Mais pourquoi est-ce que vous partez ? Lyon a beaucoup d'avantages, non ?"
+        ],
+        [
+          "M",
+          "C'est vrai, mais en ville il y a trop de pollution et pas assez d'espaces verts. À la campagne, tout est très tranquille !"
+        ]
+      ],
+      "transcript": "👩 – Thomas, c'est vrai ? Ta femme et toi, vous quittez Lyon pour habiter à la campagne ?\n👨 – Oui ! Nous avons acheté une petite maison très calme près d'Albi. On part dans deux semaines.\n👩 – Mais pourquoi est-ce que vous partez ? Lyon a beaucoup d'avantages, non ?\n👨 – C'est vrai, mais en ville il y a trop de pollution et pas assez d'espaces verts. À la campagne, tout est très tranquille !",
+      "explanation": "Thomas 说他和妻子在阿尔比附近买了一座非常安静的小房子（une petite maison très calme près d'Albi），两周后动身；虽然承认里昂有不少好处，但城里污染太严重且绿地太少（trop de pollution et pas assez d'espaces verts），而乡下一切都很清静（tout est très tranquille）。",
+      "options": [
+        "Parce que Lyon est trop calme, qu'il n'y a ni bars ni cinémas le soir et qu'ils s'ennuient.",
+        "Parce qu'il y a trop de pollution et pas assez d'espaces verts en ville ; ils ont acheté une maison calme près d'Albi et partent dans deux semaines.",
+        "Parce qu'après deux ans à la campagne, Thomas n'y voit aucun avantage et veut retourner à Lyon.",
+        "Parce qu'il a trouvé un nouveau travail à Albi, même s'ils n'ont pas encore acheté de maison."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q04",
+      "type": "listening",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "课外对话盲听 · 询问与表达对人和事的看法 (penser de + 人/物, pas mal du tout, avoir raison)",
+      "prompt": "Écoutez le dialogue. Que pense Claire de la nouvelle directrice, madame Moreau, et de sa nouvelle idée ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q04.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Claire, tu as déjà parlé à notre nouvelle directrice, madame Moreau ? Qu'est-ce que tu penses d'elle ?"
+        ],
+        [
+          "F",
+          "Oui, je l'ai rencontrée lundi matin. Elle est très dynamique et souriante : je la trouve vraiment sympa."
+        ],
+        [
+          "M",
+          "Je suis d'accord avec toi ! Et sa nouvelle idée pour l'entreprise, qu'est-ce que tu en penses ?"
+        ],
+        [
+          "F",
+          "Je trouve ça pas mal du tout ! Elle a raison de changer nos horaires."
+        ]
+      ],
+      "transcript": "👨 – Claire, tu as déjà parlé à notre nouvelle directrice, madame Moreau ? Qu'est-ce que tu penses d'elle ?\n👩 – Oui, je l'ai rencontrée lundi matin. Elle est très dynamique et souriante : je la trouve vraiment sympa.\n👨 – Je suis d'accord avec toi ! Et sa nouvelle idée pour l'entreprise, qu'est-ce que tu en penses ?\n👩 – Je trouve ça pas mal du tout ! Elle a raison de changer nos horaires.",
+      "explanation": "男方先问对人的看法 “Qu'est-ce que tu penses d'elle ?”，Claire 回答周一早上见过新经理，觉得她充满活力、面带微笑、非常亲切（dynamique, souriante, vraiment sympa）；随后男方问对新想法的看法 “qu'est-ce que tu en penses ?”（用 en 替代事物），Claire 表示挺不错的（pas mal du tout），并认同她调整工作时间是对的（Elle a raison de changer nos horaires.）。",
+      "options": [
+        "Elle l'a rencontrée lundi matin, la trouve dynamique, souriante et sympa, et elle approuve son idée de changer les horaires.",
+        "Elle ne l'a pas encore rencontrée et elle pense que changer les horaires est une erreur.",
+        "Elle aime bien la personnalité de la directrice, mais elle n'est pas du tout d'accord avec sa nouvelle idée.",
+        "Son collègue est totalement opposé au projet de la directrice, mais Claire le convainc."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q05",
+      "type": "listening",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "课外对话盲听 · 度假去向、住宿方式与喜好对比 (s'ennuyer / camping)",
+      "prompt": "Écoutez le dialogue. Quelle information sur les vacances de juillet de Virginie et de son ami est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q05.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Virginie, où est-ce que tu pars pendant tes vacances en juillet ?"
+        ],
+        [
+          "F",
+          "Je pars deux semaines en Sicile, dans un hôtel avec piscine. J'adore nager et me reposer au soleil !"
+        ],
+        [
+          "M",
+          "Amuse-toi bien ! Moi, je déteste la plage : il fait trop chaud et je m'ennuie. Avec ma femme, on va faire du camping à la montagne."
+        ],
+        [
+          "F",
+          "Vous avez raison, la montagne en juillet, c'est très tranquille !"
+        ]
+      ],
+      "transcript": "👨 – Virginie, où est-ce que tu pars pendant tes vacances en juillet ?\n👩 – Je pars deux semaines en Sicile, dans un hôtel avec piscine. J'adore nager et me reposer au soleil !\n👨 – Amuse-toi bien ! Moi, je déteste la plage : il fait trop chaud et je m'ennuie. Avec ma femme, on va faire du camping à la montagne.\n👩 – Vous avez raison, la montagne en juillet, c'est très tranquille !",
+      "explanation": "Virginie 七月去西西里岛待两周，住带游泳池的酒店，喜欢游泳和晒太阳休息；男士则直言讨厌海滩（太热而且觉得无聊：il fait trop chaud et je m'ennuie），打算和妻子一起去山地露营（faire du camping à la montagne）。",
+      "options": [
+        "Virginie va faire du camping deux semaines à la montagne, et l'homme part à la plage en Sicile avec sa femme.",
+        "Ils vont tous les deux à la mer en juillet dans un hôtel avec piscine parce qu'ils adorent le soleil.",
+        "Virginie part deux semaines en Sicile dans un hôtel avec piscine, tandis que l'homme déteste la plage et va faire du camping à la montagne avec sa femme.",
+        "L'homme part seul se reposer à l'hôtel en Sicile, et Virginie reste travailler en ville."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q06",
+      "type": "listening",
+      "lesson_id": "L28",
+      "lesson_code": "Leçon 28",
+      "knowledge_point": "课外对话盲听 · 法国人出游高峰月份与错峰住宿选择 (en mai / à la montagne / à l'hôtel)",
+      "prompt": "Écoutez le dialogue. Pourquoi Paul ne veut-il pas partir à la mer en juillet ou en août, et quel est son projet ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q06.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Paul, tu veux partir en vacances à la mer en juillet ou en août ?"
+        ],
+        [
+          "M",
+          "Non, pas en juillet et pas en août ! Il y a trop de monde sur les plages : 80 pour cent des Français partent pendant ces deux mois."
+        ],
+        [
+          "F",
+          "Alors, quand est-ce que tu préfères partir, et où ?"
+        ],
+        [
+          "M",
+          "En mai ! Je pars à la montagne et je dors dans un petit hôtel : c'est vraiment tranquille."
+        ]
+      ],
+      "transcript": "👩 – Paul, tu veux partir en vacances à la mer en juillet ou en août ?\n👨 – Non, pas en juillet et pas en août ! Il y a trop de monde sur les plages : 80 pour cent des Français partent pendant ces deux mois.\n👩 – Alors, quand est-ce que tu préfères partir, et où ?\n👨 – En mai ! Je pars à la montagne et je dors dans un petit hôtel : c'est vraiment tranquille.",
+      "explanation": "Paul 拒绝七八月去海边，因为 80% 的法国人都在这两个月出游、海滩人太多（trop de monde sur les plages）；他选择在五月去山里度假（En mai ! Je pars à la montagne），住一家安静的小酒店（dans un petit hôtel）。",
+      "options": [
+        "Il va faire du camping à la montagne en juillet parce que les petits hôtels à la mer sont complets en août.",
+        "Il part à la mer en août parce que la majorité des Français partent en vacances en mai.",
+        "Il reste en ville avec ses amis en mai, puis il part dans un grand hôtel à la mer en juillet.",
+        "Parce que 80 % des Français partent en juillet-août et qu'il y a trop de monde sur les plages ; il préfère partir à la montagne en mai dans un petit hôtel tranquille."
+      ],
+      "answer": 3
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "课外对话听写 · 听出动词 préférer 的变位与开闭音符 (préfère)",
+      "prompt": "– Le soir après le dîner, qu'est-ce que vous faites d'habitude ? Vous regardez la télé ? – Non, pas vraiment. Je ___ lire un bon roman ou écouter de la musique classique. – Ah oui ? Moi aussi, j'adore lire le soir !",
+      "prompt_zh": "听对话，填入女声回答中动词 préférer（更喜欢）配合 je 的直陈式现在时变位",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q07.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Le soir après le dîner, qu'est-ce que vous faites d'habitude ? Vous regardez la télé ?"
+        ],
+        [
+          "F",
+          "Non, pas vraiment. Je préfère lire un bon roman ou écouter de la musique classique."
+        ],
+        [
+          "M",
+          "Ah oui ? Moi aussi, j'adore lire le soir !"
+        ]
+      ],
+      "transcript": "👨 – Le soir après le dîner, qu'est-ce que vous faites d'habitude ? Vous regardez la télé ?\n👩 – Non, pas vraiment. Je préfère lire un bon roman ou écouter de la musique classique.\n👨 – Ah oui ? Moi aussi, j'adore lire le soir !",
+      "explanation": "女声说 “Je préfère lire un bon roman...” [ʒə pʁefɛʁ liʁ]。注意 préférer 配合单数人称 je 时，第二个音节的 é 必须变为开音符 è，拼作 préfère。",
+      "placeholder": "输入听到的动词变位",
+      "acceptable_answers": [
+        "préfère",
+        "Préfère"
+      ],
+      "answer": "préfère"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "课外对话听写 · 听辨阴性复数泛指代词 toutes ([tut])",
+      "prompt": "– J'ai invité mes trois amies d'école au restaurant samedi soir. – Super ! Elles viennent ___ pour ton anniversaire ? – Oui, elles ont dit oui !",
+      "prompt_zh": "听对话，填入男声问句中指代“她们全部（阴性复数）”的泛指代词",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q08.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "J'ai invité mes trois amies d'école au restaurant samedi soir."
+        ],
+        [
+          "M",
+          "Super ! Elles viennent toutes pour ton anniversaire ?"
+        ],
+        [
+          "F",
+          "Oui, elles ont dit oui !"
+        ]
+      ],
+      "transcript": "👩 – J'ai invité mes trois amies d'école au restaurant samedi soir.\n👨 – Super ! Elles viennent toutes pour ton anniversaire ?\n👩 – Oui, elles ont dit oui !",
+      "explanation": "男声问 “Elles viennent toutes pour ton anniversaire ?” [ɛl vjɛn tut]。听到清晰的 [tut]，结合前文主语 Elles（指代三位女性老同学 mes trois amies d'école），须拼写阴性复数泛指代词 toutes（结尾加 -s，区别于单数阴性形容词 toute）。",
+      "placeholder": "输入听到的法语代词",
+      "acceptable_answers": [
+        "toutes",
+        "Toutes"
+      ],
+      "answer": "toutes"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "课外对话听写 · 听辨代动词肯定命令式 (lève-toi，è 与去 -s)",
+      "prompt": "– Claire, notre train pour Arcachon part à 7 heures demain matin ! – D'accord, je vais me coucher tôt ce soir. – Oui, et ___ à 5 heures et demie pour le petit-déjeuner !",
+      "prompt_zh": "听对话，填入男声最后一句中代词式动词 se lever 对 tu 的肯定命令式（含连字符与重读代词 toi）",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q09.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Claire, notre train pour Arcachon part à 7 heures demain matin !"
+        ],
+        [
+          "F",
+          "D'accord, je vais me coucher tôt ce soir."
+        ],
+        [
+          "M",
+          "Oui, et lève-toi à 5 heures et demie pour le petit-déjeuner !"
+        ]
+      ],
+      "transcript": "👨 – Claire, notre train pour Arcachon part à 7 heures demain matin !\n👩 – D'accord, je vais me coucher tôt ce soir.\n👨 – Oui, et lève-toi à 5 heures et demie pour le petit-déjeuner !",
+      "explanation": "男声说 “Oui, et lève-toi à 5 heures et demie pour le petit-déjeuner !” [lɛv twa]。注意两点：第一，se lever 词干的 e 变为开音符 è（发 [ɛ]）；第二，第一组 -er 动词的 tu 肯定命令式必须去掉词尾 -s 并用连字符接重读代词 toi，写作 lève-toi。",
+      "placeholder": "例如：lève-...",
+      "acceptable_answers": [
+        "lève-toi",
+        "Lève-toi"
+      ],
+      "answer": "lève-toi"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L28",
+      "lesson_code": "Leçon 28",
+      "knowledge_point": "课外对话听写 · 听辨 L28 重点形容词 tranquille 的特殊拼读 ([tʁɑ̃kil])",
+      "prompt": "– Alors, Julien, tu as aimé tes vacances à la montagne en mai ? – Oh oui ! En mai, les hôtels sont calmes et la montagne est vraiment ___ ! – Tu as raison : moi aussi, je n'aime pas quand il y a trop de monde sur les plages en août !",
+      "prompt_zh": "听对话，填入男声回答中表示“安静的、清静的”形容词（注意 -quille 读 [kil]）",
+      "audio": {
+        "source": "drill",
+        "file": "D28_Q10.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Alors, Julien, tu as aimé tes vacances à la montagne en mai ?"
+        ],
+        [
+          "M",
+          "Oh oui ! En mai, les hôtels sont calmes et la montagne est vraiment tranquille !"
+        ],
+        [
+          "F",
+          "Tu as raison : moi aussi, je n'aime pas quand il y a trop de monde sur les plages en août !"
+        ]
+      ],
+      "transcript": "👩 – Alors, Julien, tu as aimé tes vacances à la montagne en mai ?\n👨 – Oh oui ! En mai, les hôtels sont calmes et la montagne est vraiment tranquille !\n👩 – Tu as raison : moi aussi, je n'aime pas quand il y a trop de monde sur les plages en août !",
+      "explanation": "男声回答 “...la montagne est vraiment tranquille !” [tʁɑ̃kil]。特别提醒拼读陷阱：tranquille 中的 qu 只发 [k] 音，后面的 -ille 在此词中读 [il]（而非像 famille [famij] 那样发半元音 [j]）；且本身以不发音的 -e 结尾，阴阳性同形。",
+      "placeholder": "输入听到的法语形容词",
+      "acceptable_answers": [
+        "tranquille",
+        "Tranquille"
+      ],
+      "answer": "tranquille"
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "D12_u3_listening_dialogues",
+  "order": 12,
+  "category": "listening",
+  "unit": "Unité 3",
+  "title": "课外全新情景短对话 · TCF 盲听实战（Unité 3）",
+  "subtitle": "男女双人声自然对话 · 脱离课文死记硬背，专攻租房、问路与旅游规划",
+  "description": "10 段全新编排的 Unité 3 男女双人日常情景对话（6 道盲听理解 + 4 道听音关键空填空），聚焦公寓楼层与房间方位、转弯指路、交通方式选择、景点门票与方向辨听，交卷后展开完整双人文本。",
+  "lesson_ids": [
+    "L09",
+    "L10",
+    "L11",
+    "L12"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "课外对话盲听 · 租房楼层、电梯与环境确认",
+      "prompt": "Écoutez le dialogue. Quelle information sur l'appartement à louer est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q01.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Bonjour, monsieur. L'appartement rue Michelet est au troisième étage ?"
+        ],
+        [
+          "M",
+          "Non, madame, il est au deuxième étage, avec un ascenseur. Il coûte 620 euros par mois."
+        ],
+        [
+          "F",
+          "Et la rue est calme ou bruyante ?"
+        ],
+        [
+          "M",
+          "La rue est un peu bruyante, mais la chambre au bout du couloir est très calme."
+        ]
+      ],
+      "transcript": "👩 – Bonjour, monsieur. L'appartement rue Michelet est au troisième étage ?\n👨 – Non, madame, il est au deuxième étage, avec un ascenseur. Il coûte 620 euros par mois.\n👩 – Et la rue est calme ou bruyante ?\n👨 – La rue est un peu bruyante, mais la chambre au bout du couloir est très calme.",
+      "explanation": "男声纠正楼层并说明设施与价格：“il est au deuxième étage, avec un ascenseur. Il coûte 620 euros par mois.”（法国 deuxième étage 对应中国 3 楼，且带有电梯）。关于环境，虽然街道有点吵（La rue est un peu bruyante），但“la chambre au bout du couloir est très calme”（走廊尽头的卧室很安静）。",
+      "options": [
+        "Il est au 3e étage sans ascenseur et coûte 620 euros par mois.",
+        "Il est au 2e étage avec ascenseur, coûte 620 euros par mois et la chambre est très calme.",
+        "La rue est très calme, le loyer est de 620 euros, mais il n'y a pas de chambre.",
+        "Il est au 2e étage sans ascenseur et la chambre est très bruyante."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q02",
+      "type": "listening",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "课外对话盲听 · 公寓房间方位与室内细节",
+      "prompt": "Écoutez le dialogue. Où se trouvent les toilettes dans l'appartement ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q02.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Alors, Julie, tu aimes bien cet appartement ?"
+        ],
+        [
+          "F",
+          "Oui ! Le salon est grand et clair. Mais où sont les toilettes ?"
+        ],
+        [
+          "M",
+          "À droite de l'entrée, juste en face de la cuisine. Et il y a une petite douche dans la salle de bains."
+        ],
+        [
+          "F",
+          "Parfait ! Et dans la chambre, il y a un bureau devant la fenêtre."
+        ]
+      ],
+      "transcript": "👨 – Alors, Julie, tu aimes bien cet appartement ?\n👩 – Oui ! Le salon est grand et clair. Mais où sont les toilettes ?\n👨 – À droite de l'entrée, juste en face de la cuisine. Et il y a une petite douche dans la salle de bains.\n👩 – Parfait ! Et dans la chambre, il y a un bureau devant la fenêtre.",
+      "explanation": "女声问 “Mais où sont les toilettes ?”，男声回答 “À droite de l'entrée, juste en face de la cuisine.”（进门右手边，就在厨房正对面）。注意排除后面提到的浴室（salle de bains）与卧室信息。",
+      "options": [
+        "À gauche de l'entrée, en face de la chambre.",
+        "À droite de l'entrée, juste en face de la cuisine.",
+        "Au bout du couloir, dans le salon.",
+        "À droite de l'entrée, dans la salle de bains."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q03",
+      "type": "listening",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "课外对话盲听 · 街头指路与多步转向",
+      "prompt": "Écoutez le dialogue. Quel est le bon itinéraire pour aller à la poste ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q03.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Pardon, monsieur. Pour aller à la poste, s'il vous plaît ?"
+        ],
+        [
+          "M",
+          "Ce n'est pas loin ! Traversez ce pont, puis continuez tout droit jusqu'à la place de l'Opéra. Ensuite, tournez à gauche : la poste est devant la banque."
+        ],
+        [
+          "F",
+          "À gauche après la place ? Merci beaucoup, monsieur !"
+        ]
+      ],
+      "transcript": "👩 – Pardon, monsieur. Pour aller à la poste, s'il vous plaît ?\n👨 – Ce n'est pas loin ! Traversez ce pont, puis continuez tout droit jusqu'à la place de l'Opéra. Ensuite, tournez à gauche : la poste est devant la banque.\n👩 – À gauche après la place ? Merci beaucoup, monsieur !",
+      "explanation": "男声先说明不远（Ce n'est pas loin !），接着给出明确路线：“Traversez ce pont, puis continuez tout droit jusqu'à la place de l'Opéra. Ensuite, tournez à gauche : la poste est devant la banque.”（穿过桥，直走到歌剧院广场，然后向左转，邮局在银行前面）。",
+      "options": [
+        "Traverser le pont, aller tout droit jusqu'à la place de l'Opéra, puis tourner à gauche : la poste est devant la banque.",
+        "Traverser le pont, aller tout droit jusqu'à la place de l'Opéra, puis tourner à droite : la poste est en face de la banque.",
+        "Tourner à gauche, traverser la banque puis le pont : la poste est à gauche de la place.",
+        "C'est très loin : il faut aller tout droit jusqu'au bout et prendre le métro."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q04",
+      "type": "listening",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "课外对话盲听 · 交通方式讨论与最终选择",
+      "prompt": "Écoutez le dialogue. Comment Claire et son ami décident-ils finalement d'aller au musée ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q04.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Salut Claire ! On va au musée d'art contemporain cet après-midi ?"
+        ],
+        [
+          "F",
+          "Oui, bien sûr ! On y va à vélo ?"
+        ],
+        [
+          "M",
+          "Non, c'est très loin à vélo. Prends le bus avec moi !"
+        ],
+        [
+          "F",
+          "Je n'aime pas le bus. Allez, on prend le métro : c'est direct !"
+        ]
+      ],
+      "transcript": "👨 – Salut Claire ! On va au musée d'art contemporain cet après-midi ?\n👩 – Oui, bien sûr ! On y va à vélo ?\n👨 – Non, c'est très loin à vélo. Prends le bus avec moi !\n👩 – Je n'aime pas le bus. Allez, on prend le métro : c'est direct !",
+      "explanation": "女声先提议骑自行车（à vélo），男声觉得太远并建议乘公交（Prends le bus avec moi !），但 Claire 拒绝公交并敲定坐地铁：“Je n'aime pas le bus. Allez, on prend le métro : c'est direct !”。",
+      "options": [
+        "À vélo.",
+        "En bus.",
+        "En métro.",
+        "À pied."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q05",
+      "type": "listening",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "课外对话盲听 · 岛屿酒店设施对比",
+      "prompt": "Écoutez le dialogue. Quelle comparaison entre les deux hôtels du sud de l'île est exacte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q05.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Bonjour, monsieur. Je cherche un hôtel calme au sud de l'île."
+        ],
+        [
+          "M",
+          "Nous avons deux hôtels au sud : Le Soleil et La Plage. À l'hôtel Le Soleil, il y a une grande piscine, mais pas d'air conditionné dans les chambres."
+        ],
+        [
+          "F",
+          "Oh non, pas d'air conditionné ? Et à l'hôtel La Plage ?"
+        ],
+        [
+          "M",
+          "À La Plage, il n'y a pas de piscine, mais vous êtes au bord de la mer et les chambres ont l'air conditionné."
+        ]
+      ],
+      "transcript": "👩 – Bonjour, monsieur. Je cherche un hôtel calme au sud de l'île.\n👨 – Nous avons deux hôtels au sud : Le Soleil et La Plage. À l'hôtel Le Soleil, il y a une grande piscine, mais pas d'air conditionné dans les chambres.\n👩 – Oh non, pas d'air conditionné ? Et à l'hôtel La Plage ?\n👨 – À La Plage, il n'y a pas de piscine, mais vous êtes au bord de la mer et les chambres ont l'air conditionné.",
+      "explanation": "男声把两家酒店的区别说得很清楚：Le Soleil 酒店有大游泳池（une grande piscine），但房间没有空调（pas d'air conditionné）；La Plage 酒店没有游泳池（il n'y a pas de piscine），但在海边（au bord de la mer）且房间配有空调（les chambres ont l'air conditionné）。",
+      "options": [
+        "Le Soleil est au bord de la mer avec air conditionné, mais sans piscine.",
+        "Le Soleil a une grande piscine sans air conditionné ; La Plage est au bord de la mer avec air conditionné, mais sans piscine.",
+        "Les deux hôtels ont une piscine et l'air conditionné.",
+        "La Plage est au nord de l'île, avec une piscine mais sans plage."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q06",
+      "type": "listening",
+      "lesson_id": "L12",
+      "lesson_code": "Leçon 12",
+      "knowledge_point": "课外对话盲听 · 旅游行程与博物馆票价优惠",
+      "prompt": "Écoutez le dialogue. Que dit Sophie sur les tarifs des deux musées à Marseille ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q06.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Tu pars à Marseille ce week-end, Sophie ?"
+        ],
+        [
+          "F",
+          "Oui, je prends le TGV avec mon amie Emma. On visite le musée d'histoire et le château d'If."
+        ],
+        [
+          "M",
+          "L'entrée du musée d'histoire coûte cher ?"
+        ],
+        [
+          "F",
+          "Non, c'est gratuit ! Et pour le musée d'art contemporain, c'est trois euros, ou un euro cinquante pour les étudiants."
+        ]
+      ],
+      "transcript": "👨 – Tu pars à Marseille ce week-end, Sophie ?\n👩 – Oui, je prends le TGV avec mon amie Emma. On visite le musée d'histoire et le château d'If.\n👨 – L'entrée du musée d'histoire coûte cher ?\n👩 – Non, c'est gratuit ! Et pour le musée d'art contemporain, c'est trois euros, ou un euro cinquante pour les étudiants.",
+      "explanation": "Sophie 先确认历史博物馆免费：“Non, c'est gratuit !”（[ɡʁatɥi]），再介绍当代艺术博物馆票价：“c'est trois euros, ou un euro cinquante pour les étudiants.”（普通票 3 欧元，学生票 1,50 欧元）。",
+      "options": [
+        "Le musée d'histoire coûte 3 euros (gratuit pour les étudiants) et le musée d'art contemporain est gratuit.",
+        "Le musée d'histoire est gratuit ; le musée d'art contemporain coûte 3 euros, ou 1,50 euro pour les étudiants.",
+        "Le musée d'histoire coûte 1,50 euro pour les étudiants et le château d'If est gratuit en centre-ville.",
+        "Les deux musées coûtent 3 euros, sans tarif étudiant."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "课外对话听写 · 听辨楼层序数词 (troisième)",
+      "prompt": "– Bonjour, madame. Où est le bureau du directeur, s'il vous plaît ? – Il est au ___ étage, à gauche de l'ascenseur.",
+      "prompt_zh": "听对话，填入女声回答中表示“第三（层）”的法语序数词（拼写全称，非阿拉伯数字）",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q07.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Bonjour, madame. Où est le bureau du directeur, s'il vous plaît ?"
+        ],
+        [
+          "F",
+          "Il est au troisième étage, à gauche de l'ascenseur."
+        ]
+      ],
+      "transcript": "👨 – Bonjour, madame. Où est le bureau du directeur, s'il vous plaît ?\n👩 – Il est au troisième étage, à gauche de l'ascenseur.",
+      "explanation": "女声回答 “Il est au troisième étage, à gauche de l'ascenseur.” [o tʁwazjɛmetaʒ]（位于法国的第三层，相当于中国 4 楼；注意 troisième 字母 e 上方须带抑音符 è）。",
+      "placeholder": "输入法语序数词（如 premier）",
+      "acceptable_answers": [
+        "troisième"
+      ],
+      "answer": "troisième"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "课外对话听写 · 听辨指路命令式 (Prenez)",
+      "prompt": "– Pardon, monsieur. L'opéra, c'est par où ? – ___ la deuxième rue à droite et continuez tout droit jusqu'au coin de l'avenue.",
+      "prompt_zh": "听对话，填入男声指路时在句首使用的命令式动词（注意大小写与单写 n）",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q08.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Pardon, monsieur. L'opéra, c'est par où ?"
+        ],
+        [
+          "M",
+          "Prenez la deuxième rue à droite et continuez tout droit jusqu'au coin de l'avenue."
+        ]
+      ],
+      "transcript": "👩 – Pardon, monsieur. L'opéra, c'est par où ?\n👨 – Prenez la deuxième rue à droite et continuez tout droit jusqu'au coin de l'avenue.",
+      "explanation": "男声回答 “Prenez la deuxième rue à droite...” [pʁəne]（向右拐进第二条街），使用动词 prendre 的 vous 命令式 Prenez（注意词干只有单个 n）。",
+      "placeholder": "输入听到的命令式动词",
+      "acceptable_answers": [
+        "Prenez",
+        "prenez"
+      ],
+      "answer": "Prenez"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "课外对话听写 · 听辨地理方位词 (nord)",
+      "prompt": "– Alice, tu habites à Marseille, dans le sud de la France ? – Non, pas du tout ! J'habite à Lille, dans le ___ de la France. – Ah oui, Lille ! C'est une très belle ville.",
+      "prompt_zh": "听对话，填入女声回答中表示方位的法语名词（注意词末不发音的辅音字母）",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q09.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Alice, tu habites à Marseille, dans le sud de la France ?"
+        ],
+        [
+          "F",
+          "Non, pas du tout ! J'habite à Lille, dans le nord de la France."
+        ],
+        [
+          "M",
+          "Ah oui, Lille ! C'est une très belle ville."
+        ]
+      ],
+      "transcript": "👨 – Alice, tu habites à Marseille, dans le sud de la France ?\n👩 – Non, pas du tout ! J'habite à Lille, dans le nord de la France.\n👨 – Ah oui, Lille ! C'est une très belle ville.",
+      "explanation": "Alice 回答 “J'habite à Lille, dans le nord de la France.” [dɑ̃ lə nɔʁ də la fʁɑ̃s]（住在法国北部的里尔）。注意方位名词 nord [nɔʁ] 词末字母 d 不发音，拼写不要漏掉。",
+      "placeholder": "输入听到的方位名词",
+      "acceptable_answers": [
+        "nord"
+      ],
+      "answer": "nord"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L12",
+      "lesson_code": "Leçon 12",
+      "knowledge_point": "课外对话听写 · 听辨交通工具名词 (bateau)",
+      "prompt": "– Lucas, comment est-ce qu'on va au château d'If ? En voiture ? – Non, c'est sur une île ! On part du Vieux-Port et on y va en ___. – C'est parfait ! J'adore voyager sur la mer.",
+      "prompt_zh": "听对话，填入男声回答中表示交通工具的法语名词（注意 -eau 拼写）",
+      "audio": {
+        "source": "drill",
+        "file": "D12_Q10.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Lucas, comment est-ce qu'on va au château d'If ? En voiture ?"
+        ],
+        [
+          "M",
+          "Non, c'est sur une île ! On part du Vieux-Port et on y va en bateau."
+        ],
+        [
+          "F",
+          "C'est parfait ! J'adore voyager sur la mer."
+        ]
+      ],
+      "transcript": "👩 – Lucas, comment est-ce qu'on va au château d'If ? En voiture ?\n👨 – Non, c'est sur une île ! On part du Vieux-Port et on y va en bateau.\n👩 – C'est parfait ! J'adore voyager sur la mer.",
+      "explanation": "男声回答 “On part du Vieux-Port et on y va en bateau.” [ɑ̃ bato]（乘船去）。交通工具“船”拼作 bateau（词尾 -eau 发闭口音 [o]）。",
+      "placeholder": "输入听到的交通工具名词",
+      "acceptable_answers": [
+        "bateau"
+      ],
+      "answer": "bateau"
+    }
+  ]
+}

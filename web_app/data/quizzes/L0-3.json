@@ -1,0 +1,203 @@
+{
+  "lesson_id": "L0-3",
+  "lesson_code": "Leçon 0-3",
+  "title_fr": "Phonétique 0-3",
+  "title_zh": "语音 0-3",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "语音知识 · 半元音概念与对应元音",
+      "prompt": "Quelle affirmation sur les semi-voyelles (ou semi-consonnes) en français est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le français compte 4 semi-voyelles ([j], [ɥ], [w], [ɲ]), qui peuvent chacune former une syllabe à elles seules.",
+        "Le français compte 3 semi-voyelles ([j], [ɥ], [w]) dont le point d'articulation correspond respectivement à [i], [y] et [u], mais avec des muscles plus tendus et un passage d'air plus étroit.",
+        "Les 3 semi-voyelles [j], [ɥ], [w] correspondent respectivement aux voyelles [ɛ], [œ], [ɔ] et se prononcent avec des muscles plus relâchés.",
+        "Les semi-voyelles [ɥ] et [w] ont exactement le même point d'articulation ; seule leur orthographe diffère (u ou ou)."
+      ],
+      "answer": 1,
+      "explanation": "本课 P.13 语音知识核心要点：法语共有 3 个半元音（又称“半辅音”）：[j]、[ɥ] 和 [w]，其发音部位分别与三个元音音素 [i]、[y] 和 [u] 相同，但发音时肌肉更紧张、空气通道更窄、摩擦更大。注意：半元音不能单独构成音节（必须附着在后续或前面的元音上，如 oui [wi] 为单音节）。[ɲ] 是第 0-2 课学习的硬腭鼻辅音。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "语音知识 · 哑音 h 与虚音 h 的省音和联诵规则",
+      "prompt": "Quelle affirmation sur le « h muet » et le « h aspiré » en français est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Pour un mot commençant par un h muet (ex. homme), on peut supprimer la lettre h à l'écrit ; l'élision et la liaison sont possibles (l'homme, les hommes [lezɔm]).",
+        "Pour un mot commençant par un h aspiré (ex. *héros), la lettre h doit être prononcée comme un léger souffle [h], ce qui empêche la liaison.",
+        "Devant un h muet, on fait l'élision et la liaison (un homme [œ̃nɔm], l'homme [lɔm], les hommes [lezɔm]) ; devant un h aspiré (marqué *), on ne fait ni élision ni liaison (un héros [œ̃ eʁo], le héros [lə eʁo], les héros [le eʁo]).",
+        "Devant un h aspiré (ex. *héros), l'élision est interdite au singulier (le héros), mais la liaison reste obligatoire au pluriel (*[lez eʁo])."
+      ],
+      "answer": 2,
+      "explanation": "C 项完全正确。法语字母 h 在任何单词中都不发音：1）哑音 h（如 homme）视同不存在（但书写时绝不能丢掉字母 h），读音与元音开头的单词完全一样，可与前面的限定词省音和联诵：un homme [œ̃nɔm]、l'homme [lɔm]、les hommes [lezɔm]；2）虚音 h（在教材词汇表与词典中用星号 * 标记，如 *héros）视为隐蔽存在，h 后面的元音不可与前面的限定词省音或联诵：un héros [œ̃ eʁo]、le héros [lə eʁo]、les héros [le eʁo]。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 4 个鼻腔元音（[ɑ̃]、[ɔ̃]、[ɛ̃]、[œ̃]）及 en 发音规律",
+      "prompt": "Dans quelle série toutes les graphies indiquées entre parenthèses se prononcent-elles [ɛ̃] ?",
+      "prompt_zh": "",
+      "options": [
+        "coréen (en) / moyen (en) / examen (en) / daim (aim) / ceinture (ein)",
+        "bien (en) / enfant (en) / sympathique (ym) / pain (ain) / lynx (yn)",
+        "coréen (en) / tempête (em) / simple (im) / Reims (eim) / dinde (in)",
+        "moyen (en) / lundi (un) / parfum (um) / examen (en) / bien (en)"
+      ],
+      "answer": 0,
+      "explanation": "A 组全部读作鼻腔元音 [ɛ̃]：1）en 在字母 e, i, y 之后读 [ɛ̃]（coréen [kɔʁeɛ̃]、bien [bjɛ̃]、moyen [mwajɛ̃]）；2）en 在少数词中读 [ɛ̃]（examen [ɛgzamɛ̃]）；3）im, ym, aim, eim 与 in, yn, ain, ein 均读 [ɛ̃]（simple [sɛ̃pl]、sympathique [sɛ̃patik]、daim [dɛ̃]、Reims [ʁɛ̃s]、dinde [dɛ̃d]、lynx [lɛ̃ks]、pain [pɛ̃]、ceinture [sɛ̃tyʁ]）。其余三组干扰项：B 组 enfant [ɑ̃fɑ̃] 与 C 组 tempête [tɑ̃pɛt] 中的 en / em 读 [ɑ̃]（同 maman [mamɑ̃]、champ [ʃɑ̃]）；D 组 lundi [lœ̃di] 与 parfum [paʁfœ̃] 中的 un / um 读 [œ̃]（此外 on / om 读 [ɔ̃]，如 honte [ɔ̃t]、bombe [bɔ̃b]）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 鼻腔元音的破坏规则（后接元音字母或 m / n）",
+      "prompt": "Une voyelle nasale disparaît lorsqu'elle est suivie d'une voyelle ou d'un autre « m » / « n ». Dans quelle série aucun mot ne contient de voyelle nasale ?",
+      "prompt_zh": "",
+      "options": [
+        "lundi / bombe / année / immeuble",
+        "une / pomme / année / immeuble",
+        "une / parfum / dinde / pomme",
+        "simple / humble / tempête / peine"
+      ],
+      "answer": 1,
+      "explanation": "B 组四个词中鼻腔元音均被破坏，全词不含任何鼻腔元音：une [yn]（un 后接元音字母 e，对比 un [œ̃]）、pomme [pɔm]（om 后接字母 m，对比 bombe [bɔ̃b]）、année [ane]（an 后接字母 n）、immeuble [imœbl]（im 后接字母 m，对比 simple [sɛ̃pl]）。其余三组中均含保留鼻腔元音的词汇（字母组合后接其他辅音或位于词末）：A 组 lundi [lœ̃di]、bombe [bɔ̃b]；C 组 parfum [paʁfœ̃]、dinde [dɛ̃d]；D 组 simple [sɛ̃pl]、humble [œ̃bl]、tempête [tɑ̃pɛt]（注：D 组 peine [pɛn] 因 ein 后接元音 e 而破坏鼻腔元音，对比 ceinture [sɛ̃tyʁ]）。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "knowledge_point": "语音练习 · P.14 词汇拼写、闭音符 é 与鼻腔元音 [ɑ̃]",
+      "prompt": "– C'est un ___.  ([sɛt œ̃n elefɑ̃], grand animal gris, 8 lettres, avec deux « é »)",
+      "prompt_zh": "",
+      "placeholder": "例如：étudiant",
+      "acceptable_answers": [
+        "éléphant"
+      ],
+      "answer": "éléphant",
+      "explanation": "本课 P.14 看图写音标词汇 un éléphant [œ̃n elefɑ̃]（一头大象）：词中的两个字母 e 均写作带闭音符的 é [e]，字母组合 ph 读 [f]（第 0-1 课规则），an 读鼻腔元音 [ɑ̃]，词末辅音 t 不发音。发音提醒：不定冠词 un 与元音开头的 éléphant 必须联诵，读作 [œ̃n elefɑ̃]；整句 C'est un éléphant. 在连贯领读时常读作 [sɛt œ̃n elefɑ̃]（日常口语中 C'est 后的 t 亦可不联诵，读作 [sɛ œ̃n elefɑ̃]）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 半元音 [j]（i、il、ill 与辅音群后的 [ij] 辨析）",
+      "prompt": "Quelle analyse de la prononciation de [j] et [ij] est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « travail » [tʁavij] et « le soleil » [lə sɔlɛij], « il » en fin de mot après une voyelle se prononce [ij].",
+        "Dans « taille » [tij] et « mouiller » [mije], « ill » après une voyelle se prononce [ij].",
+        "« ill » après une consonne se prononce [ij] (famille [famij], sillage [sijaʒ], un papillon [œ̃ papijɔ̃]), et « i » entre un groupe consonantique et une voyelle se prononce aussi [ij] (prier [pʁije], triable [tʁijabl]).",
+        "Dans « miel » [mijɛl] et « bien » [bijɛ̃], la lettre « i » après une consonne simple et devant une voyelle se prononce [ij]."
+      ],
+      "answer": 2,
+      "explanation": "C 项完全正确，准确把握了本课 P.13 必须发 [ij] 的两种情况：1）字母组合 ill 在辅音之后读 [ij]（famille [famij]、sillage [sijaʒ]、papillon [papijɔ̃]）；2）字母 i 在辅音群和元音之间读 [ij]（prier [pʁije]、triable [tʁijabl]）。其余三项均应只发 [j]（切勿多加 [i]）：A 项词末 il 在元音后只发 [j]（ail [aj]、œil [œj]、travail [tʁavaj]、le soleil [lə sɔlɛj]）；B 项 ill 在元音后只发 [j]（taille [taj]、mouiller [muje]）；D 项单辅音后的 i 在元音前只发 [j]（miel [mjɛl]、bien [bjɛ̃]、nation [nasjɔ̃]、question [kɛstjɔ̃]）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 两元音间字母 y 与 [w]（ou、oi、oy、oin）规律",
+      "prompt": "Entre deux voyelles, « y » vaut « i + i ». Dans quelle série la transcription phonétique de tous les mots est-elle correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "payer [paje] / moyen [mɔjɛ̃] / lointain [lwɛ̃tɛ̃] / douane [dwan]",
+        "essayer [esaje] / noyer [nɔje] / Leroy [ləʁɔj] / moins [mwɛ̃]",
+        "douane [duan] / soi [swa] / moins [mwɑ̃] / royal [ʁɔjal]",
+        "crayon [kʁɛjɔ̃] / moyen [mwajɛ̃] / noyer [nwaje] / point [pwɛ̃]"
+      ],
+      "answer": 3,
+      "explanation": "D 组全部正确：1）crayon 拆为 crai [kʁɛ] + ion [jɔ̃] → [kʁɛjɔ̃]；2）moyen 拆为 moi [mwa] + ien [jɛ̃] → [mwajɛ̃]；3）noyer 拆为 noi [nwa] + ier [je] → [nwaje]；4）字母组合 oin 读 [wɛ̃] → point [pwɛ̃]（词末 t 不发音；同 lointain [lwɛ̃tɛ̃]、moins [mwɛ̃]）。其余三组常见错音纠正：A 组 payer 拆为 pai + ier 应读 [pɛje]（亦可听见 [peje]）、moyen 为 [mwajɛ̃]；B 组 essayer 拆为 essai + ier 应读 [esɛje]、noyer 为 [nwaje]、Leroy 中词末 oy 读 [wa] 应为 [ləʁwa]；C 组 douane 中 ou 在元音前读 [w] 应为 [dwan]、moins 中 oin 读 [wɛ̃] 为 [mwɛ̃]、royal 拆为 roi + ial 应为 [ʁwajal]。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 半元音 [ɥ] 与 [w] 辨析（ui vs oui 等）",
+      "prompt": "Dans quelle série tous les mots contiennent-ils la semi-voyelle [ɥ] ?",
+      "prompt_zh": "",
+      "options": [
+        "lui / nuage / huile / juin / un parapluie",
+        "lui / Louis / huile / oui / nuage",
+        "juin / jointe / un parapluie / une voiture",
+        "suer / jouer / lueur / joueur / muette"
+      ],
+      "answer": 0,
+      "explanation": "A 组五个词的字母 u 均位于元音前，全部发撮口半元音 [ɥ]：lui [lɥi]、nuage [nɥaʒ]、huile [ɥil]（词首 h 为哑音 h）、juin [ʒɥɛ̃]、un parapluie [œ̃ paʁaplɥi]（词末 e 不发音）。其余三组均混入了发圆唇半元音 [w] 的单词：B 组 Louis [lwi]、oui [wi]；C 组 jointe [ʒwɛ̃t]（oin 读 [wɛ̃]）、une voiture [yn vwatyʁ]（oi 读 [wa]）；D 组 jouer [ʒwe]、joueur [ʒwœʁ]（ou 在元音前读 [w]；而 suer [sɥe]、lueur [lɥœʁ]、muette [mɥɛt] 含 [ɥ]）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语音练习 · P.15 词汇拼写与元音后 -il 读 [j]",
+      "prompt": "– Le ___.  ([lə sɔlɛj], astre qui brille le jour, 6 lettres)",
+      "prompt_zh": "",
+      "placeholder": "例如：travail",
+      "acceptable_answers": [
+        "soleil"
+      ],
+      "answer": "soleil",
+      "explanation": "本课 P.15 看图写音标词汇 le soleil [lə sɔlɛj]（太阳）：s 不在两元音之间读 [s]，o 读开口 [ɔ]，词末字母组合 il 位于元音 e 之后构成 -eil，整体读作 [ɛj]（对比同样含元音后 -eill- 读 [ɛj] 的 P.14 词汇 meilleur [mɛjœʁ]，以及词末 -ail 读 [aj] 的 travail [tʁavaj]）。注意阳性名词太阳写作 le soleil，末尾为单个 l。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 鼻腔元音（[ɔ̃] 与 [ɑ̃]）及联诵 [z] 辨析",
+      "prompt": "Écoutez l'audio et choisissez le groupe de mots que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "006.mp3",
+        "start": 74.45,
+        "end": 76.05
+      },
+      "transcript": "les ondes",
+      "options": [
+        "le sens",
+        "les anges",
+        "les sondes",
+        "les ondes"
+      ],
+      "answer": 3,
+      "explanation": "录音读作 les ondes [lez ɔ̃d]。四个选项均出自 P.14 语音表 [s]-[z] 行经典对立：1）les ondes [lez ɔ̃d] 中定冠词 les 与元音开头的 ondes 必须联诵，词末 s 读作浊辅音 [z]，且 on 读圆唇鼻腔元音 [ɔ̃]；2）les sondes [le sɔ̃d] 中 sondes 以辅音 s 开头，不联诵，读清音 [s]；3）les anges [lez ɑ̃ʒ] 虽同样联诵读 [z]，但 an 读开口度更大的鼻腔元音 [ɑ̃]；4）le sens [lə sɑ̃s] 不联诵且含鼻腔元音 [ɑ̃]（注：单词 sens 此处词末 s 发音）。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 半元音 [ɥ] 与 [w] 辨析（lui vs Louis）",
+      "prompt": "Écoutez l'audio et choisissez le mot que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "005.mp3",
+        "start": 108.45,
+        "end": 109.55
+      },
+      "transcript": "lui",
+      "options": [
+        "lui",
+        "Louis",
+        "oui",
+        "huile"
+      ],
+      "answer": 0,
+      "explanation": "录音读作 lui [lɥi]（本课 P.13 半元音 [ɥ] 首例词）。四个本课核心词构成清晰对比：1）lui [lɥi] 以辅音 [l] 开头，字母 u 在元音 i 前读撮口半元音 [ɥ]；2）Louis [lwi] 虽同以 [l] 开头、以 [i] 结尾，但字母组合 ou 在元音前读圆唇半元音 [w]；3）oui [wi] 无词首辅音 [l]，直接由 [w] 滑向 [i]；4）huile [ɥil] 词首哑音 h 不发音，先发 [ɥi] 而辅音 [l] 位于词末（注意省音写作 l'huile [lɥil]）。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.15 日常短句听辨与联诵",
+      "prompt": "Écoutez l'audio et choisissez la phrase que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "006.mp3",
+        "start": 309.85,
+        "end": 314.35
+      },
+      "transcript": "Ce sont des éléphants.",
+      "options": [
+        "C'est un avion.",
+        "Ce sont des voitures.",
+        "Ce sont des éléphants.",
+        "Au revoir, mademoiselle."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “Ce sont des éléphants.”（这些是大象。），读作 [sə sɔ̃ dez elefɑ̃]。核心拼读复盘：1）ce [sə] 中 c 在 e 前读 [s]，单音节词末 e 读央元音 [ə]；2）sont [sɔ̃] 中 on 读鼻腔元音 [ɔ̃]，词末 t 不发音；3）des éléphants 必须联诵，des 词末的 s 读作浊辅音 [z]，与后面的元音 [e] 连成 [dez elefɑ̃]；4）éléphants 中 ph 读 [f]、an 读 [ɑ̃]，词末 t 与 s 均不发音。"
+    }
+  ]
+}

@@ -1,0 +1,894 @@
+{
+  "id": "L11",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 3 · Ça se trouve où ?",
+  "unit_zh": "在哪儿呢？",
+  "code": "Leçon 11",
+  "title_fr": "Bon voyage !",
+  "title_zh": "旅途愉快！",
+  "book_pages": [
+    64,
+    67
+  ],
+  "page_images": [
+    {
+      "book_page": 64,
+      "pdf_page": 72,
+      "label": "P.64"
+    },
+    {
+      "book_page": 65,
+      "pdf_page": 73,
+      "label": "P.65"
+    },
+    {
+      "book_page": 66,
+      "pdf_page": 74,
+      "label": "P.66"
+    },
+    {
+      "book_page": 67,
+      "pdf_page": 75,
+      "label": "P.67"
+    }
+  ],
+  "audio_refs": [
+    "046",
+    "047",
+    "048"
+  ],
+  "pages": [
+    {
+      "book_page": 64,
+      "pdf_page": 72,
+      "label": "P.64 · 对话 / 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "046.mp3",
+          "lines": [
+            {
+              "id": "L11_D1_1",
+              "fr": "– Bien, alors, le premier jour, vous partez de Paris et vous arrivez à l'aéroport de Fort-de-France. Là, vous prenez un bus jusqu'à votre hôtel, La Marina, à l'ouest de l'île.",
+              "zh": "– 好，那么第一天，你们将从巴黎出发，到达法兰西堡机场。从机场乘巴士前往拉玛丽娜酒店，酒店在岛的西边。",
+              "start": 10.59,
+              "end": 21.91
+            },
+            {
+              "id": "L11_D1_2",
+              "fr": "– On est au bord de la mer ?",
+              "zh": "– 酒店在海边儿么？",
+              "start": 21.97,
+              "end": 23.13
+            },
+            {
+              "id": "L11_D1_3",
+              "fr": "– Oui, c'est un hôtel à côté de la plage. Votre chambre a une terrasse en face de la mer.",
+              "zh": "– 是的，酒店就在沙滩旁边。你们房间的露台正对着大海。",
+              "start": 23.29,
+              "end": 28.21
+            },
+            {
+              "id": "L11_D1_4",
+              "fr": "– Et il y a une salle de bains dans la chambre ?",
+              "zh": "– 房间里有浴室么？",
+              "start": 28.49,
+              "end": 30.45
+            },
+            {
+              "id": "L11_D1_5",
+              "fr": "– Oui, bien sûr, monsieur : une salle de bains, le téléphone, la télévision et l'air conditionné. Et, dans l'hôtel, vous avez deux bars, deux restaurants, des boutiques et une piscine.",
+              "zh": "– 当然有了，先生。房间里有浴室、电话、电视和空调。酒店里有两个酒吧、两间餐厅、几家店铺，还有一个游泳池。",
+              "start": 30.71,
+              "end": 42.57
+            },
+            {
+              "id": "L11_D1_6",
+              "fr": "– Ah ! C'est parfait ! Et on visite l'île aussi ?",
+              "zh": "– 啊，太完美了！嗯，我们会在岛上游览么？",
+              "start": 42.57,
+              "end": 45.81
+            },
+            {
+              "id": "L11_D1_7",
+              "fr": "– Oui, en hélicoptère. Vous allez aussi en bus à Fort-de-France et à Sainte-Luce au sud, à la montagne Pelée et à Saint-Pierre, au nord... Ah ! bien sûr, visitez le musée Gauguin, à côté de votre hôtel. C'est très sympa !",
+              "zh": "– 是的，坐直升机游览。你们还会坐大巴去法兰西堡城和南边的圣吕斯城游玩，登培雷火山，去北边的圣皮埃尔城游览。啊，当然还要去参观高更博物馆，就在酒店旁边。那儿特别棒！",
+              "start": 45.91,
+              "end": 59.49
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L11_p064_1.jpg",
+              "caption": "马提尼克岛地图与海滨度假村实景图"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Bon voyage ! 旅途愉快！",
+              "paragraphs": [
+                "bon位于名词前，可用来表示祝愿，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Bonne fête !",
+                  "zh": "节日快乐！",
+                  "mark": ""
+                },
+                {
+                  "fr": "Bon week-end !",
+                  "zh": "周末愉快！",
+                  "mark": ""
+                },
+                {
+                  "fr": "Bon anniversaire !",
+                  "zh": "生日快乐！",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "au bord de la mer 在海边",
+              "paragraphs": [
+                "au bord de意为“在……边上”，例如：",
+                "请注意：冠词与介词的缩合。"
+              ],
+              "examples": [
+                {
+                  "fr": "Elle habite au bord de la mer.",
+                  "zh": "她住在海边。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Il y a une jolie maison au bord du bois.",
+                  "zh": "树林边缘有一栋漂亮的房子。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "bien sûr 当然了",
+              "paragraphs": [
+                "在口语中，此短语可以用来表示愉快地接受对方的邀请。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "– Tu vas à la bibliothèque avec moi ?",
+                  "zh": "你和我一起去图书馆吗？",
+                  "mark": ""
+                },
+                {
+                  "fr": "– (Oui !) Bien sûr.",
+                  "zh": "当然一起了。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 11 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L11_V01",
+              "word": "air",
+              "speak": "air",
+              "pos": "n.m.",
+              "zh": "空气",
+              "start": 1.83,
+              "end": 3.23
+            },
+            {
+              "id": "L11_V02",
+              "word": "air conditionné",
+              "speak": "air conditionné",
+              "pos": "",
+              "zh": "空调",
+              "start": 4.55,
+              "end": 6.09
+            },
+            {
+              "id": "L11_V03",
+              "word": "bar",
+              "speak": "bar",
+              "pos": "n.m.",
+              "zh": "酒吧",
+              "start": 7.13,
+              "end": 7.99
+            },
+            {
+              "id": "L11_V04",
+              "word": "bien sûr",
+              "speak": "bien sûr",
+              "pos": "loc.adv.",
+              "zh": "当然",
+              "start": 9.69,
+              "end": 10.35
+            },
+            {
+              "id": "L11_V05",
+              "word": "bon(ne)",
+              "speak": "bon, bonne",
+              "pos": "adj.",
+              "zh": "好的，良好的；恰当的，正确的",
+              "start": 42.23,
+              "end": 43.31
+            },
+            {
+              "id": "L11_V06",
+              "word": "bord",
+              "speak": "bord",
+              "pos": "n.m.",
+              "zh": "边，边缘；岸边",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V07",
+              "word": "carte",
+              "speak": "carte",
+              "pos": "n.f.",
+              "zh": "地图",
+              "start": 48.01,
+              "end": 49.17
+            },
+            {
+              "id": "L11_V08",
+              "word": "circuit",
+              "speak": "circuit",
+              "pos": "n.m.",
+              "zh": "旅游线路",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V09",
+              "word": "conditionné(e)",
+              "speak": "conditionné, conditionnée",
+              "pos": "adj.",
+              "zh": "有条件的，受条件限制的",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V10",
+              "word": "conseil",
+              "speak": "conseil",
+              "pos": "n.m.",
+              "zh": "建议",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V11",
+              "word": "est",
+              "speak": "est",
+              "pos": "n.m.",
+              "zh": "东，东边，东方",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V12",
+              "word": "hélicoptère",
+              "speak": "hélicoptère",
+              "pos": "n.m.",
+              "zh": "直升机",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V13",
+              "word": "île",
+              "speak": "île",
+              "pos": "n.f.",
+              "zh": "岛",
+              "start": 69.51,
+              "end": 70.25
+            },
+            {
+              "id": "L11_V14",
+              "word": "jour",
+              "speak": "jour",
+              "pos": "n.m.",
+              "zh": "日子，天",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V15",
+              "word": "juste",
+              "speak": "juste",
+              "pos": "adv.",
+              "zh": "正好，恰巧",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V16",
+              "word": "mer",
+              "speak": "mer",
+              "pos": "n.f.",
+              "zh": "大海",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V17",
+              "word": "nord",
+              "speak": "nord",
+              "pos": "n.m.",
+              "zh": "北，北边，北方",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V18",
+              "word": "on",
+              "speak": "on",
+              "pos": "pron.indéf.",
+              "zh": "我们；人，人们，大家，有人，别人，任何人",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V19",
+              "word": "ouest",
+              "speak": "ouest",
+              "pos": "n.m.",
+              "zh": "西，西边，西方",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V20",
+              "word": "parfait(e)",
+              "speak": "parfait, parfaite",
+              "pos": "adj.",
+              "zh": "完美的",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V21",
+              "word": "partir",
+              "speak": "partir",
+              "pos": "v.i.",
+              "zh": "出发，离开",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V22",
+              "word": "piscine",
+              "speak": "piscine",
+              "pos": "n.f.",
+              "zh": "游泳池",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V23",
+              "word": "plage",
+              "speak": "plage",
+              "pos": "n.f.",
+              "zh": "沙滩",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V24",
+              "word": "puis",
+              "speak": "puis",
+              "pos": "adv.",
+              "zh": "然后",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V25",
+              "word": "réception",
+              "speak": "réception",
+              "pos": "n.f.",
+              "zh": "接待处",
+              "start": null,
+              "end": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 65,
+      "pdf_page": 73,
+      "label": "P.65 · 词汇表（续）/ 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表（续）",
+          "audio_file": "Lecon 11 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L11_V26",
+              "word": "restaurant",
+              "speak": "restaurant",
+              "pos": "n.m.",
+              "zh": "饭店（通俗语中简称为resto）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V27",
+              "word": "sud",
+              "speak": "sud",
+              "pos": "n.m.",
+              "zh": "南，南边，南方",
+              "start": 9.75,
+              "end": 10.35
+            },
+            {
+              "id": "L11_V28",
+              "word": "télévision",
+              "speak": "télévision",
+              "pos": "n.f.",
+              "zh": "电视（系统）；〈俗〉电视机；电视行业（缩写形式为télé）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V29",
+              "word": "terrasse",
+              "speak": "terrasse",
+              "pos": "n.f.",
+              "zh": "露台，晒台，大阳台；（咖啡馆、餐馆设在人行道上的）露天加座",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L11_V30",
+              "word": "ville",
+              "speak": "ville",
+              "pos": "n.f.",
+              "zh": "城市",
+              "start": 32.09,
+              "end": 32.69
+            },
+            {
+              "id": "L11_V31",
+              "word": "visiter",
+              "speak": "visiter",
+              "pos": "v.t.",
+              "zh": "参观，游览",
+              "start": 71.67,
+              "end": 72.41
+            },
+            {
+              "id": "L11_V32",
+              "word": "voyage",
+              "speak": "voyage",
+              "pos": "n.m.",
+              "zh": "旅行；旅程，旅途",
+              "start": 73.65,
+              "end": 74.29
+            },
+            {
+              "id": "L11_V33",
+              "word": "agence de voyages",
+              "speak": "agence de voyages",
+              "pos": "",
+              "zh": "旅行社",
+              "start": 76.47,
+              "end": 77.05
+            },
+            {
+              "id": "L11_V34",
+              "word": "week-end",
+              "speak": "week-end",
+              "pos": "n.m.",
+              "zh": "周末",
+              "start": 79.45,
+              "end": 80.19
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [
+            "046.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "C'est où ?\nSituez l'île de la Martinique.\n→ La Martinique, c'est une île des Antilles, au sud de la Guadeloupe...",
+              "zh": "在哪儿？\n定位马提尼克岛。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Une semaine à la Martinique",
+              "zh": "马提尼克岛上的一周",
+              "subitems": [
+                "1 Écoutez le dialogue et répondez aux questions. 听录音，回答问题。\na Où sont les deux personnes : dans une agence de voyages, à la réception d'un hôtel ou à l'aéroport ?\nb Qu'est-ce qu'il y a à l'hôtel La Marina ?\nc Sur l'île, où se trouvent les villes suivantes : Fort-de-France, Saint-Pierre et Sainte-Luce ?",
+                "2 Lisez le dialogue et choisissez la bonne réponse. 读对话，选择正确的答案。\nQue signifie（意味着）：On est au bord de la mer [...] et on visite l'île aussi ?\na Nous sommes... et nous visitons...\nb Vous êtes... et vous visitez..."
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L11_p065_1.jpg",
+              "caption": "海滨酒店泳池与大海风景照片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "C'est",
+              "zh": "ce 为中性指示代词（pronom démonstratif neutre），意为“这”，可指人或物。C'est...和Ce sont...用于介绍、说明、描述等。如：",
+              "subitems": [
+                "C'est + 地点状语\n– Où se trouve l'hôtel ? 酒店在什么地方？\n– C'est à l'ouest de l'île. 在岛的西边。",
+                "C'est + 限定词 + 名词\nC'est un hôtel au bord de la plage. 酒店在海滩边上。\nCe sont les livres de Paul. 这是保罗的书。\nCe sont mes amis. 这是我的朋友们。",
+                "C'est + 形容词\nC'est parfait ! 好极了！",
+                "请注意：\n在口语中，c'est经常代替ce sont，如：\nC'est mon ami Jean et son frère Jacques. 这是我朋友让和他的兄弟雅克。"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "On",
+              "zh": "",
+              "subitems": [
+                "on 是泛指人称代词，既可以表示有明确所指的人，代替主语人称代词nous, vous, je, tu, il, elle, ils, elles；又可以表示无明确所指的人，指“人，人们，大家，某人，有人，别人，任何人”。",
+                "on指代的人无论是单数还是复数，动词均使用单数第三人称的变位形式。",
+                "本课主要介绍on的两种用法：代替第一人称和第三人称。",
+                "on = nous（我们）\nOn fait des crêpes, ce soir ? 咱们今晚做可丽饼吧？\nOn visite Paris cet après-midi ? 咱们下午参观巴黎吧？\non 代替 nous多用于俗语，多用来提出建议或提议某项活动。"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 66,
+      "pdf_page": 74,
+      "label": "P.66 · 语法（续）/ 学会说 / 练习 / 交际",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE (suite)",
+          "title_zh": "语法（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "On (suite)",
+              "zh": "",
+              "subitems": [
+                "on = les gens（人们）\nÀ la Martinique, on parle français. 在马提尼克岛，人们讲法语。"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Les prépositions de lieu – le nord, le sud, l'ouest et l'est",
+              "zh": "表示方位的介词",
+              "subitems": [
+                "表示方位的名词nord, sud, ouest, est一般与介词à或者dans配合使用，但表示两种不同的含义：",
+                "介词à多表示所处的方位“界点”：\nau sud de  在……的南边，在……以南\nau nord de  在……的北边，在……以北\nà l'est de  在……的东边，在……以东\nà l'ouest de  在……的西边，在……以西\nOrléans se trouve au sud de Paris. 奥尔良位于巴黎以南。",
+                "介词dans则表示在某个较大地理区域内的某个方位部分：\ndans le nord de  在……的北部地区\ndans le sud de  在……的南部地区\ndans l'ouest de  在……的西部地区\ndans l'est de  在……的东部地区\nIls voyagent dans le sud de la Chine. 他们在中国南方旅行。"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L11_p066_1.jpg",
+              "caption": "酒店设施词汇插图（10张插图）"
+            }
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 11 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Situer un lieu sur une carte",
+              "heading_zh": "在地图上确定某地的方位",
+              "lines": [
+                {
+                  "fr": "– Où est la montagne Pelée ?",
+                  "zh": "",
+                  "start": 8.01,
+                  "end": 10.43
+                },
+                {
+                  "fr": "– C'est au nord de l'île.",
+                  "zh": "",
+                  "start": 12.14,
+                  "end": 13.84
+                }
+              ]
+            },
+            {
+              "heading_fr": "Donner un conseil",
+              "heading_zh": "提出建议",
+              "lines": [
+                {
+                  "fr": "– Allez au musée Gauguin, c'est très sympa !",
+                  "zh": "",
+                  "start": 19.2,
+                  "end": 21.78
+                },
+                {
+                  "fr": "– Et puis, visitez Fort-de-France.",
+                  "zh": "",
+                  "start": 23.2,
+                  "end": 25.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Conseils\nAssociez les phrases.",
+              "zh": "建议\n把两组相关的句子连起来。",
+              "subitems": [
+                "1 Mais c'est loin, c'est au nord de la ville !",
+                "2 Je cherche un hôtel à Bordeaux.",
+                "3 Il n'y a pas l'air conditionné dans ma chambre !",
+                "4 On va à Paris ce week-end.",
+                "a Allez à Montmartre, c'est très sympa.",
+                "b Prends un taxi.",
+                "c Téléphone à la réception.",
+                "d Va à l'hôtel Concorde, c'est bien."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Où et comment ?\nComplétez les phrases avec en, au sud de, sur, dans, au bord de, à, en face de.",
+              "zh": "在哪里和怎么去？\n用en, au sud de, sur, dans, au bord de, à, en face de把句子补充完整。",
+              "subitems": [
+                "1 Nice est ... la France, ... la Méditerranée.",
+                "2 On visite la ville ... pied ou ... bus ?",
+                "3 La visite continue ... la Seine, ... bateau.",
+                "4 On est ... un hôtel ... la mer.",
+                "5 Ils vont ... Marseille ce week-end."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "047.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Quel hôtel choisir ?\nÉcoutez le dialogue et répondez aux questions.",
+              "zh": "选哪家酒店呢？\n听对话录音，回答问题。",
+              "subitems": [
+                "1 Quelles différences (区别) est-ce qu'il y a entre le Pacifique et le Continental ?",
+                "2 Quel est le conseil de la personne (人) de l'agence ? Pourquoi ?",
+                "图示词汇：l'air conditionné / la salle de sport / le parking / la télévision / le téléphone / le bar / la piscine / le restaurant / la plage / la salle de bains"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 67,
+      "pdf_page": 75,
+      "label": "P.67 · 交际（续）/ 发音 / 课文译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ (suite)",
+          "title_zh": "交际（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "6",
+              "fr": "À vous !\nEn groupes, présentez un circuit de deux jours dans une ville ou une région que vous connaissez bien (en France ou dans un autre pays).",
+              "zh": "到你了！\n以小组为单位，选择一个熟悉的城市或地区（法国的或其他国家的均可），制定一个两日游的路线行程。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ",
+          "title_zh": "发音",
+          "audio_files": [
+            "048.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "Liaisons interdites\nÉcoutez et répétez.",
+              "zh": "禁止联诵的情况\n听录音并复述。",
+              "subitems": [
+                "1 Nous allons // à la plage.",
+                "2 Vous êtes // à pied.",
+                "3 Vous allez // à l'hôtel ?",
+                "4 Vous avez // une chambre ?",
+                "5 Visitez // à pied."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "011.mp3",
+      "label": "011 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "046.mp3",
+      "label": "046 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "047.mp3",
+      "label": "047 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "048.mp3",
+      "label": "048 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 11 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 11 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 11 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "air": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 1.83,
+      "end": 3.23,
+      "source": "vocab"
+    },
+    "air conditionné": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 4.55,
+      "end": 6.09,
+      "source": "vocab"
+    },
+    "bar": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 7.13,
+      "end": 7.99,
+      "source": "vocab"
+    },
+    "bien sûr": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 9.69,
+      "end": 10.35,
+      "source": "vocab"
+    },
+    "bonne": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 42.23,
+      "end": 43.31,
+      "source": "vocab"
+    },
+    "bon": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 42.23,
+      "end": 43.31,
+      "source": "vocab"
+    },
+    "carte": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 48.01,
+      "end": 49.17,
+      "source": "vocab"
+    },
+    "île": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 69.51,
+      "end": 70.25,
+      "source": "vocab"
+    },
+    "sud": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 9.75,
+      "end": 10.35,
+      "source": "vocab"
+    },
+    "ville": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 32.09,
+      "end": 32.69,
+      "source": "vocab"
+    },
+    "visiter": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 71.67,
+      "end": 72.41,
+      "source": "vocab"
+    },
+    "voyage": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 73.65,
+      "end": 74.29,
+      "source": "vocab"
+    },
+    "agence de voyages": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 76.47,
+      "end": 77.05,
+      "source": "vocab"
+    },
+    "week-end": {
+      "track": "Lecon 11 Vocabulaire.mp3",
+      "start": 79.45,
+      "end": 80.19,
+      "source": "vocab"
+    }
+  }
+}

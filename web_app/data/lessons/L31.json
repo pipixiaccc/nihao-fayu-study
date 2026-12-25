@@ -1,0 +1,763 @@
+{
+  "id": "L31",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 8 · Tout le monde en parle...",
+  "unit_zh": "大家都在说这事儿",
+  "code": "Leçon 31",
+  "title_fr": "Ma première histoire d'amour",
+  "title_zh": "我的初恋故事",
+  "book_pages": [
+    158,
+    161
+  ],
+  "page_images": [
+    {
+      "book_page": 158,
+      "pdf_page": 166,
+      "label": "P.158"
+    },
+    {
+      "book_page": 159,
+      "pdf_page": 167,
+      "label": "P.159"
+    },
+    {
+      "book_page": 160,
+      "pdf_page": 168,
+      "label": "P.160"
+    },
+    {
+      "book_page": 161,
+      "pdf_page": 169,
+      "label": "P.161"
+    }
+  ],
+  "audio_refs": [
+    "101",
+    "102",
+    "103"
+  ],
+  "pages": [
+    {
+      "book_page": 158,
+      "pdf_page": 166,
+      "label": "P.158 · 课文 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Ma première histoire d'amour (Intro & 1-2)",
+          "audio_file": "101.mp3",
+          "lines": [
+            {
+              "id": "L31_D1_0",
+              "fr": "Aujourd'hui, vous le savez tous, c'est le 14 février, la Saint-Valentin, la fête de l'amour, de tous les amoureux ! Ah ! l'amour ! Mais est-ce que vous vous souvenez de votre première histoire d'amour ?",
+              "zh": "众所周知，今天是2月14号情人节，爱情之日，所有沉浸在爱河中的人们的节日！啊，爱情！你们还记得自己的初恋故事吗？",
+              "start": 12.41,
+              "end": 24.51
+            },
+            {
+              "id": "L31_D1_1",
+              "fr": "1 Ma première histoire d'amour ? Oh ! là, là !... Ah ! oui, j'avais quinze ans et j'étais en vacances en Irlande pour apprendre l'anglais. Il s'appelait Tom, il était grand, il était blond... il était très beau !",
+              "zh": "1. 我的初恋故事？哎呀！哦，是的，那时我15岁，假期在爱尔兰学英语。那个男孩叫汤姆，他长得很高大，一头金发，特别帅气！",
+              "start": 30.04,
+              "end": 44.08
+            },
+            {
+              "id": "L31_D1_2",
+              "fr": "2 Ah ! oui, je me souviens très bien. Aujourd'hui, c'est ma femme. Nous nous sommes rencontrés dans le train Paris-Bordeaux. C'était en 2000, j'avais vingt ans. Elle, elle en avait vingt-deux. Et notre premier bébé est né cinq ans plus tard.",
+              "zh": "2. 啊，是的，我记得很清楚，（因为）她如今是我妻子。我们是在从巴黎开往波尔多的火车上相遇的。那是在2000年，我20岁，她22岁。五年后我们的第一个孩子出生了。",
+              "start": 45.26,
+              "end": 59.76
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L31_p158_1.jpg",
+              "caption": "树干旁微笑张望的男孩照片"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "aujourd'hui, vous le savez tous, c'est le 14 février, la Saint-Valentin 众所周知，今天是2月14号情人节。",
+              "paragraphs": [
+                "le是中性代词，指代的是aujourd'hui c'est le 14 février, la Saint-Valentin这件事。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "Mais est-ce que vous vous souvenez de votre première histoire d'amour ? 你们还记得自己的初恋故事吗？",
+              "paragraphs": [
+                "■ se souvenir 被称为本质性代词式动词（les verbes essentiellement pronominaux）。这类动词中的自反代词是动词的一个有机组成部分，不具有任何意义，在复合过去时里，过去分词一律与主语进行性、数配合。",
+                "■ se souvenir后面常接由介词de引导的宾语，表示“回忆某人或某事”。",
+                "请注意：\n→ 介词de的宾语如果指人，那么可以用重读人称代词代替指人的名词。",
+                "→ 如果宾语表示事件或者事物，则可以用副代词en代替整个介词短语。"
+              ],
+              "examples": [
+                {
+                  "fr": "Hier soir, elle s'est souvenue de son grand-père décédé.",
+                  "zh": "昨晚，她回想起了她已过世的祖父。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle s'est évanouie.",
+                  "zh": "她昏倒了（s'évanouir）。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Je me souviens très bien de cette jeune fille.",
+                  "zh": "这个姑娘，我记得很清楚。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Vous vous souvenez de notre rencontre l'année dernière ?",
+                  "zh": "您还记得吗？我们去年见过。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Son premier petit ami, elle se souvient toujours de lui.",
+                  "zh": "她总是想起她的第一个男朋友。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Mon enfance, je m'en souviens très bien.",
+                  "zh": "童年，我记得很清楚。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "Et notre premier bébé est né cinq ans plus tard. （相遇）五年后我们的第一个孩子出生了。",
+              "paragraphs": [
+                "“一段时间 + plus tard /après”，指从过去的某一点开始，一段时间之后。",
+                "请注意：\n“dans+一段时间”表示从说话的当下算起，一段时间之后。"
+              ],
+              "examples": [
+                {
+                  "fr": "L'accident s'est passé à dix heures. La police est arrivée cinq minutes après.",
+                  "zh": "事故发生在十点钟。五分钟后警方就到了。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Dépêchons-nous ! Les invités vont arriver dans cinq minutes.",
+                  "zh": "咱们加紧干！再过五分钟客人们就要到了。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "title": "J'ai été très amoureuse de lui de ... 94 à ... 96. 从1994年到1996年我一直迷恋他。",
+              "paragraphs": [
+                "être amoureux de qn/qch. 意为“对某人爱恋（钟情）的；热爱……的”，强调状态。"
+              ],
+              "examples": [
+                {
+                  "fr": "Il est follement amoureux de Marguerite.",
+                  "zh": "他疯狂地爱着玛格丽特。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle est amoureuse de la photo depuis son enfance.",
+                  "zh": "她从童年起就热爱摄影。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 159,
+      "pdf_page": 167,
+      "label": "P.159 · 课文 / 词汇表 / 初识",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "2",
+          "title": "Ma première histoire d'amour (3-4)",
+          "audio_file": "101.mp3",
+          "lines": [
+            {
+              "id": "L31_D2_1",
+              "fr": "3 J'avais huit ans. Il s'appelait Mathieu et, dans la classe, c'était mon voisin. J'ai été très amoureuse de lui de... 94 à... 96. Eh oui ! jusqu'en 96 ! Deux ans ! Après, il est allé dans une autre école...",
+              "zh": "3. 那时我8岁。他叫马蒂厄，在班里他是我的同桌。从1994年到1996年我一直迷恋他。啊，对，一直到1996年！两年！后来，他转到另一所学校去了。",
+              "start": 62.48,
+              "end": 80.74
+            },
+            {
+              "id": "L31_D2_2",
+              "fr": "4 Mon premier amour ? Ah ! oui, bien sûr ! J'allais tous les ans chez ma grand-mère pour passer les vacances. Mais, à partir de seize ans, je suis parti avec des copains, à la mer. Et là, un été, j'ai rencontré Lou... C'était en 85.",
+              "zh": "4. 我的初恋？啊，是的，当然了！每年我都到祖母家去度假。但从16岁那年起，我和朋友们去海边玩儿。在那儿，有一年夏天，我遇到了露，那是在1985年。",
+              "start": 83.26,
+              "end": 98.36
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L31_p159_1.jpg",
+              "caption": "树干旁仰望微笑的女孩照片"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 31 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L31_V01",
+              "word": "amour",
+              "speak": "amour",
+              "pos": "n.m.",
+              "zh": "爱，爱情",
+              "start": 1.93,
+              "end": 3.35
+            },
+            {
+              "id": "L31_V02",
+              "word": "amoureux(euse)",
+              "speak": "amoureux, amoureuse",
+              "pos": "adj.",
+              "zh": "恋爱中的；爱情的",
+              "start": 3.93,
+              "end": 7.13
+            },
+            {
+              "id": "L31_V03",
+              "word": "à partir de",
+              "speak": "à partir de",
+              "pos": "loc. prép.",
+              "zh": "从……起（表示时间或空间的起点）",
+              "start": 7.69,
+              "end": 8.81
+            },
+            {
+              "id": "L31_V04",
+              "word": "apprendre",
+              "speak": "apprendre",
+              "pos": "v.t.",
+              "zh": "学习",
+              "start": 10.23,
+              "end": 11.79
+            },
+            {
+              "id": "L31_V05",
+              "word": "casting",
+              "speak": "casting",
+              "pos": "n.m.",
+              "zh": "试镜，角色分配，挑选演员",
+              "start": 12.97,
+              "end": 14.21
+            },
+            {
+              "id": "L31_V06",
+              "word": "été",
+              "speak": "été",
+              "pos": "n.m.",
+              "zh": "夏天",
+              "start": 15.25,
+              "end": 16.51
+            },
+            {
+              "id": "L31_V07",
+              "word": "histoire",
+              "speak": "histoire",
+              "pos": "n.f.",
+              "zh": "故事",
+              "start": 17.63,
+              "end": 18.87
+            },
+            {
+              "id": "L31_V08",
+              "word": "Irlande",
+              "speak": "Irlande",
+              "pos": "n.f.",
+              "zh": "爱尔兰",
+              "start": 20.43,
+              "end": 21.31
+            },
+            {
+              "id": "L31_V09",
+              "word": "jupe",
+              "speak": "jupe",
+              "pos": "n.f.",
+              "zh": "裙子",
+              "start": 22.87,
+              "end": 23.55
+            },
+            {
+              "id": "L31_V10",
+              "word": "rencontrer",
+              "speak": "rencontrer",
+              "pos": "v.t.",
+              "zh": "遇见",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L31_V11",
+              "word": "se rencontrer",
+              "speak": "se rencontrer",
+              "pos": "v.pr",
+              "zh": "相遇",
+              "start": 25.07,
+              "end": 25.47
+            },
+            {
+              "id": "L31_V12",
+              "word": "souvenir(se)",
+              "speak": "se souvenir",
+              "pos": "v.pr.",
+              "zh": "记得，忆及，想起；记住，记着",
+              "start": 25.23,
+              "end": 26.11
+            },
+            {
+              "id": "L31_V13",
+              "word": "voisin(e)",
+              "speak": "voisin, voisine",
+              "pos": "adj. / n.",
+              "zh": "相邻的，邻近的；邻居；邻座的人",
+              "start": 25.87,
+              "end": 29.95
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [
+            "101.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Je me souviens...\n1 Écoutez l'introduction du reportage et répondez aux questions.",
+              "zh": "我记得……\n听引言部分的录音，回答问题。",
+              "subitems": [
+                "a Quelle est la date du reportage ?",
+                "b De quelle fête parle-t-on ?",
+                "c Quelle est la question posée par le journaliste ?",
+                "2 Écoutez le reportage et complétez le tableau (on ne peut pas toujours répondre aux questions). 听录音，完成表格。（并不是每个人都回答了所有的问题）",
+                "→ Leur première histoire d'amour..."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "C'était quand ?\nÉcoutez à nouveau le reportage et complétez.",
+              "zh": "那是什么时候？\n再听一遍录音，把下列句子补充完整。",
+              "subitems": [
+                "1 C'est ... 14 février.",
+                "2 C'était ... 2000.",
+                "3 Notre premier bébé est né cinq ans...",
+                "4 J'ai été amoureuse de lui ... 92 ... 94.",
+                "5 Eh oui, ... 96 !",
+                "6 ... seize ans, je suis parti avec des copains, à la mer."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "1.2 表格 · Leur première histoire d'amour...",
+          "color": "blue",
+          "headers": [
+            "",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "rows": [
+            [
+              "C'était en quelle année ?",
+              "...",
+              "...",
+              "...",
+              "..."
+            ],
+            [
+              "Où s'est passée la rencontre ?",
+              "...",
+              "...",
+              "...",
+              "..."
+            ],
+            [
+              "Ils avaient quel âge ?",
+              "...",
+              "...",
+              "...",
+              "..."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 160,
+      "pdf_page": 168,
+      "label": "P.160 · 语法 / 学会说 / 练习 / 交际",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Situer dans le temps",
+              "zh": "在时间中定位",
+              "subitems": [
+                "表示具体的时刻（Le moment）",
+                "Je me lève à 7 heures du matin. 我早晨七点起床。",
+                "Aujourd'hui, c'est le 14 juillet. 今天是七月十四日。",
+                "J'ai rencontré Alice en septembre (au mois de septembre). 我九月份遇到了爱丽丝。",
+                "On est en 2012. 现在是2012年。",
+                "Notre premier bébé est né cinq ans plus tard. 五年后我们的第一个孩子出生了。",
+                "J'apprends l'anglais à partir de 6 ans. 我从六岁起开始学英语。",
+                "表示一段持续的时间（La durée）",
+                "Il a travaillé à Paris de 2000 à 2010. 他从2000年到2010年在巴黎工作。",
+                "J'ai travaillé chez Renault jusqu'en 2008. 我在雷诺公司工作到2008年。",
+                "Nous sommes restés à Tokyo pendant 10 jours. 我们在东京停留了10天。"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Exprimer le but",
+              "zh": "表示目的",
+              "subitems": [
+                "介词pour引导宾语，可以用来表达目的、目标。",
+                "■ pour + 名词：",
+                "Il travaille pour le plaisir. 他为了乐趣而工作。",
+                "Elle lutte pour la liberté. 她为了自由而斗争。",
+                "■ pour + 动词不定式：",
+                "Je vais à Paris pour apprendre le français. 我去巴黎是为了学法语。",
+                "Nous travaillons beaucoup pour réussir. 我们为了成功而努力工作。"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 31 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Situer des événements dans le temps",
+              "heading_zh": "在时间中定位事件",
+              "lines": [
+                {
+                  "fr": "– C'est le 14 février.",
+                  "zh": "",
+                  "start": 8.22,
+                  "end": 10.1
+                },
+                {
+                  "fr": "– C'était en 2000.",
+                  "zh": "",
+                  "start": 11.97,
+                  "end": 13.57
+                },
+                {
+                  "fr": "– Notre premier bébé est né cinq ans plus tard.",
+                  "zh": "",
+                  "start": 15.65,
+                  "end": 18.77
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer le but",
+              "heading_zh": "表达目的",
+              "lines": [
+                {
+                  "fr": "– J'allais chez ma grand-mère pour passer les vacances.",
+                  "zh": "",
+                  "start": 23.28,
+                  "end": 26.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "La vie amoureuse de Rodin\nÀ partir des indications suivantes, résumez la vie amoureuse du sculpteur Auguste Rodin. Utilisez le, en, de... à, jusqu'en, à partir de, ... plus tard.\n→ Auguste Rodin est né...",
+              "zh": "罗丹的爱情生活\n根据下面的时间表，总结雕塑家罗丹的爱情生活。在总结时，请使用le, en, de... à, jusqu'en, à partir de, ... plus tard。",
+              "subitems": [
+                "12 novembre 1840 — Il naît à Paris.",
+                "1864 — Il rencontre Rose Beuret.",
+                "1864-1917 — Ils vivent ensemble.",
+                "1866 — Ils ont un enfant.",
+                "1883 — Il rencontre Camille Claudel.",
+                "1883-1898 — Ils ont une histoire d'amour."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "C'est évident !\nImaginez la réponse. Utilisez pour + infinitif.",
+              "zh": "这显而易见！\n想象一个回答。使用“pour + 不定式”的结构。",
+              "subitems": [
+                "1 Pourquoi est-ce qu'elle est partie en Afrique ?",
+                "2 Pourquoi est-ce que tu as téléphoné ?",
+                "3 Pourquoi est-ce que vous venez à vélo et pas en voiture ?",
+                "4 Pourquoi est-ce qu'il va dans une école de langues ?",
+                "5 Pourquoi est-ce que tu vas au supermarché ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "102.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Le casting\nUne jeune actrice se présente pour un casting. Écoutez l'enregistrement et relevez toutes les dates. Dites à quel événement ou à quelle action elles correspondent.",
+              "zh": "试镜\n一位年轻的女演员去试镜。听录音，记下所有的日期。说说它们分别对应什么事件。",
+              "subitems": []
+            },
+            {
+              "num": "6",
+              "fr": "La première fois...\nRacontez à votre voisin(e) :",
+              "zh": "第一次……\n向邻座同学讲述：",
+              "subitems": [
+                "1 votre première histoire d'amour ;",
+                "2 vos premières vacances ;",
+                "3 votre premier voyage en train ou en avion ;",
+                "4 votre premier jour d'école."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 161,
+      "pdf_page": 169,
+      "label": "P.161 · 发音 / 课文译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ",
+          "title_zh": "发音",
+          "audio_files": [
+            "103.mp3"
+          ],
+          "paragraphs": [
+            "Opposer [i], [y] et [u]  区分[i], [y]和[u]",
+            "Écoutez et dites si vous entendez [i], [y] ou [u].",
+            "听录音，说出你听到的是[i], [y]还是[u]。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Il est venu chez vous ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Elle a mis une jupe rouge.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Vous avez lu le livre ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Elle est partie sur la route.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Il a mis un blouson neuf.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO piste 48 ▶ ACTIVITÉS 48 et 49"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "031.mp3",
+      "label": "031 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "101.mp3",
+      "label": "101 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "102.mp3",
+      "label": "102 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "103.mp3",
+      "label": "103 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 31 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 31 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "amour": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 1.93,
+      "end": 3.35,
+      "source": "vocab"
+    },
+    "amoureux": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 3.93,
+      "end": 7.13,
+      "source": "vocab"
+    },
+    "amoureuse": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 3.93,
+      "end": 7.13,
+      "source": "vocab"
+    },
+    "amoureuxeuse": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 3.93,
+      "end": 7.13,
+      "source": "vocab"
+    },
+    "à partir de": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 7.69,
+      "end": 8.81,
+      "source": "vocab"
+    },
+    "apprendre": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 10.23,
+      "end": 11.79,
+      "source": "vocab"
+    },
+    "casting": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 12.97,
+      "end": 14.21,
+      "source": "vocab"
+    },
+    "été": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 15.25,
+      "end": 16.51,
+      "source": "vocab"
+    },
+    "histoire": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 17.63,
+      "end": 18.87,
+      "source": "vocab"
+    },
+    "irlande": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 20.43,
+      "end": 21.31,
+      "source": "vocab"
+    },
+    "jupe": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 22.87,
+      "end": 23.55,
+      "source": "vocab"
+    },
+    "se rencontrer": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 25.07,
+      "end": 25.47,
+      "source": "vocab"
+    },
+    "souvenir": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 25.23,
+      "end": 26.11,
+      "source": "vocab"
+    },
+    "souvenirse": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 25.23,
+      "end": 26.11,
+      "source": "vocab"
+    },
+    "se souvenir": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 25.23,
+      "end": 26.11,
+      "source": "vocab"
+    },
+    "voisine": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 25.87,
+      "end": 29.95,
+      "source": "vocab"
+    },
+    "voisin": {
+      "track": "Lecon 31 Vocabulaire.mp3",
+      "start": 25.87,
+      "end": 29.95,
+      "source": "vocab"
+    }
+  }
+}

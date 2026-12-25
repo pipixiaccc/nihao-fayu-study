@@ -1,0 +1,974 @@
+{
+  "id": "AX4",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Annexes",
+  "unit_zh": "附录",
+  "code": "Tableau de conjugaison",
+  "title_fr": "Tableau de conjugaison",
+  "title_zh": "动词变位表",
+  "book_pages": [
+    210,
+    212
+  ],
+  "page_images": [
+    {
+      "book_page": 210,
+      "pdf_page": 218,
+      "label": "P.210"
+    },
+    {
+      "book_page": 211,
+      "pdf_page": 219,
+      "label": "P.211"
+    },
+    {
+      "book_page": 212,
+      "pdf_page": 220,
+      "label": "P.212"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 210,
+      "pdf_page": 218,
+      "label": "P.210 · 动词变位表（Être – Connaître）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Tableau de conjugaison 动词变位表",
+          "color": "purple",
+          "headers": [
+            "INFINITIF",
+            "présent",
+            "passé composé",
+            "imparfait",
+            "futur",
+            "IMPÉRATIF"
+          ],
+          "rows": [
+            [
+              "Être\n(auxiliaire)",
+              "je suis",
+              "j'ai été",
+              "j'étais",
+              "je serai",
+              "—"
+            ],
+            [
+              "Être\n(auxiliaire)",
+              "tu es",
+              "tu as été",
+              "tu étais",
+              "tu seras",
+              "Sois"
+            ],
+            [
+              "Être\n(auxiliaire)",
+              "il/elle est",
+              "il/elle a été",
+              "il/elle était",
+              "il/elle sera",
+              "—"
+            ],
+            [
+              "Être\n(auxiliaire)",
+              "nous sommes",
+              "nous avons été",
+              "nous étions",
+              "nous serons",
+              "soyons"
+            ],
+            [
+              "Être\n(auxiliaire)",
+              "vous êtes",
+              "vous avez été",
+              "vous étiez",
+              "vous serez",
+              "soyez"
+            ],
+            [
+              "Être\n(auxiliaire)",
+              "ils/elles sont",
+              "ils/elles ont été",
+              "ils/elles étaient",
+              "ils/elles seront",
+              "—"
+            ],
+            [
+              "Avoir\n(auxiliaire)",
+              "j'ai",
+              "j'ai eu",
+              "j'avais",
+              "j'aurai",
+              "—"
+            ],
+            [
+              "Avoir\n(auxiliaire)",
+              "tu as",
+              "tu as eu",
+              "tu avais",
+              "tu auras",
+              "aie"
+            ],
+            [
+              "Avoir\n(auxiliaire)",
+              "il/elle a",
+              "il/elle a eu",
+              "il/elle avait",
+              "il/elle aura",
+              "—"
+            ],
+            [
+              "Avoir\n(auxiliaire)",
+              "nous avons",
+              "nous avons eu",
+              "nous avions",
+              "nous aurons",
+              "ayons"
+            ],
+            [
+              "Avoir\n(auxiliaire)",
+              "vous avez",
+              "vous avez eu",
+              "vous aviez",
+              "vous aurez",
+              "ayez"
+            ],
+            [
+              "Avoir\n(auxiliaire)",
+              "ils/elles ont",
+              "ils/elles ont eu",
+              "ils/elles avaient",
+              "ils/elles auront",
+              "—"
+            ],
+            [
+              "Aller",
+              "je vais",
+              "je suis allé(e)",
+              "j'allais",
+              "j'irai",
+              "—"
+            ],
+            [
+              "Aller",
+              "tu vas",
+              "tu es allé(e)",
+              "tu allais",
+              "tu iras",
+              "va"
+            ],
+            [
+              "Aller",
+              "il/elle va",
+              "il/elle est allé(e)",
+              "il/elle allait",
+              "il/elle ira",
+              "—"
+            ],
+            [
+              "Aller",
+              "nous allons",
+              "nous sommes allé(e)s",
+              "nous allions",
+              "nous irons",
+              "allons"
+            ],
+            [
+              "Aller",
+              "vous allez",
+              "vous êtes allé(e)(s)",
+              "vous alliez",
+              "vous irez",
+              "allez"
+            ],
+            [
+              "Aller",
+              "ils/elles vont",
+              "ils/elles sont allé(e)s",
+              "ils/elles allaient",
+              "ils/elles iront",
+              "—"
+            ],
+            [
+              "Boire",
+              "je bois",
+              "j'ai bu",
+              "je buvais",
+              "je boirai",
+              "—"
+            ],
+            [
+              "Boire",
+              "tu bois",
+              "tu as bu",
+              "tu buvais",
+              "tu boiras",
+              "bois"
+            ],
+            [
+              "Boire",
+              "il/elle boit",
+              "il/elle a bu",
+              "il/elle buvait",
+              "il/elle boira",
+              "—"
+            ],
+            [
+              "Boire",
+              "nous buvons",
+              "nous avons bu",
+              "nous buvions",
+              "nous boirons",
+              "buvons"
+            ],
+            [
+              "Boire",
+              "vous buvez",
+              "vous avez bu",
+              "vous buviez",
+              "vous boirez",
+              "buvez"
+            ],
+            [
+              "Boire",
+              "ils/elles boivent",
+              "ils/elles ont bu",
+              "ils/elles buvaient",
+              "ils/elles boiront",
+              "—"
+            ],
+            [
+              "Chanter",
+              "je chante",
+              "j'ai chanté",
+              "je chantais",
+              "je chanterai",
+              "—"
+            ],
+            [
+              "Chanter",
+              "tu chantes",
+              "tu as chanté",
+              "tu chantais",
+              "tu chanteras",
+              "chante"
+            ],
+            [
+              "Chanter",
+              "il/elle chante",
+              "il/elle a chanté",
+              "il/elle chantait",
+              "il/elle chantera",
+              "—"
+            ],
+            [
+              "Chanter",
+              "nous chantons",
+              "nous avons chanté",
+              "nous chantions",
+              "nous chanterons",
+              "chantons"
+            ],
+            [
+              "Chanter",
+              "vous chantez",
+              "vous avez chanté",
+              "vous chantiez",
+              "vous chanterez",
+              "chantez"
+            ],
+            [
+              "Chanter",
+              "ils/elles chantent",
+              "ils/elles ont chanté",
+              "ils/elles chantaient",
+              "ils/elles chanteront",
+              "—"
+            ],
+            [
+              "Choisir",
+              "je choisis",
+              "j'ai choisi",
+              "je choisissais",
+              "je choisirai",
+              "—"
+            ],
+            [
+              "Choisir",
+              "tu choisis",
+              "tu as choisi",
+              "tu choisissais",
+              "tu choisiras",
+              "choisis"
+            ],
+            [
+              "Choisir",
+              "il/elle choisit",
+              "il/elle a choisi",
+              "il/elle choisissait",
+              "il/elle choisira",
+              "—"
+            ],
+            [
+              "Choisir",
+              "nous choisissons",
+              "nous avons choisi",
+              "nous choisissions",
+              "nous choisirons",
+              "choisissons"
+            ],
+            [
+              "Choisir",
+              "vous choisissez",
+              "vous avez choisi",
+              "vous choisissiez",
+              "vous choisirez",
+              "choisissez"
+            ],
+            [
+              "Choisir",
+              "ils/elles choisissent",
+              "ils/elles ont choisi",
+              "ils/elles choisissaient",
+              "ils/elles choisiront",
+              "—"
+            ],
+            [
+              "Connaître",
+              "je connais",
+              "j'ai connu",
+              "je connaissais",
+              "je connaîtrai",
+              "—"
+            ],
+            [
+              "Connaître",
+              "tu connais",
+              "tu as connu",
+              "tu connaissais",
+              "tu connaîtras",
+              "connais"
+            ],
+            [
+              "Connaître",
+              "il/elle connaît",
+              "il/elle a connu",
+              "il/elle connaissait",
+              "il/elle connaîtra",
+              "—"
+            ],
+            [
+              "Connaître",
+              "nous connaissons",
+              "nous avons connu",
+              "nous connaissions",
+              "nous connaîtrons",
+              "connaissons"
+            ],
+            [
+              "Connaître",
+              "vous connaissez",
+              "vous avez connu",
+              "vous connaissiez",
+              "vous connaîtrez",
+              "connaissez"
+            ],
+            [
+              "Connaître",
+              "ils/elles connaissent",
+              "ils/elles ont connu",
+              "ils/elles connaissaient",
+              "ils/elles connaîtront",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 211,
+      "pdf_page": 219,
+      "label": "P.211 · 动词变位表（续表：Devoir – Prendre）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Tableau de conjugaison 动词变位表（续表）",
+          "color": "purple",
+          "headers": [
+            "INFINITIF",
+            "présent",
+            "passé composé",
+            "imparfait",
+            "futur",
+            "IMPÉRATIF"
+          ],
+          "rows": [
+            [
+              "Devoir",
+              "je dois",
+              "j'ai dû",
+              "je devais",
+              "je devrai",
+              "—"
+            ],
+            [
+              "Devoir",
+              "tu dois",
+              "tu as dû",
+              "tu devais",
+              "tu devras",
+              "—"
+            ],
+            [
+              "Devoir",
+              "il/elle doit",
+              "il/elle a dû",
+              "il/elle devait",
+              "il/elle devra",
+              "—"
+            ],
+            [
+              "Devoir",
+              "nous devons",
+              "nous avons dû",
+              "nous devions",
+              "nous devrons",
+              "—"
+            ],
+            [
+              "Devoir",
+              "vous devez",
+              "vous avez dû",
+              "vous deviez",
+              "vous devrez",
+              "—"
+            ],
+            [
+              "Devoir",
+              "ils/elles doivent",
+              "ils/elles ont dû",
+              "ils/elles devaient",
+              "ils/elles devront",
+              "—"
+            ],
+            [
+              "Dormir",
+              "je dors",
+              "j'ai dormi",
+              "je dormais",
+              "je dormirai",
+              "—"
+            ],
+            [
+              "Dormir",
+              "tu dors",
+              "tu as dormi",
+              "tu dormais",
+              "tu dormiras",
+              "dors"
+            ],
+            [
+              "Dormir",
+              "il/elle dort",
+              "il/elle a dormi",
+              "il/elle dormait",
+              "il/elle dormira",
+              "—"
+            ],
+            [
+              "Dormir",
+              "nous dormons",
+              "nous avons dormi",
+              "nous dormions",
+              "nous dormirons",
+              "dormons"
+            ],
+            [
+              "Dormir",
+              "vous dormez",
+              "vous avez dormi",
+              "vous dormiez",
+              "vous dormirez",
+              "dormez"
+            ],
+            [
+              "Dormir",
+              "ils/elles dorment",
+              "ils/elles ont dormi",
+              "ils/elles dormaient",
+              "ils/elles dormiront",
+              "—"
+            ],
+            [
+              "Écrire",
+              "j'écris",
+              "j'ai écrit",
+              "j'écrivais",
+              "j'écrirai",
+              "—"
+            ],
+            [
+              "Écrire",
+              "tu écris",
+              "tu as écrit",
+              "tu écrivais",
+              "tu écriras",
+              "écris"
+            ],
+            [
+              "Écrire",
+              "il/elle écrit",
+              "il/elle a écrit",
+              "il/elle écrivait",
+              "il/elle écrira",
+              "—"
+            ],
+            [
+              "Écrire",
+              "nous écrivons",
+              "nous avons écrit",
+              "nous écrivions",
+              "nous écrirons",
+              "écrivons"
+            ],
+            [
+              "Écrire",
+              "vous écrivez",
+              "vous avez écrit",
+              "vous écriviez",
+              "vous écrirez",
+              "écrivez"
+            ],
+            [
+              "Écrire",
+              "ils/elles écrivent",
+              "ils/elles ont écrit",
+              "ils/elles écrivaient",
+              "ils/elles écriront",
+              "—"
+            ],
+            [
+              "Faire",
+              "je fais",
+              "j'ai fait",
+              "je faisais",
+              "je ferai",
+              "—"
+            ],
+            [
+              "Faire",
+              "tu fais",
+              "tu as fait",
+              "tu faisais",
+              "tu feras",
+              "fais"
+            ],
+            [
+              "Faire",
+              "il/elle fait",
+              "il/elle a fait",
+              "il/elle faisait",
+              "il/elle fera",
+              "—"
+            ],
+            [
+              "Faire",
+              "nous faisons",
+              "nous avons fait",
+              "nous faisions",
+              "nous ferons",
+              "faisons"
+            ],
+            [
+              "Faire",
+              "vous faites",
+              "vous avez fait",
+              "vous faisiez",
+              "vous ferez",
+              "faites"
+            ],
+            [
+              "Faire",
+              "ils/elles font",
+              "ils/elles ont fait",
+              "ils/elles faisaient",
+              "ils/elles feront",
+              "—"
+            ],
+            [
+              "Falloir",
+              "il faut",
+              "il a fallu",
+              "il fallait",
+              "il faudra",
+              "—"
+            ],
+            [
+              "Partir",
+              "je pars",
+              "je suis parti(e)",
+              "je partais",
+              "je partirai",
+              "—"
+            ],
+            [
+              "Partir",
+              "tu pars",
+              "tu es parti(e)",
+              "tu partais",
+              "tu partiras",
+              "pars"
+            ],
+            [
+              "Partir",
+              "il/elle part",
+              "il/elle est parti(e)",
+              "il/elle partait",
+              "il/elle partira",
+              "—"
+            ],
+            [
+              "Partir",
+              "nous partons",
+              "nous sommes parti(e)s",
+              "nous partions",
+              "nous partirons",
+              "partons"
+            ],
+            [
+              "Partir",
+              "vous partez",
+              "vous êtes parti(e)(s)",
+              "vous partiez",
+              "vous partirez",
+              "partez"
+            ],
+            [
+              "Partir",
+              "ils/elles partent",
+              "ils/elles sont parti(e)s",
+              "ils/elles partaient",
+              "ils/elles partiront",
+              "—"
+            ],
+            [
+              "Pouvoir",
+              "je peux",
+              "j'ai pu",
+              "je pouvais",
+              "je pourrai",
+              "—"
+            ],
+            [
+              "Pouvoir",
+              "tu peux",
+              "tu as pu",
+              "tu pouvais",
+              "tu pourras",
+              "—"
+            ],
+            [
+              "Pouvoir",
+              "il/elle peut",
+              "il/elle a pu",
+              "il/elle pouvait",
+              "il/elle pourra",
+              "—"
+            ],
+            [
+              "Pouvoir",
+              "nous pouvons",
+              "nous avons pu",
+              "nous pouvions",
+              "nous pourrons",
+              "—"
+            ],
+            [
+              "Pouvoir",
+              "vous pouvez",
+              "vous avez pu",
+              "vous pouviez",
+              "vous pourrez",
+              "—"
+            ],
+            [
+              "Pouvoir",
+              "ils/elles peuvent",
+              "ils/elles ont pu",
+              "ils/elles pouvaient",
+              "ils/elles pourront",
+              "—"
+            ],
+            [
+              "Prendre",
+              "je prends",
+              "j'ai pris",
+              "je prenais",
+              "je prendrai",
+              "—"
+            ],
+            [
+              "Prendre",
+              "tu prends",
+              "tu as pris",
+              "tu prenais",
+              "tu prendras",
+              "prends"
+            ],
+            [
+              "Prendre",
+              "il/elle prend",
+              "il/elle a pris",
+              "il/elle prenait",
+              "il/elle prendra",
+              "—"
+            ],
+            [
+              "Prendre",
+              "nous prenons",
+              "nous avons pris",
+              "nous prenions",
+              "nous prendrons",
+              "prenons"
+            ],
+            [
+              "Prendre",
+              "vous prenez",
+              "vous avez pris",
+              "vous preniez",
+              "vous prendrez",
+              "prenez"
+            ],
+            [
+              "Prendre",
+              "ils/elles prennent",
+              "ils/elles ont pris",
+              "ils/elles prenaient",
+              "ils/elles prendront",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 212,
+      "pdf_page": 220,
+      "label": "P.212 · 动词变位表（续表：Savoir – Vouloir）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Tableau de conjugaison 动词变位表（续表）",
+          "color": "purple",
+          "headers": [
+            "INFINITIF",
+            "présent",
+            "passé composé",
+            "imparfait",
+            "futur",
+            "IMPÉRATIF"
+          ],
+          "rows": [
+            [
+              "Savoir",
+              "je sais",
+              "j'ai su",
+              "je savais",
+              "je saurai",
+              "—"
+            ],
+            [
+              "Savoir",
+              "tu sais",
+              "tu as su",
+              "tu savais",
+              "tu sauras",
+              "sache"
+            ],
+            [
+              "Savoir",
+              "il/elle sait",
+              "il/elle a su",
+              "il/elle savait",
+              "il/elle saura",
+              "—"
+            ],
+            [
+              "Savoir",
+              "nous savons",
+              "nous avons su",
+              "nous savions",
+              "nous saurons",
+              "sachons"
+            ],
+            [
+              "Savoir",
+              "vous savez",
+              "vous avez su",
+              "vous saviez",
+              "vous saurez",
+              "sachez"
+            ],
+            [
+              "Savoir",
+              "ils/elles savent",
+              "ils/elles ont su",
+              "ils/elles savaient",
+              "ils/elles sauront",
+              "—"
+            ],
+            [
+              "Venir",
+              "je viens",
+              "je suis venu(e)",
+              "je venais",
+              "je viendrai",
+              "—"
+            ],
+            [
+              "Venir",
+              "tu viens",
+              "tu es venu(e)",
+              "tu venais",
+              "tu viendras",
+              "viens"
+            ],
+            [
+              "Venir",
+              "il/elle vient",
+              "il/elle est venu(e)",
+              "il/elle venait",
+              "il/elle viendra",
+              "—"
+            ],
+            [
+              "Venir",
+              "nous venons",
+              "nous sommes venu(e)s",
+              "nous venions",
+              "nous viendrons",
+              "venons"
+            ],
+            [
+              "Venir",
+              "vous venez",
+              "vous êtes venu(e)(s)",
+              "vous veniez",
+              "vous viendrez",
+              "venez"
+            ],
+            [
+              "Venir",
+              "ils/elles viennent",
+              "ils/elles sont venu(e)s",
+              "ils/elles venaient",
+              "ils/elles viendront",
+              "—"
+            ],
+            [
+              "Voir",
+              "je vois",
+              "j'ai vu",
+              "je voyais",
+              "je verrai",
+              "—"
+            ],
+            [
+              "Voir",
+              "tu vois",
+              "tu as vu",
+              "tu voyais",
+              "tu verras",
+              "vois"
+            ],
+            [
+              "Voir",
+              "il/elle voit",
+              "il/elle a vu",
+              "il/elle voyait",
+              "il/elle verra",
+              "—"
+            ],
+            [
+              "Voir",
+              "nous voyons",
+              "nous avons vu",
+              "nous voyions",
+              "nous verrons",
+              "voyons"
+            ],
+            [
+              "Voir",
+              "vous voyez",
+              "vous avez vu",
+              "vous voyiez",
+              "vous verrez",
+              "voyez"
+            ],
+            [
+              "Voir",
+              "ils/elles voient",
+              "ils/elles ont vu",
+              "ils/elles voyaient",
+              "ils/elles verront",
+              "—"
+            ],
+            [
+              "Vouloir",
+              "je veux",
+              "j'ai voulu",
+              "je voulais",
+              "je voudrai",
+              "—"
+            ],
+            [
+              "Vouloir",
+              "tu veux",
+              "tu as voulu",
+              "tu voulais",
+              "tu voudras",
+              "veuille"
+            ],
+            [
+              "Vouloir",
+              "il/elle veut",
+              "il/elle a voulu",
+              "il/elle voulait",
+              "il/elle voudra",
+              "—"
+            ],
+            [
+              "Vouloir",
+              "nous voulons",
+              "nous avons voulu",
+              "nous voulions",
+              "nous voudrons",
+              "veuillons"
+            ],
+            [
+              "Vouloir",
+              "vous voulez",
+              "vous avez voulu",
+              "vous vouliez",
+              "vous voudrez",
+              "veuillez"
+            ],
+            [
+              "Vouloir",
+              "ils/elles veulent",
+              "ils/elles ont voulu",
+              "ils/elles voulaient",
+              "ils/elles voudront",
+              "—"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [],
+  "word_audio_map": {}
+}

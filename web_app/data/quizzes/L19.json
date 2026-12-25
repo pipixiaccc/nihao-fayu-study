@@ -1,0 +1,247 @@
+{
+  "lesson_id": "L19",
+  "lesson_code": "Leçon 19",
+  "title_fr": "Chère Léa...",
+  "title_zh": "亲爱的蕾娅……",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · 《Chère Léa...》明信片内容、行程时间线与助动词分类（Carte postale & Découvrez 1–2）",
+      "prompt": "À propos de la carte postale « Chère Léa... » (expéditeur, séjour à Barcelone et auxiliaires employés), quelle affirmation est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Mathilde écrit de Bordeaux à Léa qui habite à Barcelone ; elle et Étienne sont arrivés samedi en train à l'hôtel ; samedi, elle a fait des courses avec Étienne, et les verbes « marcher » et « visiter » se conjuguent avec « être ».",
+        "Mathilde passe le week-end chez Alicia à Barcelone et écrit à Léa à Bordeaux ; elle et Étienne sont arrivés vendredi en avion ; samedi, elle et Alicia ont fait des courses et marché toute la journée, puis ils sont allés au restaurant tous les trois et sont rentrés à 2 h du matin ; ce matin ils ont visité le musée Picasso, cet après-midi ils sont allés au parc Güell, et ils rentrent dans deux jours ; « marcher », « passer » et « visiter » prennent « avoir », tandis que « arriver », « aller » et « rentrer » prennent « être ».",
+        "Mathilde et Étienne sont arrivés vendredi en avion à Barcelone ; samedi, ils ont fait des courses ensemble, ont dîné seuls au restaurant et sont rentrés à minuit ; « passer » et « visiter » se conjuguent avec « être ».",
+        "Mathilde est allée au parc Güell ce matin et a visité le musée Picasso cet après-midi ; ils rentrent dans deux semaines ; « aller » et « rentrer » se conjuguent avec « avoir »."
+      ],
+      "answer": 1,
+      "explanation": "逐一核对 P.102 明信片与 P.103《初识 1–2》：1）寄收信信息：马蒂尔德（Mathilde [matild]）在巴塞罗那（Barcelone [baʁsəlɔn]）的艾丽西亚家（chez Alicia）过周末，寄信给波尔多（Bordeaux [bɔʁdo]）的蕾娅；2）时间线：周五乘飞机到达（vendredi en avion [vɑ̃dʁədi ɑ̃n‿avjɔ̃]）→ 周六马蒂尔德和艾丽西亚去购物（nous sommes allées faire des courses）并走了一整天（Nous avons marché toute la journée.）→ 晚上三人共进晚餐（nous sommes allés au restaurant tous les trois）、凌晨两点回家（à deux heures du matin [a døz‿œʁ dy matɛ̃]），度过美妙夜晚（une excellente soirée [yn‿ɛksɛlɑ̃t swaʁe]）→ 今天上午参观毕加索博物馆（nous avons visité le musée Picasso）、下午去古埃尔公园（nous sommes allés au parc Güell [o paʁk ɡwɛl]）→ 两天后回去（Nous rentrons dans deux jours.）；3）《初识 2》助动词归类：用 avoir 的动词是 marcher、passer、visiter；用 être 的动词是 arriver、aller、rentrer。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · Étienne et moi、tous les trois、高迪古埃尔公园与 dans + 一段时间（Notes 1–4）",
+      "prompt": "Quelle série d'explications sur « Étienne et moi », « tous les trois », le parc Güell et « dans + durée » est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Pour dire « Étienne et moi », on place « moi » en premier (« Moi et Étienne ») avec un verbe à la 1re personne du singulier ; « tous les trois » reste invariable même pour trois femmes.",
+        "Le parc Güell a été construit en 1984 par l'architecte français Gaudí ; dans « Nous rentrons dans deux jours », « dans deux jours » a le même sens que « pour deux jours ».",
+        "On place toujours « moi » en dernier dans un sujet coordonné et le verbe se conjugue avec « nous » (« Mes parents et moi aimons beaucoup voyager. ») ; on dit « tous les trois » [tu] pour un groupe mixte et « toutes les trois » [tut] pour trois femmes ; le parc Güell, conçu par l'architecte espagnol Antoni Gaudí (1910-1914), est inscrit au patrimoine mondial de l'UNESCO depuis 1984 ; « dans + durée » indique un moment futur compté à partir du présent (« Je reviens dans un instant. / dans dix ans »).",
+        "« Mes parents et moi » se conjugue à la 3e personne du pluriel (« Mes parents et moi aiment beaucoup voyager. ») ; « dans deux jours » signifie « il y a deux jours »."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.103 Notes 1–4：1）Note 1：“我和某某”中 moi [mwa] 永远垫后（礼貌习惯），作主语时相当于第一人称复数 nous，谓语动词用 nous 的变位形式（如 Mes parents et moi aimons [ɛmɔ̃] beaucoup voyager.，也可加同位语 nous）；2）Note 2：tous [tu] 为泛指形容词 tout 的阳性复数，含男女混合群体时用阳性复数 tous（tous les trois [tu le tʁwa]），全为女性时改用阴性复数 toutes（toutes les trois [tut le tʁwa]）；3）Note 3：Parc Güell 建于 1910–1914 年，由西班牙杰出建筑师安东尼·高迪设计，1984 年列入联合国教科文组织世界文化遗产；4）Note 4：“dans + 一段时间”表示以说话此刻为起点的“在……之后”（Nous rentrons dans deux jours. [dɑ̃ dø ʒuʁ] / Je reviens dans un instant [dɑ̃z‿œ̃n‿ɛ̃stɑ̃], attends-moi. / dans dix ans [dɑ̃ diz‿ɑ̃]）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 · 复合过去时（2）：être 助动词清单、过去分词词形及与 avoir 动词区分（Grammaire 1）",
+      "prompt": "Quelle liste de participes passés et de choix d'auxiliaire (« être » ou « avoir ») au passé composé est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Verbes avec « être » : aller -> allé(e), venir -> venu(e), entrer -> entré(e), sortir -> sorti(e), arriver -> arrivé(e), partir -> parti(e), monter -> monté(e), descendre -> descendu(e), naître -> né(e), mourir -> mort(e), rester -> resté(e), tomber -> tombé(e), devenir -> devenu(e), rentrer -> rentré(e), revenir -> revenu(e) ; verbes avec « avoir » : Nous avons marché toute la journée. / Nous avons visité le musée Picasso. / Nous avons passé une excellente soirée.",
+        "Verbes avec « être » : naître -> naîtu, mourir -> mouri, venir -> veni, devenir -> deveni, descendre -> descendré ; « rester » et « tomber » prennent « avoir » (« j'ai resté / elle a tombé »).",
+        "Verbes avec « être » : aller -> allé, partir -> partu, monter -> monté, tomber -> tombé ; verbes avec « avoir » : je suis marché toute la journée, nous sommes visité le musée, elle a restée à Barcelone.",
+        "Verbes avec « être » : il a devenu professeur, nous avons arrivés vendredi, elle a né en 1995, ils ont morts hier ; verbes avec « avoir » : j'ai fait des courses, nous avons passé une excellente soirée."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.104 语法 1 以 être 作助动词的动词清单与读音：1）成对趋向动词：aller → allé(e) [ale] / venir → venu(e) [vəny]、entrer → entré(e) [ɑ̃tʁe] / sortir → sorti(e) [sɔʁti]、arriver → arrivé(e) [aʁive] / partir → parti(e) [paʁti]、monter → monté(e) [mɔ̃te] / descendre → descendu(e) [desɑ̃dy]、naître → né(e) [ne] / mourir → mort(e) [mɔʁ / mɔʁt]（注意 naître 与 mourir 过去分词极不规则）；2）其余常用 être 动词：rester → resté(e) [ʁɛste]、tomber → tombé(e) [tɔ̃be]、devenir → devenu(e) [dəvny]，以及本课出现的 rentrer → rentré(e) [ʁɑ̃tʁe]、revenir → revenu(e) [ʁəvny]；3）切勿与用 avoir 的动词混淆：marcher（行走）、visiter（参观）和表“度过”的及物用法 passer（如 Nous avons passé une excellente soirée.）均用 avoir 作助动词。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法 · être 复合过去时过去分词的阴性复数配合（Grammaire 1 & Entraînez-vous 3）",
+      "prompt": "Samedi, Alicia et Mathilde sont ___ faire des courses. (aller, participe passé)",
+      "prompt_zh": "",
+      "placeholder": "例如：allé",
+      "acceptable_answers": [
+        "allées"
+      ],
+      "answer": "allées",
+      "explanation": "在以 être 作助动词的复合过去时中，过去分词必须与主语的性、数保持一致（规则同形容词变化：阴性单数加 -e，阳性复数加 -s，阴性复数加 -es）。主语 Alicia et Mathilde 为两位女性（阴性复数），因此 aller 的过去分词须写作 allées。注意读音：allé、allée、allés、allées 的读音完全相同，均读作 [ale]；此外 sont 与 allées 之间在仔细朗读时须联诵读出 [t]，即 [sɔ̃t‿ale]。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法与练习 3 · 过去分词配合对比：être 配合主语（含男女混合）vs avoir 不配合主语（Grammaire 1 & Entraînez-vous 3）",
+      "prompt": "Dans quelle série tous les accords du participe passé sont-ils corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Elle est arrivé vendredi. / Mathilde et Alicia sont allé faire des courses. / Sophie et Étienne sont allées au restaurant. / Non, samedi, elles ont faites des courses.",
+        "Elle est arrivée vendredi. / Mathilde et Alicia sont allées faire des courses. / Sophie et Étienne sont allées au restaurant. / Ils ont visités le musée Picasso.",
+        "Étienne et elle sont arrivées vendredi. / Non, samedi, elles ont faites des courses. / Elle est allé au restaurant avec Alicia et Étienne. / Non, ils sont rentrée chez Alicia.",
+        "Elle est arrivée vendredi. / Mathilde et Alicia sont allées faire des courses. / Sophie et Étienne sont allés au restaurant. / Étienne et elle sont arrivés vendredi. / Non, samedi, elles ont fait des courses. / Ils ont visité le musée Picasso."
+      ],
+      "answer": 3,
+      "explanation": "逐条核对 P.104 语法 1 与练习 3 过去分词配合铁律：1）以 être 作助动词时必须配合主语性数：Elle est arrivée（阴性单数加 -e）、Mathilde et Alicia sont allées（纯女性复数加 -es）、Sophie et Étienne sont allés / Étienne et elle sont arrivés（只要主语包含至少一位男性，整体按阳性复数配合加 -s，切忌因先出现女性名字或有女性而误加 -e）；2）以 avoir 作助动词时（如 elles ont fait des courses、ils ont visité le musée Picasso），过去分词不与主语进行性数配合，保持基本形式 fait [fɛ]、visité [vizite]（切勿误写作 *faites [fɛt] 或 *visités）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 · 副代词 y 在复合过去时肯定句与否定句中的位置（Grammaire 1 · 结合第 10 课）",
+      "prompt": "Dans quelle série la place du pronom « y » au passé composé (forme affirmative et négative) est-elle entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "C'est un très bon restaurant. On est y allé deux fois. / – Vous êtes allés chez elle ? – Non, on n'est y pas allé. / Paris ? J'ai y vécu plusieurs années.",
+        "C'est un très bon restaurant. On est allé y deux fois. / – Vous êtes allés chez elle ? – Non, on ne y est pas allé. / Paris ? J'ai vécu y plusieurs années.",
+        "C'est un très bon restaurant. On y est allé deux fois. / – Vous êtes allés chez elle ? – Non, on n'y est pas allé. / Paris ? J'y ai vécu plusieurs années.",
+        "C'est un très bon restaurant. On y est allé deux fois. / – Vous êtes allés chez elle ? – Non, on y n'est pas allé. / Paris ? Je y ai vécu plusieurs années."
+      ],
+      "answer": 2,
+      "explanation": "牢记 P.104 语法 1 副代词 y 在复合过去时中的位置铁律：1）肯定句中，y 必须放在“助动词（être 或 avoir）”的前面（而非助动词与过去分词之间，更非过去分词之后），即 On y est allé deux fois. [ɔ̃n‿i ɛt‿ale dø fwa] 与 J'y ai vécu plusieurs années. [ʒi e veky plyzjœʁz‿ane]（注意 je 遇 y 须省音为 j'y）；2）否定句中，ne ... pas 必须把“y + 助动词”一起夹在中间，且 ne 遇 y 须省音为 n'，即 Non, on n'y est pas allé. [ɔ̃ ni ɛ pa ale]（不可写作 *on ne y est pas allé、*on y n'est pas allé 或 *on n'est y pas allé）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 · pour 与 dans + 一段时间的语义对比与问答搭配（Grammaire 2）",
+      "prompt": "Quelle explication distingue correctement « pour + durée » et « dans + durée » ?",
+      "prompt_zh": "",
+      "options": [
+        "« Pour + durée » indique dans combien de temps l'action va avoir lieu (« – Ils rentrent quand ? – Pour une semaine. ») ; « dans + durée » indique la durée prévue (« – Ils sont partis pour combien de temps ? – Dans trois mois. »).",
+        "« Pour + durée » indique la durée prévue d'un séjour ou d'une action (« – Ils sont partis pour combien de temps ? – Pour trois mois. ») ; « dans + durée » indique après quel délai une action future va se produire (« – Ils rentrent quand / dans combien de temps ? – Dans une semaine. / Je reviens dans un instant. »).",
+        "« Pour » et « dans » suivis d'une durée ont exactement le même sens et sont toujours interchangeables.",
+        "« Pour + durée » s'emploie uniquement pour une action terminée dans le passé ; avec « dans + durée », on ne peut pas poser de question avec « quand »."
+      ],
+      "answer": 1,
+      "explanation": "明确区分 P.104 语法 2 两大时间介词结构：1）pour + 一段时间（预计延续多久）：指动作发生后预计其进程、结果或影响延续的时间（如离开去某地待多久、旅行计划待几天）：– Ils sont partis pour combien de temps ? [puʁ kɔ̃bjɛ̃ də tɑ̃] – Pour trois mois. [puʁ tʁwa mwa]（预计离开三个月）；2）dans + 一段时间（从说话此刻起再过多久发生）：指将来的某个动作将在该时段之后发生：– Ils rentrent quand / dans combien de temps ? – Dans une semaine. [dɑ̃z‿yn səmɛn]（一周以后回来；注意 dans‿une 须联诵 [z]）。两者语义与问答绝不可混用。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法 · dans + 一段时间表示以说话时为起点的“在……之后”（Grammaire 2 & Note 4）",
+      "prompt": "– Ils rentrent quand de Barcelone ? – ___ deux jours. (dans / pour)",
+      "prompt_zh": "",
+      "placeholder": "例如：Pour",
+      "acceptable_answers": [
+        "Dans",
+        "dans"
+      ],
+      "answer": "Dans",
+      "explanation": "提问 Ils rentrent quand ?（他们什么时候回来？）询问的是“回来”这一将来动作将在多久之后发生，因此必须用介词 dans + 一段时间，即 Dans deux jours. [dɑ̃ dø ʒuʁ]（两天以后）。而 pour + 一段时间（如 Pour deux jours. [puʁ dø ʒuʁ]）则用于回答“预计停留/离开多久”（pour combien de temps）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "动词变位 · 动词 venir 直陈式现在时词干变化（Conjugaison & Vocabulaire）",
+      "prompt": "Chaque année, nous ___ à Barcelone en avion. (venir, présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：viens",
+      "acceptable_answers": [
+        "venons"
+      ],
+      "answer": "venons",
+      "explanation": "第三组不规则动词 venir [vəniʁ]（来，同家族 revenir、devenir 变位规律完全一致）的直陈式现在时变位为：je viens [vjɛ̃]、tu viens [vjɛ̃]、il/elle vient [vjɛ̃]、nous venons [vənɔ̃]、vous venez [vəne]、ils/elles viennent [vjɛn]。关键拼写规律：单数三人称（viens / vient）与第三人称复数（viennent）词干包含字母 i（vien-），而第一、二人称复数 nous 与 vous 词干去掉字母 i，仅作 ven-（nous venons / vous venez），切勿误写作 *vienons 或 *viennons。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "学会说与练习 4 · 谈论过去事件、询问时点（quand）与时长（combien de temps / il faut）（Savoir dire & Entraînez-vous 4）",
+      "prompt": "Quelle série de questions et réponses sur le passé, le moment et la durée est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Nous sommes arrivés vendredi soir. / Ils sont rentrés hier. / – Ils sont arrivés quand ? – Aujourd'hui. / La semaine dernière. / Le mois dernier. / – Tu es restée combien de temps ? – Cinq jours. / Trois semaines. / – Ils sont partis pour combien de temps ? – Pour deux jours. / Pour un mois. / – Tu reviens quand ? – Dans une semaine. / – Combien de temps est-ce qu'il faut pour aller en ville ? – Dix minutes en voiture.",
+        "– Ils sont arrivés quand ? – La mois dernière. / Le semaine dernier. / – Combien de fois est-ce qu'il faut pour aller en ville ? – Dix minutes en voiture.",
+        "– Tu es restée quand ? – Trois semaines. / – Tu reviens combien de temps ? – Dans trois jours. / – Dans combien de temps est-ce qu'il faut pour aller en ville ? – Dix minutes en voiture.",
+        "Nous avons arrivés vendredi soir. / Ils ont rentrés hier. / – Ils sont partis dans combien de temps ? – Pour un mois."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.104《Savoir dire》与练习 4 四大交际模板：1）谈论过去事件：Nous sommes arrivés vendredi soir. / Ils sont rentrés hier. [il sɔ̃ ʁɑ̃tʁe jɛʁ]（均用 être 助动词并注意主谓配合）；2）询问时点（quand [kɑ̃]）：注意 semaine [səmɛn] 为阴性（la semaine dernière [la səmɛn dɛʁnjɛʁ] 上周），mois [mwa] 为阳性（le mois dernier [lə mwa dɛʁnje] 上个月，词末 r 不发音）；3）区分三种时长问句：① 实际待了多久：Tu es restée combien de temps ? – Cinq jours. / Trois semaines.；② 计划外出多久：Ils sont partis pour combien de temps ? – Pour deux jours. / Pour un mois.；③ 多久后回来：Tu reviens quand ? – Dans une semaine.；4）做某事需要多少时间（练习 4.4）：Combien de temps est-ce qu'il faut pour aller en ville ? – Dix minutes en voiture.（注意用 temps [tɑ̃]“时间”，不可用 fois [fwa]“次”）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · 本课核心词阴阳性、语义区别及高频易错读音规则（Vocabulaire）",
+      "prompt": "Quelle série d'informations sur le genre, la prononciation et l'auxiliaire des mots de la leçon est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Année », « fois », « minute » et « soirée » sont masculins (« un année / un fois / un soirée ») ; dans « bisou », le « s » se prononce [s] ; le « s » final de « là-bas » se prononce [s].",
+        "Le « c » final de « parc » est muet ([paʁ]) ; le « x » final de « Bordeaux » se prononce [ks] ; « république » est masculin ; le féminin de « magnifique » est « magnifiquete ».",
+        "« Marcher » se conjugue avec « être » au passé composé (« je suis marché ») ; dans « descendre », « sc » se prononce [sk] ; dans « tomber », « om » se prononce [ɔm] ; le participe passé de « revenir » est « reveni ».",
+        "Noms féminins : année [ane], fois [fwa] (« s » muet, invariable), minute [minyt], république [ʁepyblik], soirée [swaʁe] ; noms masculins : bisou [bizu] (« s » = [z]), parc [paʁk] (« c » prononcé) ; autres mots : Bordeaux [bɔʁdo] (« x » muet), là-bas [laba] (« s » muet), magnifique [maɲifik] (« gn » = [ɲ], invariable en genre) ; verbes : descendre [desɑ̃dʁ] (« sc » = [s]), monter [mɔ̃te], rester [ʁɛste], tomber [tɔ̃be] (« om » = [ɔ̃]), venir / revenir se conjuguent avec « être », alors que marcher [maʁʃe] prend « avoir »."
+      ],
+      "answer": 3,
+      "explanation": "本课 P.102《词汇表》五大高频考点汇总：1）易错阴阳性：année（n.f.，区别于阳性 an）、soirée（n.f.，区别于阳性 soir）、fois（n.f.，词末 s 不发音，deux fois [dø fwa]）、minute（n.f.）、république（n.f.）；而 bisou（n.m.）与 parc（n.m.）为阳性；2）词末哑音与发音辅音：Bordeaux [bɔʁdo] 末 x 不发音、là-bas [laba] 末 s 不发音、fois [fwa] 末 s 不发音，而 parc [paʁk] 词末 c 必须清晰读出 [k]；3）字母组合读音：bisou [bizu] 元音间单 s 读浊音 [z]；magnifique [maɲifik] 中 gn 发 [ɲ]、qu 发 [k] 且词尾 -e 使阴阳性同形；descendre [desɑ̃dʁ] 中 sc 在 e 前发 [s]；tomber [tɔ̃be] 中 om 在 b 前构成鼻化元音 [ɔ̃]；4）动词助动词：descendre、monter、rester、tomber、venir、revenir 均属 être 阵营，唯独 marcher（走）必须用 avoir（Nous avons marché）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音 · 节奏组划分、联诵（liaison）、连音（enchaînement）与禁止联诵规则（Prononcez）",
+      "prompt": "Quelle analyse des groupes rythmiques, des liaisons et des enchaînements est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « Elles sont allées en Italie // chez leurs amies », il n'y a aucune liaison, seulement des enchaînements ; dans « À quelle heure sont-elles allées en ville ? », il y a une liaison dans « quelle heure » et la liaison est interdite dans « sont-elles ».",
+        "Dans « Elles sont allées au théâtre et au concert », la liaison [t] est obligatoire entre « et » et « au » ; dans « Elles ont acheté un cadeau à leurs amies », on fait une liaison [z] entre « cadeau » et « à ».",
+        "La liaison fait prononcer une consonne finale habituellement muette devant voyelle ou h muet (« sont‿allées » [t], « en‿Italie » [n], « leurs‿amies » [z], « sont-elles » [t], « Elles‿ont‿acheté » [z] et [t]) ; l'enchaînement lie une consonne déjà prononcée à la voyelle suivante (« quelle‿heure », « sont-elles‿allées », sans liaison [z] après le pronom inversé « elles ») ; la liaison est interdite après la conjonction « et » (« et // au concert » [e o kɔ̃sɛʁ]) et entre « cadeau » et « à » ; les pauses (//) découpent la phrase en groupes rythmiques.",
+        "Dans « Elles sont revenues chez elles à six heures », la liaison est interdite entre « chez » et « elles », et « six heures » se prononce avec un [s] sourd."
+      ],
+      "answer": 2,
+      "explanation": "全面掌握 P.105《Prononcez》三大语音核心概念：1）联诵（liaison）：原哑音词末辅音在后词元音/哑音 h 前变为发音（例：sont‿allées [t]、en‿Italie [n]、leurs‿amies [z]、sont-elles [t]、Elles‿ont [z]、ont‿acheté [t]、chez‿elles [z]、six‿heures [z]——注意 six 联诵时 s 浊化为 [z]）；2）连音（enchaînement）：原已发音的词末辅音平滑接入下一词词首元音（例：À quelle‿heure [a kɛl‿œʁ]、sont-elles‿allées [sɔ̃t‿ɛl‿ale]）；3）禁止联诵（liaison interdite）：倒装主语代词之后严禁联诵（故 sont-elles allées 中 elles 与 allées 之间绝不可读出 *[z] 音联诵），连词 et（和）之后永远禁止联诵（et // au concert 读作 [e o kɔ̃sɛʁ]，绝不可读成 *[eto]），且以元音结尾的 cadeau 后接 à 也无联诵；4）节奏组（groupe rythmique）：长句按语义和呼吸分为节奏组，组末常有短暂停顿（//），连音和联诵通常不跨节奏组停顿发生（如练习 b 中 chez elles // à six heures 之间存在停顿，elles 与 à 不发生跨组连音）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 节奏组停顿（//）与强制联诵（chez‿elles / six‿heures）听辨（071.mp3 · Prononcez b）",
+      "prompt": "Écoutez l'audio. Quelle phrase et quelle analyse du rythme et des liaisons sont exactes ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "071.mp3",
+        "start": 22.25,
+        "end": 25.35
+      },
+      "transcript": "Elles sont revenues chez elles à six heures.",
+      "options": [
+        "Elles sont venues chez elles // à dix heures. — Liaison [z] dans « chez‿elles » et dans « dix‿heures » ([diz‿œʁ]).",
+        "Elles sont revenues chez elles // à six heures. — Liaison [z] dans « chez‿elles » ([ʃez‿ɛl]) et dans « six‿heures » ([siz‿œʁ]), avec une pause après « chez elles » sans enchaînement vers « à ».",
+        "Elles sont revenues chez elles // à six heures. — Pas de liaison entre « chez » et « elles » (*[ʃe ɛl]), et « six » se prononce avec [s] (*[sis‿œʁ]).",
+        "Elles sont parties de chez elles // à sept heures. — Le « s » de « parties » est muet et on enchaîne « sept heures » ([sɛt‿œʁ])."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 P.105《Prononcez》第 b 句：“Elles sont revenues chez elles // à six heures.” [ɛl sɔ̃ ʁəvny ʃez‿ɛl // a siz‿œʁ]（她们六点钟回到了自己家）。三大听力辨音要点：1）节奏组停顿（//）：录音在 chez elles 之后有约 0.3 秒的清晰停顿，将全句划分为两个节奏组（Elles sont revenues chez elles // à six heures.）；2）两处强制联诵（liaison）：第一节奏组内 chez‿elles 中哑音 z 联诵读作 [z]（[ʃez‿ɛl]），第二节奏组内 six‿heures 中词末 x 在 heures（哑音 h）前联诵并浊化为 [z]（[siz‿œʁ]）；3）不跨组连音：由于 chez elles 后通过节奏组停顿 // 断开，elles 与 à 之间不发生跨节奏组连音。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 动词 venir 第三人称单复数听辨（il vient vs ils viennent）（Lecon 19 Conjugaison.mp3）",
+      "prompt": "Écoutez l'audio. Quelle forme du verbe « venir » au présent entendez-vous ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 19 Conjugaison.mp3",
+        "start": 12.6,
+        "end": 14.05
+      },
+      "transcript": "ils viennent",
+      "options": [
+        "Au singulier (il vient) : le verbe se termine par la voyelle nasale [ɛ̃] et le « t » est muet ([il vjɛ̃]).",
+        "Au pluriel (elles viennent) : on entend « elles » ([ɛl]) et le [n] final du verbe ([ɛl vjɛn]).",
+        "Au pluriel (ils viennent) : « il » et « ils » se prononcent pareil devant « v », mais on entend clairement le [n] final après [ɛ] ([il vjɛn]).",
+        "Au pluriel (ils viennent) : on entend une liaison [z] entre « ils » et « viennent » (*[ilz vjɛ̃])."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “ils viennent” [il vjɛn]（他们来）。这是 TCF 听力中最核心的单复数辨音题：因为辅音 v 开头的 vient / viennent 前，单数主语 il 与复数主语 ils 读音完全相同（均读作 [il]，绝不联诵 [z]），听辨“他来”与“他们来”的唯一语音标志在于动词结尾：第三人称单数 il vient 停在鼻化元音 [ɛ̃]（[il vjɛ̃]）；而第三人称复数 ils viennent 虽不读 -ent，但双写 nn 使元音去鼻化为开音 [ɛ] 并清晰读出鼻辅音 [n]，即 [il vjɛn]（同家族 revenir、devenir 亦然）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 《De retour de Barcelone》巴塞罗那之行详情与重游计划（070.mp3 · Communiquez 5）",
+      "prompt": "Écoutez la conversation téléphonique. Quelle information sur le voyage de Mathilde à Barcelone est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "070.mp3",
+        "start": 9.0,
+        "end": 32.7
+      },
+      "transcript": "– Allô Léa, c'est Mathilde. – Mathilde, alors tu es rentrée de Barcelone ? – Eh oui, là je suis à Paris. – Tu es restée combien de temps là-bas ? – Cinq jours. – Tu es rentrée quand ? – Eh bien, mardi dernier. – Alors, Barcelone, c'est comment ? – Magnifique. Étienne et moi, on y retourne le mois prochain. – Ah bon ? Et pour combien de temps cette fois ? – Pour deux semaines.",
+      "options": [
+        "Mathilde est de retour à Paris depuis mardi dernier après cinq jours à Barcelone ; le mois prochain, elle y retourne avec Étienne pour deux semaines.",
+        "Mathilde est encore à Barcelone pour deux semaines et elle prévoit de rentrer à Paris mardi prochain avec Étienne.",
+        "Mathilde est rentrée à Bordeaux vendredi dernier après deux jours à Barcelone ; le mois prochain, elle y retourne cinq jours avec Léa.",
+        "Mathilde est rentrée à Paris hier après cinq jours à Barcelone, mais elle a trouvé la ville moyenne et ne compte pas y retourner."
+      ],
+      "answer": 0,
+      "explanation": "录音逐句解码（完整对应 P.105 交际 5 四大提问）：1）现居地与归期：“Eh oui, là je suis à Paris.” / “Tu es rentrée quand ? – Eh bien, mardi dernier.”（现在已在巴黎，上周二回到巴黎）；2）停留时长：“Tu es restée combien de temps là-bas ? – Cinq jours.” [sɛ̃k ʒuʁ]（在巴塞罗那待了五天，注意 là-bas [laba] 末 s 不发音）；3）对巴塞罗那的评价：“Magnifique.” [maɲifik]（极美！）；4）重游时间与计划停留时长：“Étienne et moi, on y retourne le mois prochain. – Ah bon ? Et pour combien de temps cette fois ? – Pour deux semaines.”（和埃蒂安下个月再去巴塞罗那——注意 y 替代 à Barcelone 位于 retourne 前——这次待两周，注意 cette fois [sɛt fwa] 末 s 不发音）。"
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "id": "L19",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 5 · La vie de tous les jours",
+  "unit_zh": "日常生活",
+  "code": "Leçon 19",
+  "title_fr": "Chère Léa...",
+  "title_zh": "亲爱的蕾娅……",
+  "book_pages": [
+    102,
+    105
+  ],
+  "page_images": [
+    {
+      "book_page": 102,
+      "pdf_page": 110,
+      "label": "P.102"
+    },
+    {
+      "book_page": 103,
+      "pdf_page": 111,
+      "label": "P.103"
+    },
+    {
+      "book_page": 104,
+      "pdf_page": 112,
+      "label": "P.104"
+    },
+    {
+      "book_page": 105,
+      "pdf_page": 113,
+      "label": "P.105"
+    }
+  ],
+  "audio_refs": [
+    "070",
+    "071"
+  ],
+  "pages": [
+    {
+      "book_page": 102,
+      "pdf_page": 110,
+      "label": "P.102 · 明信片 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Carte postale · Chère Léa...",
+          "lines": [
+            {
+              "id": "L19_D1_1",
+              "fr": "Chère Léa,",
+              "zh": "亲爱的蕾娅，",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L19_D1_2",
+              "fr": "Étienne et moi, nous sommes à Barcelone pour le week-end, chez Alicia. Nous sommes arrivés vendredi en avion. Samedi, Alicia et moi, nous sommes allées faire des courses. Nous avons marché toute la journée. Le soir, nous sommes allés au restaurant tous les trois et nous sommes rentrés à deux heures du matin. Nous avons passé une excellente soirée !",
+              "zh": "我和埃蒂安两个人现在在巴塞罗那艾丽西亚家过周末。我们是周五乘飞机到的。周六，我和艾丽西亚去购物，走了一整天。晚上，我们三个人一起去餐馆吃饭，凌晨两点才回家。我们度过了一个美妙的夜晚！",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L19_D1_3",
+              "fr": "Ce matin, nous avons visité le musée Picasso et, cet après-midi, nous sommes allés au parc Güell. C'est magnifique !",
+              "zh": "今天上午，我们去参观了毕加索博物馆，下午去了古埃尔公园。那儿真美！",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L19_D1_4",
+              "fr": "Nous rentrons dans deux jours.",
+              "zh": "我们两天后回去。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L19_D1_5",
+              "fr": "À bientôt. Bisous,",
+              "zh": "回头见。亲亲！",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L19_D1_6",
+              "fr": "Mathilde",
+              "zh": "马蒂尔德",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L19_D1_7",
+              "fr": "18, avenue de la République, 33200 BORDEAUX",
+              "zh": "",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L19_p102_1.jpg",
+              "caption": "巴塞罗那古埃尔公园马赛克蝾螈喷泉照片（明信片配图）"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 19 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L19_V01",
+              "word": "année",
+              "speak": "année",
+              "pos": "n.f.",
+              "zh": "年",
+              "start": 2.35,
+              "end": 3.39
+            },
+            {
+              "id": "L19_V02",
+              "word": "Barcelone",
+              "speak": "Barcelone",
+              "pos": "",
+              "zh": "巴塞罗那（西班牙）",
+              "start": 4.35,
+              "end": 5.93
+            },
+            {
+              "id": "L19_V03",
+              "word": "Bordeaux",
+              "speak": "Bordeaux",
+              "pos": "",
+              "zh": "波尔多（法国）",
+              "start": 6.35,
+              "end": 8.65
+            },
+            {
+              "id": "L19_V04",
+              "word": "bisou",
+              "speak": "bisou",
+              "pos": "n.m.",
+              "zh": "〈俗〉（在脸颊上的）亲吻",
+              "start": 8.41,
+              "end": 10.33
+            },
+            {
+              "id": "L19_V05",
+              "word": "descendre",
+              "speak": "descendre",
+              "pos": "v.i.",
+              "zh": "下来",
+              "start": 10.09,
+              "end": 13.09
+            },
+            {
+              "id": "L19_V06",
+              "word": "fois",
+              "speak": "fois",
+              "pos": "n.f.",
+              "zh": "次",
+              "start": 12.85,
+              "end": 14.59
+            },
+            {
+              "id": "L19_V07",
+              "word": "là-bas",
+              "speak": "là-bas",
+              "pos": "adv.",
+              "zh": "那里，那边",
+              "start": 14.89,
+              "end": 16.75
+            },
+            {
+              "id": "L19_V08",
+              "word": "magnifique",
+              "speak": "magnifique",
+              "pos": "adj.",
+              "zh": "壮丽的；豪华的；极美的，极好的；非凡的",
+              "start": 16.51,
+              "end": 18.59
+            },
+            {
+              "id": "L19_V09",
+              "word": "marcher",
+              "speak": "marcher",
+              "pos": "v.i.",
+              "zh": "走，行走",
+              "start": 18.97,
+              "end": 20.59
+            },
+            {
+              "id": "L19_V10",
+              "word": "minute",
+              "speak": "minute",
+              "pos": "n.f.",
+              "zh": "分钟",
+              "start": 21.07,
+              "end": 22.59
+            },
+            {
+              "id": "L19_V11",
+              "word": "monter",
+              "speak": "monter",
+              "pos": "v.i.",
+              "zh": "登上，上升",
+              "start": 24.31,
+              "end": 25.25
+            },
+            {
+              "id": "L19_V12",
+              "word": "parc",
+              "speak": "parc",
+              "pos": "n.m.",
+              "zh": "公园",
+              "start": 26.27,
+              "end": 27.21
+            },
+            {
+              "id": "L19_V13",
+              "word": "république",
+              "speak": "république",
+              "pos": "n.f.",
+              "zh": "共和国",
+              "start": 28.65,
+              "end": 30.29
+            },
+            {
+              "id": "L19_V14",
+              "word": "rester",
+              "speak": "rester",
+              "pos": "v.i.",
+              "zh": "停留，逗留",
+              "start": 30.05,
+              "end": 32.29
+            },
+            {
+              "id": "L19_V15",
+              "word": "revenir",
+              "speak": "revenir",
+              "pos": "v.i.",
+              "zh": "回来",
+              "start": 32.61,
+              "end": 34.67
+            },
+            {
+              "id": "L19_V16",
+              "word": "soirée",
+              "speak": "soirée",
+              "pos": "n.f.",
+              "zh": "夜晚",
+              "start": 36.09,
+              "end": 37.73
+            },
+            {
+              "id": "L19_V17",
+              "word": "tomber",
+              "speak": "tomber",
+              "pos": "v.i.",
+              "zh": "跌落，落下",
+              "start": 37.49,
+              "end": 38.43
+            },
+            {
+              "id": "L19_V18",
+              "word": "venir",
+              "speak": "venir",
+              "pos": "v.i.",
+              "zh": "来",
+              "start": 39.47,
+              "end": 40.41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 103,
+      "pdf_page": 111,
+      "label": "P.103 · 初识 / 注释",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Carte postale — Lisez plusieurs fois la carte postale. Puis cachez le texte et répondez.",
+              "zh": "明信片 — 读一读上页的明信片。然后遮住文字回答问题。",
+              "subitems": [
+                "1 Quand est-ce qu'Étienne et Mathilde sont arrivés à Barcelone ?",
+                "2 Combien de temps restent-ils à Barcelone ?",
+                "3 Qu'est-ce que Mathilde a fait samedi, toute la journée ? Avec qui ?",
+                "4 Et samedi soir, où est-ce qu'elle est allée ? Avec qui ?",
+                "5 À quelle heure est-ce qu'ils sont rentrés ?",
+                "6 Qu'est-ce qu'ils ont visité à Barcelone ?",
+                "7 Quand est-ce qu'ils rentrent ?"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Repérages — Relevez, sur la carte postale, les actions passées.",
+              "zh": "定位 — 在明信片上找出已经发生过的动作。",
+              "subitems": [
+                "1 Quels sont les verbes qui se conjuguent : a avec l'auxiliaire avoir ? b avec l'auxiliaire être ? （哪些动词用avoir做助动词，哪些用être做助动词？）",
+                "2 Dans quel cas est-ce que le participe passé s'accorde avec le sujet ? （什么情况下过去分词要和主语配合？）"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L19_p103_1.jpg",
+              "caption": "巴塞罗那古埃尔公园建筑与阶梯照片"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Étienne et moi 我和埃蒂安",
+              "paragraphs": [
+                "法语表示“我和某某”时，无论有多少人，moi总是位于最后；如果作为主语，谓语动词使用复数第一人称的变位形式。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Mes parents et moi aimons beaucoup voyager.",
+                  "zh": "我和我父母都喜欢旅行。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "tous les trois 三个人一起",
+              "paragraphs": [
+                "tous是泛指形容词tout的阳性复数形式，因为文中提到的三个人有男有女，所以要用tous。类似的表示几个人一起，如果都是女性，则应该用阴性复数形式的toutes（toutes les trois）。泛指形容词tout的用法，见第26课的语法③。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "Parc Güell 古埃尔公园",
+              "paragraphs": [
+                "建于1910至1914年间，公园的道路、出入口和大广场等公共部分由西班牙杰出的建筑设计师安东尼·高迪（Antoni Gaudí i Cornet, 1852-1926）设计建造。公园内随处可见自然主义手法的运用，仿佛童话王国。1984年古埃尔公园被联合国教科文组织列入世界文化遗产。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "Nous rentrons dans deux jours. 我们两天后回去。",
+              "paragraphs": [
+                "“dans + 一段时间”，表示以说话时为起点的“在……之后”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Je reviens dans un instant, attends-moi.",
+                  "zh": "我过会儿回来，等我一下。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Qu'est-ce que tu veux faire dans dix ans ?",
+                  "zh": "你十年后想做什么？",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 104,
+      "pdf_page": 112,
+      "label": "P.104 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [
+            "Lecon 19 Conjugaison.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Le passé composé (2)",
+              "zh": "复合过去时（2）",
+              "subitems": [
+                "第18课讲解的是以avoir为助动词的动词复合过去时，本课涉及以être为助动词的动词。",
+                "■ 复合过去时以être为助动词的动词多是表示趋向性的不及物动词，如：\naller/venir → allé(e) / venu(e)\nentrer/sortir → entré(e) / sorti(e)\narriver/partir → arrivé(e) / parti(e)\nmonter/descendre → monté(e)/descendu(e)\nnaître/mourir（出生/死亡） → né(e) / mort(e)\nrester → resté(e)\ntomber → tombé(e)\ndevenir（变成，成为） → devenu(e)",
+                "■ 在以être做助动词的复合过去时中，过去分词也有性数形式的变化，其变化规则与形容词相同，变化的依据是和主语的性、数保持一致。例如：\nElle est arrivée vendredi. 她星期五到的。\nMathilde et Alicia sont allées faire des courses. 马蒂尔德和艾丽西亚去购物了。\nSophie et Étienne sont allés au restaurant. 索菲和埃蒂安去饭店了。",
+                "■ 第10课讲过的副代词y，用来代替地点状语，一般位于相关动词的前面。但是如果相关动词使用了复合过去时，这时y要位于助动词être或avoir的前面。例如：\nC'est un très bon restaurant. On y est allé deux fois. 这家餐馆很不错。我们去过两次了。\n– Vous êtes allés chez elle ? 你们去过她家了吗？\n– Non, on n'y est pas allé. 没，我们还没有去。\nParis ? J'y ai vécu plusieurs années. 巴黎？我在那里生活了好几年。"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Pour ou dans + une durée du temps",
+              "zh": "pour 或 dans + 一段时间",
+              "subitems": [
+                "■ “pour+一段时间”表示动作发生以后预计其进程、结果或影响将延续的时间，例如：\n– Ils sont partis pour combien de temps ? 他们要离开多久？\n– Pour trois mois. 三个月。",
+                "■ “dans+一段时间”表示动作将在这段时间之后发生，例如：\n– Ils rentrent quand/dans combien de temps ? 他们什么时候（多久后）回来？\n– Dans une semaine. 一周以后。"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "以 être 为助动词的动词及过去分词",
+          "color": "purple",
+          "headers": [
+            "动词原形",
+            "过去分词",
+            "说明"
+          ],
+          "rows": [
+            [
+              "aller / venir",
+              "allé(e) / venu(e)",
+              "去 / 来"
+            ],
+            [
+              "entrer / sortir",
+              "entré(e) / sorti(e)",
+              "进入 / 出去"
+            ],
+            [
+              "arriver / partir",
+              "arrivé(e) / parti(e)",
+              "到达 / 离开"
+            ],
+            [
+              "monter / descendre",
+              "monté(e) / descendu(e)",
+              "上去 / 下来"
+            ],
+            [
+              "naître / mourir",
+              "né(e) / mort(e)",
+              "出生 / 死亡"
+            ],
+            [
+              "rester",
+              "resté(e)",
+              "停留，逗留"
+            ],
+            [
+              "tomber",
+              "tombé(e)",
+              "跌落，落下"
+            ],
+            [
+              "devenir",
+              "devenu(e)",
+              "变成，成为"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 19 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Parler d'événements passés",
+              "heading_zh": "谈论已经过去的事件",
+              "lines": [
+                {
+                  "fr": "– Nous sommes arrivés vendredi soir.",
+                  "zh": "",
+                  "start": 7.88,
+                  "end": 10.61
+                },
+                {
+                  "fr": "– Ils sont rentrés hier.",
+                  "zh": "",
+                  "start": 11.63,
+                  "end": 14.25
+                }
+              ]
+            },
+            {
+              "heading_fr": "Interroger sur le moment et la durée",
+              "heading_zh": "询问时点和时长",
+              "lines": [
+                {
+                  "fr": "– Ils sont arrivés quand ?",
+                  "zh": "",
+                  "start": 19.75,
+                  "end": 22.15
+                },
+                {
+                  "fr": "– Aujourd'hui. La semaine dernière. Le mois dernier.",
+                  "zh": "",
+                  "start": 23.59,
+                  "end": 28.25
+                },
+                {
+                  "fr": "– Tu es restée combien de temps ?",
+                  "zh": "",
+                  "start": 29.39,
+                  "end": 31.85
+                },
+                {
+                  "fr": "– Cinq jours.",
+                  "zh": "",
+                  "start": 33.61,
+                  "end": 34.57
+                },
+                {
+                  "fr": "– Ils sont partis pour combien de temps ?",
+                  "zh": "",
+                  "start": 36.18,
+                  "end": 38.6
+                },
+                {
+                  "fr": "– Pour deux jours.",
+                  "zh": "",
+                  "start": 40.02,
+                  "end": 41.54
+                },
+                {
+                  "fr": "– Tu reviens quand ?",
+                  "zh": "",
+                  "start": 42.62,
+                  "end": 44.34
+                },
+                {
+                  "fr": "– Dans une semaine.",
+                  "zh": "",
+                  "start": 45.86,
+                  "end": 47.22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Qu'est-ce qu'ils ont fait à Barcelone ?",
+              "zh": "他们在巴塞罗那干什么了？",
+              "subitems": [
+                "1 Associez la question et la réponse. 找出与问句相对应的回答。",
+                "2 Dans les réponses, faites l'accord du participe passé si nécessaire. 在回答中，注意过去分词的性数配合问题。",
+                "a Qu'est-ce qu'ils ont fait dimanche matin ?",
+                "b Ils sont allés en boîte après le restaurant ?",
+                "c Et samedi soir, qu'est-ce qu'elle a fait ?",
+                "d Elles sont allées au parc Güell, samedi ?",
+                "e Quand est-ce que Mathilde est arrivée à Barcelone avec son ami ?",
+                "1 Étienne et elle sont arrivé... vendredi.",
+                "2 Non, samedi, elles ont fait... des courses.",
+                "3 Ils ont visité... le musée Picasso.",
+                "4 Elle est allé... au restaurant avec Alicia et Étienne.",
+                "5 Non, ils sont rentré... chez Alicia."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Combien de temps ? Complétez.",
+              "zh": "多长时间？把句子补充完整。",
+              "subitems": [
+                "1 – Tu es restée... ? – Trois semaines.",
+                "2 – Elles sont parties... ? – Pour un mois.",
+                "3 – Tu reviens... ? – Dans trois jours."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 105,
+      "pdf_page": 113,
+      "label": "P.105 · 练习（续）/ 交际 / 发音",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous (suite)",
+          "title_zh": "练习（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Combien de temps ? (suite)",
+              "zh": "多长时间？（续）",
+              "subitems": [
+                "4 – ... est-ce qu'il faut pour aller en ville ? – Dix minutes en voiture."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "070.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "De retour de Barcelone — Écoutez et dites :",
+              "zh": "从巴塞罗那归来 — 听录音，回答问题。",
+              "subitems": [
+                "1 quand Mathilde est rentrée de Barcelone ;",
+                "2 combien de temps elle est restée là-bas ;",
+                "3 quand elle y retourne avec Étienne ;",
+                "4 pour combien de temps."
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "Et vous ? — Racontez à votre voisin(e) ce que vous avez fait la semaine dernière.",
+              "zh": "那你呢？ — 向邻座同学讲述你上星期做了什么。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ",
+          "title_zh": "发音",
+          "audio_files": [
+            "071.mp3"
+          ],
+          "paragraphs": [
+            "Groupes rythmiques, liaisons et enchaînements 节奏组、联诵和连音。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Divisez les phrases en groupes rythmiques.",
+              "zh": "给句子划分节奏组。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Marquez les liaisons et les enchaînements.",
+              "zh": "找出联诵和连音的地方。",
+              "subitems": [
+                "Exemple : Elles sont‿allées en‿Italie // chez leurs‿amies.",
+                "a À quelle heure sont-elles allées en ville ?",
+                "b Elles sont revenues chez elles à six heures.",
+                "c Elles ont acheté un cadeau à leurs amies.",
+                "d Elles sont allées au théâtre et au concert."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Prononcez les phrases, puis écoutez.",
+              "zh": "读句子，然后听录音进行比对。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "019.mp3",
+      "label": "019 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "070.mp3",
+      "label": "070 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "071.mp3",
+      "label": "071 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 19 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 19 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 19 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "année": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 2.35,
+      "end": 3.39,
+      "source": "vocab"
+    },
+    "barcelone": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 4.35,
+      "end": 5.93,
+      "source": "vocab"
+    },
+    "bordeaux": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 6.35,
+      "end": 8.65,
+      "source": "vocab"
+    },
+    "bisou": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 8.41,
+      "end": 10.33,
+      "source": "vocab"
+    },
+    "descendre": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 10.09,
+      "end": 13.09,
+      "source": "vocab"
+    },
+    "fois": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 12.85,
+      "end": 14.59,
+      "source": "vocab"
+    },
+    "là-bas": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 14.89,
+      "end": 16.75,
+      "source": "vocab"
+    },
+    "magnifique": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 16.51,
+      "end": 18.59,
+      "source": "vocab"
+    },
+    "marcher": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 18.97,
+      "end": 20.59,
+      "source": "vocab"
+    },
+    "minute": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 21.07,
+      "end": 22.59,
+      "source": "vocab"
+    },
+    "monter": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 24.31,
+      "end": 25.25,
+      "source": "vocab"
+    },
+    "parc": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 26.27,
+      "end": 27.21,
+      "source": "vocab"
+    },
+    "république": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 28.65,
+      "end": 30.29,
+      "source": "vocab"
+    },
+    "rester": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 30.05,
+      "end": 32.29,
+      "source": "vocab"
+    },
+    "revenir": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 32.61,
+      "end": 34.67,
+      "source": "vocab"
+    },
+    "soirée": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 36.09,
+      "end": 37.73,
+      "source": "vocab"
+    },
+    "tomber": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 37.49,
+      "end": 38.43,
+      "source": "vocab"
+    },
+    "venir": {
+      "track": "Lecon 19 Vocabulaire.mp3",
+      "start": 39.47,
+      "end": 40.41,
+      "source": "vocab"
+    }
+  }
+}

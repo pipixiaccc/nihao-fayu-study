@@ -1,0 +1,859 @@
+{
+  "id": "L04",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 1 · Rencontres",
+  "unit_zh": "相遇",
+  "code": "Leçon 4",
+  "title_fr": "Correspondants",
+  "title_zh": "寻找笔友",
+  "book_pages": [
+    32,
+    35
+  ],
+  "page_images": [
+    {
+      "book_page": 32,
+      "pdf_page": 40,
+      "label": "P.32"
+    },
+    {
+      "book_page": 33,
+      "pdf_page": 41,
+      "label": "P.33"
+    },
+    {
+      "book_page": 34,
+      "pdf_page": 42,
+      "label": "P.34"
+    },
+    {
+      "book_page": 35,
+      "pdf_page": 43,
+      "label": "P.35"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 32,
+      "pdf_page": 40,
+      "label": "P.32 · 笔友信息 / 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "correspond@nce.com (1)",
+          "audio_file": "Lecon 04.mp3",
+          "lines": [
+            {
+              "id": "L04_D1_1",
+              "fr": "Salut ! Je m'appelle Diouf. J'ai 29 ans. J'habite à Dakar au Sénégal. Je vais souvent au cinéma. Je cherche un correspondant en France ou au Canada.",
+              "zh": "你好！我叫迪伍夫，29岁，住在塞内加尔的达喀尔。我经常去电影院看电影。我寻找一位住在法国或加拿大的男性笔友。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L04_D1_2",
+              "fr": "Mon e-mail : diouf29@webzine.com",
+              "zh": "我的电子邮箱：diouf29@webzine.com",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L04_D1_3",
+              "fr": "Je m'appelle Antoine. J'ai 25 ans et j'habite à Bruxelles, en Belgique. Je suis étudiant. J'aime la lecture, la nature et la musique classique.",
+              "zh": "我叫安托尼，25岁，住在比利时的布鲁塞尔。我是大学生。我喜欢阅读、大自然和古典音乐。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L04_D1_4",
+              "fr": "Mon e-mail : antoine.leconte@webzine.com",
+              "zh": "我的电子邮箱：antoine.leconte@webzine.com",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L04_p032_1.jpg",
+              "caption": "寻友网站网页插图（correspond@nce.com）"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "",
+              "paragraphs": [
+                "在比利时（la Belgique）、瑞士（la Suisse）、塞内加尔（le Sénégal）、圭亚那（la Guyane）和加拿大的魁北克省（le Québec au Canada），法语为官方语言或当地居民的母语。关于法语国家与地区，详见本单元“文化一瞥”中的介绍。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "",
+              "paragraphs": [
+                "photo 是 photographie 的缩写形式，既表示“摄影、拍照”，又有“照片、相片”的意思。aimer la photo 意为“喜爱摄影”。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "",
+              "paragraphs": [
+                "de... à... 意为“从……到……；……和……之间”，既可以表示时间上的起始，又可以表示空间距离的两端。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "de 30 à 40 ans",
+                  "zh": "30岁和40岁之间",
+                  "mark": ""
+                },
+                {
+                  "fr": "de Paris à Marseille",
+                  "zh": "从巴黎到马赛",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 04 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L04_V01",
+              "word": "aimer",
+              "speak": "aimer",
+              "pos": "v.t.",
+              "zh": "爱，热爱",
+              "start": 1.85,
+              "end": 2.97
+            },
+            {
+              "id": "L04_V02",
+              "word": "an",
+              "speak": "an",
+              "pos": "n.m.",
+              "zh": "年；岁",
+              "start": 12.37,
+              "end": 12.79
+            },
+            {
+              "id": "L04_V03",
+              "word": "aussi",
+              "speak": "aussi",
+              "pos": "adv.",
+              "zh": "也",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L04_V04",
+              "word": "beaucoup",
+              "speak": "beaucoup",
+              "pos": "adv.",
+              "zh": "很，非常；很多",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L04_V05",
+              "word": "Belgique",
+              "speak": "Belgique",
+              "pos": "n.f.",
+              "zh": "比利时",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L04_V06",
+              "word": "boulanger(ère)",
+              "speak": "boulanger, boulangère",
+              "pos": "n.",
+              "zh": "面包师，面包商",
+              "start": 14.15,
+              "end": 15.27
+            },
+            {
+              "id": "L04_V07",
+              "word": "Bruxelles",
+              "speak": "Bruxelles",
+              "pos": "",
+              "zh": "布鲁塞尔（比利时）",
+              "start": 16.95,
+              "end": 18.67
+            },
+            {
+              "id": "L04_V08",
+              "word": "Cayenne",
+              "speak": "Cayenne",
+              "pos": "",
+              "zh": "卡宴（法属圭亚那的首府）",
+              "start": 19.83,
+              "end": 20.71
+            },
+            {
+              "id": "L04_V09",
+              "word": "chercher",
+              "speak": "chercher",
+              "pos": "v.t.",
+              "zh": "找，寻找，寻觅",
+              "start": 22.07,
+              "end": 22.57
+            },
+            {
+              "id": "L04_V10",
+              "word": "cinéma",
+              "speak": "cinéma",
+              "pos": "n.m.",
+              "zh": "电影，电影艺术；电影院",
+              "start": 23.99,
+              "end": 24.85
+            },
+            {
+              "id": "L04_V11",
+              "word": "classique",
+              "speak": "classique",
+              "pos": "adj.",
+              "zh": "古典的",
+              "start": 26.07,
+              "end": 27.05
+            },
+            {
+              "id": "L04_V12",
+              "word": "correspondance",
+              "speak": "correspondance",
+              "pos": "n.f.",
+              "zh": "通信，通信联系；〈集〉书信，信件",
+              "start": 28.47,
+              "end": 29.47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 33,
+      "pdf_page": 41,
+      "label": "P.33 · 笔友信息（续） / 词汇表（续）",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "2",
+          "title": "correspond@nce.com (2)",
+          "audio_file": "Lecon 04.mp3",
+          "lines": [
+            {
+              "id": "L04_D2_1",
+              "fr": "Moi, c'est Marion. Je suis québécoise. J'ai 18 ans et j'habite à Montréal. J'aime le sport : le volley-ball, le golf... Je cherche une amie en Europe.",
+              "zh": "我呢，我是玛丽昂。我是魁北克人。我18岁了，住在蒙特利尔。我喜爱体育运动：排球、高尔夫球…… 我寻找一位住在欧洲的女性朋友。",
+              "start": 38.51,
+              "end": 52.19
+            },
+            {
+              "id": "L04_D2_2",
+              "fr": "Mon e-mail : marion@webzine.net",
+              "zh": "我的电子邮箱：marion@webzine.net",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L04_D2_3",
+              "fr": "Bonjour, je m'appelle Pauline et j'ai 31 ans. Je suis guyanaise : j'habite à Cayenne. Je suis secrétaire. Je cherche une correspondante de 30 à 40 ans. Je parle français, anglais et espagnol. J'aime beaucoup la danse.",
+              "zh": "你好，我叫波丽娜，31岁。我是圭亚那人，住在卡宴。我是秘书。我寻找一位30岁到40岁之间的女性笔友。我会讲法语、英语和西班牙语。我非常喜欢舞蹈。",
+              "start": 57.42,
+              "end": 76.56
+            },
+            {
+              "id": "L04_D2_4",
+              "fr": "Mon e-mail : pauline31@webzine.fr",
+              "zh": "我的电子邮箱：pauline31@webzine.fr",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L04_D2_5",
+              "fr": "Je m'appelle Sandro et j'habite en Suisse, à Lausanne. J'ai 22 ans. Je suis boulanger. J'aime la photo.",
+              "zh": "我叫桑德罗，住在瑞士洛桑。我22岁。我是面包师。我喜爱摄影。",
+              "start": 80.62,
+              "end": 90.72
+            },
+            {
+              "id": "L04_D2_6",
+              "fr": "Mon e-mail : sandro.carre@webzine.ch",
+              "zh": "我的电子邮箱：sandro.carre@webzine.ch",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L04_p033_1.jpg",
+              "caption": "笔友网页信息（玛丽昂、波丽娜、桑德罗照片与个人简介）"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表（续）",
+          "audio_file": "Lecon 04 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L04_V13",
+              "word": "correspondant(e)",
+              "speak": "correspondant, correspondante",
+              "pos": "n.",
+              "zh": "通信者，有信件来往者",
+              "start": 29.23,
+              "end": 31.89
+            },
+            {
+              "id": "L04_V14",
+              "word": "Dakar",
+              "speak": "Dakar",
+              "pos": "",
+              "zh": "达喀尔（塞内加尔）",
+              "start": 33.05,
+              "end": 35.27
+            },
+            {
+              "id": "L04_V15",
+              "word": "danse",
+              "speak": "danse",
+              "pos": "n.f.",
+              "zh": "舞蹈",
+              "start": 36.07,
+              "end": 37.43
+            },
+            {
+              "id": "L04_V16",
+              "word": "de",
+              "speak": "de",
+              "pos": "prép.",
+              "zh": "（表示动作的起点、来源、由来）从，自",
+              "start": 38.69,
+              "end": 38.97
+            },
+            {
+              "id": "L04_V17",
+              "word": "espagnol",
+              "speak": "espagnol",
+              "pos": "n.m.",
+              "zh": "西班牙语",
+              "start": 40.31,
+              "end": 41.21
+            },
+            {
+              "id": "L04_V18",
+              "word": "Europe",
+              "speak": "Europe",
+              "pos": "n.f.",
+              "zh": "欧洲",
+              "start": 42.43,
+              "end": 43.11
+            },
+            {
+              "id": "L04_V19",
+              "word": "golf",
+              "speak": "golf",
+              "pos": "n.m.",
+              "zh": "高尔夫球运动",
+              "start": 48.63,
+              "end": 50.11
+            },
+            {
+              "id": "L04_V20",
+              "word": "guyanais(e)",
+              "speak": "guyanais, guyanaise",
+              "pos": "n.",
+              "zh": "圭亚那的",
+              "start": 50.81,
+              "end": 52.55
+            },
+            {
+              "id": "L04_V21",
+              "word": "Lausanne",
+              "speak": "Lausanne",
+              "pos": "",
+              "zh": "洛桑（瑞士）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L04_V22",
+              "word": "lecture",
+              "speak": "lecture",
+              "pos": "n.f.",
+              "zh": "阅读",
+              "start": 56.83,
+              "end": 58.13
+            },
+            {
+              "id": "L04_V23",
+              "word": "moi",
+              "speak": "moi",
+              "pos": "pron.pers.",
+              "zh": "我（用作主语或宾语的同位语以加强语气）",
+              "start": 63.79,
+              "end": 64.39
+            },
+            {
+              "id": "L04_V24",
+              "word": "monde",
+              "speak": "monde",
+              "pos": "n.m.",
+              "zh": "世界",
+              "start": 65.71,
+              "end": 66.41
+            },
+            {
+              "id": "L04_V25",
+              "word": "musique",
+              "speak": "musique",
+              "pos": "n.f.",
+              "zh": "音乐，乐曲",
+              "start": 67.79,
+              "end": 68.35
+            },
+            {
+              "id": "L04_V26",
+              "word": "nature",
+              "speak": "nature",
+              "pos": "n.f.",
+              "zh": "自然（界），大自然",
+              "start": 69.03,
+              "end": 70.63
+            },
+            {
+              "id": "L04_V27",
+              "word": "photo",
+              "speak": "photo",
+              "pos": "n.f.",
+              "zh": "摄影；照片",
+              "start": 72.93,
+              "end": 74.75
+            },
+            {
+              "id": "L04_V28",
+              "word": "québécois(e)",
+              "speak": "québécois, québécoise",
+              "pos": "adj.",
+              "zh": "魁北克的",
+              "start": 76.03,
+              "end": 78.29
+            },
+            {
+              "id": "L04_V29",
+              "word": "Sénégal",
+              "speak": "Sénégal",
+              "pos": "n.m.",
+              "zh": "塞内加尔",
+              "start": 79.73,
+              "end": 80.45
+            },
+            {
+              "id": "L04_V30",
+              "word": "sœur",
+              "speak": "sœur",
+              "pos": "n.f.",
+              "zh": "姐妹",
+              "start": 88.97,
+              "end": 90.97
+            },
+            {
+              "id": "L04_V31",
+              "word": "souvent",
+              "speak": "souvent",
+              "pos": "adv.",
+              "zh": "经常，常常",
+              "start": 91.85,
+              "end": 92.69
+            },
+            {
+              "id": "L04_V32",
+              "word": "sport",
+              "speak": "sport",
+              "pos": "n.m.",
+              "zh": "运动，体育运动，运动项目",
+              "start": 93.97,
+              "end": 94.77
+            },
+            {
+              "id": "L04_V33",
+              "word": "un peu",
+              "speak": "un peu",
+              "pos": "loc.adv.",
+              "zh": "一点儿，一下，少许，稍微",
+              "start": 96.13,
+              "end": 96.81
+            },
+            {
+              "id": "L04_V34",
+              "word": "volley-ball",
+              "speak": "volley-ball",
+              "pos": "n.m.",
+              "zh": "排球，排球运动",
+              "start": 98.21,
+              "end": 98.67
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 34,
+      "pdf_page": 42,
+      "label": "P.34 · 初识 / 交际 / 文化一瞥",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Qui parle français dans le monde ?",
+              "zh": "世界上哪些人讲法语？",
+              "subitems": [
+                "1 Lisez les 5 messages. Dites pourquoi Diouf, Antoine, Marion, Pauline et Sandro parlent français. 阅读前面的5条信息，说说为什么迪伍夫、安托尼、玛丽昂、波丽娜和桑德罗讲法语。\nExemple : Diouf habite au Sénégal, à Dakar.\n→ À Dakar, un Sénégalais ou une Sénégalaise parle français.\nContinuez l'exercice comme dans l'exemple, avec Antoine, Marion, Pauline et Sandro. 以安托尼、玛丽昂、波丽娜和桑德罗为例继续做练习。",
+                "2 Savez-vous ? 你知道吗？\nQui parle aussi français dans le monde ?"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Je cherche un(e) correspondant(e).",
+              "zh": "我想找个笔友。",
+              "subitems": [
+                "Relisez les messages. Trouvez un(e) correspondant(e) pour... 再读一遍前面的信息，为下面每个人找个合适的笔友。",
+                "a Aïcha, 22 ans : elle habite au Maroc, à Rabat. Elle est étudiante en littérature.",
+                "b Sabine, 30 ans : elle habite en Suisse et elle est professeur de danse. Elle cherche une correspondante de 25 à 35 ans.",
+                "c Luc, 27 ans : il habite à Paris. Il aime le sport, le rap et le cinéma.",
+                "e Émilie, 20 ans : elle habite en Belgique. Elle est serveuse dans un bar. Elle aime le sport et la photographie."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Et vous ?",
+              "zh": "那你呢？",
+              "subitems": [
+                "Antoine aime la lecture, la nature et la musique classique. Marion, le sport. Diouf, le cinéma. Et vous ?"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Votre e-mail en français",
+              "zh": "你的法语电子邮件",
+              "subitems": [
+                "Lisez l'e-mail de Marco. Comme Marco, écrivez un e-mail à un(e) correspondant(e). 阅读马尔科写的电子邮件。试着像马尔科那样给一位笔友写封电子邮件。",
+                "De : marco.carvalho@webzine.net\nÀ : sandro.carre@webzine.ch\n\nBonjour Sandro,\nJe m'appelle Marco et j'ai dix-neuf ans. J'habite au Brésil. Mon père est dentiste et ma mère est professeur. J'ai un frère et une sœur. Mon frère s'appelle Ricardo, il a vingt-six ans et il est professeur de sport. Ma sœur, Julia, a vingt-trois ans. Elle est étudiante en France. Moi aussi, je suis étudiant, à São Paulo. J'aime beaucoup la lecture, le football et le rap (Eminem, Public Enemy...). Je parle portugais, espagnol, anglais et français (un peu).\nÀ bientôt !\nMarco"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL · La Francophonie",
+          "title_zh": "文化一瞥 · 法语国家和地区",
+          "audio_files": [],
+          "paragraphs": [
+            "作为联合国六种工作语言之一，法语被广泛应用于国际交流和外交活动中。法语还是三十多个国家和地区的官方语言。更重要的是，使用法语的国家和地区分布非常广泛。",
+            "在欧洲，除法国外，使用法语的主要国家还有比利时（la Belgique）、瑞士（la Suisse）、卢森堡、（le Luxembourg）、摩纳哥（le Monaco）。在非洲，不少国家曾为法国殖民地（anciennes colonies françaises），因此，法语在该地区十分流行：贝宁（le Bénin）、布基纳法索（le Burkina Faso）、刚果共和国（la République du Congo）、刚果民主共和国（la République démocratique du Congo）、科特迪瓦（la Côte d'Ivoire）、尼日尔（le"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 35,
+      "pdf_page": 43,
+      "label": "P.35 · 文化一瞥（续） / 课文译文 / 视频",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL · La Francophonie (suite)",
+          "title_zh": "文化一瞥 · 法语国家和地区（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "Niger）、塞内加尔（le Sénégal）、多哥（le Togo）、马里（le Mali）等国均把法语作为唯一的官方语言（langue officielle）；布隆迪（le Burundi）、喀麦隆（le Cameroun）等国将法语列为官方语言之一；在有些国家，如阿尔及利亚（l'Algérie）、摩洛哥（le Maroc）、突尼斯（la Tunisie）、毛里塔尼亚（la Mauritanie）等，法语虽然不是官方语言，但却在其国民的日常生活中被普遍使用。美洲使用法语的主要国家和地区有加拿大的魁北克省（la province de Québec）、美国的路易斯安那州（la Louisiane）和缅因州（le Maine），以及法属海外省瓜德罗普（Guadeloupe）、法属圭亚那（Guyane française）、马提尼克（Martinique）等。另外，在印度城市本地治里（Pondichéry）和东南亚国家越南（le Viêt Nam 或 le Viêtnam），大洋洲的新喀里多尼亚（la Nouvelle-Calédonie）、法属波利尼西亚（Polynésie française）、瓦利斯和富图纳（Wallis et Futuna）等地区，也有人数众多的法语使用者。总之，讲法语的人（les francophones）遍布世界五大洲。",
+            "2010年10月23日第13届法语国家组织首脑峰会（Sommet de la Francophonie）在瑞士召开，约70个国家的元首、政府首脑及代表齐聚日内瓦湖畔的蒙特勒（Montreux），共同探讨法语国家的前景与挑战。本届峰会之后，该组织已经扩充至56个正式成员国和19个观察员国。下届法语国家组织首脑峰会将于2012年10月在刚果民主共和国的首都金沙萨（Kinshasa）举行。"
+          ],
+          "items": [],
+          "tips": [
+            "配图徽标：1970 + 2010 MONTREUX XIIIe Sommet de la Francophonie"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L04_p035_1.jpg",
+              "caption": "第13届法语国家组织首脑峰会（2010蒙特勒）徽标"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "VIDÉO · Reportage > Paris",
+          "title_zh": "视频 · 巴黎",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L04_p035_2.jpg",
+              "caption": "视频报道插图：巴黎风光（3张照片）"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "004.mp3",
+      "label": "004 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 04 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    },
+    {
+      "file": "Lecon 04.mp3",
+      "label": "本课课文原声",
+      "kind": "课文"
+    }
+  ],
+  "word_audio_map": {
+    "aimer": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 1.85,
+      "end": 2.97,
+      "source": "vocab"
+    },
+    "an": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 12.37,
+      "end": 12.79,
+      "source": "vocab"
+    },
+    "boulanger": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 14.15,
+      "end": 15.27,
+      "source": "vocab"
+    },
+    "boulangère": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 14.15,
+      "end": 15.27,
+      "source": "vocab"
+    },
+    "bruxelles": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 16.95,
+      "end": 18.67,
+      "source": "vocab"
+    },
+    "cayenne": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 19.83,
+      "end": 20.71,
+      "source": "vocab"
+    },
+    "chercher": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 22.07,
+      "end": 22.57,
+      "source": "vocab"
+    },
+    "cinéma": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 23.99,
+      "end": 24.85,
+      "source": "vocab"
+    },
+    "classique": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 26.07,
+      "end": 27.05,
+      "source": "vocab"
+    },
+    "correspondance": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 28.47,
+      "end": 29.47,
+      "source": "vocab"
+    },
+    "correspondant": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 29.23,
+      "end": 31.89,
+      "source": "vocab"
+    },
+    "correspondante": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 29.23,
+      "end": 31.89,
+      "source": "vocab"
+    },
+    "dakar": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 33.05,
+      "end": 35.27,
+      "source": "vocab"
+    },
+    "danse": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 36.07,
+      "end": 37.43,
+      "source": "vocab"
+    },
+    "de": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 38.69,
+      "end": 38.97,
+      "source": "vocab"
+    },
+    "espagnol": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 40.31,
+      "end": 41.21,
+      "source": "vocab"
+    },
+    "europe": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 42.43,
+      "end": 43.11,
+      "source": "vocab"
+    },
+    "golf": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 48.63,
+      "end": 50.11,
+      "source": "vocab"
+    },
+    "guyanaise": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 50.81,
+      "end": 52.55,
+      "source": "vocab"
+    },
+    "guyanais": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 50.81,
+      "end": 52.55,
+      "source": "vocab"
+    },
+    "lecture": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 56.83,
+      "end": 58.13,
+      "source": "vocab"
+    },
+    "moi": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 63.79,
+      "end": 64.39,
+      "source": "vocab"
+    },
+    "monde": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 65.71,
+      "end": 66.41,
+      "source": "vocab"
+    },
+    "musique": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 67.79,
+      "end": 68.35,
+      "source": "vocab"
+    },
+    "nature": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 69.03,
+      "end": 70.63,
+      "source": "vocab"
+    },
+    "photo": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 72.93,
+      "end": 74.75,
+      "source": "vocab"
+    },
+    "québécois": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 76.03,
+      "end": 78.29,
+      "source": "vocab"
+    },
+    "québécoise": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 76.03,
+      "end": 78.29,
+      "source": "vocab"
+    },
+    "sénégal": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 79.73,
+      "end": 80.45,
+      "source": "vocab"
+    },
+    "sœur": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 88.97,
+      "end": 90.97,
+      "source": "vocab"
+    },
+    "souvent": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 91.85,
+      "end": 92.69,
+      "source": "vocab"
+    },
+    "sport": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 93.97,
+      "end": 94.77,
+      "source": "vocab"
+    },
+    "un peu": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 96.13,
+      "end": 96.81,
+      "source": "vocab"
+    },
+    "volley-ball": {
+      "track": "Lecon 04 Vocabulaire.mp3",
+      "start": 98.21,
+      "end": 98.67,
+      "source": "vocab"
+    }
+  }
+}

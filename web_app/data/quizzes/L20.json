@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L20",
+  "lesson_code": "Leçon 20",
+  "title_fr": "Les fêtes",
+  "title_zh": "节日",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · 《Les fêtes》受访者身份匹配与七张节日照片对应（P.106 & Découvrez 1–2）",
+      "prompt": "Dans l'enquête sur les fêtes en France, quelle association entre les personnes, les fêtes et les activités est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le témoignage a est celui de Sylvain (22 ans, fête de la Musique) ; b est celui d'Élisa (26 ans) ; c est celui d'Éva (42 ans) ; d est celui de Magali (19 ans) ; on fait des crêpes au nouvel an et on boit du champagne à la Chandeleur.",
+        "Magali (19 ans, étudiante : « je suis allée... deux copines de la fac ») parle du 14 juillet (feu d'artifice) ; Éva (42 ans : « avec mon mari... vingt ans de mariage ») parle de Noël ; Élisa (26 ans : « Arthur et moi ») parle de la Saint-Valentin ; Sylvain (22 ans : « je suis rentré ») parle de la fête de la Musique ; les trois autres fêtes présentées sont la fête du Travail (1er mai), la Chandeleur (crêpes) et le nouvel an (minuit et champagne).",
+        "Magali (19 ans) fête Noël sur les Champs-Élysées avec son mari ; Éva (42 ans) fête ses dix ans de mariage à Vienne ; Sylvain (22 ans) fête la Saint-Valentin sur un bateau-restaurant avec Arthur ; Élisa (26 ans) parle du 1er mai.",
+        "Magali parle du 14 juillet ; Éva parle du nouvel an ; Élisa parle de la Chandeleur ; Sylvain parle de la fête de la Musique ; le 1er mai correspond à Noël."
+      ],
+      "answer": 1,
+      "explanation": "逐一核对 P.106 课文与 P.108《初识 1–2》：1）a 段出现阴性配合 je suis allée / nous sommes allées 及 deux copines de la fac（[fak]，大学），故说话人为 19 岁女大学生 Magali，讲 7 月 14 日国庆节（图 7）；2）b 段提及 avec mon mari 与 fêter nos vingt ans de mariage（[maʁjaʒ]，结婚二十周年），年龄只能匹配 42 岁的 Éva，讲圣诞节（Noël [nɔɛl]，图 1）；3）c 段为 Arthur et moi 讲述情人节船上晚餐（图 3），匹配 26 岁的 Élisa；4）d 段句末用阳性单数 je suis rentré，故说话人为男性 Sylvain（22 岁），讲 6 月 21 日音乐节（图 4）；5）剩余三图：图 2 横幅写着 1er MAI，对应 La fête du Travail；图 5 为摊好的薄饼，对应圣蜡节（La Chandeleur [ʃɑ̃dlœʁ]）；图 6 为接近午夜 12 点的时钟与香槟，对应新年（Le nouvel an [nuvɛl‿ɑ̃]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 1 · 介词 à + 基数词作数量状语（un dîner à deux / à six / à dix）",
+      "prompt": "Quelle série utilise correctement la structure « à + nombre » pour indiquer le nombre de personnes ?",
+      "prompt_zh": "",
+      "options": [
+        "un dîner à deux / Ils sont venus à six. / Nous avons fini ça à dix !",
+        "un dîner en deux / Ils sont venus en six. / Nous avons fini ça en dix !",
+        "un dîner à deux / Ils sont venus par six. / Nous avons fini ça dans dix !",
+        "un dîner de deux / Ils sont venus à les six. / Nous avons fini ça sur dix !"
+      ],
+      "answer": 0,
+      "explanation": "根据 P.107 Note 1：法语中“介词 à + 基数词”可直接用作数量状语，表示“几个人（一起做某事）”，如 un dîner à deux [œ̃ dine a dø]（两个人共进晚餐）、Ils sont venus à six. [il sɔ̃ vəny a sis]（他们来了六个人）、Nous avons fini ça à dix ! [nuzavɔ̃ fini sa a dis]（我们十个人才完成了这工作）。不可误用 en、par、dans 或在 à 后多加定冠词 les。发音提醒：单独或句末读作 [sis]、[dis]（与后面无名词时一样，此处均清晰读出词末 [s]）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 2 · dernier(ère) 修饰时间名词时的前后位置语义对立与性数配合",
+      "prompt": "Quelle série respecte la place et l'accord de « dernier / dernière » avec les noms de temps ?",
+      "prompt_zh": "",
+      "options": [
+        "la dernière année / la dernière semaine / le dernier mardi / Le 31 décembre est le jour dernier de l'année.",
+        "l'année dernier / la semaine dernier / mardi dernière / Le 31 décembre est le dernière jour de l'année.",
+        "l'année dernière / la semaine dernière / mardi dernier / Le 31 décembre est le dernier jour de l'année.",
+        "l'an dernière / le semaine dernière / mardi dernier / Le 31 décembre est la dernière jour de l'année."
+      ],
+      "answer": 2,
+      "explanation": "牢记 P.107 Note 2 两大定位铁律：1）dernier(ère) 置于时间名词**之后**，表示“（以说话时间为起点的）最近的，上一次的”，且须与名词保持阴阳性一致：année（n.f.）→ l'année dernière [lane dɛʁnjɛʁ]（去年）、semaine（n.f.）→ la semaine dernière [la səmɛn dɛʁnjɛʁ]（上星期）、mardi（n.m.）→ mardi dernier [maʁdi dɛʁnje]（上周二/本周已过去的周二）；2）dernier(ère) 置于时间名词**之前**，则表示“最后的”：jour（n.m.）→ Le 31 décembre est le dernier jour de l'année. [lə dɛʁnje ʒuʁ də lane]（12 月 31 日是一年的最后一天）。若将 *la dernière année / *la dernière semaine 前置，语义会变为“（某一段时期的）最后一年/最后一周”，与“去年/上星期”完全不符。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "注释 4 · 固定句型 passer + 时间用语 + à + 动词不定式",
+      "prompt": "J'ai passé toute ma soirée ___ regarder la télé. (préposition)",
+      "prompt_zh": "",
+      "placeholder": "例如：de",
+      "acceptable_answers": [
+        "à"
+      ],
+      "answer": "à",
+      "explanation": "根据 P.107 Note 4：“passer + 时间用语 + à + 动词不定式”固定使用介词 à [a]，意为“用（多少）时间做……”。例句：J'ai passé toute ma soirée à regarder la télé. [ʒe pase tut ma swaʁe a ʁəɡaʁde la tele]（我看了整整一晚上的电视）、Il a passé cinq ans à faire ces recherches.、on a passé la nuit dans les rues à écouter de la musique。注意此处的 passer 为及物用法（直接接时间宾语），复合过去时须用 avoir 作助动词（J'ai passé / on a passé），不可用 *être。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "注释 3 与初识 3 · 法国音乐节（la fête de la Musique）背景与七大节日传统习俗",
+      "prompt": "Quelle présentation de la fête de la Musique et des traditions liées aux fêtes en France est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "La fête de la Musique a lieu chaque année le 21 juin (premier jour de l'été) depuis 1982, à l'initiative du ministre de la Culture Jack Lang : musiciens amateurs et professionnels jouent gratuitement dans la rue jusqu'au petit matin ; au nouvel an on souhaite « Bonne année », pour la Chandeleur on fait des crêpes, à la Saint-Valentin on offre un cadeau à son conjoint ou à son/sa petit(e) ami(e), pour la fête du Travail on offre du muguet, le 14 juillet on regarde le feu d'artifice, et à Noël on fait un grand repas en famille et on s'offre des cadeaux.",
+        "La fête de la Musique a lieu le 14 juillet depuis 1992 et seuls les orchestres professionnels jouent en salle payante ; pour la fête du Travail on fait des crêpes et pour la Chandeleur on offre du muguet.",
+        "La fête de la Musique a lieu le 21 juin mais l'entrée est payante ; au nouvel an on regarde surtout le feu d'artifice sur les Champs-Élysées, et le 14 juillet on se dit « Bonne année ! ».",
+        "La fête de la Musique a lieu le 1er mai depuis 1982 ; on offre du muguet à la Saint-Valentin, et pour la fête du Travail on fait un grand repas de Noël en famille."
+      ],
+      "answer": 0,
+      "explanation": "逐条核对 P.107 Note 3 与 P.108《初识 3》七大节日习俗：1）la fête de la Musique（6 月 21 日）：夏季首日，1982 年由时任文化部长 Jack Lang 发起，全民免费街头音乐狂欢并持续到次日凌晨；2）七大节日搭配：1. Au nouvel an → e（on dit bonne année à sa famille et à ses amis）；2. Pour la Chandeleur → a（on fait des crêpes）；3. À la Saint-Valentin → f（on fait un cadeau à sa femme, à son mari, à son/sa petit(e) ami(e)）；4. Pour la fête du Travail → b（on offre du muguet, c'est une fleur [dy myɡɛ]）；5. Pour la fête de la Musique → g（on va dans la rue et on écoute de la musique）；6. Le 14 juillet → d（on regarde le feu d'artifice）；7. À Noël → c（on fait un grand repas en famille et on fait des cadeaux）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法与交际 · 节日与日期的介词及冠词搭配（À Noël / Au nouvel an / À la Saint-Valentin / Le 14 juillet）",
+      "prompt": "Dans quelle série les prépositions et les articles devant les fêtes et les dates sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Au Noël, on fait un grand repas en famille. / À nouvel an, on dit bonne année à ses amis. / Au Saint-Valentin, nous allons au restaurant. / En 14 juillet, on regarde le feu d'artifice.",
+        "En Noël, on fait un grand repas en famille. / À le nouvel an, on dit bonne année à ses amis. / Pour le Saint-Valentin, nous allons au restaurant. / À le 14 juillet, on regarde le feu d'artifice.",
+        "À Noël, on fait un grand repas en famille. / Au nouvel an, on dit bonne année à ses amis. / À la Saint-Valentin, Arthur et moi allons au restaurant. / Le 14 juillet, on regarde le feu d'artifice.",
+        "À Noël, on fait un grand repas en famille. / Au nouveau an, on dit bonne année à ses amis. / À Saint-Valentin, nous allons au restaurant. / Le juillet 14, on regarde le feu d'artifice."
+      ],
+      "answer": 2,
+      "explanation": "全面掌握本课节日与日期四大搭配铁律：1）À Noël [a nɔɛl]：圣诞节 Noël 前不加任何定冠词（绝不可写作 *au Noël 或 *en Noël）；2）Au nouvel an [o nuvɛl‿ɑ̃]：nouvel an（阳性）带定冠词 le，与介词 à 缩合为 au，且形容词 nouveau 遇元音开头阳性单数 an 须变作 nouvel；3）À la Saint-Valentin / Pour la Saint-Valentin [a la sɛ̃ valɑ̃tɛ̃]：Saint-Valentin 在法语中为**阴性**且须保留定冠词 la（不可写作 *le Saint-Valentin / *au Saint-Valentin 或省去 la 作 *à Saint-Valentin）；4）Le 14 juillet [lə katɔʁz ʒɥijɛ]：具体日期“几月几日”直接用“le + 日期数字 + 小写月份”，不加介词 à / en，且日必须在月前（不可写作 *en 14 juillet 或 *le juillet 14）。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "词法与语音 · 形容词 nouveau 在元音开头阳性单数名词 an 前的词形（nouvel）",
+      "prompt": "Au ___ an, on dit « Bonne année ! » à sa famille et à ses amis. (nouveau)",
+      "prompt_zh": "",
+      "placeholder": "例如：nouveau",
+      "acceptable_answers": [
+        "nouvel"
+      ],
+      "answer": "nouvel",
+      "explanation": "形容词 nouveau [nuvo]（新的）共有三种单数形态：在辅音或嘘音 h 开头的阳性单数名词前用 nouveau（如 Le Nouveau Magazine）；在以元音或哑音 h 开头的阳性单数名词前必须改用 nouvel [nuvɛl]，以便连音读作 le nouvel‿an [lə nuvɛl‿ɑ̃] / au nouvel‿an [o nuvɛl‿ɑ̃]；配合阴性单数名词则用 nouvelle [nuvɛl]（注意祝贺“新年好！”时配合阴性名词 année，用形容词 bon 的阴性形式写作 Bonne‿année ! [bɔn‿ane]，读出清晰的 [n] 音）。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法与变位 · 复合过去时综合辨析（être vs avoir 助动词、性数配合、passer 助动词与副词位置）",
+      "prompt": "Dans quelle série toutes les phrases au passé composé (auxiliaire, accord et place de l'adverbe) sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Magali dit : « Je suis allé à Paris avec deux copines, et nous sommes allés dans une boîte. » / Nous avons vu le feu d'artifice et nous sommes visité toute la ville. / Nous sommes passé des moments magnifiques là-bas. / On a marché beaucoup.",
+        "Magali dit : « Je suis allée à Paris avec deux copines, et nous sommes allées dans une boîte. » / Nous avons vu le feu d'artifice et nous avons visité toute la ville. / Nous avons passé des moments magnifiques là-bas. / On a beaucoup marché.",
+        "Magali dit : « J'ai allée à Paris avec deux copines, et nous avons allées dans une boîte. » / Nous avons voir le feu d'artifice et nous avons visité toute la ville. / Nous avons passés des moments magnifiques là-bas. / On a beaucoup marcher.",
+        "Magali dit : « Je suis allée à Paris avec deux copines, et nous sommes allées dans une boîte. » / Nous avons voyé le feu d'artifice et nous avons visités toute la ville. / Éva dit : « Avec mon mari, nous sommes allées à Vienne. » / On a beaucoup marché."
+      ],
+      "answer": 1,
+      "explanation": "逐条核对本课复合过去时四大高频考点：1）être 助动词主语配合：Magali 为女性，故单数说 Je suis allée [ʒə sɥiz‿ale]，与两名女伴（deux copines，全女性复数）一起须作 nous sommes allées [nu sɔmz‿ale]；而 Éva 与丈夫（avec mon mari，含男性）须按阳性复数配合写作 nous sommes allés（不可写作 *allées）；2）avoir 助动词与不规则过去分词：voir（看见）→ vu [vy]（Nous avons vu，绝非 *voir 或 *voyé），visiter（参观）与表示“度过（时间）”的及物用法 passer（Nous avons passé des moments magnifiques [nuzavɔ̃ pase de mɔmɑ̃ maɲifik]）均必须用 **avoir** 作助动词，且过去分词不与后面的直接宾语（toute la ville / des moments）配合；3）副词位置：beaucoup、bien sûr 等短副词须夹在“助动词与过去分词之间”，即 On a beaucoup marché. [ɔ̃n‿a boku maʁʃe]（不可后置为 *marché beaucoup，也不可把 passé 写成不定式 *marcher）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "语法与交际 · 元音开头阴性名词前主有形容词（son enquête）、并列主语与疑问词 quel(les) 配合",
+      "prompt": "Dans quelle série les adjectifs possessifs, les sujets coordonnés et l'adjectif interrogatif « quel » sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Le Nouveau Magazine a fait sa enquête. / On fait un cadeau à sa petit ami ou à son petite amie. / Moi et Arthur, nous allons toujours au restaurant. / Quels sont les fêtes qui existent dans votre pays ?",
+        "Le Nouveau Magazine a fait son enquête. / On fait un cadeau à son petit ami ou à son petite amie. / Arthur et moi allons toujours à le restaurant. / Quelle sont les fêtes qui existent dans votre pays ?",
+        "Le Nouveau Magazine a fait sa enquête. / On fait un cadeau à son petit ami ou à sa petite amie. / Arthur et je allons toujours au restaurant. / Quelles est les fêtes qui existent dans votre pays ?",
+        "Le Nouveau Magazine a fait son enquête. / On fait un cadeau à son petit ami ou à sa petite amie. / Arthur et moi, nous allons toujours au restaurant. / Quelles sont les fêtes qui existent dans votre pays ?"
+      ],
+      "answer": 3,
+      "explanation": "逐一核对本课三大语法细节：1）**元音开头阴性名词前的主有形容词**：虽然 enquête（n.f. 调查）为阴性名词，但因以元音字母 e 开头，其前的“他的/它的”必须改用阳性形态 son，形成强制联诵 son‿enquête [sɔ̃n‿ɑ̃kɛt]（绝不可写作 *sa enquête）；同理区分 P.108 的 son petit ami [sɔ̃ pətit‿ami]（阳性）与 sa petite amie [sa pətit ami]（阴性，且紧跟辅音 p 开头的 petite，故保留 sa）；2）**并列主语**：表达“我和亚瑟”时重读代词 moi 必须置于最后（Arthur et moi [aʁtyʁ e mwa]），作主语时配合 nous allons（不可写作 *Moi et Arthur 或 *Arthur et je），且 au = à + le（不可拆写作 *à le）；3）**疑问形容词 quel(les) 配合**：fête 为阴性名词，复数 les fêtes 须配合阴性复数 Quelles [kɛl] 与复数系动词 sont（Quelles sont les fêtes qui existent [ɛɡzist] dans votre pays ?）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "词法与词汇 · 以 -eau 结尾名词的复数变化（gâteau → gâteaux）",
+      "prompt": "Nous sommes bien sûr allés dans des pâtisseries viennoises ; nous aimons beaucoup les ___ ! (gâteau, pluriel)",
+      "prompt_zh": "",
+      "placeholder": "例如：cadeaux",
+      "acceptable_answers": [
+        "gâteaux"
+      ],
+      "answer": "gâteaux",
+      "explanation": "本句出自 P.106 b 段：“nous aimons beaucoup les gâteaux !” [nuzɛmɔ̃ boku le ɡato]（我们特别喜欢吃糕点！）。以 -eau 结尾的名词（如本课 gâteau、第 18 课 cadeau、第 10 课 bateau、第 12 课 château）变为复数时一律加 **-x**（不发音），即 gâteau → gâteaux [ɡato]（读音与单数完全相同），并切记保留字母 a 上的长音符（â）。此外注意，在动词 aimer（喜欢）后表泛指某一类事物须用定冠词 les（les gâteaux），不可用部分冠词。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · 本课 P.107《词汇表》阴阳性、词尾变化与高频易错读音规则",
+      "prompt": "Quelle série d'informations sur le genre, l'orthographe et la prononciation du vocabulaire est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Juillet » se prononce [ʒɥilɛt] (« t » final prononcé) ; « muguet » se prononce [myʒɛt] ; dans « exister », « x » se prononce [ks] ; le féminin de « copain » est « copaine ».",
+        "« Enquête », « fac » et « Saint-Valentin » sont masculins ; « magazine » et « mariage » sont féminins ; « Noël » se prononce [nœl].",
+        "Noms féminins : enquête [ɑ̃kɛt], fac [fak] (« c » = [k]), fête [fɛt], pâtisserie [patisʁi], la Saint-Valentin [la sɛ̃ valɑ̃tɛ̃] ; noms masculins : arc [aʁk] (« c » = [k]), feu [fø], juin [ʒɥɛ̃], juillet [ʒɥijɛ] (« -ill- » = [j], « t » muet), magazine [maɡazin], mariage [maʁjaʒ], moment [mɔmɑ̃] (« t » muet), muguet [myɡɛ] (« gu » = [ɡ], « t » muet), Noël [nɔɛl] (« ë » sépare « o » et « e », « l » prononcé), souvenir [suvniʁ], triomphe [tʁijɔ̃f] (« ph » = [f]) ; dans « exister » [ɛɡziste], « x » = [ɡz], et « copain » [kɔpɛ̃] donne « copine » [kɔpin] au féminin.",
+        "« Feu » se prononce [fœ] ; le « t » final de « moment » et de « muguet » se prononce ; le « c » final d'« arc » est muet ; « ph » dans « triomphe » se prononce [p] ; les mois « juin » et « juillet » sont féminins."
+      ],
+      "answer": 2,
+      "explanation": "本课 P.107《词汇表》五大拼读与词性核心考点：1）易错阴阳性：fac（= faculté）、enquête、pâtisserie、fête 与 la Saint-Valentin 均为**阴性（n.f.）**；而 arc、feu、gâteau、groupe、juin、juillet（所有月份均阳性且小写）、magazine、mariage、moment、muguet、Noël、nouvel an、souvenir、triomphe 均为**阳性（n.m.）**；2）词末发音 vs 静音：arc [aʁk]、fac [fak]、Noël [nɔɛl] 词末辅音必须发音；而 juillet [ʒɥijɛ]、moment [mɔmɑ̃]、muguet [myɡɛ] 词末字母 t 均**不发音**；3）字母组合特殊读音：juillet 中 -ill- 发 [j]；muguet 中 gu 保持硬音 [ɡ]（避免 e 使 g 变成 [ʒ]）；exister [ɛɡziste] 中 ex- 后接元音发浊音 **[ɡz]**（而非 *[ks]）；triomphe [tʁijɔ̃f] 中 ph 发 [f]；Noël [nɔɛl] 分音符 ë 表示 o 与 e 分开读；4）copain [kɔpɛ̃] → copine [kɔpin]：鼻腔元音 [ɛ̃] 在阴性中去鼻化为 [in]。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "文化一瞥 · 法国四大地域风味菜系、特色食材与代表菜肴（P.108–109 Aperçu culturel）",
+      "prompt": "Quelle association entre les régions françaises, leurs produits et leurs spécialités culinaires est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "La Bourgogne (région viticole) est célèbre pour le coq au vin, le bœuf bourguignon, les œufs en meurette, la potée bourguignonne et les escargots ; la Normandie est riche en fruits de mer, notamment les huîtres de la Manche et du Calvados ; l'Alsace est connue pour la choucroute garnie et le pain d'épice de Noël ; la Provence utilise surtout l'ail, les épices et l'olive, avec des plats comme la ratatouille, la salade niçoise et la bouillabaisse.",
+        "Les escargots et le bœuf bourguignon viennent de Normandie ; la Manche et le Calvados sont en Provence ; l'Alsace est la principale région productrice d'olives en France.",
+        "La Bourgogne borde la Méditerranée et est connue pour la bouillabaisse et la salade niçoise ; le pain d'épice de Noël est une spécialité de Normandie ; Peter Mayle a écrit ses livres sur la vie en Alsace.",
+        "L'Alsace cuisine surtout avec l'ail, les épices et l'olive (ratatouille) ; la Provence est réputée pour le coq au vin et la choucroute garnie ; la Bourgogne est connue pour ses huîtres en entrée."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.108–109《文化一瞥 · 法国的风味菜肴》四大地理菜系考点：1）背景导入：英国作家彼得·梅尔（Peter Mayle）著有《普罗旺斯的一年》和《永远的普罗旺斯》；2）**勃艮第（la Bourgogne）**：葡萄酒主产区，酒香菜肴包括 le coq au vin（红酒烩鸡）、le bœuf bourguignon [lə bœf buʁɡiɲɔ̃]（红酒烩牛肉）、les œufs en meurette [lez‿ø ɑ̃ mœʁɛt]（红酒煮蛋，注意复数 œufs 读 [ø]）、la potée bourguignonne（红酒蔬菜炖肉）以及著名的**法国蜗牛（les escargots [lez‿ɛskaʁɡo]）**；3）**诺曼底（la Normandie）**：海产品（fruits de mer）富饶，La Manche（拉芒什省）与 Calvados（卡尔瓦多斯省）盛产头盘佳品**牡蛎（huître [ɥitʁ]）**；4）**阿尔萨斯（l'Alsace）**：味道醇厚，名菜猪肉烧土豆腌酸菜（la choucroute garnie [ʃukʁut ɡaʁni]）及圣诞节特产**香料蜜糖面包（le pain d'épice [lə pɛ̃ depis]）**；5）**普罗旺斯（la Provence）**：地中海畔阳光充足，三大调味料为**蒜（l'ail [laj]）、香料（l'épice [lepis]）、橄榄（l'olive [lɔliv]）**，代表菜有 la ratatouille [ʁatatuj]、la salade niçoise [niswaz]、la bouillabaisse [bujabɛs]。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 词汇表原声形容词 dernier / dernière 词尾读音与拼写变化（Lecon 20 Vocabulaire.mp3）",
+      "prompt": "Écoutez l'audio. Quelle paire d'adjectifs (masculin / féminin) et quelle règle de prononciation correspondent à l'enregistrement ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 20 Vocabulaire.mp3",
+        "start": 10.8,
+        "end": 14.2
+      },
+      "transcript": "dernier, dernière",
+      "options": [
+        "dernier / dernière — Le « r » final se prononce au masculin (*[dɛʁnjɛʁ]), et le féminin ajoute « -e » sans changer la prononciation.",
+        "dernier / dernière — Au masculin, le « r » final est muet ([dɛʁnje]) ; au féminin, on écrit « è » et on prononce clairement le [ʁ] final ([dɛʁnjɛʁ]).",
+        "viennois / viennoise — Le « s » final est muet au masculin ([vjɛnwa]) et se prononce [z] au féminin ([vjɛnwaz]).",
+        "copain / copine — Le masculin se termine par la voyelle nasale [ɛ̃] et le féminin se prononce [in]."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “dernier, dernière” [dɛʁnje, dɛʁnjɛʁ]（最近的，最新的；最后的）。关键拼读对比：1）阳性单数 dernier 词尾 -ier 中的字母 r **不发音**，字母 e 发闭元音 [e]，全词读作 [dɛʁnje]（如 mardi dernier [maʁdi dɛʁnje] 上周二）；2）变为阴性 dernière 时，不仅在词尾加 -e，还须把词尾 -ier 中的 e 改为带开音符的 **è**（发开音 [ɛ]），同时之前哑音的 r 必须清晰发出小舌音 [ʁ]，读作 [dɛʁnjɛʁ]（如 l'année dernière [lane dɛʁnjɛʁ] 去年、la semaine dernière 上周）。听辨时两个词的结尾音色截然不同（[je] vs [jɛʁ]）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 课文原声圣诞节维也纳之旅细节解码（Lecon 20.mp3 · 片段 B）",
+      "prompt": "Écoutez le témoignage. Quelle information sur ce voyage est exacte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 20.mp3",
+        "start": 50.35,
+        "end": 76.85
+      },
+      "transcript": "À Noël, l'année dernière, avec mon mari, nous sommes allés une semaine à Vienne pour fêter nos vingt ans de mariage. Nous avons visité toute la ville à pied. Nous sommes bien sûr allés dans des pâtisseries viennoises ; nous aimons beaucoup les gâteaux ! Nous avons passé des moments magnifiques là-bas.",
+      "options": [
+        "À Noël dernier, elle est allée une semaine à Vienne avec son mari pour leurs vingt ans de mariage ; ils ont visité la ville à pied et sont allés dans des pâtisseries viennoises.",
+        "Pour ce Noël, elle est allée deux semaines à Vienne avec deux amis pour fêter dix ans de mariage ; ils ont visité la ville en bus et ne sont pas allés à la pâtisserie.",
+        "À la Saint-Valentin dernière, elle a passé une semaine à Paris avec son mari ; ils ont fait du shopping à pied et ont dîné sur un bateau-restaurant.",
+        "À Noël dernier, elle a passé un week-end seule à Vienne ; elle n'aime pas les gâteaux et a passé ses soirées en boîte sur les Champs-Élysées."
+      ],
+      "answer": 0,
+      "explanation": "录音逐句解码：1）时间、同伴与目的：“À Noël, l'année dernière, avec mon mari, nous sommes allés une semaine à Vienne pour fêter nos vingt ans de mariage.” [a nɔɛl, lane dɛʁnjɛʁ, avɛk mɔ̃ maʁi, nu sɔmz‿ale yn səmɛn a vjɛn puʁ fete no vɛ̃t‿ɑ̃ də maʁjaʒ]（去年圣诞节和丈夫去维也纳一周，庆祝结婚二十周年；注意 vingt‿ans 须联诵 [t] 音）；2）游览方式：“Nous avons visité toute la ville à pied.” [a pje]（步行游览整座城市，注意 pied 末 d 不发音）；3）特色活动：“Nous sommes bien sûr allés dans des pâtisseries viennoises ; nous aimons beaucoup les gâteaux !”（去了维也纳糕点店 [patisʁi vjɛnwaz]，很喜欢蛋糕 [ɡato]）；4）总结：“Nous avons passé des moments magnifiques là-bas.” [laba]（在那里度过了美妙的时光）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 课文原声 6 月 21 日音乐节经历与回家时间解码（Lecon 20.mp3 · 片段 D）",
+      "prompt": "Écoutez le témoignage. Que dit l'homme sur sa soirée de la fête de la Musique ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 20.mp3",
+        "start": 100.1,
+        "end": 119.85
+      },
+      "transcript": "Pour la fête de la Musique, le 21 juin, on a passé la nuit dans les rues à écouter de la musique avec des copains. On a beaucoup marché et on a vu des groupes sympa. Et c'est gratuit ! Je suis rentré à trois heures du matin.",
+      "options": [
+        "Le 14 juillet, il a regardé le feu d'artifice sur les Champs-Élysées avec deux camarades et il est allé en boîte jusqu'à deux heures du matin.",
+        "Le 21 juin, il a passé la nuit dans les rues avec des copains à écouter de la musique gratuite ; ils ont beaucoup marché, vu des groupes sympa, et il est rentré à trois heures du matin.",
+        "Le 21 juin, il a acheté des billets pour un concert en salle avec sa femme, puis il est rentré dès minuit.",
+        "Le 1er mai, il a écouté de la musique seul dans un parc ; comme les billets étaient trop chers, il est rentré à quinze heures."
+      ],
+      "answer": 1,
+      "explanation": "录音逐句解码：1）节日与日期：“Pour la fête de la Musique, le 21 juin” [lə vɛ̃teœ̃ ʒɥɛ̃]（6 月 21 日音乐节）；2）核心活动：“on a passé la nuit dans les rues à écouter de la musique avec des copains.”（和朋友们整晚在街上听音乐，注意 copains [kɔpɛ̃]）；3）补充经历与费用：“On a beaucoup marché et on a vu des groupes sympa. Et c'est gratuit !” [e sɛ ɡʁatɥi]（走了很多路，看了很棒的乐队演出，而且是免费的！注意 gratuit 词末 t 不发音）；4）回家时间：“Je suis rentré à trois heures du matin.” [tʁwaz‿œʁ dy matɛ̃]（凌晨三点才回家，注意 trois‿heures 须强制联诵读出 [z] 音）。"
+    }
+  ]
+}

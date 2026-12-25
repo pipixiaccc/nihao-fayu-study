@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L08",
+  "lesson_code": "Leçon 8",
+  "title_fr": "Le coin des artistes",
+  "title_zh": "艺术家之角",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "导读与注释 · 电影《La Môme》背景与主创人物（Notes 1–3）",
+      "prompt": "À propos du film « La Môme » (d'Olivier Dahan, avec Marion Cotillard et Gérard Depardieu), quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« La Môme » est réalisé par Gérard Depardieu, et Olivier Dahan y joue le rôle de la chanteuse Édith Piaf.",
+        "« La Môme » (aussi appelé « La Vie en rose ») est réalisé par Olivier Dahan et raconte la vie de la chanteuse Édith Piaf ; Marion Cotillard y joue le rôle principal et a remporté le César de la meilleure actrice.",
+        "Le mot « môme » est un terme soutenu qui signifie « musicien », et « film » est un nom féminin (« une film »).",
+        "Dans « La Môme », Marion Cotillard incarne la sculptrice Camille Claudel et Gérard Depardieu joue le peintre Matisse."
+      ],
+      "answer": 1,
+      "explanation": "根据 P.50 导读与 Notes 1–3：1）2007 年影片《小姑娘》（La Môme [la mom]，亦称 La Vie en rose）由才华横溢的法国导演 Olivier Dahan [ɔlivje daɑ̃] 执导，讲述传奇女歌手 Édith Piaf [edit pjaf]（1915–1963）的一生；2）Marion Cotillard [maʁjɔ̃ kɔtijaʁ] 饰演伊迪丝·琵雅芙并获第 33 届法国电影恺撒奖最佳女演员奖；3）Gérard Depardieu [ʒeʁaʁ dəpaʁdjø] 饰演其伯乐 Louis Leplée；4）词汇表标注 film [film] 为阳性名词（un film，注意词中 l 和 m 均须发音），môme [mom] 为口语词，意为“〈俗〉小孩，小家伙”。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "knowledge_point": "语法与词汇 · 缩合冠词 des（de + les）",
+      "prompt": "Complétez avec l'article contracté (de + les) : C'est « Le coin ___ artistes ».",
+      "prompt_zh": "",
+      "placeholder": "例如：du",
+      "acceptable_answers": [
+        "des"
+      ],
+      "answer": "des",
+      "explanation": "本课标题 “Le coin des artistes” [lə kwɛ̃ dezaʁtist] 中的 des [de] 是本课词汇表重点标注的缩合冠词（art.contr.），由介词 de（……的）与复数定冠词 les 缩合而成（de + les = des），表示“艺术家们的角落 / 艺术家之角”。注意将此处的缩合冠词 des（……的）与第 5 课学过的复数不定冠词 des（一些）区分开来。发音提醒：coin 读作 [kwɛ̃]，artiste 读作 [aʁtist]，des 与元音开头的 artistes 须联诵读出 [z] 音。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 · 缩合冠词 du / des 与 de la / de l' 的搭配规则",
+      "prompt": "Choisissez la série de groupes nominaux tous corrects (« peintre » : masculin ; « table » : féminin ; « écrivain » : commence par une voyelle ; « artistes » : pluriel).",
+      "prompt_zh": "",
+      "options": [
+        "à gauche de le peintre / à côté de l'écrivain / à droite de la table / le coin des artistes",
+        "à gauche du peintre / à côté du écrivain / à droite de la table / le coin de les artistes",
+        "à gauche du peintre / à côté de l'écrivain / à droite de la table / le coin des artistes",
+        "à gauche du peintre / à côté de l'écrivain / à droite du table / le coin des artistes"
+      ],
+      "answer": 2,
+      "explanation": "介词 de 与定冠词相遇时遵循四条严格规则：1）de + 阳性单数定冠词 le 必须缩合为 du [dy]（如 à gauche du peintre [a ɡoʃ dy pɛ̃tʁ]、à droite du sculpteur [a dʁwat dy skyltœʁ]，绝不能拆写作 *de le）；2）de + 复数定冠词 les 必须缩合为 des [de]（如 le coin des artistes，绝不能拆写作 *de les）；3）de + 省音定冠词 l'（在元音或哑音 h 开头的单数名词前）不发生缩合，保持 de l'（如 à côté de l'écrivain [a kote də lekʁivɛ̃]）；4）de + 阴性单数定冠词 la 不缩合，保持 de la（如 à droite de la table [a dʁwat də la tabl]）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "词汇与词法 · 艺术家职业名词的词性标注与阴阳性变化",
+      "prompt": "Quelle affirmation sur le genre et la formation du féminin des noms d'artistes est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« musicien » devient « musicienne » (-ien -> -ienne) ; « sculpteur » devient « sculptrice » (-teur -> -trice) ; « peintre » s'emploie au masculin comme au féminin ; « écrivain » est masculin et s'emploie aussi pour désigner une femme comme Colette.",
+        "« musicien » devient « musiciene » avec un seul « n », et « artiste » est un nom uniquement masculin.",
+        "« sculpteur » devient « sculpteuse » au féminin, et « peintre » devient obligatoirement « peintresse ».",
+        "« écrivain » devient « écrivainne » au féminin, et « poète » est un nom féminin."
+      ],
+      "answer": 0,
+      "explanation": "逐词核对本课词汇表与第 2 课阴阳性规则：1）musicien [myzisjɛ̃] 按 -ien → -ienne 变为阴性 musicienne [myzisjɛn]；2）sculpteur [skyltœʁ] 按 -teur → -trice 变为阴性 sculptrice [skyltʁis]（同时注意课文 Le sculpteur est une femme. 中以阳性作统称）；3）peintre [pɛ̃tʁ] 词尾本为 -e，词汇表标注为 n.（un / une peintre 男女同形）；4）écrivain [ekʁivɛ̃] 与 poète [pɔɛt] 在本课词汇表中均标注为阳性名词 n.m.，课文中女作家 Colette 对应的表述仍用 l'écrivain。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "knowledge_point": "词汇与词法 · 职业名词 musicien 的阴性变化（-ien → -ienne）",
+      "prompt": "Complétez avec le féminin de « musicien » (sans article) : Claude Debussy est musicien. Et Sophie ? Elle est ___.",
+      "prompt_zh": "",
+      "placeholder": "例如：étudiante",
+      "acceptable_answers": [
+        "musicienne"
+      ],
+      "answer": "musicienne",
+      "explanation": "以 -ien 结尾的名词变为阴性时，需双写字母 n 再加 e，即 musicien [myzisjɛ̃] → musicienne [myzisjɛn]（发音由鼻化元音 [ɛ̃] 变为清晰的 [ɛn] 音）。复习第 2 课规则：在 il / elle est 之后直接说明职业身份时，名词前不加冠词。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "词汇 · poème / poète / tableau / tapis / orange 词义、词性与易错读音",
+      "prompt": "Quelle affirmation sur le sens, le genre et la prononciation des mots « poème », « poète », « tableau », « tapis » et « orange » est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« poème » désigne la personne qui écrit des vers et « poète » le texte ; « orange » est masculin (« un orange ») avec un « e » final prononcé [ə].",
+        "« tableau » est féminin (« une tableau ») et désigne uniquement une peinture ; le « s » final de « tapis » se prononce [s] : [tapis].",
+        "« poète » est féminin (« une poète ») avec un « t » final muet, et « orange » se prononce [ɔʁɑ̃g].",
+        "« poème » (le texte) et « poète » (la personne) sont masculins ; « tableau » peut désigner une peinture ou un tableau de données ; « tapis » est masculin avec un « s » final muet : [tapi]."
+      ],
+      "answer": 3,
+      "explanation": "本课核心词汇易混点逐一辨析：1）poème [pɔɛm]（n.m. 诗歌，词末 m 清晰发音）与 poète [pɔɛt]（n.m. 诗人，词末 t 清晰发音）切勿混淆；2）tableau [tablo]（n.m.，复数 tableaux [tablo]）在本课有两个核心词义：tableau¹（画，如 dans le tableau）与 tableau²（表，表格，如 complétez le tableau）；3）tapis [tapi]（n.m. 地毯）词末字母 s 不发音（单复数同形）；4）orange [ɔʁɑ̃ʒ]（柑，橘，橙）为阴性名词（n.f.，une orange [ynɔʁɑ̃ʒ]），字母 g 在 e 前发 [ʒ] 音。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法与词汇 · 介词 entre ... et ... 与方位短语 à côté d'elle",
+      "prompt": "Quelle phrase est grammaticalement correcte pour situer la table et l'homme par rapport à la femme ?",
+      "prompt_zh": "",
+      "options": [
+        "La table est entre l'homme à la femme ; l'homme est à côté d'elle.",
+        "La table est entre l'homme et la femme ; l'homme est à côté d'elle.",
+        "La table est entre de l'homme et de la femme ; l'homme est à côté d'elle.",
+        "La table est entre l'homme et la femme ; l'homme est à côté de elle."
+      ],
+      "answer": 1,
+      "explanation": "1）根据词汇表：介词 entre [ɑ̃tʁ]（在……之间）直接接并列宾语，常与连词 et 连用（entre A et B，如 entre l'homme et la femme、entre Henri Matisse et Camille Claudel），切勿受第 4 课 de ... à ... 干扰误写作 *entre ... à ...，也不能在 entre 后多加介词 de；2）“在……旁边”为 à côté de ...，当后面接以元音开头的阴性重读人称代词 elle 时，介词 de 必须省音写作 d'elle（à côté d'elle [a kote dɛl]），不可保留 *de elle。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "课文与词汇 · 方位介词 entre（在……之间）",
+      "prompt": "Complétez avec la préposition de lieu (au milieu de deux personnes, avec « et ») : Le poète est ___ Henri Matisse et Camille Claudel.",
+      "prompt_zh": "",
+      "placeholder": "例如：dans",
+      "acceptable_answers": [
+        "entre"
+      ],
+      "answer": "entre",
+      "explanation": "本句出自 P.51 正文 f 第一句：“Le poète est entre Henri Matisse et Camille Claudel.”（诗人在亨利·马蒂斯和卡米耶·克洛岱尔之间）。entre [ɑ̃tʁ] 意为“在……之间”，常与 et 配合使用。注意 Henri [ɑ̃ʁi] 的词首 h 为嘘音 h（通常不与前面的词发生连音或联诵），同时介词 entre 在独立单词前词末的 e 本身也不发生省音（如 entre amis 也不缩写作 *entr'）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "阅读理解 · 剧照细节描述（DÉCOUVREZ 2 · Quelle photo ?）",
+      "prompt": "Lisez ces deux descriptions de photos :\n1) « La femme est au centre de la photo et l'homme est à côté d'elle, à gauche : il porte des vêtements noirs. Elle, elle porte un chapeau. Sur la table, il y a des verres et des fleurs. Une autre femme est à côté de la femme au chapeau. »\n2) « Il y a un homme et une femme. L'homme porte une chemise blanche. Il n'a pas de lunettes et il n'a pas de chapeau. La table est entre l'homme et la femme. Sur la table, il y a du café ou du thé. »\nQuelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Sur la photo 1, l'homme en vêtements noirs est à gauche de la femme au centre ; une autre femme est à côté de la femme au chapeau, et il y a des verres et des fleurs sur la table.",
+        "Sur la photo 1, l'homme porte une chemise blanche et un chapeau, et il n'y a que du café et du thé sur la table.",
+        "Sur la photo 2, l'homme en chemise blanche porte des lunettes et un chapeau, et une autre femme est à sa gauche.",
+        "Sur la photo 2, la femme en vêtements noirs est au centre, et la table est devant eux plutôt qu'entre eux."
+      ],
+      "answer": 0,
+      "explanation": "逐句核对《DÉCOUVREZ 2》细节与复习点：1）描述①中，女子位于照片中央（au centre de la photo），男子在她左侧穿着黑衣（à côté d'elle, à gauche : il porte des vêtements noirs [vɛtmɑ̃ nwaʁ]），她戴着帽子（un chapeau [ʃapo]），桌上有玻璃杯和鲜花（des verres [vɛʁ] et des fleurs [flœʁ]），旁边还有另一位女士（une autre femme）；2）描述②中，男子穿白衬衫（une chemise blanche [ʃəmiz blɑ̃ʃ]），不戴眼镜也不戴帽子（n'a pas de lunettes et n'a pas de chapeau，否定句中替代不定冠词用 de），桌子在男女之间（entre l'homme et la femme），桌上有咖啡或茶。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "注释与推理 · 课文五位法国艺术家身份与职业（Notes 4–8 & DÉCOUVREZ 3）",
+      "prompt": "Quelle série associe correctement chacun des cinq artistes français à sa profession ?",
+      "prompt_zh": "",
+      "options": [
+        "Henri Matisse (poète) / Camille Claudel (écrivain) / Claude Debussy (musicien) / Colette (sculpteur) / Guillaume Apollinaire (peintre)",
+        "Henri Matisse (peintre) / Camille Claudel (musicienne) / Claude Debussy (sculpteur) / Colette (écrivain) / Guillaume Apollinaire (poète)",
+        "Henri Matisse (peintre) / Camille Claudel (sculpteur) / Claude Debussy (musicien) / Colette (écrivain) / Guillaume Apollinaire (poète)",
+        "Henri Matisse (sculpteur) / Camille Claudel (sculpteur) / Claude Debussy (peintre) / Colette (poète) / Guillaume Apollinaire (écrivain)"
+      ],
+      "answer": 2,
+      "explanation": "对照 Notes 4–8 与正文 f 信息：1）Henri Matisse [ɑ̃ʁi matis] 是法国野兽派画家（le peintre）；2）Camille Claudel [kamij klodɛl] 是法国才华横溢的女雕塑家（正文 f 点明 Le sculpteur est une femme.）；3）Claude Debussy [klod dəbysi] 是法国著名作曲家/音乐家（le musicien）；4）Colette [kɔlɛt] 是法国女作家（l'écrivain）；5）Guillaume Apollinaire [ɡijom apɔlinɛʁ] 是法国诗人、超现实主义先驱（le poète，且正文 f 末句明确排除他不是音乐家）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "交际与语法 · 雅克·普雷韦诗作《Alicante》的冠词、主有形容词与重读代词",
+      "prompt": "Complétez cet extrait du poème « Alicante » de Jacques Prévert :\n« ___ orange sur la table / ___ robe sur ___ tapis / Et ___ dans mon lit [...] »",
+      "prompt_zh": "",
+      "options": [
+        "Un / Ta / le / toi",
+        "Une / Ton / la / toi",
+        "Une / Ta / le / tu",
+        "Une / Ta / le / toi"
+      ],
+      "answer": 3,
+      "explanation": "逐空核对原诗与基础语法：1）orange [ɔʁɑ̃ʒ] 为阴性单数名词（n.f.），即便以元音开头，阴性不定冠词仍固定用 Une（绝不能像主有形容词 ma / ta / sa 在元音前借用阳性形式那样，误改为 *un）；2）robe [ʁɔb] 为辅音开头的阴性单数名词，搭配“你的”应写作 Ta（ta robe [ta ʁɔb]）；3）tapis [tapi] 为阳性单数名词，搭配定冠词 le（le tapis [lə tapi]）；4）Et ___ dans mon lit 中没有谓语动词，必须使用重读人称代词 toi [twa]，而不能使用主语人称代词 tu。补充：mon lit [mɔ̃ li]（我的床，词末 t 不发音）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "文化一瞥 · 法国名牌奢侈品历史、行业与酒文化（Aperçu culturel）",
+      "prompt": "À propos de l'histoire et des secteurs du luxe français, quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le luxe français remonte au XVIIe siècle sous Louis XIV (le Roi-Soleil) et a rayonné grâce aux Expositions universelles de Paris en 1889 et 1900 ; il s'illustre notamment dans le parfum, la haute couture et la maroquinerie.",
+        "La culture du luxe français est apparue dans les années 1980, sans tradition antérieure à la cour royale ni au XIXe siècle.",
+        "Le champagne Veuve Clicquot et le cognac Rémy Martin sont des vins blancs, tandis que le chardonnay est un champagne.",
+        "Hermès, Chanel et Cartier sont des maisons françaises célèbres pour leurs cognacs et leurs vins rouges."
+      ],
+      "answer": 0,
+      "explanation": "依据 P.52–53《文化一瞥》原文：1）历史脉络：起源可追溯至 17 世纪“太阳王”路易十四（Louis XIV / le Roi Soleil）统治时期凡尔赛宫廷的奢华之风；19 世纪末纺织、香水、酿酒成熟，1889 年与 1900 年巴黎世博会（Exposition universelle de Paris）令法国奢侈品享誉世界；20 世纪 80 年代达到鼎盛。2）三大时尚领域：香水（le parfum [lə paʁfœ̃]）、时装（la haute couture [la ot kutyʁ]，注意 haute 为嘘音 h，不可省音为 *l'haute）、皮革制品（produits de maroquinerie），代表品牌有 Hermès、Chanel、Cartier、Christian Dior、Louis Vuitton 等。3）酒文化分类：香槟（Moët & Chandon、Krug、Veuve Clicquot）、白兰地（Rémy Martin、Hennessy X.O.）、红葡萄酒类（Cabernet、Sauvignon、Pinot）、白葡萄酒类（Chardonnay、Sémillon、Riesling）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · sculpteur / sculptrice 词义、词尾变化与静音字母 p",
+      "prompt": "Écoutez l'audio. Quelle proposition correspond exactement aux mots entendus et à leur prononciation ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 08 Vocabulaire.mp3",
+        "start": 25.8,
+        "end": 28.75
+      },
+      "transcript": "sculpteur, sculptrice",
+      "options": [
+        "sculpteur / sculptrice, avec la lettre « p » prononcée : [skylptœʁ] et [skylptʁis].",
+        "musicien / musicienne, avec un double « n » au féminin.",
+        "sculpteur / sculpteuse, avec la terminaison féminine en « -euse ».",
+        "sculpteur / sculptrice, avec la lettre « p » muette : [skyltœʁ] et [skyltʁis]."
+      ],
+      "answer": 3,
+      "explanation": "录音原文为 “sculpteur, sculptrice” [skyltœʁ, skyltʁis]（雕刻家，雕塑家）。这是中国法语学习者受英语 sculptor 影响极易读错的高频陷阱：法语中 sculpteur 与 sculptrice 拼写虽带有字母 p，但该字母 p 在两个词中均完全不发音！同时掌握 -teur → -trice 的阴阳性变化规律（同第 2 课 directeur → directrice）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 方位介词短语与画中人物“从左到右”空间排序",
+      "prompt": "Écoutez la description. Quel est l'ordre exact des quatre personnes de gauche à droite ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 08.mp3",
+        "start": 24.6,
+        "end": 34.65
+      },
+      "transcript": "Colette est à gauche du peintre. Le poète est à gauche du sculpteur et à droite du peintre.",
+      "options": [
+        "le peintre -> Colette -> le poète -> le sculpteur",
+        "Colette -> le peintre -> le poète -> le sculpteur",
+        "Colette -> le sculpteur -> le poète -> le peintre",
+        "le sculpteur -> le poète -> le peintre -> Colette"
+      ],
+      "answer": 1,
+      "explanation": "录音逐句空间解码：1）“Colette est à gauche du peintre.” → Colette 在画家（peintre）的左侧（Colette 在左，画家在右）；2）“Le poète est à gauche du sculpteur et à droite du peintre.” → 诗人（poète）在画家的右侧（à droite du peintre）、雕刻家（sculpteur）的左侧（à gauche du sculpteur）。串联两句即得从左到右唯一顺序：Colette → 画家（peintre）→ 诗人（poète）→ 雕刻家（sculpteur）。注意听清缩合冠词 du [dy]（= de + le）连接的参照对象。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 画中人物位置、il y a 存在句与否定排除（n'est pas）",
+      "prompt": "Écoutez la description du tableau. Quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 08.mp3",
+        "start": 37.45,
+        "end": 56.55
+      },
+      "transcript": "À côté de Claude Debussy, il y a le sculpteur. Le peintre est à côté de l'écrivain. L'écrivain est à gauche dans le tableau. Guillaume Apollinaire n'est pas le musicien.",
+      "options": [
+        "L'écrivain est à côté de Claude Debussy, le peintre est à droite et Guillaume Apollinaire est le musicien.",
+        "Le peintre est à côté de Claude Debussy, l'écrivain est à gauche et Guillaume Apollinaire est le sculpteur.",
+        "Le sculpteur est à côté de Claude Debussy, le peintre est à côté de l'écrivain (à gauche) et Guillaume Apollinaire n'est pas le musicien.",
+        "Le sculpteur est à côté de Guillaume Apollinaire, le musicien est à gauche et Claude Debussy n'est pas le musicien."
+      ],
+      "answer": 2,
+      "explanation": "录音原文逐句解码：1）“À côté de Claude Debussy, il y a le sculpteur.” → 克劳德·德彪西旁边是雕刻家（注意 il y a 表示“有，存在”）；2）“Le peintre est à côté de l'écrivain.” → 画家在作家旁边（注意 à côté de l'écrivain [a kote də lekʁivɛ̃] 不缩合）；3）“L'écrivain est à gauche dans le tableau.” → 作家在画中居左；4）“Guillaume Apollinaire n'est pas le musicien.” → 纪尧姆·阿波利奈尔不是音乐家（否定结构 ne... pas 省音为 n'est pas）。"
+    }
+  ]
+}

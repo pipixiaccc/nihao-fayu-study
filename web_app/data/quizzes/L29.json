@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L29",
+  "lesson_code": "Leçon 29",
+  "title_fr": "Enfant de la ville",
+  "title_zh": "城里的孩子",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与文化 · P.150–152《Enfant de la ville》访谈内容、《Découvrez 1》真假辨析与文化注释（Notes 2–4, 6–7）",
+      "prompt": "D'après l'interview « Enfant de la ville » sur Grand Corps Malade, quelle synthèse est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le magazine Musik interroge directement le chanteur ; enfant, il habitait au sud de Paris, rêvait d'être footballeur professionnel et sa mère le surnommait « petit chaton bleu » parce qu'il avait un chat bleu.",
+        "Le slam est né dans des bars français avec des textes de dix minutes ; Grand Corps Malade (Fabien Marsaud) a choisi ce nom parce qu'il était très petit enfant, et l'interview précise qu'il lisait beaucoup de romans.",
+        "Le magazine Musik interroge Thomas, un fan de Grand Corps Malade (Fabien Marsaud, né en 1977 en Seine-Saint-Denis) ; enfant dans les années 1970-1980 à Saint-Denis, il adorait le basket, voulait être prof de sport, était calme et sportif, passait des heures avec ses copains, écoutait Brassens et Renaud, écrivait des textes et racontait des histoires ; sa mère l'appelait « petit chaton bleu » pour ses yeux bleus, et on ne sait pas s'il lisait beaucoup.",
+        "« Enfant de la ville » est son premier album sorti en 2006 ; enfant, il n'avait pas d'amis et détestait le sport ; Brassens et Renaud sont un footballeur et un réalisateur."
+      ],
+      "answer": 2,
+      "explanation": "全面核对 P.150–152 课文、《Découvrez 1.2》与 Notes 2–4、6–7：1）**访谈主体与新作**：杂志《Musik》采访粉丝 Thomas，高大病体刚推出新诗喃专辑《Enfant de la ville》（2006 年首张个人专辑为《Midi 20》）；2）**童年细节与《Découvrez 1.2》辨析**：① **居住地**：70–80 年代（`dans les années 1970 et 1980`）与父母同住巴黎北部第 93 省圣但尼（`à Saint-Denis, au nord de Paris`，即住在城里 `en ville` = Vrai）；② **理想职业**：喜爱足球、网球尤其是篮球（`surtout le basket`），想做**体育老师（`prof de sport`）**，并非职业足球运动员（a 项 `footballeur professionnel` = **Faux**）；③ **性格与习惯**：安静爱运动（`assez calme... sportif`），每天与伙伴共度数小时（b 项 `il n'avait pas de copains` = **Faux**），常听布拉森（1921–1981，词曲作家/歌唱家）和雷诺（1952– ，知名歌手）的歌曲、写歌词并爱讲故事，但**是否爱读书未提及**（d 项 `il lisait beaucoup` = **On ne sait pas**）；④ **小名**：因有蓝眼睛（`les yeux bleus [lez‿jø blø]`），母亲叫他 `« petit chaton bleu »`，并非养了小猫（f 项 `il avait un petit chat` = **Faux**）；3）**文化注释**：`le slam [lə slam]` 源自美国口语化诗歌表演，酒吧比赛中每段限时 3 分钟；歌手 19 岁跳水事故后拄拐而自称“高大病体”。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 1 · P.150《parler》的四种句法用法与代词替代对比（lui / de lui / en）",
+      "prompt": "Choisissez la série où tous les emplois du verbe « parler » et des pronoms associés sont corrects.",
+      "prompt_zh": "",
+      "options": [
+        "Vous parlez trop fort. / Demain je vais parler avec ton professeur. / Le professeur veut parler de cet accident aux parents. / Sophie est là ? Je veux lui parler. / Son père, elle parle souvent de lui. / Son enfance, il n'en parle jamais. / Il sait parler français et espagnol.",
+        "Sophie est là ? Je veux la parler. / Son père, elle parle souvent de il. / Le professeur veut parler cet accident aux parents. / Il sait parler français et espagnol.",
+        "As-tu parlé son frère hier soir ? / Son enfance, il n'y parle jamais. / Le professeur veut parler de cet accident à les parents. / Nous avons longuement parlé.",
+        "Sophie est là ? Je veux parler lui. / Son père, elle y parle souvent. / Il a peur parler en public. / Il sait parler à français et à espagnol."
+      ],
+      "answer": 0,
+      "explanation": "逐一落实 P.150 Note 1 对 `parler` `[paʁle]` 的四大核心用法与代词替换铁律：1）**不及物动词**（说话、交谈）：`Vous parlez trop fort.`、`Il a peur de parler en public.`（`avoir peur de + 不定式` 须带 `de`）、`Nous avons longuement parlé.`、`Demain je vais parler avec ton professeur.`；2）**间接及物动词（`de` / `à`）与双宾结构**：`Je ne veux pas parler de ça.`、`As-tu parlé à son frère hier soir ?`、`Le professeur veut parler de cet accident aux parents.`（`à + les` 必须缩合为 `aux`，且事物宾语前不可省 `de`）；3）**三大代词替换黄金区分（高频必考）**：① `parler à qn` → 动词前置**间接宾语人称代词（COI）**：`Je veux lui parler.`（绝不可用直宾 `la` 或后置 `lui`）；② `parler de qn`（指人）→ 保留 `de` 后接**重读人称代词**：`Son père, elle parle souvent de lui.`（指人不用 `en` 或 `y`，也不可用主语代词 `il`）；③ `parler de qch.`（指事/物）→ 动词前置**副代词 `en`**：`Son enfance, il n'en parle jamais.` `[sɔ̃n‿ɑ̃fɑ̃s | il nɑ̃ paʁl ʒamɛ]`（不可用 `y`）；4）**直接及物动词（说某种语言）**：宾语一般不加冠词，`Il sait parler français et espagnol.`（绝不加 `à`）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "knowledge_point": "注释 1 主动产出 · `parler de qch.` 用副代词 en 替代（替代事物）",
+      "prompt": "Complétez avec le pronom qui remplace « de son enfance » : Son enfance, il n'___ parle jamais.",
+      "prompt_zh": "",
+      "placeholder": "例如：y",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "explanation": "本题出自 P.150 Note 1 原句：`Son enfance, il n'en parle jamais.`（他从来不谈他的童年）。由于动词 `parler` 谈及“某事（`son enfance [sɔ̃n‿ɑ̃fɑ̃s]`，注意 `son` 与元音开头的 `enfance [ɑ̃fɑ̃s]` 强制联诵 `[n]`）”时构成间接宾语结构 `parler de qch.`，因此必须用副代词 **`en`** `[ɑ̃]` 替代 `de son enfance` 并置于变位动词 `parle` 之前（`ne` 后省音作 `n'en`）；注意若谈及“某人”（`parler de son père`），则不能用 `en`，而须用 `de + 重读人称代词`（`elle parle souvent de lui`）。整句读作 `[sɔ̃n‿ɑ̃fɑ̃s | il nɑ̃ paʁl ʒamɛ]`。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "注释 5 与注释 8 · P.151《comme + 无冠词名词》及时间表达《petit = quand il était petit》",
+      "prompt": "Quelle affirmation sur l'emploi de « comme » et sur la phrase « Mais, petit, est-ce qu'il avait un petit nom particulier ? » est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Pour exprimer une fonction ou une catégorie, « comme » est toujours suivi d'un article (Comme un directeur, il est efficace / Qu'est-ce que vous prenez comme du dessert ?), et « petit » signifie ici de petite taille.",
+        "« comme + nom sans article » exprime la fonction ou la catégorie (Qu'est-ce qu'il voulait faire comme profession ? / Comme directeur, il est efficace. / Qu'est-ce que vous prenez comme dessert ?) ; dans l'autre phrase, « petit » signifie « quand il était petit » et « un petit nom » désigne un surnom affectueux.",
+        "On ne peut pas utiliser « comme » pour exprimer la fonction : il faut dire « De directeur, il est efficace » et « Qu'est-ce que vous prenez à dessert ? » ; « un petit nom » signifie un nom de famille court.",
+        "« comme + nom sans article » s'emploie seulement dans les questions ; devant un métier, on met l'article défini (Comme le directeur) et « petit » qualifie simplement « nom » sans idée de temps."
+      ],
+      "answer": 1,
+      "explanation": "全面落实 P.151 Notes 5 & 8：1）**Note 5 `comme [kɔm] + 无冠词名词`**：表示“作为，以……身份；当做”时，名词前**不加任何冠词**（绝不可写 `*comme du dessert`、`*comme le dessert` 或误换介词 `*De directeur`）。课文与注释原句：`Qu'est-ce qu'il voulait faire comme profession ?`（他想干什么职业？）、`Comme directeur, il est efficace.`（作为经理，他很有效率）、`Qu'est-ce que vous prenez comme dessert ?`（您要什么甜点？）；2）**Note 8 `petit` 的省略时间用法**：在 `Mais, petit, est-ce qu'il avait un petit nom particulier ?` 中，置于逗号间的 `petit` `[pəti]` 是省略表达，等价于 `quand il était petit [kɑ̃t‿il etɛ pəti]`（“当他小时候”）；后面的 `un petit nom` 指“小名、昵称”（`particulier [paʁtikylje]` 意为“特别的”）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 1（上）· P.152《未完成过去时（L'imparfait）》意义、构成规律、être/avoir 变位与读音特征",
+      "prompt": "Quelle explication sur la formation, la valeur et la prononciation de l'imparfait est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "L'imparfait se forme sur l'infinitif sans « -iss- » pour le 2e groupe (je finiais / nous finions) ; « prendre » prend deux « n » (ils prennaient) et « -aient » se prononce [ɑ̃].",
+        "« être » se conjugue sur « nous sommes » (je sommais / nous sommions), « avoir » s'écrit « j'avois / ils avoient », et le « t » final de « -ait » se prononce (il parlait [paʁlɛt]).",
+        "L'imparfait exprime une action qui vient de se terminer ; aux personnes « nous » et « vous », il n'y a pas de « -i- » (nous parlons / vous parlez) et la 3e personne du singulier se termine par « -ais » (il parlais).",
+        "L'imparfait décrit une action qui dure ou un état dans le passé sans limites précises ; il se forme à partir du radical de « nous » au présent + -ais, -ais, -ait, -ions, -iez, -aient (je parlais, je finissais, je prenais) ; « -ais, -ait, -aient » se prononcent pareil [ɛ] ; « être » utilise le radical irrégulier « ét- » (j'étais, nous étions) et « avoir » utilise « av- » (j'avais, nous avions)."
+      ],
+      "answer": 3,
+      "explanation": "精准掌握 P.152 Grammaire 1 四大核心规律：1）**语法意义**：描述过去某个起止点不明确的时间段内**延续的动作**或**持续的状态**（包含过去的特征与习惯）；2）**万能构成口诀**：取**现在时 `nous` 变位去掉 `-ons`**（不是从不定式直接截取！），分别加词尾 **`-ais, -ais, -ait, -ions, -iez, -aient`**。因此第二组 `finir` 源自 `nous finiss-ons` → 词干保留 `-iss-`（`je finissais, nous finissions`）；第三组 `prendre` 源自 `nous pren-ons` → 全人称均为单 `n`（`je prenais, ils prenaient`，绝不双写 `*prennaient`）；3）**唯一高频不规则词干 `être`**：不用 `sommes`，而用独立词干 **`ét-`**（`j'étais [ʒetɛ], tu étais [ty etɛ], il/elle était [il/ɛl etɛ], nous étions [nuz‿etjɔ̃], vous étiez [vuz‿etje], ils/elles étaient [ilz‿/ɛlz‿etɛ]`）；`avoir` 则由 `nous av-ons` 派生（`j'avais [ʒavɛ], nous avions [nuz‿avjɔ̃]`——注意 `nous/vous/ils/elles` 与元音开头的 `ét-/av-` 之间须强制联诵 `[z]`）；4）**P.152 `*` 号发音铁律**：`-ais, -ais, -ait, -aient` 四个词尾的读音**完全相同，均发开元音 `[ɛ]`**——其中动词形式 `parlais / parlait / parlaient` 同读 `[paʁlɛ]`（带主语读作 `je parlais [ʒə paʁlɛ] / il parlait [il paʁlɛ] / ils parlaient [il paʁlɛ]`），`finissais / finissait / finissaient` 同读 `[finisɛ]`，`prenais / prenait / prenaient` 同读 `[pʁənɛ]`。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 1（下）· P.152 特殊拼写/读音形式（commencer / manger / étudier / voir / envoyer / faire）与 P.153 练习 3",
+      "prompt": "Choisissez la proposition où toutes les formes particulières à l'imparfait et le récit d'enfance sont corrects.",
+      "prompt_zh": "",
+      "options": [
+        "commencer : je commençais / nous commencions ; manger : je mangeais / nous mangions ; étudier : j'étudiais / nous étudiions ; voir : je voyais / nous voyions ; envoyer : j'envoyais / nous envoyions ; faire : je faisais [fəzɛ] / nous faisions [fəzjɔ̃] ; récit : Quand j'étais petit, nous habitions au Japon... J'allais dans une école française... Mon père travaillait... il était professeur... nous allions chez mon grand-père... Ils avaient une maison... nous aimions beaucoup cette maison.",
+        "commencer et manger gardent « ç » et « ge » avec « nous » (nous commençions / nous mangeions) ; dans « faisais / faisions », « ai » se prononce [ɛ] ([fɛzɛ] / [fɛzjɔ̃]) ; « Ils avont une maison ».",
+        "étudier s'écrit avec un seul « i » (nous étudions) ; voir et envoyer remplacent « y » par « i » (nous voions / nous envoions) ; « J'allait dans une école française ».",
+        "commencer s'écrit « je commencais » et manger « je mangais » ; « Mon père travaillons à l'Institut de langues » et « nous aimons beaucoup cette maison » (à l'imparfait)."
+      ],
+      "answer": 0,
+      "explanation": "逐项攻克 P.152 特殊形式表与 P.153 Ex. 3 全部陷阱：1）**`-cer`（`commencer`）与 `-ger`（`manger`）**：为保持辅音 `[s]` 和 `[ʒ]`，在元音 **`a`** 前（`je, tu, il, ils`）分别写作 **`ç`**（`je commençais [ʒə kɔmɑ̃sɛ]`）和 **`ge`**（`je mangeais [ʒə mɑ̃ʒɛ]`）；而在元音 **`i`** 前（`nous, vous`）`c` 和 `g` 本身即发 `[s]` 和 `[ʒ]`，故还原写作 **`nous commencions`** `[nu kɔmɑ̃sjɔ̃]`、**`nous mangions`** `[nu mɑ̃ʒjɔ̃]`（绝不写 `*commençions` 或 `*mangeions`）；2）**`-ier`（`étudier`）与 `-yer / -oir`（`envoyer / voir`）**：词干以 `i` 或 `y` 结尾时，加 `nous / vous` 词尾 `-ions / -iez` 必须保留词干原有字母，故写作 **`nous étudiions`** `[nuz‿etydijɔ̃]`（双写 **`ii`** 且 `nous` 须联诵 `[z]`，切勿漏写一个 `i` 与现在时 `nous étudions` 混淆！）、**`nous voyions`** `[nu vwajjɔ̃]`、**`nous envoyions`** `[nuz‿ɑ̃vwajjɔ̃]`（`nous` 须联诵 `[z]`）；3）**`faire` 读音特例（教材明确注音）**：`je faisais` 中动词部分读作 **`[fəzɛ]`**（整组 `[ʒə fəzɛ]`），`nous faisions` 中动词部分读作 **`[fəzjɔ̃]`**（整组 `[nu fəzjɔ̃]`）——字母组合 `ai` 在此弱化为中央元音 `[ə]`，绝不读成 `*[fɛzɛ]`；4）**P.153 练习 3 全答案**：`j'étais` / `nous habitions` / `J'allais` / `travaillait` / `il était` / `nous allions` / `Ils avaient` / `nous aimions`。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "语法 1 主动产出 · -ier 动词未完成过去时复数第一人称双写 ii（étudier → étudiions）",
+      "prompt": "Conjuguez à l'imparfait : À cette époque, au Japon, nous ___ le français dans une école française. (étudier)",
+      "prompt_zh": "",
+      "placeholder": "例如：habitions",
+      "acceptable_answers": [
+        "étudiions"
+      ],
+      "answer": "étudiions",
+      "explanation": "动词 `étudier` 的直陈式现在时复数第一人称是 `nous étudions`，去掉 `-ons` 后词干为 **`étudi-`**（末尾带有一个 `i`）；构成未完成过去时第一人称复数时再接词尾 **`-ions`**，两者相拼必须双写 `i`，写作 **`étudiions`** `[etydijɔ̃]`（配合主语 `nous` 整组读作 `nous étudiions [nuz‿etydijɔ̃]`，须联诵 `[z]`；绝不可省成一个 `i` 而误写成现在时 `*étudions`）。时间状语 `À cette époque`（在那个时期）明确限定为过去持续的动作。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法 2 · P.152《最近过去时（Le passé récent）》构成、语义与 P.152–153 练习 2 & 练习 4 运用",
+      "prompt": "Quelle explication sur le passé récent (« venir de + infinitif ») est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le passé récent se forme avec « venir + à + infinitif » (Il vient à sortir un nouvel album) et sans élision devant une voyelle (mon train vient de arriver / je viens de avoir un vélo).",
+        "Le passé récent se forme avec « aller + de + infinitif » (Je vais de rentrer en Chine) et « venir » prend deux « n » avec « nous » (nous viennons de finir le travail).",
+        "Le passé récent se forme avec « venir » au présent + « de / d' » + infinitif pour une action qui vient de se passer (Je viens de rentrer en Chine / Elle vient de finir son travail / Il vient de sortir un nouvel album / mon train vient d'arriver / je viens d'avoir un vélo) ; on écrit « nous venons / vous venez » (un « n ») et « ils/elles viennent » (deux « n » : ils viennent de faire douze heures d'avion).",
+        "Le passé récent s'emploie sans préposition (Parce qu'on vient manger / Je viens rentrer en Chine) et « venir » s'écrit avec un seul « n » à la 3e personne du pluriel (ils venent de rencontrer un garçon)."
+      ],
+      "answer": 2,
+      "explanation": "全面掌握 P.152 Grammaire 2 与练习 2、4 核心考点：1）**构成与语义**：`venir`（直陈式现在时）+ **`de` / `d'`** + 动词不定式，专指**刚刚发生且已经完成**的动作（`Je viens de rentrer en Chine.` 我刚刚回到中国；`Elle vient de finir son travail.` 她刚刚完成工作；`Il vient de sortir un nouvel album.` 他刚刚推出一张新专辑）；2）**必须省音**：`de` 遇到以元音或哑音 `h` 开头的动词不定式时必须省音为 **`d'`**，如 P.152 练习 2 第 3 句 `mon train vient d'arriver`、P.153 练习 4 的 `je viens d'avoir un vélo`、`son frère vient d'entrer dans une école de théâtre`（不可写作 `*de arriver / *de avoir`）；3）**`venir` `[vəniʁ]` 直陈式现在时拼写陷阱**：`je viens [ʒə vjɛ̃], tu viens [ty vjɛ̃], il/elle/on vient [il/ɛl/ɔ̃ vjɛ̃], nous venons [nu vənɔ̃], vous venez [vu vəne], ils/elles viennent [il/ɛl vjɛn]`——`nous / vous` 保持单 `n`，而 `ils / elles` 必须双写 **`nn`**。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语法 2 与练习 4 主动产出 · 最近过去时 venir 第三人称复数变位（viennent）",
+      "prompt": "Conjuguez au présent pour former le passé récent : Ils veulent se reposer parce qu'ils ___ de faire douze heures d'avion. (venir)",
+      "prompt_zh": "",
+      "placeholder": "例如：vient",
+      "acceptable_answers": [
+        "viennent"
+      ],
+      "answer": "viennent",
+      "explanation": "本题源自 P.153 练习 4 第 3 组问答：`Pourquoi est-ce qu'ils veulent se reposer ? — Parce qu'ils viennent de faire douze heures d'avion.`（他们为什么想休息？因为他们刚刚坐了 12 个小时的飞机）。动词 `venir` 配合第三人称复数 `ils` 时，直陈式现在时词干必须双写字母 `n`，写作 **`viennent`** `[vjɛn]`（词尾 `-ent` 不发音；完整 `ils viennent` 读作 `[il vjɛn]`，对比单数 `il vient [il vjɛ̃]` 与复数 `nous venons [nu vənɔ̃]` 单写 `n`）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · P.152《Savoir dire》三大功能句型与 P.153《Communiquez 6》童年问答表达",
+      "prompt": "Choisissez la série où toutes les phrases pour raconter un événement récent, des souvenirs d'enfance et poser des questions sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Il vient de sortir un nouveau album. / Il était assez calme et sportive. / Qu'est-ce que vous vouliez de faire plus tard ?",
+        "Il vient de sortir un nouvel album. / Il était assez calme et sportif. / Tous les jours, il passait des heures avec ses copains. / Qu'est-ce que vous vouliez faire plus tard, quand vous étiez petit(e) ? / Quel type d'enfant est-ce que vous étiez ? / Où est-ce que vous habitiez ?",
+        "Tout les jours, il passait des heures avec ses copains. / Quel type de enfant est-ce que vous étiez ? / Où est-ce que vous habitiez quand vous êtes petit ?",
+        "Il vient sortir une nouvelle album. / Il passait des heures avec leur copains. / Qu'est-ce qu'il voulait pour faire comme profession ?"
+      ],
+      "answer": 1,
+      "explanation": "全面整合 P.152《Savoir dire》与 P.153《Communiquez 6》核心口语模块：1）**讲述近期事件（Rapporter un événement récent）**：`Il vient de sortir un nouvel album.` `[il vjɛ̃ də sɔʁtiʁ œ̃ nuvɛl‿albɔm]`（关键：`album` 为阳性单数且元音开头，形容词 `nouveau` 必须改写作 **`nouvel`**，并发生联诵 `[l]`）；2）**讲述过去状态（Rapporter des états passés）**：`Il était assez calme et sportif.` `[il etɛ ase kalm e spɔʁtif]`（注意：法语词尾 `-ez` 永远发闭元音 `[e]`，故 `assez` 读 `[ase]` 而绝非 `*[asɛ]`；`était` 与 `assez` 间可作可选联诵 `[t]` 读 `[il etɛt‿ase...]`；主语 `Il` 为阳性，用 `sportif` 不用阴性 `sportive`）；3）**讲述过去习惯（Rapporter des habitudes passées）**：`Tous les jours, il passait des heures avec ses copains.` `[tu le ʒuʁ il pasɛ dez‿œʁ avɛk se kɔpɛ̃]`（`tous` 作形容词修饰 `les jours` 读 `[tu]`；`des heures` 须联诵 `[z]`）；4）**交际询问（Communiquez 6）**：`Qu'est-ce que vous vouliez faire plus tard, quand vous étiez petit(e) ?`（`vouloir` 直接接动词不定式 `faire`，不加 `de` 或 `pour`）、`Quel type d'enfant est-ce que vous étiez ?`（`de` 遇元音省音作 `d'enfant`）、`Où est-ce que vous habitiez ?`（前后主从句同用过去时态）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与词义 · P.151《Vocabulaire》核心词义、多义辨析、名词阴阳性、复合名词复数及动词用法",
+      "prompt": "Quelle affirmation sur le genre des noms, le pluriel, les adjectifs et la construction des verbes est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« article » et « texte » sont féminins (une article / une texte) ; « chanson » et « interview » sont masculins ; le pluriel de « grand-mère » est « grand-mères » ; « sortir un album » se conjugue avec « être » (Il est sorti un album).",
+        "« jouet » est un verbe ; « particulier » fait « particuliere » au féminin ; « sportif » fait « sportife » ; on dit « remercier à quelqu'un » et « demander de quelqu'un à faire quelque chose ».",
+        "« enfance » et « profession » sont masculins (un enfance / un profession) ; on écrit « une grande-mère » au singulier ; « heureux » fait « heureuxe » au féminin.",
+        "Noms masculins : album, article, basket, chaton, corps, grand-père (pl. grands-pères), jouet, parents, slam, texte ; noms féminins : chanson, enfance, époque, grand-mère (pl. grands-mères), interview, profession ; adjectifs : heureux/heureuse, particulier/particulière, sportif/sportive, malade ; verbes : demander à qn de faire qch., remercier qn (sans « à »), et « sortir » (publier) se conjugue avec « avoir » (Il a sorti un nouvel album)."
+      ],
+      "answer": 3,
+      "explanation": "全面落实 P.151《Vocabulaire》形、性、义、搭配四维要点：1）**核心词义与多义辨析**：`album` 兼表“影集，集邮册，纪念册；唱片集”（本课指“唱片集” `un nouvel album`）；`article` 专指“（报刊）文章”（非“艺术家” `artiste`）；`corps` 意为“身体”（用于艺名 `Grand Corps Malade`）；`époque` 意为“时代；时期”；`jouet` 为阳性名词“玩具”；`texte` 兼指“文本”与本课与音乐相对的“歌词”（`il écrivait des textes`）；`particulier, particulière` 兼有“特殊的；私人的；独特的”三义；`comme` 兼有“作为，以……身份；当做”与“如同；好像”之义；2）**易错阴阳性**：以 `-e` 结尾却为阳性的 **`un article`**、**`un texte`**，以及不以 `-e` 结尾却为阴性的 **`une chanson`**、**`une interview`**、**`une profession`**；`fan`（粉丝）与 `prof`（`professeur` 俗语缩写）可兼指男女（`n.`）；3）**复合亲属名词单复数**：`grand-mère` 单数中 `grand` 不加 `-e`（切勿写成 `*grande-mère`），而复数 **`grands-mères`** 与 **`grands-pères`** 前后两部分**均须加 `-s`**；4）**形容词阴性规律**：`-eux → -euse`（`heureux → heureuse`）、`-ier → -ière`（`particulier → particulière` 须加开音符 `è`）、`-if → -ive`（`sportif → sportive`）；5）**三大高频动词陷阱**：① `demander à qn de faire qch.`（`à` 人 `de` 事，不可颠倒）；② `remercier` 为**直接及物动词（`v.t.`）**，直接加宾语 `remercier qn`（如 `Je remercie Thomas.`，不可加 `à`）；③ **`sortir` 助动词分化（词汇表特别加注）**：表“出版，发表”作及物动词带宾语时，复合过去时助动词用 **`avoir`**（`Il a sorti un nouvel album.`），区别于表“出去”作不及物动词时用 `être`（`Il est sorti.`）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · P.151《Vocabulaire》及课文高频词标准 IPA 读音、静音字母与联诵规则",
+      "prompt": "Quelle proposition indique correctement la prononciation (API), les lettres muettes et les liaisons de ces mots ?",
+      "prompt_zh": "",
+      "options": [
+        "corps [kɔʁ] (« ps » muets) ; album [albɔm] (« -um » = [ɔm]) ; fan [fan] (« n » prononcé) ; basket [baskɛt], prof [pʁɔf], slam [slam] (consonne finale prononcée) ; jouet [ʒwɛ] (« t » muet) ; époque [epɔk] ; heureux / heureuse [øʁø / øʁøz] (h muet : une enfance heureuse [yn‿ɑ̃fɑ̃s‿øʁøz]) ; particulier / particulière [paʁtikylje / paʁtikyljɛʁ] ; quand il était petit [kɑ̃t‿il etɛ pəti] ; les yeux bleus [lez‿jø blø].",
+        "corps se prononce [kɔʁps] ; album se prononce [albœ̃] ; fan se prononce [fɑ̃] ; jouet se prononce [ʒwɛt] avec le « t » final.",
+        "basket se prononce [baskɛ] ; slam se prononce [slɑ̃] ; particulier se prononce [paʁtikyljeʁ] ; dans « quand il était petit », on fait la liaison en [d] ([kɑ̃d‿il]).",
+        "heureux a un « h » aspiré (la heureuse enfance) ; époque se prononce [epwɔk] ; remercier se prononce [ʁəmɛʁkje] ; on ne fait jamais de liaison dans « les yeux » ([le jø])."
+      ],
+      "answer": 0,
+      "explanation": "系统梳理 P.151 词汇与课文 12 大发音易错点：1）**`corps`（身体）`[kɔʁ]`**：词末 `ps` **均不发音**（因此人名 `Grand Corps Malade` 中 `Corps` 也读 `[kɔʁ]`）；2）**外来词/拉丁词尾不鼻化、末辅音发音**：`album`（影集/唱片集）`[albɔm]`（`-um` 发 `[ɔm]`）、`fan`（粉丝）`[fan]`（发清晰 `[n]` 不鼻化）、`slam`（诗喃）`[slam]`（末 `m` 发音）、`basket`（篮球）`[baskɛt]`（末 `t` 发音）、`prof`（老师）`[pʁɔf]`（末 `f` 发音）；3）**法语常规静音尾音**：`jouet`（玩具）`[ʒwɛ]` 末 `t` 静音（`-et` 发 `[ɛ]`）；`particulier`（特殊的/私人的/独特的）`[paʁtikylje]` 阳性词尾 `-er` 中 `r` 静音，变阴性 `particulière [paʁtikyljɛʁ]` 时发出 `[ʁ]`；4）**连词与联诵铁律**：`quand [kɑ̃]` 单念末 `d` 静音，但在元音开头的 `il/elle` 前强制联诵清化为 **`[t]`**（`quand il était petit [kɑ̃t‿il etɛ pəti]`）；`heureux / heureuse [øʁø / øʁøz]` 为哑音 `h`（`une enfance heureuse [yn‿ɑ̃fɑ̃s‿øʁøz]`）；`les yeux bleus [lez‿jø blø]` 强制联诵 `[z]`；`époque`（时代/时期）`[epɔk]` 中 `qu` 读 `[k]`；`article`（报刊文章）`[aʁtikl]`；`texte`（歌词/文本）`[tɛkst]`；`interview`（采访）`[ɛ̃tɛʁvju]`；`remercier`（感谢）`[ʁəmɛʁsje]` 中 `c` 在 `i` 前读 `[s]`。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.153《Communiquez 5 · Micro-trottoir》街头采访四位受访者童年理想与原因全解码（095.mp3）",
+      "prompt": "Écoutez ce micro-trottoir. Quel métier voulait faire chaque personne pendant son enfance ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "095.mp3",
+        "start": 10.25,
+        "end": 46.3
+      },
+      "transcript": "– Qu'est-ce que vous vouliez faire quand vous aviez 7 ou 8 ans ? – Quand j'avais 7 ou 8 ans ? Bah moi je voulais être boulanger, comme mon père. – Moi, quand j'étais petit, je voulais être professeur d'espagnol. Parce que dans ma classe, il y avait une Espagnole. Qu'est-ce qu'elle était belle ! – Eh bien moi, je voulais travailler dans une gare. Parce que j'aimais beaucoup les trains. – Actrice. Parce que j'allais au cinéma avec mon père et j'aimais bien ça.",
+      "options": [
+        "1 : travailler dans une gare ; 2 : professeur de français ; 3 : boulanger ; 4 : chanteuse.",
+        "1 : acheter du pain avec son père ; 2 : professeur d'espagnol parce qu'il n'aimait pas une élève ; 3 : conducteur de train ; 4 : réalisatrice.",
+        "1 : boulanger comme son père ; 2 : professeur d'espagnol pour une belle Espagnole de sa classe ; 3 : travailler dans une gare par amour des trains ; 4 : actrice grâce au cinéma avec son père.",
+        "Deux personnes seulement répondent : un homme qui voulait être actrice et une femme qui voulait être professeur d'espagnol."
+      ],
+      "answer": 2,
+      "explanation": "逐位精准解码 P.153《Communiquez 5》（`095.mp3`）街头采访：1）**记者提问**：`Qu'est-ce que vous vouliez faire quand vous aviez 7 ou 8 ans ?`（您七八岁时想干什么？）；2）**第 1 位受访者**：`je voulais être boulanger, comme mon père.`（像我爸爸一样当面包师，其中 `boulanger` 读作 `[bulɑ̃ʒe]`——注意用本课 Note 5 `comme` 表“如同/像……”）；3）**第 2 位受访者**：`je voulais être professeur d'espagnol. Parce que dans ma classe, il y avait une Espagnole. Qu'est-ce qu'elle était belle !`（当西班牙语老师，因为班上有位漂亮的西班牙女生；其中 `professeur d'espagnol` 读作 `[pʁɔfɛsœʁ dɛspaɲɔl]`，注意作为专有名词时 `une Espagnole` 首字母大写）；4）**第 3 位受访者**：`je voulais travailler dans une gare. Parce que j'aimais beaucoup les trains.`（在火车站工作，因为非常喜欢火车；其中 `dans une gare` 读作 `[dɑ̃z‿yn ɡaʁ]`，注意 `dans` 与 `une` 联诵 `[z]`；`les trains` 读作 `[le tʁɛ̃]`）；5）**第 4 位受访者（女声）**：`Actrice` `[aktʁis]`. `Parce que j'allais au cinéma avec mon père et j'aimais bien ça.`（女演员，因为常和爸爸去电影院且很喜欢）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.153《Prononcez》清浊辅音 [k]/[ɡ] 听辨与静音字母（096.mp3 · 第 4 句）",
+      "prompt": "Écoutez la phrase. Quelle proposition identifie correctement la phrase et l'opposition de consonnes ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "096.mp3",
+        "start": 28.25,
+        "end": 31.15
+      },
+      "transcript": "Il y avait un gros camion à côté du garage.",
+      "options": [
+        "« Il y avait un gros camion à côté du garage. » : « camion » et « garage » commencent par le même son [k] et le « s » de « gros » se prononce.",
+        "« Il y avait un gros camion à côté du garage. » : la phrase oppose [k] (« camion », « côté ») et [ɡ] (« gros », début de « garage ») ; le « s » de « gros » est muet.",
+        "« Il y avait un gros camion à côté du garage. » : « gros » et « garage » commencent par [ʒ], tandis que « camion » et « côté » commencent par [ɡ].",
+        "« Ils avaient un grand camion à côté de la gare. » : la phrase travaille uniquement l'opposition entre [t] et [d]."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 P.153《Prononcez》第 4 句：`Il y avait un gros camion à côté du garage.` `[il j avɛ œ̃ ɡʁo kamjɔ̃ a kote dy ɡaʁaʒ]`（车库旁边曾有一辆大卡车）。本课语音训练重点是**法语三对清浊爆破音（塞音）的对立**：1）**`[k]`（清）vs `[ɡ]`（浊）**（本句核心）：`camion [kamjɔ̃]`、`côté [kote]` 中的 `c` 声带不振动发清音 `[k]`；`gros [ɡʁo]`（词末 `s` 静音）与 `garage [ɡaʁaʒ]` 词首 `g` 声带振动发浊音 `[ɡ]`（注意 `garage` 第二个 `g` 在 `e` 前读擦音 `[ʒ]`）；2）**对照本录音 `096.mp3` 其余两对**：① **`[t]` vs `[d]`**（第 1 句 `Ils étaient là tous les dix [ilz‿etɛ la tu le dis]`，其中 `dix` 读 `[dis]`；第 5 句 `Ils attendaient tous les deux devant la porte`）；② **`[p]` vs `[b]`**（第 2 句 `Il portait beaucoup son petit blouson`、第 3 句 `Elles pensaient bien partir en bus`）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.150《Enfant de la ville》原声访谈后半段核心细节解码（094.mp3）",
+      "prompt": "Écoutez l'extrait d'interview sur Grand Corps Malade. Quelle information sur son enfance est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "094.mp3",
+        "start": 38.25,
+        "end": 74.1
+      },
+      "transcript": "– Qu'est-ce qu'il voulait faire comme profession, quand il était petit ? – Il aimait beaucoup le foot, le tennis et surtout le basket. Alors, il voulait être prof de sport. – Et quel type d'enfant est-ce qu'il était ? – Il était assez calme... sportif, bien sûr. Tous les jours, il passait des heures avec ses copains. Il écoutait beaucoup de chansons – Brassens, Renaud... – et il écrivait des textes... Il adorait aussi raconter des histoires. – Bon, aujourd'hui, il s'appelle Grand Corps Malade, mais, petit, est-ce qu'il avait un petit nom particulier ? – Oh ! oui !... Sa mère l'appelait « petit chaton bleu »... Parce qu'il a les yeux bleus.",
+      "options": [
+        "Il rêvait d'être basketteur professionnel, il était bruyant, n'écrivait jamais et sa mère l'appelait « petit chaton bleu » à cause de son chat.",
+        "Il voulait être professeur de musique, il était très timide, n'écoutait pas Brassens ni Renaud et son père lui a donné son surnom.",
+        "Il n'aimait pas le sport, voulait être journaliste et utilisait déjà le nom « Grand Corps Malade » quand il était enfant.",
+        "Il aimait le sport, surtout le basket, et voulait être professeur de sport ; enfant calme et sportif, il écrivait des textes, racontait des histoires et sa mère le surnommait « petit chaton bleu » pour ses yeux bleus."
+      ],
+      "answer": 3,
+      "explanation": "录音后半段逐句解码：1）**童年理想职业**：`Il aimait beaucoup le foot, le tennis et surtout le basket.`（他特别喜欢篮球，想当体育老师；其中 `surtout le basket` 读作 `[syʁtu lə baskɛt]`）`Alors, il voulait être prof de sport.`；2）**性格与日常习惯**：`Il était assez calme... sportif, bien sûr. Tous les jours, il passait des heures avec ses copains.`（相当安静且爱运动，每天跟伙伴玩好几个小时），`Il écoutait beaucoup de chansons – Brassens, Renaud... – et il écrivait des textes... Il adorait aussi raconter des histoires.`（听很多布拉森和雷诺的歌、写歌词、也爱讲故事；其中 `des textes` 读作 `[de tɛkst]`，`des histoires` 读作 `[dez‿istwaʁ]`，注意 `histoires` 词首为哑音 `h`，须与 `des` 联诵 `[z]`）；3）**小名与原因**：`Sa mère l'appelait « petit chaton bleu »...`（`Parce qu'il a les yeux bleus.` 中 `les yeux bleus` 读作 `[lez‿jø blø]`，注意 `les yeux` 之间强制联诵 `[z]`；另注意前句 `mais, petit,` 中的 `petit` 相当于 `quand il était petit`）。"
+    }
+  ]
+}

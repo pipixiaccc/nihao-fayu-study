@@ -1,0 +1,897 @@
+{
+  "id": "L24",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 6 · Vivre avec les autres",
+  "unit_zh": "与人相处",
+  "code": "Leçon 24",
+  "title_fr": "Le candidat idéal...",
+  "title_zh": "理想的应聘者",
+  "book_pages": [
+    124,
+    127
+  ],
+  "page_images": [
+    {
+      "book_page": 124,
+      "pdf_page": 132,
+      "label": "P.124"
+    },
+    {
+      "book_page": 125,
+      "pdf_page": 133,
+      "label": "P.125"
+    },
+    {
+      "book_page": 126,
+      "pdf_page": 134,
+      "label": "P.126"
+    },
+    {
+      "book_page": 127,
+      "pdf_page": 135,
+      "label": "P.127"
+    }
+  ],
+  "audio_refs": [
+    "082"
+  ],
+  "pages": [
+    {
+      "book_page": 124,
+      "pdf_page": 132,
+      "label": "P.124 · 课文",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "COMMENT RÉUSSIR UN ENTRETIEN ? (anpe)",
+          "audio_file": "Lecon 24.mp3",
+          "lines": [
+            {
+              "id": "L24_D1_1",
+              "fr": "COMMENT RÉUSSIR UN ENTRETIEN ?",
+              "zh": "如何在面试中取得成功？",
+              "start": 3.55,
+              "end": 5.93
+            },
+            {
+              "id": "L24_D1_2",
+              "fr": "Avant l'entretien",
+              "zh": "面试前",
+              "start": 7.58,
+              "end": 9.04
+            },
+            {
+              "id": "L24_D1_3",
+              "fr": "• Recherchez des informations sur l'entreprise.",
+              "zh": "• 研究企业的相关信息。",
+              "start": 10.72,
+              "end": 13.26
+            },
+            {
+              "id": "L24_D1_4",
+              "fr": "• Passez une bonne nuit.",
+              "zh": "• 前一晚保证充足的睡眠。",
+              "start": 14.72,
+              "end": 16.32
+            },
+            {
+              "id": "L24_D1_5",
+              "fr": "• Faites attention à votre présentation générale : les vêtements, les cheveux...",
+              "zh": "• 注意整体仪表：着装、发型等等。",
+              "start": 18.74,
+              "end": 25.32
+            },
+            {
+              "id": "L24_D1_6",
+              "fr": "• Arrivez à l'heure.",
+              "zh": "• 准时到场。",
+              "start": 27.08,
+              "end": 27.86
+            },
+            {
+              "id": "L24_D1_7",
+              "fr": "Pendant l'entretien",
+              "zh": "面试中",
+              "start": 29.82,
+              "end": 31.16
+            },
+            {
+              "id": "L24_D1_8",
+              "fr": "• Restez calme et souriant(e).",
+              "zh": "• 保持冷静，面带微笑。",
+              "start": 31.94,
+              "end": 34.2
+            },
+            {
+              "id": "L24_D1_9",
+              "fr": "• Regardez dans les yeux la personne en face de vous.",
+              "zh": "• 注视面试官的眼睛。",
+              "start": 36.84,
+              "end": 39.82
+            },
+            {
+              "id": "L24_D1_10",
+              "fr": "• Écoutez avec attention et répondez avec des phrases courtes.",
+              "zh": "• 注意倾听面试官的问题，用简短的语句回答。",
+              "start": 41.54,
+              "end": 46.98
+            },
+            {
+              "id": "L24_D1_11",
+              "fr": "• Ne racontez pas votre vie ou vos problèmes.",
+              "zh": "• 不要讲述您的个人生活和私人问题。",
+              "start": 47.78,
+              "end": 50.78
+            },
+            {
+              "id": "L24_D1_12",
+              "fr": "• Parlez correctement : n'utilisez pas de mots familiers.",
+              "zh": "• 谈吐得体，不要使用过于随意的词语。",
+              "start": 52.26,
+              "end": 56.64
+            },
+            {
+              "id": "L24_D1_13",
+              "fr": "• Posez, vous aussi, des questions : sur le travail, les horaires, l'entreprise",
+              "zh": "• 自己也提一些问题：如关于工作内容、工作时间以及与企业有关的问题。",
+              "start": 58.9,
+              "end": 65.34
+            },
+            {
+              "id": "L24_D1_14",
+              "fr": "D'après les conseils donnés par l'ANPE (Agence nationale pour l'emploi).",
+              "zh": "",
+              "start": 66.84,
+              "end": 72.18
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L24_p124_1.jpg",
+              "caption": "求职者正面肖像照片"
+            },
+            {
+              "src": "/assets/crops/L24_p124_2.jpg",
+              "caption": "求职者在ANPE查询企业信息照片"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 125,
+      "pdf_page": 133,
+      "label": "P.125 · 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Recherchez des informations sur l'entreprise. 研究企业的相关信息。",
+              "paragraphs": [
+                "rechercher 意为“追查，研究，探索”。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "rechercher l'origine de l'homme",
+                  "zh": "研究人类的起源",
+                  "mark": ""
+                },
+                {
+                  "fr": "rechercher les causes d'un événement historique",
+                  "zh": "探寻某一历史事件发生的原因",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Faites attention à votre présentation générale : les vêtements, les cheveux... 注意整体仪表：着装、发型等等。",
+              "paragraphs": [
+                "faire attention à可以接名词（词组），还可以接动词不定式，表示“注意……；当心……”。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Fais attention à Paul, c'est un type dangereux.",
+                  "zh": "当心保罗，这是个危险的家伙。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Faites attention à votre prononciation.",
+                  "zh": "注意你们的发音。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Je fais toujours attention à ne pas déranger les autres.",
+                  "zh": "我总是注意不打扰别人。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "Écoutez avec attention et répondez avec des phrases courtes. 注意倾听面试官的问题，用简短的语句回答。",
+              "paragraphs": [
+                "■ répondez 的原形动词是 répondre，可用作间接及物动词，表示“回答，答复”，由介词à引导宾语，如：",
+                "■ “介词avec +名词”这个结构可以用作方式状语，名词可以是不可数名词，也可以是可数名词；前者不带任何冠词，而后者需要有冠词等限定成分。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "répondre à une question",
+                  "zh": "回答问题",
+                  "mark": ""
+                },
+                {
+                  "fr": "répondre à une lettre",
+                  "zh": "回信",
+                  "mark": ""
+                },
+                {
+                  "fr": "écouter avec attention",
+                  "zh": "认真地听",
+                  "mark": ""
+                },
+                {
+                  "fr": "répondre avec patience",
+                  "zh": "耐心地回答",
+                  "mark": ""
+                },
+                {
+                  "fr": "répondre avec ses propres mots",
+                  "zh": "用自己的话回答",
+                  "mark": ""
+                },
+                {
+                  "fr": "respirer avec peine",
+                  "zh": "艰难地呼吸",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "title": "ANPE（法国）全国就业办事处",
+              "paragraphs": [
+                "从2008年12月19日起，ANPE与Assédic（Association pour L'emploi dans l'industrie et le commerce，工商就业协会）合并，改称为Pôle emploi（就业指导中心）。"
+              ],
+              "examples": []
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 24 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L24_V01",
+              "word": "attention",
+              "speak": "attention",
+              "pos": "n.f.",
+              "zh": "注意，专心",
+              "start": 1.74,
+              "end": 2.68
+            },
+            {
+              "id": "L24_V02",
+              "word": "faire attention à...",
+              "speak": "faire attention à",
+              "pos": "",
+              "zh": "注意……，当心……",
+              "start": 3.88,
+              "end": 5.82
+            },
+            {
+              "id": "L24_V03",
+              "word": "avant",
+              "speak": "avant",
+              "pos": "prép.",
+              "zh": "在……之前",
+              "start": 6.16,
+              "end": 7.72
+            },
+            {
+              "id": "L24_V04",
+              "word": "avec",
+              "speak": "avec",
+              "pos": "prép.",
+              "zh": "[表示方式]……地",
+              "start": 8.16,
+              "end": 9.64
+            },
+            {
+              "id": "L24_V05",
+              "word": "calme",
+              "speak": "calme",
+              "pos": "adj.",
+              "zh": "平静的，安静的；冷静的，镇静的",
+              "start": 10.16,
+              "end": 12.02
+            },
+            {
+              "id": "L24_V06",
+              "word": "candidat(e)",
+              "speak": "candidat, candidate",
+              "pos": "n.",
+              "zh": "应聘者，求职者；候选人",
+              "start": 11.78,
+              "end": 14.22
+            },
+            {
+              "id": "L24_V07",
+              "word": "cheveux",
+              "speak": "cheveux",
+              "pos": "n.m.pl.",
+              "zh": "头发",
+              "start": 16.16,
+              "end": 17.96
+            },
+            {
+              "id": "L24_V08",
+              "word": "correctement",
+              "speak": "correctement",
+              "pos": "adv.",
+              "zh": "正确地；合适地；合乎礼仪地",
+              "start": 17.72,
+              "end": 19.7
+            },
+            {
+              "id": "L24_V09",
+              "word": "court(e)",
+              "speak": "court, courte",
+              "pos": "adj.",
+              "zh": "短的",
+              "start": 20.16,
+              "end": 22.92
+            },
+            {
+              "id": "L24_V10",
+              "word": "entreprise",
+              "speak": "entreprise",
+              "pos": "n.f.",
+              "zh": "企业",
+              "start": 23.98,
+              "end": 24.92
+            },
+            {
+              "id": "L24_V11",
+              "word": "exactement",
+              "speak": "exactement",
+              "pos": "adv.",
+              "zh": "准确地",
+              "start": 26.08,
+              "end": 27.02
+            },
+            {
+              "id": "L24_V12",
+              "word": "familier(ère)",
+              "speak": "familier, familière",
+              "pos": "adj.",
+              "zh": "通俗的",
+              "start": 26.78,
+              "end": 30.8
+            },
+            {
+              "id": "L24_V13",
+              "word": "idéal(e)",
+              "speak": "idéal, idéale",
+              "pos": "adj.",
+              "zh": "理想的",
+              "start": 30.56,
+              "end": 32.86
+            },
+            {
+              "id": "L24_V14",
+              "word": "imaginer",
+              "speak": "imaginer",
+              "pos": "v.t.",
+              "zh": "想象",
+              "start": 34.78,
+              "end": 36.6
+            },
+            {
+              "id": "L24_V15",
+              "word": "œil [œj] (pl. yeux [jø])",
+              "speak": "œil, yeux",
+              "pos": "n.m.",
+              "zh": "眼睛",
+              "start": 42.22,
+              "end": 43.16
+            },
+            {
+              "id": "L24_V16",
+              "word": "pendant",
+              "speak": "pendant",
+              "pos": "prép.",
+              "zh": "在……期间",
+              "start": 44.58,
+              "end": 46.7
+            },
+            {
+              "id": "L24_V17",
+              "word": "personne",
+              "speak": "personne",
+              "pos": "n.f.",
+              "zh": "人",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L24_V18",
+              "word": "peut-être",
+              "speak": "peut-être",
+              "pos": "adv.",
+              "zh": "也许",
+              "start": 46.46,
+              "end": 48.98
+            },
+            {
+              "id": "L24_V19",
+              "word": "phrase",
+              "speak": "phrase",
+              "pos": "n.f.",
+              "zh": "句子，词句，语句",
+              "start": 48.74,
+              "end": 51.06
+            },
+            {
+              "id": "L24_V20",
+              "word": "poser",
+              "speak": "poser",
+              "pos": "v.t.",
+              "zh": "提出（问题）",
+              "start": 50.82,
+              "end": 53.1
+            },
+            {
+              "id": "L24_V21",
+              "word": "présentation",
+              "speak": "présentation",
+              "pos": "n.f.",
+              "zh": "外表，仪表",
+              "start": 52.86,
+              "end": 55.5
+            },
+            {
+              "id": "L24_V22",
+              "word": "raconter",
+              "speak": "raconter",
+              "pos": "v.t.",
+              "zh": "讲述",
+              "start": 57.28,
+              "end": 59.9
+            },
+            {
+              "id": "L24_V23",
+              "word": "rechercher",
+              "speak": "rechercher",
+              "pos": "v.t.",
+              "zh": "研究，探索",
+              "start": 59.66,
+              "end": 61.5
+            },
+            {
+              "id": "L24_V24",
+              "word": "répondre(à)",
+              "speak": "répondre à",
+              "pos": "v.t.ind.",
+              "zh": "回答，答复",
+              "start": 64.82,
+              "end": 66.84
+            },
+            {
+              "id": "L24_V25",
+              "word": "rester",
+              "speak": "rester",
+              "pos": "v.i.",
+              "zh": "保持，始终处于（某种姿势、状态）",
+              "start": 66.6,
+              "end": 67.54
+            },
+            {
+              "id": "L24_V26",
+              "word": "réussir",
+              "speak": "réussir",
+              "pos": "v.t.",
+              "zh": "使成功，做成功",
+              "start": 69.84,
+              "end": 71.48
+            },
+            {
+              "id": "L24_V27",
+              "word": "utiliser",
+              "speak": "utiliser",
+              "pos": "v.t.",
+              "zh": "使用",
+              "start": 71.24,
+              "end": 72.18
+            },
+            {
+              "id": "L24_V28",
+              "word": "vendre",
+              "speak": "vendre",
+              "pos": "v.t.",
+              "zh": "销售，卖",
+              "start": 74.86,
+              "end": 76.5
+            },
+            {
+              "id": "L24_V29",
+              "word": "vie",
+              "speak": "vie",
+              "pos": "n.f.",
+              "zh": "生平",
+              "start": 76.26,
+              "end": 77.86
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 126,
+      "pdf_page": 134,
+      "label": "P.126 · 初识 / 交际 / 文化一瞥",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [
+            "082.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Qu'est-ce que c'est ? Lisez le document. Qui l'a écrit ? Pour qui ?",
+              "zh": "这是什么？ 读材料。这份材料是谁写的？为谁写的？",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Et quoi encore ? Ajoutez trois autres conseils pour réussir un entretien. → Ne fumez pas pendant l'entretien...",
+              "zh": "还有什么建议？ 再给出三条有助于面试成功的建议。",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Les erreurs (▶ 82) Écoutez le dialogue. Quels sont les conseils que la candidate ne respecte pas ?",
+              "zh": "失误之处 听对话录音。这位应聘者没有遵循哪些建议？",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Et dans votre pays ? Avec votre voisin(e), répondez aux questions suivantes. Au travail, dans votre pays...",
+              "zh": "在你们国家是什么情况？ 和邻座同学一起回答下列问题。",
+              "subitems": [
+                "1 Est-ce qu'on peut fumer ?",
+                "2 Est-ce qu'on peut dire tu au directeur ou à la directrice ?",
+                "3 Est-ce qu'il faut arriver et partir exactement à l'heure ?"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "À vous ! Choisissez un thème (Comment réussir une fête avec des amis, Comment réussir un voyage à l'étranger...). À la manière de Comment réussir un entretien, écrivez un petit guide.",
+              "zh": "到你了！ 选择一个主题（“如何成功地组织一场朋友间的派对”，“如何成功地在国外旅行”等等）。 仿照“如何在面试中取得成功？”一文，写一个小指南。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL",
+          "title_zh": "文化一瞥 · 法国劳动就业体系",
+          "audio_files": [],
+          "paragraphs": [
+            "法国的就业机制遵循自由竞争的市场法则，同时强调政府的介入和干预，这种运作方式在欧美国家中具有特殊的地位。",
+            "二战结束至二十世纪七十年代中期，法国经济高速发展，就业状况一直较为稳定，基本上不存在失业问题，达到了所谓的充分就业（le plein emploi）。但在遭遇1973年石油危机的冲击之后，法国经济开始进入低速缓慢发展阶段，八十年代后期有所回升，然而九十年代再次陷入困境，几乎处于停滞状态。此后失业（le chômage）迅速扩散，法国再也不能从中摆脱出来。面对失业人口的不断增加和各行业此起彼伏的罢工（la grève）运动，法国政府采取了多种措施，试图从多方面对就业政策加以改进。从2008年12月19日起，全国就业办事处（ANPE, Agence nationale pour l'emploi）和工商就业协会（Assédic, Association pour l'emploi dans l'industrie et le commerce）合并为一个新的行政机构：“就业指导中心”（Pôle emploi）。然而这一改革并未从根本上挽救失业危机。",
+            "法国的劳动合同有两种主要形式：不定期劳动合同CDI（le contrat à durée indéterminée，通常不标明合同的终止期限）和定期劳动合同CDD（le contrat à durée déterminée，一般标明合同的起止时间）。劳资双方签订CDI合同后，除了雇员本人自愿辞职或雇主在法律规定的范围内辞退雇员外，雇佣关系始终有效。",
+            "法国的工资（le salaire）有两类，一类是公共事业部门和国有企业就业人员的工资，其中行政事业单位的工作人员和医务人员的工资由政府直接规定，国有企业职工的工资由一个专门的部际委员会进行协调；另一类是私营企业雇员的工资，是经过集体谈判，由劳资双方"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 127,
+      "pdf_page": 135,
+      "label": "P.127 · 文化一瞥（续）/ 视频",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL (suite)",
+          "title_zh": "文化一瞥 · 法国劳动就业体系（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "共同确定的。但国家规定了各行业最低增长工资SMIC（salaire minimum interprofessionnel de croissance）。根据法国全国统计及经济研究所（INSEE）的统计数据显示，截至2012年7月1日，SMIC每小时的毛工资（le salaire brut）是9.40欧元，每月按法定工作时间35小时计算，月度毛工资总额为1 425.67 欧元，净工资（le salaire net）总额为1 118.36 欧元。在法国，无论工资多少，都应缴纳个人所得税（l'impôt sur le revenu personnel），其原则是根据收入采用高额累进制，即富者多交，贫者少交。",
+            "法国的失业保险（l'assurance chômage）是法国政府为保障失业人员基本生活而实施的一项强制性措施。相关立法几经修订，已非常完备。失业保险基金由个人、雇主和政府三方负担，另外对享受失业保险应达到的条件以及失业救济金的计算和发放都有明确规定。"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L24_p127_1.jpg",
+              "caption": "法国就业指导中心（Pôle emploi）标志"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "VIDÉO · Reportage",
+          "title_zh": "视频 · 求职",
+          "audio_files": [],
+          "paragraphs": [
+            "Reportage > La recherche d'emploi 求职",
+            "DVD-Rom ▶ AUDIO piste 42"
+          ],
+          "items": [],
+          "tips": [
+            "课文《如何在面试中取得成功？》官方中文译文已与第124页法语原文逐条对应。"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "024.mp3",
+      "label": "024 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "082.mp3",
+      "label": "082 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 24 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    },
+    {
+      "file": "Lecon 24.mp3",
+      "label": "本课课文原声",
+      "kind": "课文"
+    }
+  ],
+  "word_audio_map": {
+    "attention": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 1.74,
+      "end": 2.68,
+      "source": "vocab"
+    },
+    "faire attention à...": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 3.88,
+      "end": 5.82,
+      "source": "vocab"
+    },
+    "faire attention à": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 3.88,
+      "end": 5.82,
+      "source": "vocab"
+    },
+    "avant": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 6.16,
+      "end": 7.72,
+      "source": "vocab"
+    },
+    "avec": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 8.16,
+      "end": 9.64,
+      "source": "vocab"
+    },
+    "calme": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 10.16,
+      "end": 12.02,
+      "source": "vocab"
+    },
+    "candidat": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 11.78,
+      "end": 14.22,
+      "source": "vocab"
+    },
+    "candidate": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 11.78,
+      "end": 14.22,
+      "source": "vocab"
+    },
+    "cheveux": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 16.16,
+      "end": 17.96,
+      "source": "vocab"
+    },
+    "correctement": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 17.72,
+      "end": 19.7,
+      "source": "vocab"
+    },
+    "courte": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 20.16,
+      "end": 22.92,
+      "source": "vocab"
+    },
+    "court": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 20.16,
+      "end": 22.92,
+      "source": "vocab"
+    },
+    "entreprise": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 23.98,
+      "end": 24.92,
+      "source": "vocab"
+    },
+    "exactement": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 26.08,
+      "end": 27.02,
+      "source": "vocab"
+    },
+    "familier": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 26.78,
+      "end": 30.8,
+      "source": "vocab"
+    },
+    "familière": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 26.78,
+      "end": 30.8,
+      "source": "vocab"
+    },
+    "idéal": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 30.56,
+      "end": 32.86,
+      "source": "vocab"
+    },
+    "idéale": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 30.56,
+      "end": 32.86,
+      "source": "vocab"
+    },
+    "imaginer": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 34.78,
+      "end": 36.6,
+      "source": "vocab"
+    },
+    "œil": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 42.22,
+      "end": 43.16,
+      "source": "vocab"
+    },
+    "yeux": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 42.22,
+      "end": 43.16,
+      "source": "vocab"
+    },
+    "œil [œj]": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 42.22,
+      "end": 43.16,
+      "source": "vocab"
+    },
+    "pendant": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 44.58,
+      "end": 46.7,
+      "source": "vocab"
+    },
+    "peut-être": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 46.46,
+      "end": 48.98,
+      "source": "vocab"
+    },
+    "phrase": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 48.74,
+      "end": 51.06,
+      "source": "vocab"
+    },
+    "poser": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 50.82,
+      "end": 53.1,
+      "source": "vocab"
+    },
+    "présentation": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 52.86,
+      "end": 55.5,
+      "source": "vocab"
+    },
+    "raconter": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 57.28,
+      "end": 59.9,
+      "source": "vocab"
+    },
+    "rechercher": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 59.66,
+      "end": 61.5,
+      "source": "vocab"
+    },
+    "répondre": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 64.82,
+      "end": 66.84,
+      "source": "vocab"
+    },
+    "répondre à": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 64.82,
+      "end": 66.84,
+      "source": "vocab"
+    },
+    "rester": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 66.6,
+      "end": 67.54,
+      "source": "vocab"
+    },
+    "réussir": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 69.84,
+      "end": 71.48,
+      "source": "vocab"
+    },
+    "utiliser": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 71.24,
+      "end": 72.18,
+      "source": "vocab"
+    },
+    "vendre": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 74.86,
+      "end": 76.5,
+      "source": "vocab"
+    },
+    "vie": {
+      "track": "Lecon 24 Vocabulaire.mp3",
+      "start": 76.26,
+      "end": 77.86,
+      "source": "vocab"
+    }
+  }
+}

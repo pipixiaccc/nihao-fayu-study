@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L06",
+  "lesson_code": "Leçon 6",
+  "title_fr": "Portrait-robot",
+  "title_zh": "模拟画像",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "对话与注释 · D'accord 与 De quelle couleur ? 的语境用法及完整句式",
+      "prompt": "Dans un interrogatoire de police, un témoin décrit un suspect et le policier répond « D'accord. » puis demande « De quelle couleur ? ». Quelle explication est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« D'accord. » signifie ici que le policier a bien compris ; « De quelle couleur ? » est la forme abrégée de « Son blouson est de quelle couleur ? »",
+        "« D'accord. » demande au témoin de répéter ; la question complète est « Quel couleur a son blouson ? »",
+        "« D'accord. » sert uniquement à inviter quelqu'un ; « couleur » est masculin, donc on doit utiliser « quel ».",
+        "« D'accord. » exprime un désaccord ; « De quelle couleur ? » ne doit jamais prendre la préposition « de »."
+      ],
+      "answer": 0,
+      "explanation": "1）根据 Note 1：d'accord [dakɔʁ] 一般用于表示赞同对方的话（如 Demain, tu viens dans mon bureau, d'accord ? – D'accord.），而在本课对话警察听到目击者关于身高和发色的描述后说出 D'accord.，实际是表示“听明白了对方的话”。2）根据 Note 4：De quelle couleur ? [də kɛl kulœʁ] 是一个省略句，完整问句为 Son blouson est de quelle couleur ?（他的夹克衫是什么颜色的？）；注意 couleur [kulœʁ] 为阴性名词（n.f.），须搭配阴性疑问形容词 quelle，且句中必须带介词 de（对比 Savoir dire：Le pantalon est de quelle couleur ?）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释与词汇 · chemise / chemisier 与 lunettes 的阴阳性及单复数",
+      "prompt": "Choisissez la série où le genre, l'article et le nombre des vêtements et accessoires sont tous corrects.",
+      "prompt_zh": "",
+      "options": [
+        "un chemise (masculin) / une chemisier (féminin) / des lunettes noires (en général au pluriel)",
+        "une chemise (féminin) / une chemisier (féminin) / une lunette noire (en général au singulier)",
+        "une chemise (féminin) / un chemisier (masculin) / des lunettes noires (en général au pluriel)",
+        "une chemise (féminin) / un chemisier (masculin) / une lunette de soleil (uniquement au singulier)"
+      ],
+      "answer": 2,
+      "explanation": "1）根据 Note 2：chemise [ʃəmiz] 虽然指的是“男式衬衫”，却是阴性名词（n.f.，如 une chemise / sa chemise est verte）；而表示“（长袖）女衬衫”的 chemisier [ʃəmizje] 反而是阳性名词（n.m.，un chemisier）。2）根据 Note 3：lunettes [lynɛt]（眼镜）因为一副眼镜有两个镜片，一般固定使用阴性复数形式（如 des lunettes noires 墨镜、des lunettes de soleil 太阳镜）；单数的 lunette 常指单孔望远镜（如 la lunette de Galilée 伽利略望远镜）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "词汇与性数 · 衣物名词（pantalon / jean / chemise / chaussures / robe）与颜色形容词配合",
+      "prompt": "Choisissez la série où tous les noms de vêtements et adjectifs de couleur sont correctement accordés.",
+      "prompt_zh": "",
+      "options": [
+        "un pantalon bleue / une chemise blanc / des chaussures noires / une robe verte",
+        "un pantalon bleu / une chemise blanche / des chaussures noires / une robe verte",
+        "un jean bleu / une chemise blanches / des chaussures noirs / une robe vert",
+        "une jean bleue / une chemise blanche / un chaussure noir / une robe verte"
+      ],
+      "answer": 1,
+      "explanation": "1）pantalon [pɑ̃talɔ̃]（长裤）与 jean [dʒin]（牛仔裤）在法语中均为阳性单数名词（n.m.），修饰它们的形容词用阳性单数（un pantalon bleu [blø]、un jean bleu）；2）chemise [ʃəmiz]（男式衬衫）与 robe [ʁɔb]（连衣裙）为阴性单数名词（n.f.），形容词 blanc [blɑ̃] 变为阴性时是不规则变化 blanche [blɑ̃ʃ]（une chemise blanche），vert [vɛʁ] 变为阴性写作 verte [vɛʁt]（une robe verte）；3）chaussure [ʃosyʁ]（鞋）为阴性名词（n.f.），复数须用阴性复数形容词，写作 des chaussures noires [de ʃosyʁ nwaʁ]。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "语法 · 重读人称代词 (1) moi / toi / lui / elle / vous 的句法功能",
+      "prompt": "Parmi ces phrases utilisant des pronoms toniques, laquelle contient une erreur grammaticale ?",
+      "prompt_zh": "",
+      "options": [
+        "La chemise verte est à lui.",
+        "La fille blonde, elle, a une robe bleue.",
+        "– C'est Sophie ? – Oui, c'est elle.",
+        "Je suis étudiant, et tu ?"
+      ],
+      "answer": 3,
+      "explanation": "本课单数与尊称重读人称代词为 moi [mwa]、toi [twa]、lui [lɥi]、elle [ɛl]、vous [vu]，四大核心用法包括：1）位于介词后作宾语（La chemise verte est à lui. / Tu viens avec moi ?）；2）作主语同位语加强语气（Moi, je m'appelle Paul. / La fille blonde, elle, a une robe bleue.）；3）位于 c'est 后作表语（Oui, c'est elle.）；4）用于没有谓语的省略句中（Je suis journaliste, et vous ?）。在没有谓语的省略句中不能使用主语人称代词 tu，必须改用重读人称代词 toi，写作 Je suis étudiant, et toi ?。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "knowledge_point": "学会说与语法 · 表达所属关系（À qui est ... ?）与重读人称代词 lui",
+      "prompt": "Complétez avec le pronom tonique qui remplace Patrick : – À qui est le tee-shirt rouge ? À Patrick ? – Oui, il est à ___.",
+      "prompt_zh": "",
+      "placeholder": "例如：moi",
+      "acceptable_answers": [
+        "lui"
+      ],
+      "answer": "lui",
+      "explanation": "在《Savoir dire》表达所属关系句型 “– À qui est le tee-shirt rouge ? À Patrick ? – Oui, il est à lui.” 中，介词 à 后面必须使用重读人称代词。Patrick 为男性第三人称单数，对应的重读人称代词是 lui [lɥi]（不能使用主语代词 il）。同时注意主语代词 il 指代前文阳性单数名词 le tee-shirt rouge [lə tiʃœʁt ʁuʒ]。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 · 否定结构 ne... pas 的语序与省音规则",
+      "prompt": "Choisissez la série où toutes les phrases négatives (ne... pas) sont grammaticalement correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Je n'aime pas cette ville. / Il n'habite pas à Paris. / Ce ne sont pas mes fleurs.",
+        "Je ne aime pas cette ville. / Il n'habite pas à Paris. / Ce n'sont pas mes fleurs.",
+        "Je n'aime pas cette ville. / Il ne habite pas à Paris. / Ce ne sont pas mes fleurs.",
+        "J'aime ne pas cette ville. / Il habite n'pas à Paris. / Ce sont ne pas mes fleurs."
+      ],
+      "answer": 0,
+      "explanation": "1）基本结构为“ne + 谓语动词 + pas”，ne 与 pas 必须分别位于变位动词的两边（如 Ce ne sont pas mes fleurs. [sə nə sɔ̃ pa me flœʁ]）；2）当 ne 后面紧跟以元音或哑音 h 开头的动词时，ne 必须省音为 n'（如 Je n'aime pas cette ville. [ʒə nɛm pa]、Il n'habite pas à Paris. [il nabit pa]、Ils n'ont pas...）；3）当后面动词以辅音开头时（如 sont），ne 不可省音。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "语法 · 否定句中替代不定冠词表示“零概念”的 de",
+      "prompt": "Complétez la phrase négative : – Est-ce qu'ils ont des lunettes ? – Non, ils n'ont pas ___ lunettes.",
+      "prompt_zh": "",
+      "placeholder": "例如：des",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "explanation": "根据本课语法 2：在表示“零概念（一点儿也没有）”的否定句中，直接宾语或 il y a 后的不定冠词 un、une、des 都必须被替代为 de（如 Non, ils n'ont pas de lunettes. [il nɔ̃ pa də lynɛt]、Je n'ai pas de frère.、Il n'y a pas de table dans ma chambre.、Il ne porte pas de lunettes.）。切忌在否定句中继续保留 des。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法 · 性数配合原则（L'accord en genre et en nombre）",
+      "prompt": "Quelle phrase respecte correctement tous les accords en genre et en nombre ?",
+      "prompt_zh": "",
+      "options": [
+        "L'homme et la femme sont petites et ils ont des cheveux blond.",
+        "L'homme et la femme sont petits et elle a une robe vert.",
+        "L'homme et la femme sont petits et ils ont des chaussures noires.",
+        "L'homme et la femme sont petit et il a des cheveux blonds."
+      ],
+      "answer": 2,
+      "explanation": "法语形容词必须与所修饰或指代的名词保持阴阳性、单复数一致：1）主语包含男性和女性（L'homme et la femme）时，整体按阳性复数配合，故写作 sont petits [sɔ̃ pəti]（词尾 -s 不发音）；2）chaussure 为阴性名词（n.f.），复数须配合阴性复数形容词 noires [nwaʁ]；3）robe 为阴性单数须用 verte（une robe verte）；cheveux [ʃəvø]（头发）为阳性复数须用 blonds（des cheveux blonds）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语法与词汇 · 不规则形容词 blanc 的阴性复数配合",
+      "prompt": "Accordez l'adjectif « blanc » avec « lunettes » : La femme n'a pas de lunettes ___.",
+      "prompt_zh": "",
+      "placeholder": "例如：noires",
+      "acceptable_answers": [
+        "blanches"
+      ],
+      "answer": "blanches",
+      "explanation": "本句出自 P.44 练习 2 第 3 题：尽管否定句中 des 变为 de，名词 lunettes（眼镜）依然是阴性复数形式（n.f.pl.）。形容词 blanc [blɑ̃] 变为阴性是不规则变化 blanche [blɑ̃ʃ]，再加复数标记 -s，写作 blanches [blɑ̃ʃ]（注意词尾读出 [ʃ] 音，且 s 不发音）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "语法 · 形容词的复数形式（一般规则与 -s/-x, -eau, -al 特殊规则）",
+      "prompt": "Choisissez la série où tous les groupes nominaux sont correctement mis au pluriel.",
+      "prompt_zh": "",
+      "options": [
+        "un cheval gris → des chevaux griss / un homme heureux → des hommes heureux / un film nouveau → des films nouveaux / un drapeau national → des drapeaux nationaux",
+        "un cheval gris → des chevaux gris / un homme heureux → des hommes heureus / un film nouveau → des films nouveaux / un drapeau national → des drapeaux nationals",
+        "un cheval gris → des chevaux gris / un homme heureux → des hommes heureux / un film nouveau → des films nouveau / un drapeau national → des drapeaux nationnaux",
+        "un cheval gris → des chevaux gris / un homme heureux → des hommes heureux / un film nouveau → des films nouveaux / un drapeau national → des drapeaux nationaux"
+      ],
+      "answer": 3,
+      "explanation": "本课形容词变复数四条核心规则：1）一般形容词词尾加 -s（un tee-shirt blanc → des tee-shirts blancs、une fille blonde → des filles blondes）；2）以 -s、-x 结尾的阳性形容词单复数同形（un cheval gris → des chevaux gris [ɡʁi]、un homme heureux → des hommes heureux [øʁø]）；3）以 -eau 结尾的形容词词尾加 -x（un film nouveau → des films nouveaux [nuvo]）；4）以 -al 结尾的形容词改 -al 为 -aux（un drapeau national → des drapeaux nationaux [nasjɔno]）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "语法 · 主有形容词 (2) leur / leurs 与元音/哑音 h 前的 mon / ton / son",
+      "prompt": "Les noms « tante », « erreur » et « habitude » (h muet) sont féminins singuliers. Choisissez la série d'adjectifs possessifs tout à fait correcte (une seule tante pour eux ; plusieurs vêtements pour eux).",
+      "prompt_zh": "",
+      "options": [
+        "leurs tante / leurs vêtements / ma erreur / ta habitude",
+        "leur tante / leurs vêtements / mon erreur / ton habitude",
+        "leurs tante / leur vêtements / mon erreur / ta habitude",
+        "leur tante / notre vêtements / mon erreur / ton habitude"
+      ],
+      "answer": 1,
+      "explanation": "1）复数人称主有形容词为 notre/nos（我们的）、votre/vos（你们的/您的）、leur/leurs（他/她/它们的）；其中单数与复数形式完全取决于后面“被拥有名词”的单复数，而非所有者的数量——即使所有者是复数（“他们的”），只要被修饰的姑母只有 1 位，就用单数 leur tante [lœʁ tɑ̃t]；而衣服是复数，用 leurs vêtements [lœʁ vɛtmɑ̃]（类似地，notre/votre 接单数，nos/vos 接复数）。2）根据 Remarque：遇到以元音或哑音 h 开头的阴性单数名词（或前置形容词）时，主有形容词应改用 mon、ton、son，故写作 mon erreur [mɔ̃nɛʁœʁ]、ton habitude [tɔ̃nabityd]（须联诵读出 [n] 音）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · 询问并表达所属关系与颜色（À qui est ... ? / de quelle couleur）",
+      "prompt": "Quel groupe de dialogues est tout à fait correct pour exprimer l'appartenance et la couleur ?",
+      "prompt_zh": "",
+      "options": [
+        "– À qui est la robe bleue ? À vous ? – Non, il n'est pas à moi. / – Le pantalon est de quelle couleur ? – Il est noir.",
+        "– À qui est le pull jaune ? À Lucie ? – Oui, c'est à lui. / – La chemise est de quelle couleur ? – Elle est verte.",
+        "– À qui est le pull jaune ? À Lucie ? – Oui, c'est à elle. / – Le pantalon est de quelle couleur ? – Il est noir.",
+        "– À qui est la chemise verte ? À vous ? – Non, elle n'est pas à moi. / – Le pantalon est quelle couleur ? – Il est noir."
+      ],
+      "answer": 2,
+      "explanation": "1）根据《Savoir dire》与练习 4：询问“某物是谁的？”用 À qui est ... ? [a ki ɛ]（单数）或 À qui sont ... ? [a ki sɔ̃]（复数），回答可用 il/elle est à + 重读人称代词 或 c'est à + 重读人称代词。Lucie 为女性，须用 elle，即 Oui, c'est à elle. [wi, sɛtaɛl]（或 [sɛ a ɛl]，c'est 与 à 之间可联诵读出 [t] 音，不可用指代男性的 lui [lɥi]）；robe [ʁɔb] 为阴性单数，否定答句须用 elle（Non, elle n'est pas à moi. [a mwa]，不可用阳性 il）。2）询问颜色句型须包含介词 de，即 ... est de quelle couleur ?（如 Le pantalon est de quelle couleur ? [lə pɑ̃talɔ̃ ɛ də kɛl kulœʁ]，不可漏掉 de）；回答时颜色形容词须与主语性数配合：Il est noir. [il ɛ nwaʁ]（il 与 est 连音）、Elle est verte. [ɛl ɛ vɛʁt]（elle 与 est 连音）。高频新词发音提醒：jaune [ʒon]、pull [pyl]。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 联诵中的 [z] 音位置判断（034.mp3）",
+      "prompt": "Écoutez l'audio. Combien y a-t-il de liaisons en [z] dans cette phrase et où se trouvent-elles ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "034.mp3",
+        "start": 31.94,
+        "end": 34.6
+      },
+      "transcript": "Ils ont des sacs.",
+      "options": [
+        "0 liaison en [z] (aucune liaison entre le pronom et le verbe, ni entre l'article et le nom)",
+        "1 liaison en [z] (uniquement entre le pronom et le verbe, pas entre l'article et le nom)",
+        "1 liaison en [z] (pas entre le pronom et le verbe, uniquement entre l'article et le nom)",
+        "2 liaisons en [z] (entre le pronom et le verbe, et entre l'article et le nom)"
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “Ils ont des sacs.” [ilzɔ̃ de sak]（他们有包）。1）复数主语代词 ils 遇到以元音字母开头的动词 ont 时必须发生联诵，词末 s 浊化读出清晰的 [z] 音（ils‿ont [ilzɔ̃]，注意与不联诵的 ils sont [ilsɔ̃] 区分）；2）复数不定冠词 des 遇到以辅音字母 s 开头的名词 sacs 时不发生联诵（des sacs [de sak]），因此全句只有 1 处 [z] 音联诵。对比本板块其他例句：Ils‿ont des‿affiches. [ilzɔ̃ dezafiʃ] 与 Vous‿avez des‿étagères. [vuzave dezetaʒɛʁ] 均有 2 处 [z] 音联诵。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 课文对话棕发男子的衣着与自我纠正细节（032.mp3）",
+      "prompt": "Écoutez le dialogue. Comment est habillé l'homme brun ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "032.mp3",
+        "start": 39.95,
+        "end": 57.4
+      },
+      "transcript": "– L'homme brun, lui, il a un blouson. – De quelle couleur ? – La couleur de son blouson… noir… non, ce n'est pas noir… rouge… oui, rouge. – Autre chose ? – Oui, sa chemise est verte. – Et ses chaussures ? – Ah ! ce sont des baskets.",
+      "options": [
+        "Il porte un blouson noir, une chemise verte et des baskets.",
+        "Il porte un blouson rouge, un tee-shirt blanc et un jean bleu.",
+        "Il porte un blouson bleu, une chemise verte et des chaussures noires.",
+        "Il porte un blouson rouge, une chemise verte et des baskets."
+      ],
+      "answer": 3,
+      "explanation": "对话中目击者先用重读人称代词 lui 强调介绍棕发男子（L'homme brun, lui, il a un blouson.）。确认夹克衫颜色时，目击者先误说 noir，随即自我纠正为红色（noir… non, ce n'est pas noir… rouge… oui, rouge.），听力时切忌被首次出现的 noir 误导。随后补充他的衬衫是绿色的（Oui, sa chemise est verte. [sa ʃəmiz ɛ vɛʁt]），鞋子是运动鞋（Ah ! ce sont des baskets. [sə sɔ̃ de baskɛt]）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 模拟画像嫌疑人体貌与衣着解码（033.mp3）",
+      "prompt": "Écoutez la description de cet homme. Quelle information est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "033.mp3",
+        "start": 21.8,
+        "end": 31.48
+      },
+      "transcript": "Il est petit, blond, il n'a pas de lunettes et il porte un blouson noir. Il a un tee-shirt rouge.",
+      "options": [
+        "Il est petit et blond, il n'a pas de lunettes et il porte un blouson noir et un tee-shirt rouge.",
+        "Il est grand et brun, il porte des lunettes, un blouson noir et un tee-shirt rouge.",
+        "Il est petit et blond, il porte des lunettes noires, un blouson rouge et un tee-shirt noir.",
+        "Il est petit et brun, il n'a pas de lunettes et il porte une chemise rouge et un jean bleu."
+      ],
+      "answer": 0,
+      "explanation": "录音原文逐项解码：1）体貌：Il est petit, blond [il ɛ pəti, blɔ̃]（身材矮小，金发——注意辨析鼻化元音 blond [blɔ̃] 与 blanc [blɑ̃]）；2）眼镜：il n'a pas de lunettes [il na pa də lynɛt]（他不戴眼镜——否定结构 n'a pas de）；3）衣着：il porte un blouson noir [œ̃ bluzɔ̃ nwaʁ]（穿着黑色夹克衫），且 Il a un tee-shirt rouge [œ̃ tiʃœʁt ʁuʒ]（穿着红色T恤衫）。"
+    }
+  ]
+}

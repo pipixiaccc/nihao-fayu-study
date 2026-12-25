@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L28",
+  "lesson_code": "Leçon 28",
+  "title_fr": "Les Français en vacances",
+  "title_zh": "法国人过假期",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与调查 · P.144–145《ENQUÊTE》调查来源、数据说明及核心统计结果",
+      "prompt": "D'après l'enquête sur les vacances des Français, quelle affirmation est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Ce sondage a été réalisé par l'IFOP en mai 2007 avec une seule réponse possible par question ; plus de la moitié des Français partent à la campagne (53 %) ou à l'étranger (74 %).",
+        "Ce sondage BVA de mai 2007 pour le ministère du Tourisme autorise plusieurs réponses ; la majorité des Français restent en France (74 %) et partent en juillet ou en août (80 %), surtout à la mer (53 %), en famille (37 %) et chez des proches (34 %).",
+        "Les Français partent surtout pour les activités sportives (36 %) et culturelles (20 %) ; ils préfèrent l'hôtel (34 %) et le camping (19 %) à la famille ou aux amis (13 %).",
+        "Seuls 2 % des Français partent seuls, tandis que 24 % partent en groupe organisé, plus que les personnes qui partent en couple."
+      ],
+      "answer": 1,
+      "explanation": "逐项核对 P.144–145《ENQUÊTE》核心信息：1）**来源与说明**：`D'après un sondage BVA pour le ministère du Tourisme, mai 2007.`（BVA 为法国旅游部所作抽样调查），标明 `Chiffres donnés en pourcentages. • Plusieurs réponses sont possibles.`（因此第 1 题之和为 126、第 5 题之和为 102）；2）**6 项关键数据**：① 目的地：`à la mer 53` > `à la campagne 34` > `à la montagne 20` > `en ville 19`；② 国内/国外：`en France 74` / `à l'étranger 26`；③ 住宿：`en famille ou chez des amis 34` > `en location 19` > `en camping 17` > `à l'hôtel 13` > `en résidence secondaire 11` > `autres 6`；④ 时间：`en juillet ou en août 80` / `pendant les autres mois 20`；⑤ 目的：`pour retrouver ma famille 36` > `pour le soleil 20` > `pour la mer 17` > `pour les activités culturelles 14` > `pour les activités sportives 9` > `pour voir des amis 6`；⑥ 同伴：`en famille 37` > `à deux, en couple 24` > `seul 12` > `autres 10` > `avec des amis 9` > `en couple et avec des amis 6` > `en groupe organisé 2`。关键词 IPA：`sondage [sɔ̃daʒ]`、`pourcentage [puʁsɑ̃taʒ]`、`ministère [ministɛʁ]`、`montagne [mɔ̃taɲ]`。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "初识阅读与纠偏 · P.146《Découvrez 2 · Point de vue》对照调查结果的真假辨析",
+      "prompt": "En comparant l'article de Michel Kling « Des vacances, oui... mais alors tranquilles ! » avec les résultats du sondage, quelle analyse est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Les affirmations sur les départs en juin et juillet et sur les nuits en camping sont vraies ; seule l'idée que la majorité reste en France est fausse, car 74 % partent à l'étranger.",
+        "Les affirmations sur la mer et les vacances en famille sont fausses ; le sondage montre que les Français préfèrent la ville (53 %) et partent surtout seuls (37 %).",
+        "Les points vrais sont : la préférence pour la mer (53 %), les vacances en famille (37 %), la montagne moins choisie (20 %) et les séjours en France (74 %) ; les trois erreurs à corriger sont : ils partent en juillet ou en août (80 %, pas en juin-juillet), ils aiment la campagne (34 %, 2e choix) et le camping n'est que 3e (17 %, derrière les proches 34 % et la location 19 %).",
+        "L'idée que les Français détestent la campagne est vraie (0 %), mais dire qu'ils vont peu à la montagne est faux car la montagne arrive en tête avec 53 %."
+      ],
+      "answer": 2,
+      "explanation": "全面对照 P.146《Point de vue》原文与 P.144–145 BVA 调查完成《Découvrez 2》纠偏：1）**三处错误（Faux）与纠偏**：① 原文 `ne partez pas en juin et en juillet... les Français partent principalement pendant ces deux mois` → **Faux**，调查第 4 项为 `en juillet ou en août 80`（7 月或 8 月）；② 原文 `ils détestent la campagne` → **Faux**，调查第 1 项中 `à la campagne 34` 高居第二受欢迎目的地；③ 原文 `les Français dorment en général dans des campings...` → **Faux**，调查第 3 项中 `en camping` 仅占 17% 排第三，排前两位的是 `en famille ou chez des amis`（34%）和 `en location`（19%）；2）**四处符合（Vrai）**：去海边（53%）、和家人同行（37%）、山区相对人少（20%）、大多数留在国内（`beaucoup d'entre eux restent en France`，74%）。关键词 IPA：`principalement [pʁɛ̃sipalmɑ̃]`、`tranquille [tʁɑ̃kil]`。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 1 · P.144《Notes 1》法国民意调查史与四大权威民调机构",
+      "prompt": "Que sait-on de l'histoire des sondages d'opinion en France et des principaux instituts ?",
+      "prompt_zh": "",
+      "options": [
+        "En octobre 1938, le sociologue Jean Stoetzel réalise le premier sondage en France et fonde l'IFOP en décembre 1938 ; parmi les autres instituts connus figurent BVA, Harris interactive et IPSOS.",
+        "Les sondages apparaissent en France en 1948, quand le ministère du Tourisme fonde BVA, tandis que l'IFOP est créé seulement en 2007.",
+        "En 1938, Jean Stoetzel réalise le premier sondage sur les vacances à la mer et crée la même année l'institut IPSOS.",
+        "IFOP signifie « Institut d'études de marché et d'opinion » et BVA signifie « Institut français de l'opinion publique »."
+      ],
+      "answer": 0,
+      "explanation": "核对 P.144 Notes 1 全部文化知识要点：1）**历史起点**：二战前夕的 **1938 年 10 月**，法国社会学家让·施特策尔（Jean Stoetzel）就法国民众是否支持政府支援波兰反击德国侵略发起调查，成为法国首次民意调查；同年 **12 月**创立法国第一家专业民调机构 **IFOP**；2）**四大权威机构全称对照**：**IFOP** = `Institut français de l'opinion publique`（法国民意测验所）；**BVA** = `Institut d'études de marché et d'opinion`（法国市场与民意研究所）；**Harris interactive**（哈里斯互动）；**IPSOS**（益普索市场研究集团）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "注释 2 · P.144《Notes 2》过去分词作形容词的性数一致（donné → données）",
+      "prompt": "Accordez le participe passé employé comme adjectif : À partir des réponses ___, faites le portrait de votre voisin(e). (donner)",
+      "prompt_zh": "",
+      "placeholder": "例如：donnés",
+      "acceptable_answers": [
+        "données"
+      ],
+      "answer": "données",
+      "explanation": "本句源自 P.146 交际 4 原句：`À partir des réponses données, faites le portrait de votre voisin(e) à l'écrit.`。根据 P.144 Note 2 对 `Chiffres donnés en pourcentages.` 的讲解：`donné` 是动词 `donner` [dɔne] 的过去分词，在这里视为形容词（“给出的”），必须与所修饰名词保持性、数一致——修饰阳性复数 `chiffres` [ʃifʁ] 时写作 `donnés`，而修饰阴性复数 `réponses` [ʁepɔ̃s] 时须加阴性 `-e` 和复数 `-s`，写作 **`données`**。发音提醒：`donné / donnés / donnée / données` 四形同音，均读作 `[dɔne]`。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "注释 2 与介词搭配 · P.144《Notes 2》介词 en 无冠词铁律及本课地点、住宿与时间介词",
+      "prompt": "Choisissez la série d'expressions toutes grammaticalement correctes (prépositions et articles).",
+      "prompt_zh": "",
+      "options": [
+        "en la ville / à la campagne / en des pourcentages / en août",
+        "en ville / à la campagne / en une location / à le hôtel",
+        "en ville / à la mer / en famille / à étranger / pendant autres mois",
+        "en ville / à la campagne / en location / en pourcentages / en août / à l'hôtel / à l'étranger"
+      ],
+      "answer": 3,
+      "explanation": "全面掌握 P.144 Note 2 与《Enquête》1–4 介词对比铁律：1）**介词 `en` [ɑ̃] 的“无冠词”法则**：无论是单数还是复数，`en` 后接名词**一律不带任何冠词**——表方式/形式：`en pourcentages` [ɑ̃ puʁsɑ̃taʒ]（绝不可作 `*en des pourcentages`）、`en location` [ɑ̃ lɔkasjɔ̃]（不可作 `*en une location`）、`en camping`、`en résidence secondaire`；表地点：`en ville` [ɑ̃ vil]（“在城里”固定用 `en`，不可作 `*en la ville`）、`en France`；表状态/同伴：`en vacances`、`en famille`、`en couple`、`en groupe organisé`；表月份：`en juillet`、`en août` [ɑ̃nut]（须联诵 `[n]`）；2）**对比必须带定冠词的介词短语**：`à la mer`、`à la campagne`、`à la montagne`、`à l'hôtel` [a lotɛl]（必须省音，不可作 `*à le hôtel`）、`à l'étranger` [a letʁɑ̃ʒe]（不可省去 `l'` 作 `*à étranger`）以及 `pendant les autres mois`（不可省去定冠词 `les`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "注释 2 与词汇 · 介词 en 表示方式/形式（en location，不带冠词）",
+      "prompt": "Complétez avec la préposition qui convient (sans article) : Dans ce sondage, 19 % des Français dorment ___ location pendant les vacances.",
+      "prompt_zh": "",
+      "placeholder": "例如：à",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "explanation": "本题对应 P.144 调查第 3 项：`en location 19`（租房，19%）。根据 P.144 Note 2 与词汇表：`en` [ɑ̃] 可表示“以……（方式、形式）”，如 `en location` [ɑ̃ lɔkasjɔ̃]（租房）、`en camping` [ɑ̃ kɑ̃piŋ]（露营，对比课文中带不定冠词的 `dans des campings`）、`en résidence secondaire` [ɑ̃ ʁezidɑ̃s səɡɔ̃dɛʁ]（在第二居所）以及 `en pourcentages`（以百分比率），共同特征是宾语名词前不加冠词。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "初识 1 · P.146《Découvrez 1 · Quelles sont les questions ?》反推问卷问题与疑问句构造",
+      "prompt": "Quelle série propose des questions grammaticalement correctes et adaptées aux thèmes de l'enquête (lieu, pays, logement, période, raison, compagnons) ?",
+      "prompt_zh": "",
+      "options": [
+        "1. Où allez-vous en vacances ? / 4. Où partez-vous en vacances ? / 5. Combien partez-vous en vacances ? / 6. Qui avec partez-vous en vacances ?",
+        "1. Où allez-vous en vacances ? / 2. Passez-vous vos vacances en France ou à l'étranger ? / 3. Où dormez-vous pendant les vacances ? / 4. Quand partez-vous en vacances ? / 5. Pourquoi partez-vous en vacances ? / 6. Avec qui partez-vous en vacances ?",
+        "2. Passez-vous vos vacances en France ou à étranger ? / 3. À qui dormez-vous pendant les vacances ? / 4. Quand est-ce que partez-vous en vacances ? / 6. Avec qui vous partez-vous en vacances ?",
+        "1. Quand allez-vous à la mer ? / 4. Pourquoi partez-vous en août ? / 5. Où retrouvez-vous votre famille ? / 6. Est-ce que vous partez seul ou à quel mois ?"
+      ],
+      "answer": 1,
+      "explanation": "逐一对应 P.144–145 调查 1–6 项的疑问句结构：1）**第 1 项（海滨/乡间/山区/城市）**问地点：`Où allez-vous / passez-vous vos vacances ?`；2）**第 2 项（国内/国外）**选择一般疑问句：`Passez-vous vos vacances en France ou à l'étranger ?`（注意 `à l'étranger` 不可省 `l'`）；3）**第 3 项（亲友家/租房/露营/酒店）**问住宿地点：`Où dormez-vous pendant les vacances ?`（不可用 `*À qui`）；4）**第 4 项（7 月或 8 月/其他月份）**问时间：`Quand [kɑ̃] partez-vous en vacances ?`（注意使用了 `est-ce que` 后不可再主谓倒装，排除 `*Quand est-ce que partez-vous`）；5）**第 5 项（为了团聚/阳光/文化体育活动）**问原因：`Pourquoi [puʁkwa] partez-vous en vacances ?`；6）**第 6 项（和家人/伴侣/独自/和朋友）**问同伴：`Avec qui [avɛk ki] partez-vous en vacances ?`（介词 `avec` 必须置于疑问代词 `qui` 之前，不可说 `*Qui avec` 也不可重复主语 `*vous partez-vous`）。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "动词变位 · 本课核心第三组动词 partir、dormir 与 voir 现在时及命令式运用",
+      "prompt": "Choisissez la série où toutes les formes des verbes « partir », « dormir » et « voir » (présent et impératif) sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Les Français partent principalement en juillet ou en août. / Beaucoup d'entre eux dorment à l'hôtel ou en camping. / Vous voulez être tranquille ? Alors, ne partez pas en juillet et dormez à la montagne ! / En vacances, nous voyons souvent nos amis.",
+        "Les Français part principalement en juillet ou en août. / Beaucoup d'entre eux dort à l'hôtel. / Ne part-pas en juillet ! / En vacances, nous voions souvent nos amis.",
+        "Les Français pars en août. / Ils dormissent dans des campings. / Vous dormez-pas à l'hôtel ! / En vacances, nous voirons nos amis.",
+        "Les Français partent en août, mais Paul partent en mai. / Mes amis dormes chez des amis. / Ne partez-vous pas en juillet ! (à l'impératif) / Vous voiez vos amis ?"
+      ],
+      "answer": 0,
+      "explanation": "全面复习并巩固本课落地的三大第三组动词变位规则：1）**`partir` [paʁtiʁ]**：单数词干去掉 `t`（`je pars, tu pars, il/elle part [paʁ]`），复数恢复 `t`（`nous partons, vous partez, ils/elles partent [paʁt]`），第三人称复数清晰读出 `[t]`；否定命令式不用连字符且不带主语（`ne partez pas [nə paʁte pa]`）；2）**`dormir` [dɔʁmiʁ]**：单数词干去掉 `m`（`je dors, tu dors, il/elle dort [dɔʁ]`），复数恢复 `m`（`nous dormons, vous dormez, ils/elles dorment [dɔʁm]`）；主语 `Beaucoup d'entre eux` 为复数概念，须用 `dorment`；3）**`voir` [vwaʁ]**：直陈式现在时为 `je vois, tu vois, il/elle voit [vwa], nous voyons [vwajɔ̃], vous voyez [vwaje], ils/elles voient [vwa]`（在 `nous / vous` 人称中词干由 `i` 变为 **`y`**，切勿误写 `*voions / *voiez / *voirons`）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "词汇与词法 · P.145《Vocabulaire》不定形容词 plusieurs、名词阴阳性与形容词配合",
+      "prompt": "Choisissez la série où l'emploi de « plusieurs », le genre des noms et l'accord des adjectifs sont tous corrects.",
+      "prompt_zh": "",
+      "options": [
+        "Plusieures réponses sont possibles. / un chiffre exact / une couple sympathique / une ministère du Tourisme",
+        "Plusieurs de réponses sont possibles. / une sondage BVA / une résidence secondaire / un point de vue intéressant",
+        "Plusieurs réponses sont possibles. / un chiffre et un pourcentage / un couple et un groupe organisé / une résidence secondaire / un point de vue pratique",
+        "Plusieurs réponse est possible. / une pourcentage élevé / une résultat clair / un montagne calme / une visite organisé"
+      ],
+      "answer": 2,
+      "explanation": "逐条落实 P.145《Vocabulaire》四大高频词汇语法点：1）**`plusieurs` [plyzjœʁ]（`adj.indéf.` 几个，好几个）**：① **无阴阳性词形变化**（绝不加 `-e` 写作 `*plusieures`）；② 本身恒为复数，后**直接接复数名词**，绝不加介词 `de`（`Plusieurs réponses sont possibles.`、`plusieurs‿amis [plyzjœʁz‿ami]`，不可作 `*plusieurs de réponses` 或接单数）；2）**易错阳性名词（以 `-e` 结尾仍为 `n.m.`）**：`un chiffre` [ʃifʁ]（数字）、`un couple` [kupl]（夫妇/情侣）、`un ministère` [ministɛʁ]（部委）、`un pourcentage` [puʁsɑ̃taʒ]（百分比）、`un sondage` [sɔ̃daʒ]（民意调查）、`un résultat` [ʁezylta]（结果，末 `t` 静音）、`un point de vue` [pwɛ̃ də vy]（观点，核心词 `point` 为阳性）；3）**阴性名词（`n.f.`）**：`une montagne` [mɔ̃taɲ]（山）、`une réponse` [ʁepɔ̃s]（回答/答案）、`une résidence` [ʁezidɑ̃s]（住所，元音间单 `s` 发 `[z]`）；4）**形容词配合与特殊读音**：`secondaire` [səɡɔ̃dɛʁ]（注意字母 `c` 在此发浊音 **`[ɡ]`**，以 `-e` 结尾男女同形）、`pratique` [pʁatik]（男女同形）、`organisé(e)` [ɔʁɡanize]。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "词汇与词法 · P.145 形容词 culturel 的阴性复数变化（culturel → culturelles）",
+      "prompt": "Accordez l'adjectif entre parenthèses : 14 % des Français partent en vacances pour les activités ___. (culturel)",
+      "prompt_zh": "",
+      "placeholder": "例如：sportives",
+      "acceptable_answers": [
+        "culturelles"
+      ],
+      "answer": "culturelles",
+      "explanation": "本句出自 P.145 调查第 5 项：`pour les activités culturelles 14` [puʁ lez‿aktivite kyltyʁɛl]。核心规则：1）名词 `activité` [aktivite] 为阴性（第 25 课已学），此处 `les activités` 为阴性复数；2）以 `-el` 结尾的形容词 `culturel` 变为阴性时须**双写词尾字母 `l` 再加 `-e`**（`culturelle`），再加复数 `-s` 写作 **`culturelles`**（切勿漏写一个 `l` 作 `*cultureles`）。发音提醒：`culturel / culturelle / culturelles` 读音相同，均读作 `[kyltyʁɛl]`（注意首个字母 `u` 发圆唇前元音 `[y]`）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "交际与词义 · P.146《Communiquez 3–5》回答理由、第三人称画像及高频动词/形容词语义辨析",
+      "prompt": "Choisissez la proposition où les phrases sur les vacances et les définitions de vocabulaire sont toutes exactes.",
+      "prompt_zh": "",
+      "options": [
+        "En général, je vais à la mer parce que j'adore se baigner. / Il part en vacances pour retrouver ma famille (sa propre famille). / « rencontrer » signifie retrouver sa famille et « pratique » signifie cher.",
+        "Je préfère la montagne parce que de il n'y a pas trop de monde. / Elle va en vacances seule, et elle dort dans un camping parce qu'elle trouve ça pratiquer. / « point de vue » est un nom féminin (une point de vue).",
+        "Je pars en juillet parce que j'aime me baigner et j'adore à voir des amis. / Marie part seul à l'étranger. / « retrouver » signifie rencontrer un inconnu et « principalement » signifie rarement.",
+        "En général, je vais en vacances à la mer parce que j'adore me baigner. / Elle part seule en France pour retrouver sa famille ou pour voir des amis, et elle trouve le camping pratique. / « retrouver » signifie revoir des proches, « rencontrer » signifie faire la connaissance de ou croiser, et « pratique » signifie commode."
+      ],
+      "answer": 3,
+      "explanation": "全面核对 P.146《Communiquez 3–5》交际产出要点与 P.145 词汇辨析：1）**自反代词与主语人称一致**：第一人称 `je` 说明喜欢游泳时，不定式 `se baigner` 的自反代词必须改为 **`me`**（`j'adore me baigner`），不可保留 `*se`；`adorer + 动词不定式` 直接连接，不可加 `à`；2）**第三人称画像（Portrait）联动转换**：主语为 `Elle` 时，形容词 **`seule`** [sœl] 须配合阴性，主有形容词须由 `ma famille` 转为 **`sa famille`**；`trouver + 名词/ça + 形容词` 中必须使用形容词 `pratique` [pʁatik]（不可误作动词 `*pratiquer`）；`parce que` 后直接跟从句，绝不加 `de`；3）**三组高频动词精准区分**：① `retrouver` [ʁətʁuve] 强调“找回；与熟人/家人再次相见团聚”（`pour retrouver sa famille`）；② `rencontrer` [ʁɑ̃kɔ̃tʁe] 强调“碰见、遇见、结识”（`rencontrer trop de Français`）；③ `voir` [vwaʁ] 在本课专义为“看望”（`pour voir des amis`）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "文化一瞥与视频 · P.147《Aperçu culturel · 法国的名胜古迹》核心数据、古迹与四季风光",
+      "prompt": "Quelle affirmation sur le tourisme, les monuments et les paysages de France aux quatre saisons est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "En 2007, la France a accueilli 82 millions de touristes (INSEE) et compte plus de 30 sites classés à l'UNESCO ; à Paris se trouvent plus de 70 musées, la tour Eiffel (324 m, première tour métallique), le Louvre (La Joconde, la Vénus de Milo, la Victoire) et Versailles (Louis XIV) ; en province, on visite la vallée de la Loire, Marseille (Vieux-Port, château d'If), Avignon et le mont Saint-Michel ; au printemps Giverny (Monet), en été la Côte d'Azur, en automne Fontainebleau et en hiver le ski dans les Alpes.",
+        "En 2007, la France a accueilli 32 millions de touristes ; la tour Eiffel est la première tour en bois et pierre ; le château de Versailles se trouve près de Marseille, construit par Louis XVI, et abrite La Joconde.",
+        "La France compte 5 sites classés à l'UNESCO ; Marseille est célèbre pour le Palais des papes et le pont d'Avignon, tandis qu'Avignon est connue pour le mont Saint-Michel et le château d'If.",
+        "Au printemps, on recommande les Alpes pour voir les nénuphars, en été le ski dans la forêt de Fontainebleau, et le reportage vidéo présente la Normandie."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.147《文化一瞥 · 法国的名胜古迹》与《VIDÉO》板块要点：1）**数据与遗产**：INSEE 调查报告显示 **2007 年赴法游客达 8 200 万人次**；**30 多处**风景名胜被 **UNESCO** 列为世界文化与自然遗产（`patrimoine culturel et naturel`）；2）**巴黎（70 多所博物馆）**：`la Tour Eiffel`（高 **324 米**，世界第一座钢铁结构高塔）、`le musée du Louvre`（世界三宝：`La Joconde`《蒙娜丽莎》、`la Vénus de Milo`《维纳斯》、`La Victoire`《胜利女神》）、`le château de Versailles`（巴黎近郊，“太阳王”路易十四 `Louis XIV, le Roi Soleil` 下令兴建）、巴黎圣母院、凯旋门、歌剧院、协和广场、香榭丽舍大街；3）**外省名胜**：卢瓦尔河谷（`la vallée de la Loire`）城堡群、马赛（老港 `le Vieux-Port`、圣母大教堂、伊夫堡 `le château d'If`）、里昂老城区、斯特拉斯堡大教堂、阿维尼翁（教皇宫与断桥）、配图景观**圣米歇尔山**（`Le mont Saint-Michel`）；4）**四季风光**：春·诺曼底吉维尼莫奈故居（`la maison de Monet à Giverny`）；夏·蓝色海岸（`la Côte d'Azur`）与地中海（`la Méditerranée`）；秋·枫丹白露（`Fontainebleau`）森林；冬·阿尔卑斯山（`les Alpes`）滑雪；5）**VIDÉO**：`Reportage > La région Languedoc-Roussillon`（朗格多克-鲁西永大区）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 词汇表原声《août》读音规则与月份介词搭配（Lecon 28 Vocabulaire.mp3）",
+      "prompt": "Écoutez le mot. Quelle information sur son orthographe, son genre et sa prononciation est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 28 Vocabulaire.mp3",
+        "start": 1.45,
+        "end": 3.1
+      },
+      "transcript": "août",
+      "options": [
+        "« autre » : les lettres « au » se prononcent [o] et la fin du mot ne se prononce pas.",
+        "« août » : c'est un nom féminin, « aou » se prononce [au] et le « t » final ne se prononce jamais.",
+        "« août » : c'est un nom masculin, « aoû » se prononce [u], le « t » final peut se prononcer [ut] et on dit « en août » avec liaison.",
+        "« Août » : les noms de mois prennent toujours une majuscule et s'utilisent avec la préposition « à »."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “`août`”（八月），本段原声清晰读作 **`[ut]`**。三大核心考点：1）**特殊拼读**：法语词汇表特别注音为 `août [u(t)]`——字母组合 `aou`（带长音符 `û`）整体发单元音 **`[u]`**（绝对不读成 `*[au]` 或 `*[o]`），而词末辅音 `t` 既可不发音读 `[u]`、也可清晰读出 `[ut]`（尤其在现代法国口语与本课录音中常读 `[ut]`）；2）**词性与大小写**：法语所有月份名称（如本课 `mai [mɛ]` 五月、`juillet [ʒɥijɛ]` 七月、`août [u(t)]` 八月）均为**阳性名词（`n.m.`）且句中首字母小写**；3）**介词搭配与联诵**：表示“在几月”固定用介词 `en`（不加冠词），遇元音开头的 `août` 须强制联诵 `[n]`，读作 `en‿août [ɑ̃nut]` 或 `[ɑ̃nu]`。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 词汇表原声《sportif, sportive》形容词阴阳性词尾清浊交替（Lecon 28 Vocabulaire.mp3）",
+      "prompt": "Écoutez les deux adjectifs. Quelle règle d'orthographe et de prononciation est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 28 Vocabulaire.mp3",
+        "start": 50.95,
+        "end": 53.85
+      },
+      "transcript": "sportif, sportive",
+      "options": [
+        "« sportif / sportife » : le « f » final est muet au masculin et on ajoute simplement « -e » au féminin.",
+        "« sportif / sportive » : les adjectifs en « -if » changent en « -ive » au féminin, passant du son [f] au masculin au son [v] au féminin.",
+        "« sportif / sportive » : le masculin et le féminin ont exactement la même prononciation avec le son [f] à la fin.",
+        "« culturel / culturelle » : on double le « l » au féminin et la prononciation reste identique au masculin et au féminin."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “`sportif, sportive`” **`[spɔʁtif, spɔʁtiv]`**（有关体育的，运动的）。核心构词与辨音规律：1）以 `-if` 结尾的形容词变为阴性时，**词尾 `-f` 必须改为 `-ve`**（绝不直接加 `-e` 写作 `*sportife`）；2）**清浊辅音交替**：阳性 `sportif` 词末字母 `f` 必须清晰发出清唇齿擦音 **`[f]`**（`[spɔʁtif]`），而阴性 `sportive` 中的 `v` 则发出相应的浊唇齿擦音 **`[v]`**（`[spɔʁtiv]`），这是听力辨别阴阳性修饰对象的重要语音信号；3）搭配 P.145 调查表：`activité` 为阴性名词，故复数写作 `les activités sportives [lez‿aktivite spɔʁtiv]`。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 词汇表原声《tranquille》特殊拼读例外（qu=[k] 与 -ill-=[il]）（Lecon 28 Vocabulaire.mp3）",
+      "prompt": "Écoutez l'adjectif. Quelle information sur sa forme et sa prononciation est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 28 Vocabulaire.mp3",
+        "start": 54.6,
+        "end": 56.1
+      },
+      "transcript": "tranquille",
+      "options": [
+        "« tranquille » : « -ill- » se prononce [j] comme dans « famille » et le féminin s'écrit « tranquilleuse ».",
+        "« tranquille » : « qu » se prononce [kw] et le masculin singulier s'écrit « tranquil ».",
+        "« pratique » : le « e » final se prononce et l'adjectif s'utilise uniquement au masculin singulier.",
+        "« tranquille » : l'adjectif a la même forme au masculin et au féminin, « qu » se prononce [k] et « -ill- » se prononce [il] comme dans « ville »."
+      ],
+      "answer": 3,
+      "explanation": "录音原文为 “`tranquille`” **`[tʁɑ̃kil]`**（安静的）。三大高频考点：1）**`-ill-` 著名读音例外**：法语中元音后（或词中）的 `-ill-` 通常读半元音 `[j]`（如 `famille [famij]`、`juillet [ʒɥijɛ]`），但 **`tranquille [tʁɑ̃kil]`** 与已学的 `ville [vil]`、`mille [mil]` 一样属于**核心例外词**，其中 `-ill-` 必须清晰发边音 **`[il]`**（切勿错读成 `*[tʁɑ̃kij]`）；2）**`qu` 读音**：`qu` 在此读纯清塞音 **`[k]`**（不可受英语 tranquil 影响误读成 `*[kw]`）；3）**词形规律**：本身以不发音的 `-e` 结尾，单数男女同形（`Vous aimez être tranquille en vacances ?` / `une maison tranquille`），复数加 `-s` 写作 `tranquilles`（读音不变）。顺带对照本课词汇表另一读音例外：`secondaire [səɡɔ̃dɛʁ]` 中字母 `c` 发浊音 **`[ɡ]`**。"
+    }
+  ]
+}

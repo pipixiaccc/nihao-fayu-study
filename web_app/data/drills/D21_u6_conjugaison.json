@@ -1,0 +1,342 @@
+{
+  "id": "D21_u6_conjugaison",
+  "order": 21,
+  "category": "grammar",
+  "unit": "Unité 6",
+  "title": "动词变位闪击营 · 情态三巨头 / 认知赠送 / 词尾规则与最近将来时",
+  "subtitle": "专治 pouvoir / vouloir / savoir / dire / connaître / offrir / vendre / réussir 变位",
+  "description": "打乱六大人称与语式，在 Unité 6 公共场所禁令、求职招聘、选礼退休与职场面试短句中高频盲填 pouvoir、vouloir（含礼貌条件式 voudrais）、savoir、dire、falloir（il faut）、最近将来时、connaître、offrir、vendre、réussir 与命令式 faire（faites），提交后可一键听标准发音与联诵。",
+  "lesson_ids": [
+    "L21",
+    "L22",
+    "L23",
+    "L24"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "动词变位 · pouvoir (je，词尾 -x)",
+      "prompt": "Où est-ce que je ___ téléphoner à mon médecin ?",
+      "prompt_zh": "请用动词 pouvoir（能，可以）配合主语 je 的直陈式现在时填空",
+      "placeholder": "输入 pouvoir 的 je 变位",
+      "acceptable_answers": [
+        "peux"
+      ],
+      "answer": "peux",
+      "speak_text": "Où est-ce que je peux téléphoner à mon médecin ?",
+      "explanation": "第三组不规则动词 pouvoir [puvwaʁ] 配合 je 在直陈式现在时中变位为 peux [pø]（词尾为不发音的 -x，切勿误写为 *peus 或 *peut）。全人称速记：je peux, tu peux, il/elle/on peut, nous pouvons, vous pouvez, ils/elles peuvent。语音提醒：téléphoner à [telefɔne a]；médecin 读作 [medsɛ̃]。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "动词变位 · pouvoir (nous，恢复词干 pouv-)",
+      "prompt": "À l'arrivée à l'aéroport, nous ___ prendre un taxi.",
+      "prompt_zh": "请用动词 pouvoir 配合主语 nous 的直陈式现在时填空（注意词干恢复为 pouv-）",
+      "placeholder": "输入 pouvoir 的 nous 变位",
+      "acceptable_answers": [
+        "pouvons"
+      ],
+      "answer": "pouvons",
+      "speak_text": "À l'arrivée à l'aéroport, nous pouvons prendre un taxi.",
+      "explanation": "pouvoir 在第一、二人称复数时词干由 peu- 恢复为 pouv-：nous pouvons [nu puvɔ̃]、vous pouvez [vu puve]（切忌误拼为 *peuvons）。语音提醒：l'arrivée [laʁive] 与 l'aéroport [laeʁɔpɔʁ] 均须省音。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "动词变位 · pouvoir (ils/elles，词干 peuv- 与词尾读出 [v])",
+      "prompt": "Les clients ne ___ pas entrer avec un chien dans l'hôtel.",
+      "prompt_zh": "请用动词 pouvoir 配合复数主语 les clients（ils）的直陈式现在时填空（注意词干元音变化）",
+      "placeholder": "输入 pouvoir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "peuvent"
+      ],
+      "answer": "peuvent",
+      "speak_text": "Les clients ne peuvent pas entrer avec un chien dans l'hôtel.",
+      "explanation": "pouvoir 第三人称复数 ils / elles 使用词干 peuv- 并加不发音词尾 -ent，写作 peuvent [pœv]（切勿受 nous pouvons 影响误写 *pouvent）。听力辨音关键：单数 il peut 收尾在闭元音 [ø]（[il pø]），而复数 ils peuvent 元音开化为 [œ] 并清晰读出词尾浊擦音 [v]（[il pœv]）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "动词变位 · vouloir (tu，词尾 -x)",
+      "prompt": "Est-ce que tu ___ travailler le week-end avec des clients étrangers ?",
+      "prompt_zh": "请用动词 vouloir（想要，愿意）配合主语 tu 的直陈式现在时填空（注意词尾字母 x）",
+      "placeholder": "输入 vouloir 的 tu 变位",
+      "acceptable_answers": [
+        "veux"
+      ],
+      "answer": "veux",
+      "speak_text": "Est-ce que tu veux travailler le week-end avec des clients étrangers ?",
+      "explanation": "第三组不规则动词 vouloir [vulwaʁ] 单数第一、二人称词尾均为不发音的 -x：je veux [vø]、tu veux [vø]（第三人称单数则为 il/elle veut，词尾 -t）。注意 vouloir 后直接接动词原形 travailler，不加介词 de 或 à。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "动词变位 · vouloir (ils/elles，词干 veul- 与词尾读出 [l])",
+      "prompt": "Mes collègues ___ réserver une table sur la terrasse ce soir.",
+      "prompt_zh": "请用动词 vouloir（想要）配合复数主语 mes collègues（ils）的直陈式现在时填空（注意词干元音变化）",
+      "placeholder": "输入 vouloir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "veulent"
+      ],
+      "answer": "veulent",
+      "speak_text": "Mes collègues veulent réserver une table sur la terrasse ce soir.",
+      "explanation": "vouloir 第三人称复数 ils / elles 词干由 voul- 变为 veul-，写作 veulent [vœl]（全人称：je veux, tu veux, il/elle veut, nous voulons, vous voulez, ils/elles veulent）。听辨要点：单数 il veut [il vø] 末尾停在元音，而复数 ils veulent [il vœl] 清晰读出边音 [l]。另注意 réserver [ʁezɛʁve] 元音间单 s 读浊音 [z]。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "礼貌请求 · vouloir 条件式现在时 (je voudrais)",
+      "prompt": "Bonjour, madame. Je ___ avoir les horaires des trains pour Nice.",
+      "prompt_zh": "请用动词 vouloir 的礼貌婉转形式（条件式现在时配合 je）填空，表达“我想要……”（注意词尾 -s）",
+      "placeholder": "输入 voudrais",
+      "acceptable_answers": [
+        "voudrais"
+      ],
+      "answer": "voudrais",
+      "speak_text": "Bonjour, madame. Je voudrais avoir les horaires des trains pour Nice.",
+      "explanation": "根据 Leçon 22 语法 1《请注意》，表达婉转客气的请求时，可借助 vouloir 的条件式现在时变位 je voudrais [ʒə vudʁɛ]（词尾 -s 不发音），后直接接名词或动词不定式原形（不加 de 或 à）。语音提醒：les‿horaires 中的 h 为哑音 h，必须强制联诵读作 [lez‿ɔʁɛʁ]。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "动词变位 · savoir (il/elle，词尾 -t)",
+      "prompt": "Mon fils ___ déjà nager et parler un peu italien.",
+      "prompt_zh": "请用动词 savoir（会，知道）配合主语 mon fils（il）的直陈式现在时填空",
+      "placeholder": "输入 savoir 的 il/elle 变位",
+      "acceptable_answers": [
+        "sait"
+      ],
+      "answer": "sait",
+      "speak_text": "Mon fils sait déjà nager et parler un peu italien.",
+      "explanation": "不规则动词 savoir [savwaʁ] 表示后天学得的技能（savoir + 动词不定式），全人称直陈式现在时为：je sais, tu sais, il/elle sait, nous savons, vous savez, ils/elles savent。配合 mon fils（il）须填 sait [sɛ]（词末 t 不发音）。语音提醒：fils 读作 [fis]（字母 l 不发音、末 s 必发 [s]），déjà 须带重音 é 与 à。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "动词变位 · savoir (ils/elles，词尾读出 [v])",
+      "prompt": "Ces réceptionnistes ___ parler anglais et espagnol avec les clients.",
+      "prompt_zh": "请用动词 savoir 配合复数主语 ces réceptionnistes（ils/elles）的直陈式现在时填空",
+      "placeholder": "输入 savoir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "savent"
+      ],
+      "answer": "savent",
+      "speak_text": "Ces réceptionnistes savent parler anglais et espagnol avec les clients.",
+      "explanation": "savoir 第三人称复数 ils / elles 变位为 savent [sav]（清晰读出词尾 [v]，以此在听力中区别于单数 il sait [il sɛ]）。语音提醒：réceptionnistes [ʁesɛpsjɔnist] 中 -tionn- 因双写 n 去鼻化读 [sjɔn]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "动词变位 · dire (vous，特殊词尾 -tes)",
+      "prompt": "Vous ___ bonjour au directeur tous les matins à l'agence ?",
+      "prompt_zh": "请用第 22 课变位原声重点动词 dire（说）配合主语 vous 的直陈式现在时填空（注意特殊词尾）",
+      "placeholder": "输入 dire 的 vous 变位",
+      "acceptable_answers": [
+        "dites"
+      ],
+      "answer": "dites",
+      "speak_text": "Vous dites bonjour au directeur tous les matins à l'agence ?",
+      "explanation": "第 22 课变位原声重点不规则动词 dire [diʁ]（说）在第二人称复数 vous 中属于特殊 -tes 变位（与 vous êtes、vous faites 并列三大特殊词尾），必须写作 vous dites [vu dit]（绝不可按 nous disons 类推误写为 *disez！）。全人称：je dis, tu dis, il/elle dit, nous disons, vous dites, ils/elles disent。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "无人称动词 · falloir (il faut + 名词)",
+      "prompt": "Pour ce travail à l'hôtel, il ___ deux années d'expérience.",
+      "prompt_zh": "请用无人称动词 falloir（需要，必须）的直陈式现在时填空（1 个词）",
+      "placeholder": "输入 il 后的动词变位",
+      "acceptable_answers": [
+        "faut"
+      ],
+      "answer": "faut",
+      "speak_text": "Pour ce travail à l'hôtel, il faut deux années d'expérience.",
+      "explanation": "无人称动词 falloir [falwaʁ] 只有单数第三人称变位 il faut [il fo]（词末 t 不发音），后可接名词词组或动词不定式。注意语音：deux‿années 必须联诵读作 [døz‿ane]，expérience 读作 [ɛkspeʁjɑ̃s]（ex- 后接辅音读 [ɛks]）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "最近将来时 · aller (ils/elles) + 动词不定式",
+      "prompt": "Dans deux semaines, mes parents ___ visiter Nice et la promenade des Anglais.",
+      "prompt_zh": "请用助动词 aller 的直陈式现在时填空，配合后面动词原形构成最近将来时（futur proche）",
+      "placeholder": "输入 aller 的 ils 变位",
+      "acceptable_answers": [
+        "vont"
+      ],
+      "answer": "vont",
+      "speak_text": "Dans deux semaines, mes parents vont visiter Nice et la promenade des Anglais.",
+      "explanation": "根据 Leçon 22 语法 3，最近将来时由“aller 的直陈式现在时 + 动词不定式”构成，表示即将发生的动作或将来意向。主语 mes parents 为第三人称复数，故 aller 变位为 vont [vɔ̃]。语音提醒：des‿Anglais 必须联诵读作 [dez‿ɑ̃ɡlɛ]。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "动词变位 · connaître (il/elle，长音符 î)",
+      "prompt": "Paul ___ bien Colette et ses goûts en peinture.",
+      "prompt_zh": "请用动词 connaître（了解，认识）配合主语 Paul（il）的直陈式现在时填空（注意字母 i 上的长音符）",
+      "placeholder": "输入 connaître 的 il/elle 变位",
+      "acceptable_answers": [
+        "connaît"
+      ],
+      "answer": "connaît",
+      "speak_text": "Paul connaît bien Colette et ses goûts en peinture.",
+      "explanation": "不规则动词 connaître [kɔnɛtʁ] 单数三人称变位为：je connais, tu connais, il/elle connaît [kɔnɛ]（第三人称单数字母 i 上方保留长音符 ^，词末 t 不发音）。注意 connaître 为直接及物动词，直接接 Colette，绝不加介词 à。语音提醒：goûts [ɡu] 末 ts 不发音，peinture [pɛ̃tyʁ] 中 ein 发鼻化元音 [ɛ̃]。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "动词变位 · connaître (nous，复数词干扩展 -ss-)",
+      "prompt": "Mes parents et moi, nous ___ ce petit restaurant près du parc.",
+      "prompt_zh": "请用动词 connaître 配合主语 nous 的直陈式现在时填空（注意复数词干的变化）",
+      "placeholder": "输入 connaître 的 nous 变位",
+      "acceptable_answers": [
+        "connaissons"
+      ],
+      "answer": "connaissons",
+      "speak_text": "Mes parents et moi, nous connaissons ce petit restaurant près du parc.",
+      "explanation": "connaître 在第一、二、三人称复数时词干必须扩展双写 -ss-（connaiss-）：nous connaissons [nu kɔnɛsɔ̃]、vous connaissez [vu kɔnɛse]、ils/elles connaissent [il/ɛl kɔnɛs]（切勿漏掉 -ss- 误写为 *connons）。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "动词变位 · offrir (ils/elles，按第一组词尾变位)",
+      "prompt": "Pour son départ à la retraite, ses collègues lui ___ des fleurs et un CD.",
+      "prompt_zh": "请用第 23 课变位原声动词 offrir（赠送）配合主语 ses collègues（ils/elles）的直陈式现在时填空",
+      "placeholder": "输入 offrir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "offrent"
+      ],
+      "answer": "offrent",
+      "speak_text": "Pour son départ à la retraite, ses collègues lui offrent des fleurs et un CD.",
+      "explanation": "offrir [ɔfʁiʁ] 虽以 -ir 结尾，但直陈式现在时完全按第一组规则动词 -er 词尾变位（词干 offr-）：j'offre, tu offres, il/elle offre, nous offrons, vous offrez, ils/elles offrent [ɔfʁ]（绝不能套用第二组加 -ss- 误写成 *offrissent）。注意 lui 与 offrent 之间不发生联诵，读作 [lɥi ɔfʁ]。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "动词命令式 · offrir (tu 命令式去掉词尾 -s)",
+      "prompt": "C'est l'anniversaire de ta sœur : ___-lui un beau livre sur la photo !",
+      "prompt_zh": "请用动词 offrir（赠送）对“你（tu）”的肯定命令式填空（注意按第一组规则是否保留词尾 -s）",
+      "placeholder": "输入 offrir 的 tu 命令式",
+      "acceptable_answers": [
+        "offre"
+      ],
+      "answer": "offre",
+      "speak_text": "C'est l'anniversaire de ta sœur : offre-lui un beau livre sur la photo !",
+      "explanation": "因为 offrir 的直陈式现在时按第一组动词（-e, -es, -e）变位，所以在对“你（tu）”发肯定命令式时，也遵循第一组动词铁律——去掉词尾 -s，写作 offre [ɔfʁ]（即 offre-lui，绝不写作 *offres-lui；同理 tu 肯定命令式 excuse-moi、parle）。"
+    },
+    {
+      "id": "Q16",
+      "type": "fill",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "动词变位 · vendre (il/elle，第三人称单数词尾 -d)",
+      "prompt": "Cette entreprise ___ des ordinateurs et des téléphones aux clients.",
+      "prompt_zh": "请用动词 vendre（销售，卖）配合主语 cette entreprise（elle）的直陈式现在时填空（注意第三人称单数词尾）",
+      "placeholder": "输入 vendre 的 il/elle 变位",
+      "acceptable_answers": [
+        "vend"
+      ],
+      "answer": "vend",
+      "speak_text": "Cette entreprise vend des ordinateurs et des téléphones aux clients.",
+      "explanation": "以 -dre 结尾的第三组动词（如 vendre、répondre、prendre）在单数现在时词尾为 -ds, -ds, -d：je vends, tu vends, il/elle vend [vɑ̃]（第三人称单数直接停在 -d，绝不加 -t！切勿误写成 *vendt 或 *vends）。语音提醒：cette‿entreprise [sɛt‿ɑ̃tʁəpʁiz]，des‿ordinateurs 必联诵读作 [dez‿ɔʁdinatœʁ]。"
+    },
+    {
+      "id": "Q17",
+      "type": "fill",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "动词变位 · réussir (nous，第二组规则 -ir 加 -ss-)",
+      "prompt": "Nous préparons bien les questions et nous ___ toujours nos entretiens.",
+      "prompt_zh": "请用第二组规则动词 réussir（成功，顺利完成）配合主语 nous 的直陈式现在时填空（注意双写 ss）",
+      "placeholder": "输入 réussir 的 nous 变位",
+      "acceptable_answers": [
+        "réussissons"
+      ],
+      "answer": "réussissons",
+      "speak_text": "Nous préparons bien les questions et nous réussissons toujours nos entretiens.",
+      "explanation": "réussir [ʁeysiʁ]（同 choisir、finir）属于第二组规则 -ir 动词，直陈式现在时全变位为：je réussis, tu réussis, il/elle réussit, nous réussissons [nu ʁeysisɔ̃], vous réussissez [vu ʁeysise], ils/elles réussissent [il/ɛl ʁeysis]（复数三人称词干必须加双写 -ss-，发清音 [s]）。语音提醒：nos‿entretiens 必联诵读作 [noz‿ɑ̃tʁətjɛ̃]。"
+    },
+    {
+      "id": "Q18",
+      "type": "fill",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "动词命令式 · faire (vous 命令式特殊词尾 -tes)",
+      "prompt": "Pendant l'entretien, ___ attention à votre présentation et restez calme !",
+      "prompt_zh": "请用动词 faire（做）对“您（vous）”的命令式形式填空，构成“注意……”（注意特殊词尾）",
+      "placeholder": "输入 faire 的 vous 命令式",
+      "acceptable_answers": [
+        "faites"
+      ],
+      "answer": "faites",
+      "speak_text": "Pendant l'entretien, faites attention à votre présentation et restez calme !",
+      "explanation": "faire [fɛʁ] 对“您/你们（vous）”的命令式借用直陈式现在时第二人称复数形式，写作 faites [fɛt]（切勿按常规 -ez 误写为 *faisez，也不可丢掉词尾 -s 误作 *faite）。语音提醒：faites [fɛt] 词尾辅音 [t] 本身就发音（词末 -s 不发音），在元音开头的 attention 前发生连音（enchaînement），读作 [fɛt‿atɑ̃sjɔ̃]（并非词末 -s 发 [z] 的联诵）。"
+    },
+    {
+      "id": "Q19",
+      "type": "choice",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "易混辨析 · pouvoir / vouloir / savoir / dire 变位与不定式结构综合",
+      "prompt": "Dans quelle série la conjugaison des verbes et leur construction avec l'infinitif sont-elles toutes correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Je peus travailler le week-end. / Ils voulent réserver une chambre. / Vous saivez parler italien ? / Vous disez bonjour au directeur.",
+        "Je peux travailler le week-end. / Ils veulent réserver une chambre. / Vous savez parler italien ? / Vous dites bonjour au directeur.",
+        "Je peux de travailler le week-end. / Elle veux acheter des fleurs. / Ils sait parler anglais. / Il fauts arriver à l'heure.",
+        "Nous peuvons venir samedi. / Vous voulez d'aller au cinéma ? / Tu sais à nager ? / Dite-moi l'heure du rendez-vous !"
+      ],
+      "answer": 1,
+      "speak_text": "Je peux travailler le week-end. Ils veulent réserver une chambre. Vous savez parler italien ? Vous dites bonjour au directeur.",
+      "explanation": "逐项排除三大高频变位与语法错误：① 单数词尾与复数词干：je peux（非 *peus）、elle veut（非 *veux）、nous pouvons（非 *peuvons）、ils veulent（非 *voulent）、vous savez（非 *saivez）、il faut（无人称永不加 -s，非 *fauts）；② dire 的 vous 变位与命令式固定为 vous dites / dites-moi（非 *disez 或少 -s 的 *dite）；③ pouvoir、vouloir、savoir 后必须直接接动词不定式原形，中间绝不加介词 de 或 à。"
+    },
+    {
+      "id": "Q20",
+      "type": "choice",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "易混辨析 · 第二组 -ir (réussir) / offrir / -dre 动词 (répondre / vendre) 与 tu 命令式词尾",
+      "prompt": "Dans quelle série la conjugaison des verbes et l'impératif à la forme « tu » sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Il réussit son entretien. / Elle vendt des voitures. / Nous connaissons bien ce lieu. / Parles correctement pendant l'entretien !",
+        "Nous réussons nos entretiens. / Le candidat répond à la question. / Ils offrent des fleurs à Colette. / Vend ton vieux pull !",
+        "Ils réussissent leurs entretiens. / Le candidat répond à la question. / Nous offrons des fleurs à Colette. / Parle correctement et réponds à la question !",
+        "Je réussis cet entretien. / Elle répond à les questions. / Elles offrissent un cadeau. / N'utilises pas de mots familiers !"
+      ],
+      "answer": 2,
+      "speak_text": "Ils réussissent leurs entretiens. Le candidat répond à la question. Nous offrons des fleurs à Colette. Parle correctement et réponds à la question !",
+      "explanation": "四大考点一网打尽：① 第二组规则 -ir 动词 réussir 复数须加 -ss-（ils réussissent [il ʁeysis]，非 *réussons）；② -dre 动词第三人称单数只停在 -d（répond / vend，绝不加 -t 作 *vendt），且 répondre 后接 à les 须缩合为 aux（非 *à les）；③ offrir 按第一组词尾变位（nous offrons / elles offrent，非 *offrissent）；④ tu 命令式词尾铁律：以 -er 结尾的第一组动词（及按 -er 变位的 offrir）在 tu 命令式中必须去掉 -s（Parle correctement ! / N'utilise pas...，非 *Parles / *N'utilises），而以 -re 结尾的动词则保留 -s（Réponds ! / Vends !，非 *Vend）。"
+    }
+  ]
+}

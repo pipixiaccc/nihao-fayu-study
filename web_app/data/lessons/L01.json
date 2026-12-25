@@ -1,0 +1,1084 @@
+{
+  "id": "L01",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 1 · Rencontres",
+  "unit_zh": "相遇",
+  "code": "Leçon 1",
+  "title_fr": "Bienvenue !",
+  "title_zh": "欢迎！",
+  "book_pages": [
+    20,
+    23
+  ],
+  "page_images": [
+    {
+      "book_page": 20,
+      "pdf_page": 28,
+      "label": "P.20 · 对话 1–2 / 注释 / 词汇表"
+    },
+    {
+      "book_page": 21,
+      "pdf_page": 29,
+      "label": "P.21 · 对话 3–4 / 初识 / 语法 1"
+    },
+    {
+      "book_page": 22,
+      "pdf_page": 30,
+      "label": "P.22 · 语法 / 学会说"
+    },
+    {
+      "book_page": 23,
+      "pdf_page": 31,
+      "label": "P.23 · 练习 / 交际 / 发音"
+    }
+  ],
+  "audio_refs": [
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014"
+  ],
+  "pages": [
+    {
+      "book_page": 20,
+      "pdf_page": 28,
+      "label": "P.20 · 对话 1–2 / 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue 1 · 图 a",
+          "audio_file": "009.mp3",
+          "image": "/assets/crops/L01_a.jpg",
+          "lines": [
+            {
+              "id": "D1_L1",
+              "fr": "– Bonjour, monsieur. Vous vous appelez... ?",
+              "zh": "– 您好，先生。您叫……？",
+              "start": 13.64,
+              "end": 16.6
+            },
+            {
+              "id": "D1_L2",
+              "fr": "– Doucet. Yves Doucet. Et voici ma femme, Alice.",
+              "zh": "– 杜赛。伊夫·杜赛。这是我夫人，爱丽丝。",
+              "start": 17.74,
+              "end": 20.82
+            },
+            {
+              "id": "D1_L3",
+              "fr": "– Bonjour, madame.",
+              "zh": "– 您好，夫人。",
+              "start": 20.6,
+              "end": 22.0
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "num": "2",
+          "title": "Dialogue 2 · 图 b",
+          "audio_file": "010.mp3",
+          "image": "/assets/crops/L01_b.jpg",
+          "lines": [
+            {
+              "id": "D2_L1",
+              "fr": "– Bonjour. Je suis Alice Doucet. Vous êtes madame Falco ?",
+              "zh": "– 您好。我是爱丽丝·杜赛。您是法尔科夫人吗？",
+              "start": 5.93,
+              "end": 10.85
+            },
+            {
+              "id": "D2_L2",
+              "fr": "– Bonjour. Oui, je m'appelle Nicole Falco. Aldo, mon mari.",
+              "zh": "– 您好。是的，我叫尼可·法尔科。（这是）阿尔多，我丈夫。",
+              "start": 10.63,
+              "end": 15.33
+            },
+            {
+              "id": "D2_L3",
+              "fr": "– Arnaud ?",
+              "zh": "– 阿尔诺吗？",
+              "start": 15.11,
+              "end": 16.19
+            },
+            {
+              "id": "D2_L4",
+              "fr": "– Non. Aldo. Il s'appelle Aldo.",
+              "zh": "– 不。阿尔多。他叫阿尔多。",
+              "start": 15.97,
+              "end": 19.05
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "vous 还是 tu ?",
+              "paragraphs": [
+                "vous = “你们”或者“您”    tu = “你”",
+                "请注意：正式场合、初次见面、一般社会关系等语境中大多使用 vous 称呼对方，同时会使用“先生”、“夫人”等称谓（有时带姓氏）；而亲人、朋友、同事、同学之间则一般直呼其名并较多使用 tu。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Bonjour, monsieur. Vous êtes italien ?",
+                  "mark": "✓"
+                },
+                {
+                  "fr": "Bonjour, Alice. Vous êtes française ?",
+                  "mark": "✗"
+                },
+                {
+                  "fr": "Bonjour, Alice. Tu es française ?",
+                  "mark": "✓"
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "et elle, c'est Nicole, elle est française.",
+              "title_zh": "她呢，是尼可，她是法国人。",
+              "paragraphs": [
+                "et elle 中，et 用来引出要介绍的对象。",
+                "française 是表示国籍的形容词，当它的首字母大写时，表示“法国人（女）”，是专有名词，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "C'est une Française.",
+                  "zh": "这是一个法国女人。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 01 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "V01",
+              "word": "appeler(s')",
+              "speak": "s'appeler",
+              "pos": "v.pr.",
+              "zh": "名叫",
+              "start": 2.99,
+              "end": 4.63
+            },
+            {
+              "id": "V02",
+              "word": "bienvenue",
+              "speak": "bienvenue",
+              "pos": "n.f.",
+              "zh": "欢迎",
+              "start": 4.39,
+              "end": 7.01
+            },
+            {
+              "id": "V03",
+              "word": "bonjour",
+              "speak": "bonjour",
+              "pos": "n.m.",
+              "zh": "您好，早上好",
+              "start": 6.77,
+              "end": 9.33
+            },
+            {
+              "id": "V04",
+              "word": "ce",
+              "speak": "ce",
+              "pos": "pron.dém.",
+              "zh": "这",
+              "start": 9.09,
+              "end": 11.19
+            },
+            {
+              "id": "V05",
+              "word": "elle",
+              "speak": "elle",
+              "pos": "pron.pers.",
+              "zh": "她，它（做主语）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "V06",
+              "word": "et",
+              "speak": "et",
+              "pos": "conj.",
+              "zh": "和，而，且",
+              "start": 12.97,
+              "end": 15.07
+            },
+            {
+              "id": "V07",
+              "word": "être",
+              "speak": "être",
+              "pos": "v.i.",
+              "zh": "是",
+              "start": 14.83,
+              "end": 17.19
+            },
+            {
+              "id": "V08",
+              "word": "étudiant(e)",
+              "speak": "étudiant, étudiante",
+              "pos": "n.",
+              "zh": "大学生",
+              "start": 16.95,
+              "end": 20.81
+            },
+            {
+              "id": "V09",
+              "word": "femme",
+              "speak": "femme",
+              "pos": "n.f.",
+              "zh": "女人；妻子",
+              "start": 21.57,
+              "end": 22.85
+            },
+            {
+              "id": "V10",
+              "word": "français(e)",
+              "speak": "français, française",
+              "pos": "adj.",
+              "zh": "法国的",
+              "start": 23.57,
+              "end": 26.63
+            },
+            {
+              "id": "V11",
+              "word": "Français(e)",
+              "speak": "Français, Française",
+              "pos": "n.",
+              "zh": "法国人",
+              "start": 27.57,
+              "end": 30.43
+            },
+            {
+              "id": "V12",
+              "word": "il",
+              "speak": "il",
+              "pos": "pron.pers.",
+              "zh": "他，它（做主语）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "V13",
+              "word": "italien(ne)",
+              "speak": "italien, italienne",
+              "pos": "adj.",
+              "zh": "意大利的",
+              "start": 33.57,
+              "end": 36.01
+            },
+            {
+              "id": "V14",
+              "word": "Italien(ne)",
+              "speak": "Italien, Italienne",
+              "pos": "n.",
+              "zh": "意大利人",
+              "start": 36.57,
+              "end": 39.95
+            },
+            {
+              "id": "V15",
+              "word": "je",
+              "speak": "je",
+              "pos": "pron.pers.",
+              "zh": "我（做主语）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "V16",
+              "word": "ma",
+              "speak": "ma",
+              "pos": "adj.poss.",
+              "zh": "我的（后接单数阴性名词）",
+              "start": 42.23,
+              "end": 44.27
+            },
+            {
+              "id": "V17",
+              "word": "madame (pl. mesdames)",
+              "speak": "madame",
+              "pos": "n.f.",
+              "zh": "夫人",
+              "start": 44.57,
+              "end": 46.49
+            },
+            {
+              "id": "V18",
+              "word": "mari",
+              "speak": "mari",
+              "pos": "n.m.",
+              "zh": "丈夫",
+              "start": 50.89,
+              "end": 52.15
+            },
+            {
+              "id": "V19",
+              "word": "mon",
+              "speak": "mon",
+              "pos": "adj.poss.",
+              "zh": "我的（后接单数阳性名词）",
+              "start": 52.89,
+              "end": 54.19
+            },
+            {
+              "id": "V20",
+              "word": "monsieur",
+              "speak": "monsieur",
+              "pos": "n.m.",
+              "zh": "先生",
+              "start": 54.89,
+              "end": 56.47
+            },
+            {
+              "id": "V21",
+              "word": "nationalité",
+              "speak": "nationalité",
+              "pos": "n.f.",
+              "zh": "国籍",
+              "start": 56.89,
+              "end": 59.23
+            },
+            {
+              "id": "V22",
+              "word": "nom",
+              "speak": "nom",
+              "pos": "n.m.",
+              "zh": "姓氏",
+              "start": 59.89,
+              "end": 61.19
+            },
+            {
+              "id": "V23",
+              "word": "non",
+              "speak": "non",
+              "pos": "adv.",
+              "zh": "不",
+              "start": 61.89,
+              "end": 63.15
+            },
+            {
+              "id": "V24",
+              "word": "oui",
+              "speak": "oui",
+              "pos": "adv.",
+              "zh": "对，是的",
+              "start": 63.89,
+              "end": 65.07
+            },
+            {
+              "id": "V25",
+              "word": "prénom",
+              "speak": "prénom",
+              "pos": "n.m.",
+              "zh": "名字",
+              "start": 65.89,
+              "end": 67.21
+            },
+            {
+              "id": "V26",
+              "word": "qui",
+              "speak": "qui",
+              "pos": "pron.interr.",
+              "zh": "谁",
+              "start": 67.89,
+              "end": 69.05
+            },
+            {
+              "id": "V27",
+              "word": "tu",
+              "speak": "tu",
+              "pos": "pron.pers.",
+              "zh": "你（做主语）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "V28",
+              "word": "voici",
+              "speak": "voici",
+              "pos": "prép.",
+              "zh": "这是，这儿是，这就是",
+              "start": 69.89,
+              "end": 71.29
+            },
+            {
+              "id": "V29",
+              "word": "vous",
+              "speak": "vous",
+              "pos": "pron.pers.",
+              "zh": "您；你们（做主语）",
+              "start": null,
+              "end": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 21,
+      "pdf_page": 29,
+      "label": "P.21 · 对话 3–4 / 初识 / 语法 1",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "3",
+          "title": "Dialogue 3 · 图 c",
+          "audio_file": "011.mp3",
+          "image": "/assets/crops/L01_c.jpg",
+          "lines": [
+            {
+              "id": "D3_L1",
+              "fr": "– Qui est-ce ?",
+              "zh": "– 那是谁？",
+              "start": 2.92,
+              "end": 7.8
+            },
+            {
+              "id": "D3_L2",
+              "fr": "– C'est Aldo. Aldo Falco.",
+              "zh": "– 是阿尔多。阿尔多·法尔科。",
+              "start": 7.58,
+              "end": 10.48
+            },
+            {
+              "id": "D3_L3",
+              "fr": "– Aldo ? Il est italien ?",
+              "zh": "– 阿尔多？他是意大利人吗？",
+              "start": 10.26,
+              "end": 12.72
+            },
+            {
+              "id": "D3_L4",
+              "fr": "– Oui, et elle, c'est Nicole, elle est française.",
+              "zh": "– 是的。她呢，是尼可，她是法国人。",
+              "start": 12.5,
+              "end": 16.16
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "num": "4",
+          "title": "Dialogue 4 · 图 d",
+          "audio_file": "012.mp3",
+          "image": "/assets/crops/L01_d.jpg",
+          "lines": [
+            {
+              "id": "D4_L1",
+              "fr": "– Tu t'appelles Giacomo ! Tu es italien ?",
+              "zh": "– 你叫贾科莫！你是意大利人？",
+              "start": 3.08,
+              "end": 9.48
+            },
+            {
+              "id": "D4_L2",
+              "fr": "– Oui, oui. Je suis italien.",
+              "zh": "– 对，对。我是意大利人。",
+              "start": 9.26,
+              "end": 11.44
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Club Océan",
+          "title_zh": "海洋俱乐部",
+          "image": "/assets/crops/L01_badge.jpg",
+          "image_caption": "La Baule · 拉波尔，法国西部海滨城市",
+          "audio_files": [
+            "009.mp3",
+            "010.mp3",
+            "011.mp3",
+            "012.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et associez les dialogues et les dessins.",
+            "听录音，找出与每段对话相对应的图。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1. La conjugaison des verbes",
+          "title_zh": "动词变位",
+          "audio_files": [],
+          "paragraphs": [
+            "在实际会话中，同一个法语动词有很多不同的词形，这是因为说话时必须考虑说话者的身份（即主语人称），话语内容涉及的时间（即时态），说话者的意图（是陈述描写，发出指令，还是进行假设或表达某种主观情绪——即语式）等因素。所以法语的动词有各种变位形式。",
+            "法语动词变位也是有一定规律的，根据词尾的形式，动词可以分为三大组：第一组规则动词以 -er 结尾，第二组规则动词以 -ir 结尾，第三组动词为不规则动词。每一组动词的变位规则是基本一致的。",
+            "直陈式现在时是法语动词变位的基础。所谓直陈式，即话语对实际存在的动作或事实进行陈述或描写；所谓现在时，即说话者陈述的事实或动作发生在当下或者最近。"
+          ],
+          "items": [],
+          "tips": [
+            "词典后面一般都附有动词变位表，可以用来查询不规则动词的变位。本书第 210~212 页列出了本册出现的动词的变位形式。",
+            "动词变位是法语学习的重点和难点之一，必须牢记各类变位规则（主要是不同的词尾变化规律）。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "être",
+          "color": "purple",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re personne 第一人称",
+              "je suis",
+              "nous sommes"
+            ],
+            [
+              "2e personne 第二人称",
+              "tu es",
+              "vous êtes"
+            ],
+            [
+              "3e personne 第三人称",
+              "il/elle est",
+              "ils/elles sont"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "s'appeler",
+          "color": "orange",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re personne 第一人称",
+              "je m'appelle",
+              "nous nous appelons"
+            ],
+            [
+              "2e personne 第二人称",
+              "tu t'appelles",
+              "vous vous appelez"
+            ],
+            [
+              "3e personne 第三人称",
+              "il/elle s'appelle",
+              "ils/elles s'appellent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 22,
+      "pdf_page": 30,
+      "label": "P.22 · 语法 / 学会说",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Grammaire (suite)",
+          "title_zh": "语法（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Le genre : le masculin et le féminin",
+              "zh": "阳性和阴性",
+              "subitems": [
+                "法语的名词有阳性和阴性之分，分别用n.m.和n.f.来表示。",
+                "表示人或动物的名词依其天然性别区分阴阳属性；其他名词的阴阳性则是约定俗成的。",
+                "用来替代名词的代词和用来修饰、限定名词的形容词和冠词也有阴阳性的变化，要和相关联的名词保持一致。",
+                "C'est un journal. 这是一份报纸（journal n.m.）",
+                "C'est une revue. 这是一本杂志。（revue n.f.）",
+                "Il s'appelle Yves. 他叫伊夫。",
+                "Elle s'appelle Alice. 她叫爱丽丝。",
+                "Yves est français. 伊夫是法国人。",
+                "Alice est française. 爱丽丝是法国人。"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "L'interrogation",
+              "zh": "疑问句",
+              "subitems": [
+                "疑问句可分为一般疑问句和特殊疑问句。",
+                "【一般疑问句】需要作出是非判断，用oui（是）或 non（不）来回答。基本形式有三种：",
+                "1) 陈述句 + ?（句末语调上升）：Vous êtes italien ? 您是意大利人吗？这种方式一般用于口语。",
+                "2) Est-ce que + 陈述句 + ?：Est-ce que vous êtes italien ? 您是意大利人吗？这种方式既可用于口语，也可用于书面语。",
+                "3) 谓语动词 + 连字符“-” + 主语代词 + ?：Êtes-vous italien ? 您是意大利人吗？这种方式主要用于书面语。",
+                "【特殊疑问句】通过疑问词提出“谁”（qui），“什么”（que / quoi），“哪个”（quel），“怎么样”（comment），“多少”（combien），“在哪里”（où），“什么时候”（quand），“为什么”（pourquoi）等问题。基本形式也有三种：",
+                "1) 陈述句 + 疑问词 + ?：Vous vous appelez comment ? 您贵姓？这种方式一般用于口语。",
+                "2) 疑问词 + est-ce que + 陈述句 + ?：Comment est-ce que vous vous appelez ? 您贵姓？这种方式既可用于口语，也可用于书面语。",
+                "3) 疑问词 + 谓语动词 + 连字符“-” + 主语代词 + ?：Que cherchez-vous ? 您找什么？这种方式主要用于书面语。",
+                "➜ 第14课语法❷将对带有est-ce que结构的疑问句作进一步讲解。"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "L'interrogatif qui",
+              "zh": "疑问词qui",
+              "subitems": [
+                "qui用来就人进行提问，意思是“谁”，例如：",
+                "– Qui est-ce ? 这是谁？ / – C'est Nicole. 这是尼可。",
+                "– Qui êtes-vous ? 您是谁？ / – Je suis Alice Doucet. 我是爱丽丝·杜赛。"
+              ]
+            }
+          ],
+          "tips": [
+            "TIPS：问“这是谁？”（Qui est-ce ?），动词être永远用单数第三人称的变位形式，即使回答里包含了好几个人。如：– Qui est-ce ? 这是谁？ / – Ce sont Aldo et Giacomo. 这是阿尔多和贾科莫。"
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 01 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Saluer",
+              "heading_zh": "打招呼",
+              "lines": [
+                {
+                  "fr": "– Bonjour.",
+                  "zh": "",
+                  "start": 6.81,
+                  "end": 7.33
+                },
+                {
+                  "fr": "– Bonjour, monsieur.",
+                  "zh": "",
+                  "start": 8.83,
+                  "end": 10.35
+                },
+                {
+                  "fr": "– Bonjour, madame Doucet.",
+                  "zh": "",
+                  "start": 12.35,
+                  "end": 13.79
+                }
+              ]
+            },
+            {
+              "heading_fr": "Se présenter",
+              "heading_zh": "进行自我介绍",
+              "lines": [
+                {
+                  "fr": "– Je suis Alice Doucet.",
+                  "zh": "",
+                  "start": 18.63,
+                  "end": 20.69
+                },
+                {
+                  "fr": "– Je m'appelle Nicole Falco. Voici Aldo, mon mari.",
+                  "zh": "",
+                  "start": 22.54,
+                  "end": 27.0
+                },
+                {
+                  "fr": "– Je suis français(e).",
+                  "zh": "",
+                  "start": 28.84,
+                  "end": 29.98
+                }
+              ]
+            },
+            {
+              "heading_fr": "Demander et dire le prénom et le nom",
+              "heading_zh": "问答姓名",
+              "lines": [
+                {
+                  "fr": "– Qui est-ce ?",
+                  "zh": "",
+                  "start": 38.92,
+                  "end": 39.98
+                },
+                {
+                  "fr": "– C'est Aldo Falco.",
+                  "zh": "",
+                  "start": 41.91,
+                  "end": 43.37
+                },
+                {
+                  "fr": "– Il/Elle s'appelle Doucet.",
+                  "zh": "",
+                  "start": 45.16,
+                  "end": 47.06
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 23,
+      "pdf_page": 31,
+      "label": "P.23 · 练习 / 交际 / 发音",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [
+            "013.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Qui est-ce ? Complétez les phrases avec le verbe être au présent et je, il, elle ou vous.",
+              "zh": "是谁？用动词être的现在时以及je, il, elle, vous等人称代词补充下列句子。",
+              "subitems": [
+                "1 – Tu ... Alex ? / – Non, ... suis Théo. Voilà Alex.",
+                "2 – ... êtes française ? / – Moi ? Oui, je ... française.",
+                "3 – Madame Khalifa, elle ... française ? / – Oui, ... est française.",
+                "4 – Qui est-ce ? / – C'... Laurent.",
+                "5 – Aldo, c'... mon mari. ... est italien."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Jeu. Trouvez le mot et complétez.",
+              "zh": "游戏。猜词填空。",
+              "subitems": [
+                "纵向拼写词（1–8）：F R A N Ç A I S",
+                "1 Voici ma ..., Carla.",
+                "2 C'est Yves, mon ... .",
+                "3 Elle s'... Marlène.",
+                "4 Mon ... ? Falco.",
+                "5 Alice Doucet est ... .",
+                "6 Vous vous ... Aldo ou Arnaud ?",
+                "7 ... est-ce ?",
+                "8 ... êtes italien ?"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Homme ou femme ? Écoutez et dites si la phrase est au masculin ou au féminin.",
+              "zh": "是男还是女？听录音，说出每句话的主语是男性还是女性。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L01_p023_1.jpg",
+              "caption": "猜词填空字谜方格图（FRANÇAIS）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "À vous !",
+              "zh": "到你了！",
+              "subitems": [
+                "1 Saluez votre voisin(e) et présentez-vous. 向邻座同学打招呼并作自我介绍。\n– Bonjour. Je m'appelle ... (prénom). Je suis ... (nationalité). Et vous ?\n– Je...",
+                "2 Montrez un(e) étudiant(e) et demandez à votre voisin(e). 指着一位学生向邻座同学提问。\n– Qui est-ce ?\n– C'est ... . Il/Elle s'appelle ... (prénom). Il/Elle est ...(nationalité)."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ",
+          "title_zh": "发音",
+          "audio_files": [
+            "014.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "",
+              "fr": "C'est une question ? Écoutez et dites si c'est une affirmation ou une question.",
+              "zh": "这是问题吗？听录音，说出你听到的是肯定句还是疑问句。",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO pistes 2 à 9 / ▶ ACTIVITÉS 1 et 2"
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "课文译文（对话 1–4）",
+          "items": [
+            {
+              "num": "1",
+              "title": "对话 1",
+              "paragraphs": [
+                "– 您好，先生。您叫……？",
+                "– 杜赛。伊夫·杜赛。这是我夫人，爱丽丝。",
+                "– 您好，夫人。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "对话 2",
+              "paragraphs": [
+                "– 您好。我是爱丽丝·杜赛。您是法尔科夫人吗？",
+                "– 您好。是的，我叫尼可·法尔科。（这是）阿尔多，我丈夫。",
+                "– 阿尔诺吗？",
+                "– 不。阿尔多。他叫阿尔多。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "对话 3",
+              "paragraphs": [
+                "– 那是谁？",
+                "– 是阿尔多。阿尔多·法尔科。",
+                "– 阿尔多？他是意大利人吗？",
+                "– 是的。她呢，是尼可，她是法国人。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "对话 4",
+              "paragraphs": [
+                "– 你叫贾科莫！你是意大利人？",
+                "– 对，对。我是意大利人。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "001.mp3",
+      "label": "001 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "009.mp3",
+      "label": "009 · 海洋俱乐部",
+      "kind": "numbered"
+    },
+    {
+      "file": "010.mp3",
+      "label": "010 · 海洋俱乐部",
+      "kind": "numbered"
+    },
+    {
+      "file": "011.mp3",
+      "label": "011 · 海洋俱乐部",
+      "kind": "numbered"
+    },
+    {
+      "file": "012.mp3",
+      "label": "012 · 海洋俱乐部",
+      "kind": "numbered"
+    },
+    {
+      "file": "013.mp3",
+      "label": "013 · 练习",
+      "kind": "numbered"
+    },
+    {
+      "file": "014.mp3",
+      "label": "014 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 01 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 01 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "s'appeler": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 2.99,
+      "end": 4.63,
+      "source": "vocab"
+    },
+    "appeler": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 2.99,
+      "end": 4.63,
+      "source": "vocab"
+    },
+    "bienvenue": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 4.39,
+      "end": 7.01,
+      "source": "vocab"
+    },
+    "bonjour": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 6.77,
+      "end": 9.33,
+      "source": "vocab"
+    },
+    "ce": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 9.09,
+      "end": 11.19,
+      "source": "vocab"
+    },
+    "et": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 12.97,
+      "end": 15.07,
+      "source": "vocab"
+    },
+    "être": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 14.83,
+      "end": 17.19,
+      "source": "vocab"
+    },
+    "étudiant": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 16.95,
+      "end": 20.81,
+      "source": "vocab"
+    },
+    "étudiante": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 16.95,
+      "end": 20.81,
+      "source": "vocab"
+    },
+    "femme": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 21.57,
+      "end": 22.85,
+      "source": "vocab"
+    },
+    "français": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 27.57,
+      "end": 30.43,
+      "source": "vocab"
+    },
+    "française": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 27.57,
+      "end": 30.43,
+      "source": "vocab"
+    },
+    "italienne": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 36.57,
+      "end": 39.95,
+      "source": "vocab"
+    },
+    "italien": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 36.57,
+      "end": 39.95,
+      "source": "vocab"
+    },
+    "ma": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 42.23,
+      "end": 44.27,
+      "source": "vocab"
+    },
+    "madame": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 44.57,
+      "end": 46.49,
+      "source": "vocab"
+    },
+    "mari": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 50.89,
+      "end": 52.15,
+      "source": "vocab"
+    },
+    "mon": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 52.89,
+      "end": 54.19,
+      "source": "vocab"
+    },
+    "monsieur": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 54.89,
+      "end": 56.47,
+      "source": "vocab"
+    },
+    "nationalité": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 56.89,
+      "end": 59.23,
+      "source": "vocab"
+    },
+    "nom": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 59.89,
+      "end": 61.19,
+      "source": "vocab"
+    },
+    "non": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 61.89,
+      "end": 63.15,
+      "source": "vocab"
+    },
+    "oui": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 63.89,
+      "end": 65.07,
+      "source": "vocab"
+    },
+    "prénom": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 65.89,
+      "end": 67.21,
+      "source": "vocab"
+    },
+    "qui": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 67.89,
+      "end": 69.05,
+      "source": "vocab"
+    },
+    "voici": {
+      "track": "Lecon 01 Vocabulaire.mp3",
+      "start": 69.89,
+      "end": 71.29,
+      "source": "vocab"
+    }
+  }
+}

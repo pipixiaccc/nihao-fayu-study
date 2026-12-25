@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L23",
+  "lesson_code": "Leçon 23",
+  "title_fr": "Qu'est-ce qu'on lui offre ?",
+  "title_zh": "我们送她什么呢？",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.120–121《Dialogue》剧情核对与《Découvrez 1.1–1.2》判断及代词对比",
+      "prompt": "À propos du dialogue sur le cadeau pour Colette, quelle proposition est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Colette quitte l'agence cette semaine pour partir à la retraite ; ses collègues proposent des fleurs, un CD de Pavarotti (pas très original), puis un livre d'art (mais le directeur lui achète déjà un livre). Dans « on lui offre », « lui » est COI et dans « Tu la connais », « la » est COD.",
+        "Les collègues cherchent un cadeau pour l'anniversaire de Colette ; tout le monde sait qu'elle adore la photographie et décide finalement de lui acheter un livre d'art.",
+        "Colette part en vacances dans deux semaines et ses collègues veulent lui offrir des fleurs ; « lui » est un pronom COD uniquement masculin et « la » est un pronom COI.",
+        "Le directeur veut offrir des fleurs à Colette, et les deux collègues choisissent finalement un CD de Pavarotti pour son anniversaire."
+      ],
+      "answer": 0,
+      "explanation": "逐项核对 P.120–121《Dialogue》与《Découvrez 1–2》：1）送礼缘由：并非生日（Mais non !），而是科莱特本周离开公司去退休（Elle quitte l'agence [laʒɑ̃s] cette semaine. Elle part à la retraite [ʁətʁɛt].），同事为她选离别礼物（un cadeau pour son départ [depaʁ]）；2）方案取舍：男同事提出送花（des fleurs [flœʁ]）或帕瓦罗蒂 CD（Elle l'adore !），女同事嫌不够新颖（Ce n'est pas très original [ɔʁiʒinal] !）；他又建议买摄影或绘画艺术书（un livre d'art sur la photo ou sur la peinture [pɛ̃tyʁ]），随即因经理买书送她（le directeur [diʁɛktœʁ] lui achète un livre）而作罢；3）《初识 1.1》：a（faux，不是生日）、b（vrai）、d（vrai，on ne sait pas quoi acheter）、e（on ne sait pas，男同事只是猜测送摄影或绘画书，对话仅证实她喜欢帕瓦罗蒂）、f（faux，经理买书，同事并未买书）；4）《初识 1.2》：on lui offre 中 `lui` [lɥi] 为间接宾语人称代词（COI，代替 `à/pour Colette`），Tu la connais 中 `la` 为直接宾语人称代词（COD，直接代替 `Colette`）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · P.120 Notes 1–6 核心用法辨析（mais、une idée de、retraite、quoi + 不定式、pourquoi pas、sur）",
+      "prompt": "Quelle explication sur les expressions « mais », « une idée de », « retraite », « quoi », « pourquoi pas » et « sur » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Partir à la retraite » exprime un état, tandis que « être à la retraite » exprime l'action ; on peut dire « on ne sait pas acheter quoi » et « quoi » s'emploie aussi pour les personnes.",
+        "Après « pourquoi pas », on met seulement un nom ou « de + infinitif » (*Pourquoi pas de lui acheter un livre ?) ; la préposition « sur » indique uniquement un lieu.",
+        "« Mais » peut renforcer (« Mais oui ! ») ou opposer ; on dit « une idée de cadeau » ; « partir à la retraite » indique l'action et « être à la retraite » l'état ; « quoi » se place avant l'infinitif (« ne pas savoir quoi acheter ») ; « pourquoi pas » se suit d'un nom, d'un infinitif ou d'un groupe prépositionnel (« Pourquoi pas chez moi ? ») ; « sur » peut indiquer un thème (« un livre sur la photo »).",
+        "Il faut dire « une idée du cadeau » ; « Pourquoi pas chez moi ? » est incorrect ; Luciano Pavarotti est un célèbre peintre français."
+      ],
+      "answer": 2,
+      "explanation": "全面梳理 P.120 Notes 1–6 六大考点：1）Note 1：`mais` 三重功能（表“当然/确实”如 `Mais oui, c'est vrai !` / `Mais non !`；表转折“但是”；在惊叹/疑问句中作无实义语气词如 `Mais qu'est-ce que vous faites ?`）；2）Note 2：`une idée de cadeau`（`de` 后直接接无冠词单数名词表类别）；3）Note 3：动作 vs 状态——`partir à la retraite = prendre sa retraite`（动作：“退休”，如 `dans un mois`），`être à la retraite`（状态：“处于退休状态”，如 `depuis un an`）；4）Note 4：`quoi` [kwa] 作不定式直接宾语时须放在不定式**前面**（`on ne sait pas quoi acheter`、`Je ne sais plus quoi dire.`），且 `quoi` 无性数变化、**只用来指物**；5）Note 5：`pourquoi pas` [puʁkwa pa]（为什么不）后直接接名词（`un CD / sa sœur`）、动词不定式（`lui acheter un livre`，不加 `de`）或介词短语（`chez moi`）等；6）Note 6：`sur` [syʁ] 表内容主题“关于，对于”（`un livre d'art sur la photo`、`un film sur la vie de Pavarotti`）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 1 与变位 · P.122 动词 connaître 与《动词变位》原声 offrir 直陈式现在时全变位",
+      "prompt": "Dans quelle série les verbes « connaître » et « offrir » au présent sont-ils tous correctement conjugués ?",
+      "prompt_zh": "",
+      "options": [
+        "Je connai bien Colette. / Nous connons ce lieu. / Ils connent cette peinture. / J'offri des fleurs à ma femme.",
+        "Je connais bien ce restaurant. / Tu la connais bien ? / Il connaît les goûts de Colette. / Nous connaissons bien Colette. / Vous connaissez Pavarotti ? / Ils connaissent cette peinture. / J'offre des fleurs à ma femme. / Tu offres quoi à Paul ? / Elle offre un CD. / Nous offrons un livre d'art. / Vous offrez un cadeau. / Elles offrent des gâteaux.",
+        "Tu connaîs Colette ? / Vous connaitez ce lieu ? / Nous offrissons des fleurs. / Ils offrient un cadeau pour son départ.",
+        "Je connais à Colette. / Elle offre à un livre. / Vous offrissez un CD ? / Elles connaîent ce restaurant."
+      ],
+      "answer": 1,
+      "explanation": "全面掌握本课《Conjugaison》原声两大核心第三组动词现在时全变位：1）**connaître** [kɔnɛtʁ]（了解；认识，直接及物动词，后直接接宾语不加介词）：单数三人称词干为 `connai-`，写作 `je connais [kɔnɛ]`、`tu connais [kɔnɛ]`、`il/elle connaît [kɔnɛ]`（注意第三人称单数带长音符 `î` 且词末 `t` 不发音）；复数三人称词干扩展为 `connaiss-`，写作 `nous connaissons [kɔnɛsɔ̃]`、`vous connaissez [kɔnɛse]`、`ils/elles connaissent [kɔnɛs]`（词尾 `-ent` 不发音，但须清晰读出 `[s]`）；2）**offrir** [ɔfʁiʁ]（赠送；提供）：虽以 `-ir` 结尾，但直陈式现在时按第一组动词 `-er` 规律变位：`j'offre [ʒɔfʁ]`（省音）、`tu offres [ty ɔfʁ]`、`il/elle offre [ɔfʁ]`、`nous offrons [nuz‿ɔfʁɔ̃]`、`vous offrez [vuz‿ɔfʁe]`、`ils/elles offrent [ilz‿ɔfʁ / ɛlz‿ɔfʁ]`（复数主语代词后均须强制联诵读出 `[z]`）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "动词变位 · P.122 动词 connaître 第三人称复数现在时拼写（ils/elles connaissent）",
+      "prompt": "Mes collègues ___ bien les goûts de Colette. (connaître au présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：connaissons",
+      "acceptable_answers": [
+        "connaissent"
+      ],
+      "answer": "connaissent",
+      "explanation": "主语 `Mes collègues`（我的同事们）为第三人称复数（`ils / elles`）。动词 `connaître` [kɔnɛtʁ] 在第一、二、三人称复数时词干必须加上双写 `-ss-`（`connaiss-`），第三人称复数加词尾 `-ent` 写作 `connaissent` [kɔnɛs]（词尾 `-ent` 不发音，但须清晰读出 `[s]` 音；切勿受单数 `connaît` 影响漏掉 `-ss-`）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 2 与练习 2 · P.122 直接宾语人称代词（COD）词形、省音规则与陈述句否定位置",
+      "prompt": "Dans quelle série l'emploi des pronoms COD (forme, élision, place et négation) est-il entièrement correct ?",
+      "prompt_zh": "",
+      "options": [
+        "– Il achète les fleurs pour ce soir ? – Oui, il les achète. / – Tu fais la cuisine ? – Non, je ne la fais pas. / – Vous invitez Anne à la fête ? – Oui, je l'invite. / – Tu laisses le blouson dans la voiture ? – Oui, je le laisse. / – Vous prenez votre agenda avec vous ? – Non, je ne le prends pas ! / Il ne nous regarde pas. / Tu ne m'écoutes pas.",
+        "– Vous prenez votre agenda avec vous ? – Non, je ne l'prends pas ! / Il nous ne regarde pas. / Tu ne me écoutes pas.",
+        "– Il achète les fleurs pour ce soir ? – Oui, il l'achète. / – Vous invitez Anne à la fête ? – Oui, je la invite. / – Tu fais la cuisine ? – Non, je ne fais la pas.",
+        "– Tu connais Colette et sa sœur ? – Oui, je les-connais. / Il ne regarde pas nous. / Tu m'ne écoutes pas."
+      ],
+      "answer": 0,
+      "explanation": "全面掌握 P.122 直接宾语人称代词（COD）四大铁律：1）**词形与替代范围**：`me (m')`、`te (t')`、`le / la (l')`、`nous`、`vous`、`les`；用于代替不带介词的直接宾语，既可指人也可指物（但须具确指意义）；2）**省音核心陷阱**：`me`、`te`、`le`、`la` 是否省音为 `m'`、`t'`、`l'`，完全取决于**紧跟其后的动词**是否以元音或哑音 `h` 开头，与原名词首字母无关！因此 `votre agenda` [aʒɛ̃da]（阳性单数）虽以元音开头，但紧跟辅音开头的 `prends` 时仍须写 `Non, je ne le prends pas !`（绝非 `*l'prends`）；而 `Anne` 遇元音开头 `invite` 须写 `je l'invite`、`écoute` 前 `me` 须写 `Tu ne m'écoutes pas.`、代替 `les fleurs` 的复数代词 `les` 永不省音，且在元音开头的 `achète` 前必须联诵 `[z]`（`il les‿achète` [il lez‿aʃɛt]）；3）**语序与否定**：陈述句中 COD 紧挨在相关动词**前面**（绝不加连字符），否定时 `ne` 须提到 COD **前面**（`Il ne nous regarde pas.` / `Non, je ne la fais pas.`，绝不可写作 `*je ne fais la pas`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法 2 推理 · P.122 直接宾语人称代词（COD）在最近将来时中的位置（结合 P.118 语法 3）",
+      "prompt": "– Tu vas prendre ce livre d'art pour Colette ? – Non, je ne vais pas ___ prendre, le directeur lui achète déjà un livre. (pronom COD)",
+      "prompt_zh": "",
+      "placeholder": "例如：les",
+      "acceptable_answers": [
+        "le"
+      ],
+      "answer": "le",
+      "explanation": "本题直接检验 P.122 箭头思考题“如果动词使用最近将来时，它的直接宾语人称代词应该放在哪儿？”。`ce livre d'art`（这本书，阳性单数）是动词 `prendre` 的直接宾语，对应 COD 代词 `le` [lə]；在最近将来时（`aller` 现在时 + 动词不定式）中，代词在逻辑上直接从属于不定式 `prendre`，因此必须放在**不定式 `prendre` 的前面**（否定句 `ne ... pas` 则夹住助动词 `vais`），即 `je ne vais pas le prendre` [ʒə nə vɛ pa lə pʁɑ̃dʁ]（切勿把 `le` 放到 `vais` 前面）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法综合 · P.122 COD（le/la/l'/les）与 COI（lui/leur）隔离辨析及练习 3、5 应用",
+      "prompt": "Dans quelle série les pronoms COD (le/la/l'/les) et COI (lui/leur) sont-ils tous employés correctement ?",
+      "prompt_zh": "",
+      "options": [
+        "Pour l'anniversaire de Valérie, je lui offre le dernier CD de Moby : elle ne l'a pas. / Et Frédéric, je lui achète un livre d'art. / Pour les gâteaux, pas de problème, Delphine et Pascal les font. / Et la salade, je la prépare. / – Elle a écrit à ses parents ? – Non, elle ne leur a pas écrit.",
+        "Pour l'anniversaire de Valérie, je l'offre le dernier CD de Moby : elle ne lui a pas. / Pour les gâteaux, Delphine et Pascal leur font. / Et la salade, je lui prépare.",
+        "– Tu la connais bien, Colette ? – Oui, je lui connais bien. / Et Frédéric, je le achète un livre d'art. / – Elle a écrit à ses parents ? – Non, elle ne les a pas écrit.",
+        "– Elle a écrit à ses parents ? – Non, elle n'a pas leur écrit. / Pour l'anniversaire de Valérie, je lui-offre un CD. / Et toi, qu'est-ce que tu leurs offres à tous les deux ?"
+      ],
+      "answer": 0,
+      "explanation": "全面隔离区分 **COD（直接宾语代词）** 与 **COI（间接宾语代词）**：1）**不带介词直接接宾语的动词用 COD**（`le / la / l' / les`）：`connaître qn`（`je la connais`）、`avoir qch`（`le dernier CD` → `elle ne l'a pas`）、`faire qch`（`les gâteaux` → `Delphine et Pascal les font`）、`préparer qch`（`la salade` → `je la prépare`）；2）**以 `à / pour + 人` 引出对象的动词用 COI**（`lui / leur`）：`offrir qch à Valérie`（`je lui offre`）、`acheter qch à/pour Frédéric`（`je lui achète`）、`écrire à ses parents`（`elle ne leur a pas écrit`）；3）**高频防错细节**：`lui` [lɥi] 永不省音（不可写作 `*l'offre` 表“送给她”），`leur` [lœʁ] 作代词时永不加 `-s`（不可写作 `*leurs offres`），复合过去时中代词须放在**助动词 `a` 之前**（`elle ne leur a pas écrit`），且陈述句中代词与动词间绝不加连字符。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法与练习 5 · P.122 间接宾语人称代词复数 leur 专项（区分 les 与 leurs）",
+      "prompt": "Pour l'anniversaire de Valérie et Frédéric, qu'est-ce que tu ___ offres à tous les deux ? (pronom COI)",
+      "prompt_zh": "",
+      "placeholder": "例如：lui",
+      "acceptable_answers": [
+        "leur"
+      ],
+      "answer": "leur",
+      "explanation": "本句出自 P.122 练习 5《E-mail》：动词 `offrir` 搭配对象时构成 `offrir quelque chose à quelqu'un`（送某物给某人），需使用**间接宾语人称代词（COI）**；句中受礼人为 `Valérie et Frédéric`（复数两人，`à tous les deux`），故必须填入 `leur` [lœʁ]。两大易错警示：1）不可因“复数”误填 COD `les`；2）人称代词 `leur` 永远不带词尾 `-s`（切勿与后面修饰复数名词的主有形容词 `leurs` 如 `leurs cadeaux` 混淆）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "学会说 · P.122《Savoir dire》给出提议、接受提议与拒绝提议交际句型",
+      "prompt": "Dans quelle série les expressions pour faire, accepter et refuser une proposition sont-elles toutes correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Faire une proposition : Offrez-la des fleurs. / Pourquoi pas un CD ? ; Accepter : Ah ! mais non. ; Refuser : Oui. C'est une bonne idée.",
+        "Faire une proposition : Offrez-lui des fleurs. / Vous pouvez d'offrir un livre d'art. ; Accepter : Oui. C'est un bon idée. ; Refuser : Ce n'est pas très originale.",
+        "Faire une proposition : Offres-lui des fleurs. / Pourquoi pas à un CD ? ; Accepter : Oui. C'est une bonne idée. ; Refuser : Non, je ne peux pas.",
+        "Faire une proposition : Offrez-lui des fleurs. / Pourquoi pas un CD ? / Vous pouvez (lui) offrir un livre d'art. ; Accepter : Oui. C'est une bonne idée. ; Refuser : Ah ! mais non. / Ce n'est pas très original. / Non, je ne peux pas."
+      ],
+      "answer": 3,
+      "explanation": "准确掌握 P.122《Savoir dire》三大提议交际句型与细节：1）**给出提议（Faire des propositions）**：`Offrez-lui des fleurs.` [ɔfʁe lɥi de flœʁ]（肯定命令式后接 COI `lui` 须用连字符，不可误用 COD `*la`，也不可在对 `tu` 发命令时忘记按 `-er` 动词规律去 `-s` 而错写成 `*Offres-lui`，应作 `Offre-lui`）、`Pourquoi pas un CD ?` [puʁkwa pa œ̃ sede]（不加介词）、`Vous pouvez offrir un livre d'art.`（`pouvoir` 后直接接动词原形不加 `de`）；2）**接受提议（Accepter une proposition）**：`Oui. C'est une bonne idée.` [wi, sɛtyn bɔn‿ide]（`idée` 为阴性单数，须用阴性 `une bonne`）；3）**拒绝提议（Refuser une proposition）**：`Ah ! mais non.`、`Ce n'est pas très original.`（中性代词 `ce` 作主语时表语形容词用阳性单数 `original`，不加 `-e`）、`Non, je ne peux pas.`。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "交际 6 · P.123《L'anniversaire surprise》派对筹备表达、词形配合与问答搭配",
+      "prompt": "Pour organiser un anniversaire surprise, quelle série de phrases est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Nous organisons une fête surprise pour la anniversaire d'un ami. / Quelle est la lieu de la fête ? / Qu'est-ce qu'on lui offre comme cadeaus ? / Qui sont les invités ?",
+        "Nous organisons une fête surprise pour l'anniversaire d'une amie. / Quel est le lieu de la fête ? – On fait la fête chez moi. / Qui sont les invités ? – On invite nos collègues et nos amis. / Quels sont les plats à préparer ? – Je prépare une salade et Delphine fait des gâteaux. / Pour les cadeaux, qu'est-ce qu'on lui offre ?",
+        "Nous organisons une fête surprise pour son anniversaire. / Quels sont les plats de préparer ? / La plat principal est une bonne salade. / Qu'est-ce qu'on offre à eux pour les surprises ?",
+        "Nous organisons une fête surprise pour sa anniversaire. / Quel sont les invités ? / C'est un bon idée de préparer des plats ! / On va fait la fête chez lui."
+      ],
+      "answer": 1,
+      "explanation": "逐条核对 P.123《Communiquez 6》核心词形与交际表达：1）`anniversaire` [anivɛʁsɛʁ] 为**阳性**单数名词（`l'anniversaire / un anniversaire / son anniversaire`，绝不可写 `*la anniversaire` 或 `*sa anniversaire`）；2）`le lieu de la fête`（派对地点，`lieu` [ljø] 为**阳性**名词，疑问形容词须用阳性单数 `Quel est le lieu... ?`）；3）`le(s) cadeau(x)`：以 `-eau` 结尾的名词变复数加 `-x` 写作 `cadeaux` [kado]（同 `gâteau → gâteaux`）；4）`les invités`（来宾，`invités` 为复数，配合 `Qui sont les invités ?`）；5）`les plats à préparer`（需要准备的菜肴，用介词 **`à`** + 不定式表“待……的”，`plat` [pla] 为**阳性**名词，故疑问形容词须用阳性复数 `Quels sont les plats à préparer ?`）；6）表达“给他们送礼物”须将 `à + 人` 合成为 COI `leur`（`Qu'est-ce qu'on leur offre ?`），不可说 `*offre à eux`；最近将来时助动词后须接原形 `faire`（不可说 `*On va fait`）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · P.121《Vocabulaire》名词阴阳性、动词及物性、形容词变化与拼读规则",
+      "prompt": "Quelle série d'informations sur le genre, la prononciation et l'emploi des mots est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Anniversaire » et « plat » sont féminins (*une anniversaire, *une plat) ; « fleur » est masculin (*un fleur) ; « peinture » se prononce *[pɑ̃tyʁ].",
+        "« Quitter » se construit avec « de » (*quitter de l'agence) ; « collègue » se prononce *[kɔlɛʒ] ; le « t » final de « goût » se prononce *[ɡut] ; « quoi » désigne aussi une personne.",
+        "« Idée » est masculin (*un idée) et « lieu » est féminin (*la lieu) ; « mauvais » se prononce *[movɛs] ; « quelque chose » se prononce *[kɛlkə ʃos].",
+        "Masculins : anniversaire, CD, goût [ɡu], lieu [ljø], plat [pla] ; féminins : fleur, idée, peinture [pɛ̃tyʁ], retraite ; « collègue » [kɔlɛɡ] est masculin ou féminin ; « mauvais » [movɛ] / « mauvaise » [movɛz] ; « quitter » est transitif direct (« quitter l'agence ») ; « laisser » [lɛse], « quelque chose » [kɛlkə ʃoz] ; « quoi » désigne uniquement une chose."
+      ],
+      "answer": 3,
+      "explanation": "全面梳理 P.121《Vocabulaire》五大高频考点：1）**易错阴阳性**：`anniversaire`（n.m.，结尾虽为 `-e` 仍是阳性，用 `son anniversaire`）、`goût`、`lieu`、`plat`、`CD` 为阳性；`fleur`（n.f.，以 `-eur` 结尾却为阴性，`une fleur`）、`idée`、`peinture`、`retraite` 为阴性；`collègue` 为男女同形名词，`invité(e)` 阴性须加 `-e`（`invitée`）但男女同音；2）**词末静音与辅音组合**：`goût` [ɡu] 与 `plat` [pla] 词末 `t` 不发音；`mauvais` [movɛ] 末 `s` 不发音，阴性 `mauvaise` [movɛz] 读出 `[z]`；`peinture` [pɛ̃tyʁ] 中 `ein` 读 **`[ɛ̃]`**；`collègue` [kɔlɛɡ] 中 `gu` 读硬音 **`[ɡ]`**；`original(e)` [ɔʁiʒinal] 中 `g` 在 `i` 前读 `[ʒ]` 且阴性加 `-e` 读音不变；3）**清浊 `s` 对比**：`laisser` [lɛse] 双写 `ss` 发清音 `[s]`，`quelque chose` [kɛlkə ʃoz] 元音间单 `s` 发浊音 `[z]`；4）**动词及物性与 `quoi`**：`quitter` [kite]（`qu` 发 `[k]`）是直接及物动词，后直接接场所或人（`quitter l'agence`，绝不加 `de`）；`quoi` [kwa] 无性数变化，**只用来指物**。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语法与练习 4 · P.122《Qu'est-ce qu'ils font ?》含 COD/COI 的答句与问句精准匹配",
+      "prompt": "Quelle série associe correctement chaque réponse contenant un pronom (COD/COI) à la question correspondante ?",
+      "prompt_zh": "",
+      "options": [
+        "1. Il le prend à 17 h 30. <-> À quelle heure est-ce qu'il prend la voiture ? / 2. Oui, bien sûr, elle les invite. <-> Qui est-ce qu'elle invite ? / 3. Oui, nous l'achetons tous les jours. <-> Vous achetez le journal tous les jours ? / 4. Je lui offre un CD. <-> Qu'est-ce que tu offres à Colette ?",
+        "1. Il le prend à 17 h 30. <-> À quelle heure est-ce qu'il prend le train ? / 2. Oui, bien sûr, elle les invite. <-> Est-ce qu'elle invite ses collègues ? / 3. Oui, nous l'achetons tous les jours. <-> Vous achetez les journaux tous les jours ? / 4. Je lui offre un CD. <-> Qu'est-ce que tu offres à tes parents ?",
+        "1. Il le prend à 17 h 30. <-> À quelle heure est-ce qu'il prend le train ? / 2. Oui, bien sûr, elle les invite. <-> Est-ce qu'elle invite ses collègues ? / 3. Oui, nous l'achetons tous les jours. <-> Vous achetez le journal tous les jours ? / 4. Je lui offre un CD. <-> Qu'est-ce que tu offres à Colette ?",
+        "1. Il le prend à 17 h 30. <-> À quelle heure est-ce qu'il prend les trains ? / 2. Oui, bien sûr, elle les invite. <-> Est-ce qu'elle invite son amie ? / 3. Oui, nous l'achetons tous les jours. <-> Qu'est-ce que vous achetez tous les jours ? / 4. Je lui offre un CD. <-> Tu offres des fleurs à Colette ?"
+      ],
+      "answer": 2,
+      "explanation": "逐句拆解 P.122 练习 4 的“代词线索反推问题”技巧（也是 TCF 阅读/听力问答匹配高频策略）：1）`Il le prend à 17 h 30.`：时间状语 `à 17 h 30` 对应时间问句（`À quelle heure... ?`），且 COD 为阳性单数 `le` → 原问题宾语须为阳性单数（如 `le train` / `le bus`，不可匹配阴性 `la voiture` 或复数 `les trains`）；2）`Oui, bien sûr, elle les invite.`：句首有 `Oui` 表明原问句必为**一般疑问句**（排除特殊疑问句 `Qui est-ce qu'elle invite ?`），且 COD 为复数 `les` → 宾语须为复数（如 `ses collègues`，排除单数 `son amie`）；3）`Oui, nous l'achetons tous les jours.`：同样由 `Oui` 锁定为一般疑问句（排除 `Qu'est-ce que vous achetez... ?`），且 COD 为单数 `l'` → 宾语须为单数（如 `le journal`，排除复数 `les journaux`）；4）`Je lui offre un CD.`：无 `Oui/Non` 且强调所送物品 `un CD`，对应特殊疑问句 `Qu'est-ce que...`（排除一般疑问句 `Tu offres des fleurs... ?`），且 COI 为单数 `lui` → 受礼人须为单数个人（`à Colette`，排除复数 `à tes parents`）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.123《Prononcez · Le e caduc》哑音 e 省读听辨（081.mp3 · 第 1 句）",
+      "prompt": "Écoutez l'audio. Quelle phrase entendez-vous et quel « e » muet tombe à l'oral ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "081.mp3",
+        "start": 9.45,
+        "end": 10.9
+      },
+      "transcript": "Je le connais.",
+      "options": [
+        "Je le connais. — Le « e » de « je » reste prononcé [ə], mais le « e » de « le » tombe ([ʒəl kɔnɛ]).",
+        "Je le connais. — Le « e » de « je » tombe, mais le « e » de « le » reste prononcé [ə] ([ʒlə kɔnɛ]).",
+        "Je ne sais pas. — Le « e » de « ne » tombe ([ʒən sɛ pa]).",
+        "On le voit. — Le « e » de « le » tombe ([ɔ̃l vwa])."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.123《Prononcez》第 1 句 `Je le connais.`（我认识他/它），实际语流清晰读作 `[ʒəl kɔnɛ]`。牢记法语日常口语中**哑音 e（le e caduc [ə]）**的省读规律：1）当句中连续出现两个带哑音 `e` 的单音节词（如 `Je le connais.`、`Je ne sais pas.`、`Je ne mange pas ça.`）时，通常**保留第一个**（`je` 读 `[ʒə]`）、**省去第二个**（`le` 省读作 `[l]`、`ne` 省读作 `[n]`），因此第 1、2、6 句分别读作 `[ʒəl kɔnɛ]`、`[ʒən sɛ pa]`、`[ʒən mɑ̃ʒ pa sa]`；2）当 `le` 前方已有明确元音结尾的词（如第 3–5 句 `On le voit.`、`Vous le faites.`、`Nous le savons.`）时，直接省去 `le` 中的 `[ə]`，连读作 `[ɔ̃l vwa]`、`[vul fɛt]`、`[nul savɔ̃]`。听懂这一省读现象是攻克 TCF 真实语速听力的关键！"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 动词 connaître 第三人称单复数听辨（il connaît vs ils connaissent）（Lecon 23 Conjugaison.mp3）",
+      "prompt": "Écoutez l'audio. Quelle forme du verbe « connaître » au présent entendez-vous ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 23 Conjugaison.mp3",
+        "start": 13.55,
+        "end": 15.55
+      },
+      "transcript": "ils connaissent",
+      "options": [
+        "3e personne du singulier (il connaît) : le verbe se termine par [ɛ] et le « t » final est muet ([il kɔnɛ]).",
+        "3e personne du pluriel (ils connaissent) : « il » et « ils » se prononcent pareil devant « c », mais on entend clairement le [s] final ([il kɔnɛs]).",
+        "3e personne du pluriel (elles connaissent) : on entend « elles » ([ɛl]) et le [s] final ([ɛl kɔnɛs]).",
+        "3e personne du pluriel (ils connaissent) : on entend une liaison [z] entre « ils » et « connaissent » (*[ilz kɔnɛ])."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 `ils connaissent` [il kɔnɛs]（他们了解/认识）。这是 TCF 听力单复数辨音的经典考点：1）在以辅音 `c` 开头的变位动词前，单数主语 `il` 与复数主语 `ils` 读音毫无差别（均读 `[il]`，绝无 `[z]` 联诵），因此必须紧盯动词末尾音素——单数 `il connaît` 收在开元音 **`[ɛ]`**（`[il kɔnɛ]`，词末 `t` 不发音），而复数 `ils connaissent` 则清脆发出双写 `ss` 对应的 **`[s]`** 音（`[il kɔnɛs]`，词尾 `-ent` 不发音）；2）顺带对比本课变位录音中的另一个动词 **`offrir`**：因为 `offre / offrent` 以元音 `o` 开头，其复数听辨标志恰恰在于主语与动词间的强制联诵 `[z]`（`il offre [il ɔfʁ]` vs `ils offrent [ilz‿ɔfʁ]`）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.120–121《Qu'est-ce qu'on lui offre ?》完整对话原声细节解码（080.mp3）",
+      "prompt": "Écoutez le dialogue. Que comprend-on à propos du cadeau pour Colette ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "080.mp3",
+        "start": 10.5,
+        "end": 60.6
+      },
+      "transcript": "– Mais qu'est-ce que vous faites ? – Eh bien, on cherche une idée de cadeau pour Colette. – Mais pourquoi ? C'est son anniversaire ? – Mais non ! Elle quitte l'agence cette semaine. Elle part à la retraite. – Ah ! mais oui, c'est vrai ! – Et alors, on lui offre un cadeau pour son départ. – Ouais ! Mais on ne sait pas quoi acheter. – Tu la connais bien, toi, Colette. Quels sont ses goûts ? – Qu'est-ce qu'elle aime ? Je ne sais pas, moi... Offrez-lui des fleurs... Ou pourquoi pas un CD de Pavarotti ? Elle l'adore ! – Ce n'est pas très original ! – Bon, alors, vous pouvez lui offrir un livre d'art sur la photo ou sur la peinture. – Ah ! oui, tiens, ça c'est une bonne idée... Ah ! mais non, le directeur lui achète un livre ! – Ah ! Écoutez, bon, je suis désolé mais je n'ai pas d'autre idée...",
+      "options": [
+        "C'est l'anniversaire de Colette cette semaine ; le collègue propose des fleurs ou un CD de Pavarotti, les collègues trouvent l'idée très originale et décident de l'acheter.",
+        "Colette part à la retraite le mois prochain ; le collègue connaît très bien ses goûts en photographie et tout le monde commande aussitôt un livre photo.",
+        "Colette quitte l'agence cette semaine pour partir à la retraite ; le collègue propose des fleurs ou un CD de Pavarotti (jugé pas assez original), puis un livre d'art (mais le directeur lui achète déjà un livre), et il finit par dire qu'il n'a plus d'autre idée.",
+        "Colette est à la retraite depuis un an ; ses collègues veulent lui offrir des fleurs et une biographie de Pavarotti, mais le directeur préfère un CD."
+      ],
+      "answer": 2,
+      "explanation": "录音逐段解码：1）背景与原因：`on cherche une idée de cadeau pour Colette`（找送给科莱特的礼物点子），男同事误以为过生日（`C'est son anniversaire ?`），女同事纠正：`Mais non ! Elle quitte l'agence cette semaine. Elle part à la retraite.`（本周离开公司退休），故要送离别礼物（`on lui offre un cadeau pour son départ`）；2）第一轮提议与被拒：两位女同事表示不知道买什么（口语录音中用 `Ouais ! [wɛ]` 对应教材印本 `Oui`，接 `Mais on ne sait pas quoi acheter.`），转而问熟悉科莱特的男同事（`Tu la connais bien, toi, Colette. Quels sont ses goûts ?`）；男同事先说不知道，随后提议送花（`Offrez-lui des fleurs`）或帕瓦罗蒂的 CD（`un CD de Pavarotti ? Elle l'adore !`），但被否定：`Ce n'est pas très original !`（不够有创意）；3）第二轮提议与被拒：男同事建议送摄影或绘画艺术书（`vous pouvez lui offrir un livre d'art sur la photo ou sur la peinture`），女同事本觉得是好主意（`Ah ! oui, tiens, ça c'est une bonne idée...`），却立刻想到经理要买书送她（`Ah ! mais non, le directeur lui achète un livre !`）；4）结尾：男同事致歉称再无其他点子（`je suis désolé mais je n'ai pas d'autre idée...`）。"
+    }
+  ]
+}

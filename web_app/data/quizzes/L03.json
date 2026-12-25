@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L03",
+  "lesson_code": "Leçon 3",
+  "title_fr": "Ça va bien ?",
+  "title_zh": "你好吗？",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "注释与交际 · salut 的语体禁忌与重读代词 toi",
+      "prompt": "Entre amis proches, quel dialogue est tout à fait correct pour saluer et demander des nouvelles ?",
+      "prompt_zh": "",
+      "options": [
+        "– Salut, monsieur ! Tu vas bien ? – Oui, ça va. Et toi ?",
+        "– Salut, Céline ! Tu vas bien ? – Oui, ça va. Et tu ?",
+        "– Salut, Céline ! Tu vas bien ? – Oui, ça va. Et toi ?",
+        "– Salut, madame Lebon ! Vous allez bien ? – Ça va, merci. Et vous ?"
+      ],
+      "answer": 2,
+      "explanation": "1）根据本课 Note 1 与《初识》板块：salut [saly]（词末 t 不发音）可表示“你好”或“再见”，仅用于熟悉的朋友、同学、同事或年轻人之间，后面绝不能加 monsieur / madame / mademoiselle 等尊称，只能直呼其名或单独使用（如 Salut, Céline !）；对老师、经理或一般社会关系应使用 Bonjour + vous（如 Bonjour, madame Lebon.）。2）在熟人语体中反问“你呢？”时，必须使用加强语气的重读人称代词 toi，写作 Et toi ? [e twa]，不能使用主语代词 *Et tu ?。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · aller bien 指人与指物的语义差异",
+      "prompt": "Comparez : (1) « – Tu vas bien ? – Oui, je vais très bien. » et (2) « Tout va bien. » Que signifie « aller bien » dans chaque cas ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans les deux cas, aller dans un bon endroit.",
+        "Dans les deux cas, être en bonne santé.",
+        "(1) Être en bonne santé ; (2) se dérouler bien (pour une situation ou des choses).",
+        "(1) Se dérouler bien ; (2) aller dans un endroit."
+      ],
+      "answer": 2,
+      "explanation": "根据本课 Note 2：动词短语 aller bien 的词义随主语性质而变化。1）当主语指人时，通常表示健康状况良好（如 Tu vas bien ? 你身体好吗？ / Oui, je vais très bien. [ʒə vɛ tʁɛ bjɛ̃] 是的，我身体很好；口语也可说 Ça va bien ?）。2）当主语指事物或整体情况时，表示事情进展顺利（如 Tout va bien. [tu va bjɛ̃] 一切顺利 / Les affaires vont bien. [lezafɛʁ vɔ̃ bjɛ̃] 现在生意很好）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "对话注释 · bébé 的固定阳性属性",
+      "prompt": "Le bébé de Mme Lebon est une petite fille. Quelle phrase est grammaticalement correcte pour parler de ce bébé ?",
+      "prompt_zh": "",
+      "options": [
+        "Et votre bébé ? Il va bien ?",
+        "Et votre bébé ? Elle va bien ?",
+        "C'est une bébé.",
+        "Votre bébé, elle s'appelle Céline ?"
+      ],
+      "answer": 0,
+      "explanation": "根据本课对话 2 注释 *：无论婴儿的实际生理性别是男孩还是女孩，法语名词 bébé [bebe] 永远只有阳性属性（le bébé / un bébé）。因此提及宝宝时，后续代指和搭配都必须按阳性处理，即 Et votre bébé ? Il va bien ?，绝不可因婴儿是女孩而改用 *une bébé 或 *Elle va bien ?。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "对话注释与交际 · 道别祝愿及礼貌回应",
+      "prompt": "À 10 h du matin, M. Legrand vous dit en partant : « Au revoir, bonne journée ! » Quelle est la réponse la plus polie et naturelle ?",
+      "prompt_zh": "",
+      "options": [
+        "Ça va, merci. Et vous ?",
+        "Bonne nuit, monsieur.",
+        "Je vais très bien, merci.",
+        "Merci, vous aussi !"
+      ],
+      "answer": 3,
+      "explanation": "根据本课对话 2 注释 **：au revoir [o ʁəvwaʁ]（再见）在日常生活中常与祝愿语连用——白天道别说 bonne journée [bɔn ʒuʁne]（祝一天心情愉快），晚上道别说 bonne soirée [bɔn swaʁe]（祝晚上好心情），睡前或深夜道别说 bonne nuit [bɔn nɥi]（晚安）。听到对方祝愿时，应当先致谢并以相同祝愿回祝对方，最常用的回应是 Merci, vous aussi ! [mɛʁsi, vuzosi]（谢谢，您也一样！，注意 vous aussi 须联诵读出 [z] 音）。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "knowledge_point": "语法与变位 · 动词 aller 的直陈式现在时",
+      "prompt": "Complétez avec le verbe « aller » au présent : – Paul et toi, ça va ? – Oui, nous ___ très bien, merci.",
+      "prompt_zh": "",
+      "placeholder": "例如：vais",
+      "acceptable_answers": [
+        "allons"
+      ],
+      "answer": "allons",
+      "explanation": "不规则动词 aller（去；身体状况处于……；进展）的直陈式现在时变位为：je vais [ʒə vɛ]、tu vas [ty va]、il/elle va [il/ɛl va]、nous allons [nuzalɔ̃]、vous allez [vuzale]、ils/elles vont [il/ɛl vɔ̃]。主语为第一人称复数 nous 时使用词干 all-，写作 allons；发音时 nous allons 须联诵，读作 [nuzalɔ̃]。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法与变位 · 动词 avoir 的现在时变位与年龄表达",
+      "prompt": "Quelle phrase exprime correctement l'âge avec le verbe « avoir » (moi : 25 ans ; mes amis : 28 ans) ?",
+      "prompt_zh": "",
+      "options": [
+        "Je suis 25 ans et mes amis sont 28 ans.",
+        "J'ai 25 ans et mes amis ont 28 ans.",
+        "J'ai 25 ans et mes amis vont 28 ans.",
+        "J'a 25 ans et mes amis avons 28 ans."
+      ],
+      "answer": 1,
+      "explanation": "1）年龄固定句型为“avoir + 数字 + an(s)”（如 Il a quel âge ? – Il a un an. [il a œ̃nɑ̃] / J'ai 25 ans.），绝不可受英语影响误用 être。2）动词 avoir 的直陈式现在时变位为：j'ai [ʒe]、tu as [ty a]、il/elle a [il/ɛl a]、nous avons [nuzavɔ̃]、vous avez [vuzave]、ils/elles ont [ilzɔ̃ / ɛlzɔ̃]。需注意联诵规则：代词主语 ils/elles 与动词 ont 之间必须联诵（读作 [ilzɔ̃ / ɛlzɔ̃]，注意与 ils sont [ilsɔ̃] 区分）；而在 mes amis ont 中，mes amis 内部必须联诵读作 [mezami]，复数名词主语 amis 与动词 ont 之间则属于自由联诵（liaison facultative），日常口语中常不联诵（读作 [mezami ɔ̃]）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 · 主有形容词（1）元音或哑音 h 开头阴性名词前用 mon / ton / son",
+      "prompt": "Les noms « amie », « école », « histoire » (h muet) et « fille » sont féminins singuliers. Quelle série d'adjectifs possessifs est tout à fait correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "ton amie / mon école / son histoire / ma fille",
+        "ma amie / ma école / sa histoire / ma fille",
+        "ta amie / mon école / sa histoire / ta fille",
+        "ton amie / ma école / son histoire / mon fille"
+      ],
+      "answer": 0,
+      "explanation": "根据本课 Grammaire 2：单数阴性名词前通常用 ma / ta / sa（如 ma fille [ma fij] 我的女儿），但只要该单数阴性名词以元音字母或哑音 h 开头，为方便发音必须改用阳性形式的 mon / ton / son，因此写作 ton amie [tɔ̃nami]、mon école [mɔ̃nekɔl]、son histoire [sɔ̃nistwaʁ]（均须与后面的词首元音进行联诵，且在联诵时仍保留鼻化元音 [ɔ̃] 并读出 [n] 音），而辅音开头的 fille 仍用 ma fille。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法 · 主有形容词（1）性数一致原则与 votre / vos",
+      "prompt": "Choisissez la série où les adjectifs possessifs sont tous correctement accordés (la mère de Paul / le père de Marie / les filles de M. Lebon).",
+      "prompt_zh": "",
+      "options": [
+        "son mère / sa père / votre filles",
+        "sa mère / sa père / vos filles",
+        "son mère / son père / vos fille",
+        "sa mère / son père / vos filles"
+      ],
+      "answer": 3,
+      "explanation": "1）法语主有形容词取决于被修饰名词（被拥有对象）的阴阳性与单复数，而与拥有者的性别无关（这与英语 his/her 相反）：mère [mɛʁ] 为阴性，故“他的母亲”和“她的母亲”均为 sa mère；père [pɛʁ] 为阳性，故“他的父亲”和“她的父亲”均为 son père。2）“您的/你们的”后接单数名词（阴阳性均可）用 votre（如 votre ami / votre amie / votre fille），后接复数名词一律用 vos（如 vos filles [vo fij]、vos amis [vozami]，注意在元音前须联诵）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语法 · 不定冠词（1）un 与 une",
+      "prompt": "Complétez avec l'article indéfini qui convient (un / une) : – Annie a ___ amie à Paris. – Ah oui ?",
+      "prompt_zh": "",
+      "placeholder": "例如：un",
+      "acceptable_answers": [
+        "une"
+      ],
+      "answer": "une",
+      "explanation": "根据本课 Grammaire 3：不定冠词表示同类事物中的一个（初次提及或不确指），阳性单数用 un [œ̃]（如 un garçon、un ami），阴性单数用 une [yn]（如 une fille、une adresse）。需特别警惕：虽然阴性元音开头名词前的主有形容词会改用 mon / ton / son（如 ton amie），但阴性不定冠词 une 在元音或哑音 h 前绝不变为 *un，也无省音形式，必须写作 une amie [ynami]（连音读作 [ynami]）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "语法与 TIPS · 疑问形容词 quel / quelle",
+      "prompt": "Complétez avec l'adjectif interrogatif qui convient (quel / quelle) : – Et ___ est ton adresse ? – C'est 35, rue Notre-Dame, à Montréal.",
+      "prompt_zh": "",
+      "placeholder": "例如：quel",
+      "acceptable_answers": [
+        "quelle"
+      ],
+      "answer": "quelle",
+      "explanation": "根据本课 Grammaire 4 与 TIPS：疑问形容词 quel 作表语时要与主语的性数相配合，修饰名词时也与该名词的性数相配合。名词 adresse [adʁɛs]（地址）为阴性单数（n.f.），因此必须写作阴性单数 quelle，即 Et quelle est ton adresse ?；而 nom（姓氏）、âge（年龄）、numéro（号码）均为阳性单数（n.m.），搭配阳性单数 quel（如 Quel est votre nom / âge / numéro de téléphone ? / Il a quel âge ?）。quel 与 quelle 均读作 [kɛl]。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "注释与词汇 · 邮箱符号读法与特殊发音词 fils",
+      "prompt": "En français, comment prononce-t-on « @ », « .com » (dans ddelage@hotmail.com) et le mot « fils » ?",
+      "prompt_zh": "",
+      "options": [
+        "@ : arobase [aʁɔbaz] ; .com : point com [pwɛ̃ kɔm] ; fils : [fil] (l prononcé, s muet)",
+        "@ : at [at] ; .com : dot com [dɔt kɔm] ; fils : [fis]",
+        "@ : arobase [aʁɔbaz] ; .com : point com [pwɛ̃ kɔm] ; fils : [fis] (l muet, s prononcé [s])",
+        "@ : arobase [aʁɔbaz] ; .com : dot com [dɔt kɔm] ; fils : [fils]"
+      ],
+      "answer": 2,
+      "explanation": "1）根据本课 Note 3：电子邮件中的 @ 读作 arobase [aʁɔbaz]（也称 le a commercial），.com 读作 point com [pwɛ̃ kɔm]（注意不要按英语习惯读成 at / dot com）。2）本课词汇表重点标音词 fils（儿子）读作 [fis]：其中字母 l 不发音，而词末的 s 必须清晰发出 [s] 音；注意与 fille（女儿）[fij] 及词汇表另一标音词 Montréal [mɔ̃ʁeal] 区分记忆。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音 · 法语节奏组重音（L'accent tonique）",
+      "prompt": "En français, l'accent tonique tombe sur la dernière syllabe de chaque groupe rythmique. Dans « Paul Dufaut // a une adresse e-mail. », sur quelles syllabes tombe l'accent tonique ?",
+      "prompt_zh": "",
+      "options": [
+        "Paul et a",
+        "-faut et -mail",
+        "Du- et -dresse",
+        "Paul et e-"
+      ],
+      "answer": 1,
+      "explanation": "根据本课 Prononcez（P.31）：法语与英语不同，重音（l'accent tonique）固定落在每个节奏组的最后一个音节上（L'accent tonique est sur la dernière syllabe des groupes de mots.）。句中第一节奏组 Paul Dufaut [pɔl dyfo] 的末音节是 -faut [fo]，第二节奏组 a une adresse e-mail [a ynadʁɛs imɛl] 的末音节是 -mail [mɛl]（切忌像英语那样重读 e-）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 对话人物近况、地点与语言",
+      "prompt": "Écoutez le dialogue. Quelle information est correcte au sujet de Luis ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "021.mp3",
+        "start": 98.05,
+        "end": 109.35
+      },
+      "transcript": "– Comment va ton ami espagnol ? – Luis ? Il va bien. Il est à Paris avec son fils. Il parle français maintenant.",
+      "options": [
+        "Il habite à Montréal avec sa femme et il parle français.",
+        "Il est à Paris avec sa fille et il ne parle pas encore français.",
+        "Il va bien, il est à Paris avec son fils et il parle français maintenant.",
+        "Il est au Canada et il parle espagnol avec son fils."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “Comment va ton ami espagnol ? – Luis ? Il va bien. Il est à Paris avec son fils. Il parle français maintenant.”：路易斯目前状况很好（Il va bien.），人在巴黎（Il est à Paris），和他的儿子在一起（avec son fils [avɛk sɔ̃ fis]），并且现在会说法语了（Il parle français maintenant.）。注意不要把前文大卫自己住在蒙特利尔（avec ma femme）的信息与路易斯混淆，也要听清 fils [fis]（儿子）而非 fille [fij]（女儿）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 宝宝近况、性别与年龄",
+      "prompt": "Écoutez le dialogue. Quelle information est correcte au sujet du bébé de Mme Lebon ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "022.mp3",
+        "start": 47.25,
+        "end": 62.05
+      },
+      "transcript": "– Et votre bébé ? Il va bien ? – Ça va, ça va. – C'est un garçon ou une fille ? – Ah ! un garçon. – Et il a quel âge maintenant ? – Il a un an.",
+      "options": [
+        "C'est un garçon, il a un an et il va bien.",
+        "C'est une fille, elle a un an et elle va bien.",
+        "C'est un garçon, il a deux ans et il va bien.",
+        "C'est une fille, elle a deux ans et elle ne va pas très bien."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 “Et votre bébé ? Il va bien ? – Ça va, ça va. – C'est un garçon ou une fille ? – Ah ! un garçon. – Et il a quel âge maintenant ? – Il a un an.”：首先确认宝宝一切都好（Ça va, ça va.），随后针对选择疑问 C'est un garçon ou une fille ? 回答是男孩（un garçon [œ̃ gaʁsɔ̃]），最后说明现在一岁了（Il a un an [il a œ̃nɑ̃]，注意 un an 须联诵读出 [n] 音）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 酒店房间号与电话号码数字解码",
+      "prompt": "Écoutez le dialogue à la réception de l'hôtel. Quels sont le numéro de chambre et le numéro de téléphone de l'hôtel ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "024.mp3",
+        "start": 12.9,
+        "end": 38.2
+      },
+      "transcript": "– Vous avez ma clé, s'il vous plaît ? – Oui. Quel est votre numéro de chambre ? – Chambre 23. – Bien. Voilà votre clé, madame. – Merci. Ah, s'il vous plaît, quel est le numéro de téléphone de l'hôtel ? – C'est le 01 46 57 38 21. – Pardon ? – 01 46 57 38 21.",
+      "options": [
+        "Chambre 32, téléphone : 01 46 57 38 21",
+        "Chambre 23, téléphone : 01 46 56 38 21",
+        "Chambre 23, téléphone : 01 36 57 48 21",
+        "Chambre 23, téléphone : 01 46 57 38 21"
+      ],
+      "answer": 3,
+      "explanation": "录音中前台先确认房间号为 Chambre 23（vingt-trois [vɛ̃tʁwa]），随后两次报出酒店电话号码 01 46 57 38 21：zéro un [zeʁo œ̃]（01）、quarante-six [kaʁɑ̃tsis]（46）、cinquante-sept [sɛ̃kɑ̃tsɛt]（57）、trente-huit [tʁɑ̃tɥit]（38）、vingt et un [vɛ̃teœ̃]（21）。特别注意法语个位数为 1（如 21、31、41、51、61）时中间加 et（vingt et un），而 22–29 等其余数字用连字符连接（如 vingt-trois）。"
+    }
+  ]
+}

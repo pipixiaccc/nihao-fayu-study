@@ -1,0 +1,342 @@
+{
+  "id": "D13_u4_conjugaison",
+  "order": 13,
+  "category": "grammar",
+  "unit": "Unité 4",
+  "title": "动词变位闪击营 · faire / lire / écrire / dormir 与代词式动词",
+  "subtitle": "专治不规则动词词干变化、代词式自反代词与变音符 è",
+  "description": "打乱六大人称，在 Unité 4 火车买票、工作日程与日常作息短句中高频盲填 partir、faire、lire、écrire、dormir、reprendre、manger 及代词式动词（se lever / s'habiller / se reposer / se promener / se détendre），提交后可一键听标准发音。",
+  "lesson_ids": [
+    "L13",
+    "L14",
+    "L15",
+    "L16"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "动词变位 · partir (il/elle)",
+      "prompt": "Le TGV pour Marseille ___ à huit heures et quart.",
+      "prompt_zh": "请用动词 partir（出发）配合主语 le TGV（第三人称单数）的直陈式现在时填空",
+      "placeholder": "输入 partir 的第三人称单数变位",
+      "acceptable_answers": [
+        "part"
+      ],
+      "answer": "part",
+      "speak_text": "Le TGV pour Marseille part à huit heures et quart.",
+      "explanation": "partir [paʁtiʁ]（出发）在单数人称中去掉词干 t 后加词尾：je pars, tu pars, il/elle part [paʁ]（第三人称单数词尾 -t 不发音，绝不能误写成 *pars）。语音提醒：part 读作 [paʁ]，日常口语中不与介词 à 联诵（[paʁ a]）；huit heures [ɥitœʁ] 中 huit 词末的 t 发音并连读。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "动词变位 · partir (ils/elles)",
+      "prompt": "Paul et Marc ___ en vacances à Nice samedi matin.",
+      "prompt_zh": "请用动词 partir 配合复数主语 Paul et Marc（ils）的现在时填空（注意复数词干恢复 t）",
+      "placeholder": "输入 partir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "partent"
+      ],
+      "answer": "partent",
+      "speak_text": "Paul et Marc partent en vacances à Nice samedi matin.",
+      "explanation": "partir 变为复数人称时词干恢复字母 t（part-）：nous partons, vous partez, ils/elles partent [paʁt]。辨音关键：词尾 -ent 完全不发音，但恢复的 t 必须读出清晰的 [t] 音（并与后面的 en 连音作 [paʁtɑ̃]），借此区别于单数 il part [paʁ]。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "动词变位 · faire (nous)",
+      "prompt": "Le samedi matin, nous ___ les courses au marché.",
+      "prompt_zh": "请用动词 faire（做）配合主语 nous 的直陈式现在时填空",
+      "placeholder": "输入 faire 的 nous 变位",
+      "acceptable_answers": [
+        "faisons"
+      ],
+      "answer": "faisons",
+      "speak_text": "Le samedi matin, nous faisons les courses au marché.",
+      "explanation": "不规则动词 faire [fɛʁ] 全人称速记：je fais, tu fais, il/elle fait, nous faisons, vous faites, ils/elles font。超高频发音坑：nous faisons 拼写保留 ai，但实际读作央元音 [ə]，即 [nu fəzɔ̃]（绝不读 *[fɛzɔ̃]）！"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "动词变位 · faire (vous)",
+      "prompt": "Qu'est-ce que vous ___ dans la vie, monsieur ?",
+      "prompt_zh": "请用动词 faire 配合主语 vous 的现在时填空（注意特殊词尾）",
+      "placeholder": "输入 faire 的 vous 变位",
+      "acceptable_answers": [
+        "faites"
+      ],
+      "answer": "faites",
+      "speak_text": "Qu'est-ce que vous faites dans la vie, monsieur ?",
+      "explanation": "faire 配合第二人称复数 vous 属于极少数不以 -ez 结尾的特殊变位，必须写作 faites [fɛt]（绝不能写成 *faisez）。全句连读提醒：Qu'est-ce que vous faites 读作 [kɛskə vu fɛt]。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "动词变位 · faire (ils/elles)",
+      "prompt": "En général, mes deux sœurs ___ du tennis le dimanche.",
+      "prompt_zh": "请用动词 faire 配合复数主语 mes deux sœurs（elles）的现在时填空",
+      "placeholder": "输入 faire 的 ils/elles 变位",
+      "acceptable_answers": [
+        "font"
+      ],
+      "answer": "font",
+      "speak_text": "En général, mes deux sœurs font du tennis le dimanche.",
+      "explanation": "faire 配合第三人称复数 ils / elles 变位为 font [fɔ̃]（词尾 -t 不发音，绝不能误作 *faisent）。可与四大金刚复数并记：ils ont（有）、ils sont（是）、ils vont（去）、ils font（做）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "动词变位 · faire (tu)",
+      "prompt": "Salut Marc ! Qu'est-ce que tu ___ ce soir ?",
+      "prompt_zh": "请用动词 faire（做）配合主语 tu 的直陈式现在时填空",
+      "placeholder": "输入 faire 的 tu 变位",
+      "acceptable_answers": [
+        "fais"
+      ],
+      "answer": "fais",
+      "speak_text": "Salut Marc ! Qu'est-ce que tu fais ce soir ?",
+      "explanation": "faire 配合第一、二人称单数均写作 fais（je fais / tu fais [fɛ]），词尾不发音的 -s 用来区别于第三人称单数 il/elle fait [fɛ]。注意：ce soir 读作 [sə swaʁ]。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "动词变位 · reprendre (ils/elles，双写 n)",
+      "prompt": "À 15 heures 30, les championnes ___ l'entraînement à la piscine.",
+      "prompt_zh": "请用动词 reprendre（重新开始）配合复数主语 les championnes（elles）的现在时填空（注意双写 n）",
+      "placeholder": "输入 reprendre 的 ils/elles 变位",
+      "acceptable_answers": [
+        "reprennent"
+      ],
+      "answer": "reprennent",
+      "speak_text": "À 15 heures 30, les championnes reprennent l'entraînement à la piscine.",
+      "explanation": "reprendre（重新开始；前缀 re- 表“再、重新”，见 Leçon 16 Note 2）变位规律与 prendre 完全一致：je reprends, tu reprends, il/elle reprend, nous reprenons, vous reprenez, ils/elles reprennent [ʁəpʁɛn]。第三人称复数必须双写 n 并清晰读出 [n] 音，词尾 -ent 不发音；切勿与 nous reprenons（单写 n）混淆。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "动词变位 · lire (il/elle)",
+      "prompt": "Tous les matins, mon mari ___ le journal avec un café.",
+      "prompt_zh": "请用动词 lire（读）配合主语 mon mari（第三人称单数）的现在时填空",
+      "placeholder": "输入 lire 的 il/elle 变位",
+      "acceptable_answers": [
+        "lit"
+      ],
+      "answer": "lit",
+      "speak_text": "Tous les matins, mon mari lit le journal avec un café.",
+      "explanation": "lire [liʁ]（阅读）全人称速记：je lis, tu lis, il/elle lit, nous lisons, vous lisez, ils/elles lisent。第三人称单数词尾为 -t，写作 lit [li]（词尾 -t 不发音）。注意：tous les matins 中 tous 的词末 s 在辅音前不发音，读作 [tu le matɛ̃]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "动词变位 · lire (ils/elles)",
+      "prompt": "Le soir, mes deux frères ___ des livres d'histoire.",
+      "prompt_zh": "请用动词 lire 配合复数主语 mes deux frères（ils）的现在时填空（注意复数词干加单个 s）",
+      "placeholder": "输入 lire 的 ils/elles 变位",
+      "acceptable_answers": [
+        "lisent"
+      ],
+      "answer": "lisent",
+      "speak_text": "Le soir, mes deux frères lisent des livres d'histoire.",
+      "explanation": "lire 在复数人称（nous lisons, vous lisez, ils/elles lisent）中词干加单个字母 s（位于两元音间读浊擦音 [z]），词尾 -ent 不发音，写作 lisent [liz]（绝不能双写 s 误作 *lissent）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "动词变位 · écrire (je/j')",
+      "prompt": "Le dimanche après-midi, j'___ à mes amis canadiens.",
+      "prompt_zh": "请用动词 écrire（写，写信）配合主语 j' 的现在时填空",
+      "placeholder": "输入 écrire 的 j' 变位",
+      "acceptable_answers": [
+        "écris"
+      ],
+      "answer": "écris",
+      "speak_text": "Le dimanche après-midi, j'écris à mes amis canadiens.",
+      "explanation": "écrire [ekʁiʁ]（写，写信）全人称速记：j'écris, tu écris, il/elle écrit, nous écrivons, vous écrivez, ils/elles écrivent。第一人称单数写作 j'écris [ʒekʁi]（词尾 -s 不发音；表示写信的对象用介词 à 引导）。必考联诵：mes amis [mezami]。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "动词变位 · écrire (ils/elles)",
+      "prompt": "Claire et Julie ___ souvent des cartes postales en vacances.",
+      "prompt_zh": "请用动词 écrire 配合复数主语 Claire et Julie（elles）的现在时填空（注意复数词干加 v）",
+      "placeholder": "输入 écrire 的 ils/elles 变位",
+      "acceptable_answers": [
+        "écrivent"
+      ],
+      "answer": "écrivent",
+      "speak_text": "Claire et Julie écrivent souvent des cartes postales en vacances.",
+      "explanation": "écrire 在复数人称中词干须插入字母 v（écriv-），第三人称复数写作 écrivent [ekʁiv]（必须清晰发出 [v] 音，词尾 -ent 不发音，以此区别于单数 écrit [ekʁi]）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "动词变位 · dormir (ils/elles)",
+      "prompt": "En général, les enfants ___ huit heures par nuit.",
+      "prompt_zh": "请用动词 dormir（睡觉）配合复数主语 les enfants（ils）的现在时填空（注意复数词干恢复 m）",
+      "placeholder": "输入 dormir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "dorment"
+      ],
+      "answer": "dorment",
+      "speak_text": "En général, les enfants dorment huit heures par nuit.",
+      "explanation": "dormir [dɔʁmiʁ] 与 partir 同属双词干 -ir 动词：单数去掉 m（je dors, tu dors, il/elle dort [dɔʁ]），复数恢复字母 m（nous dormons, vous dormez, ils/elles dorment [dɔʁm]）。注意 les enfants 须联诵读作 [lezɑ̃fɑ̃]，huit heures 读作 [ɥitœʁ]。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "代词式动词 · se lever (tu，含变音符 è)",
+      "prompt": "Le dimanche matin, à quelle heure est-ce que tu ___ ?",
+      "prompt_zh": "请用代词式动词 se lever（起床）配合主语 tu 的完整现在时形式（自反代词 + 动词）填空（注意变音符 è）",
+      "placeholder": "例如：te ...",
+      "acceptable_answers": [
+        "te lèves"
+      ],
+      "answer": "te lèves",
+      "speak_text": "Le dimanche matin, à quelle heure est-ce que tu te lèves ?",
+      "explanation": "代词式动词 se lever 配合 tu 时，需在动词前加自反代词 te，且由于不定式倒数第二个音节为不发音/半哑音 e（le-ver），在单数和第三人称复数“靴子人称”中须把 e 变为带抑音符的 è（读开口 [ɛ]）：je me lève, tu te lèves [tə lɛv], il/elle se lève, ils/elles se lèvent。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "代词式动词 · s'habiller (je，省音 m')",
+      "prompt": "Après ma toilette, je ___ et je prends mon petit déjeuner.",
+      "prompt_zh": "请用代词式动词 s'habiller（穿衣服）配合主语 je 的完整现在时形式填空（注意哑音 h 前自反代词省音）",
+      "placeholder": "例如：m'...",
+      "acceptable_answers": [
+        "m'habille"
+      ],
+      "answer": "m'habille",
+      "speak_text": "Après ma toilette, je m'habille et je prends mon petit déjeuner.",
+      "explanation": "habiller [abije] 以哑音 h 开头，自反代词 me 必须省音为 m'，动词按第一组规则变化，写作 je m'habille [ʒə mabij]（字母组合 -ill- 读半元音 [j]，词尾 -e 不发音）。注意：连词 et [e] 后面绝不联诵。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "代词式动词 · se reposer (nous，双写 nous nous)",
+      "prompt": "Après le match de foot, nous ___ à la maison.",
+      "prompt_zh": "请用代词式动词 se reposer（休息）配合主语 nous 的完整现在时形式（自反代词 + 动词）填空",
+      "placeholder": "例如：nous ...",
+      "acceptable_answers": [
+        "nous reposons"
+      ],
+      "answer": "nous reposons",
+      "speak_text": "Après le match de foot, nous nous reposons à la maison.",
+      "explanation": "代词式动词配合 nous 和 vous 时极易漏掉自反代词！必须保留“主语 nous + 自反代词 nous + 动词变位”两个 nous，写作 nous nous reposons [nu nu ʁəpozɔ̃]（单写 s 在两个元音间读作 [z]）。"
+    },
+    {
+      "id": "Q16",
+      "type": "fill",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "代词式动词 · se promener (vous，不加 è)",
+      "prompt": "Le week-end, vous vous ___ souvent au bord de la mer ?",
+      "prompt_zh": "请填入代词式动词 se promener（散步）配合 vous 的动词变位部分（只需填 vous vous 后的动词，注意无需加变音符 è）",
+      "placeholder": "只需填 vous vous 后的动词部分",
+      "acceptable_answers": [
+        "promenez"
+      ],
+      "answer": "promenez",
+      "speak_text": "Le week-end, vous vous promenez souvent au bord de la mer ?",
+      "explanation": "se promener（Leçon 16 动词变位重点）变位规律与 se lever 完全一致：je me promène / tu te promènes / il se promène / ils se promènent 需加抑音符 è；但 nous nous promenons 与 vous vous promenez [vu vu pʁɔmne] 绝不能加 è！"
+    },
+    {
+      "id": "Q17",
+      "type": "fill",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "代词式动词 · se détendre (il/elle，词尾 -d)",
+      "prompt": "Le soir, Lucas se ___ : il écoute de la musique classique.",
+      "prompt_zh": "请填入代词式动词 se détendre（放松）配合主语 Lucas 的动词变位部分（只需填 se 后的动词，注意词尾）",
+      "placeholder": "只需填 se 后的动词部分",
+      "acceptable_answers": [
+        "détend"
+      ],
+      "answer": "détend",
+      "speak_text": "Le soir, Lucas se détend : il écoute de la musique classique.",
+      "explanation": "se détendre（Leçon 16 动词变位重点）是以 -dre 结尾的第三组动词：je me détends, tu te détends, il/elle se détend [detɑ̃], nous nous détendons, vous vous détendez, ils/elles se détendent [detɑ̃d]。第三人称单数仅以 -d 结尾，不可加 -t 或 -s。"
+    },
+    {
+      "id": "Q18",
+      "type": "fill",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "动词变位 · manger (nous，保留 e 写作 mangeons)",
+      "prompt": "À midi, ma femme et moi, nous ___ dans un petit restaurant.",
+      "prompt_zh": "请用动词 manger（吃）配合主语 nous 的现在时填空（注意保持字母 g 发音规则）",
+      "placeholder": "输入 manger 的 nous 变位",
+      "acceptable_answers": [
+        "mangeons"
+      ],
+      "answer": "mangeons",
+      "speak_text": "À midi, ma femme et moi, nous mangeons dans un petit restaurant.",
+      "explanation": "manger [mɑ̃ʒe]（Leçon 16 动词变位重点）属于以 -ger 结尾的第一组动词：字母 g 在 o 前原本发硬音 [ɡ]，因此配合 nous 时必须在 g 和 -ons 之间保留不发音的字母 e，使 g 保持读 [ʒ]，写作 nous mangeons [nu mɑ̃ʒɔ̃]（同属此类变化的还有 L16 动词 nager → nous nageons）。"
+    },
+    {
+      "id": "Q19",
+      "type": "choice",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "易混辨析 · faire / dormir / lire / écrire 复数不规则变位",
+      "prompt": "Quelle phrase conjugue correctement « faire », « dormir », « lire » et « écrire » au pluriel ?",
+      "prompt_zh": "",
+      "options": [
+        "Nous faison les courses, vous faisez du sport, ils dorment jusqu'à midi et elles lisent le journal.",
+        "Nous faisons les courses, vous faites du sport, ils dorment jusqu'à midi et elles lisent ou écrivent à leurs amis.",
+        "Vous faites du sport, nous dormons huit heures, ils lissent le journal et elles écrient à leurs amis.",
+        "Nous faisons les courses, ils dors jusqu'à midi, vous lisez le journal et nous écrions à Paul."
+      ],
+      "answer": 1,
+      "speak_text": "Nous faisons les courses, vous faites du sport, ils dorment jusqu'à midi et elles lisent ou écrivent à leurs amis.",
+      "explanation": "① faire 复数：nous faisons [fəzɔ̃]（不能漏 -s）、vous faites [fɛt]（不能作 *faisez）；② dormir 复数恢复词干 m：ils dorment [dɔʁm]（不能作 *ils dors）；③ lire 复数单写 s：elles lisent [liz]（不能双写作 *lissent）；④ écrire 复数插入 v：elles écrivent [ekʁiv]、nous écrivons [ekʁivɔ̃]（不能作 *écrient / *écrions）。"
+    },
+    {
+      "id": "Q20",
+      "type": "choice",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "易混辨析 · 代词式动词、manger、se détendre 与 sortir 综合",
+      "prompt": "Quelle phrase conjugue correctement les verbes pronominaux, « manger » et « sortir » ?",
+      "prompt_zh": "",
+      "options": [
+        "Nous nous promènons au jardin, vous vous levez tôt et je me détend devant la télé.",
+        "Je me lève à 6 heures, elle s'habille, nous mangeons au restaurant et mes amis sortent le samedi soir.",
+        "Nous mangons à midi, Marc se détends le soir et tu sors avec tes amis.",
+        "Tu te lève à 7 heures, vous vous promènez au jardin et elles sort à midi."
+      ],
+      "answer": 1,
+      "speak_text": "Je me lève à 6 heures, elle s'habille, nous mangeons au restaurant et mes amis sortent le samedi soir.",
+      "explanation": "① se lever / se promener 在 nous / vous 人称绝不加变音符 è（nous nous promenons / vous vous promenez，非 *promènons / *promènez），tu 人称须带 -s（tu te lèves）；② manger 配合 nous 须保留 e 写作 mangeons [mɑ̃ʒɔ̃]（非 *mangons）；③ se détendre：je me détends（须带 -s），il se détend（以 -d 结尾不加 -s）；④ sortir（类似 partir/dormir）：mes amis（ils）恢复词干 t 写作 sortent [sɔʁt]（非 *sort）。"
+    }
+  ]
+}

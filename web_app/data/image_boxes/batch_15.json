@@ -1,0 +1,66 @@
+[
+  {
+    "lesson_id": "L24",
+    "book_page": 127,
+    "pdf_page": 135,
+    "anchor": "Aperçu culturel",
+    "caption": "法国就业指导中心（Pôle emploi）标志",
+    "box": {"ymin": 102, "xmin": 375, "ymax": 306, "xmax": 660}
+  },
+  {
+    "lesson_id": "SF6",
+    "book_page": 128,
+    "pdf_page": 136,
+    "anchor": "3. Baby-sitter",
+    "caption": "女士怀抱婴儿接听电话（保姆场景照片）",
+    "box": {"ymin": 430, "xmin": 565, "ymax": 662, "xmax": 939}
+  },
+  {
+    "lesson_id": "EV2",
+    "book_page": 129,
+    "pdf_page": 137,
+    "anchor": "Comprendre des horaires",
+    "caption": "时间理解听力练习插图（医院、电影院、火车站、餐厅）",
+    "box": {"ymin": 408, "xmin": 187, "ymax": 520, "xmax": 941}
+  },
+  {
+    "lesson_id": "EV2",
+    "book_page": 129,
+    "pdf_page": 137,
+    "anchor": "Faire des courses",
+    "caption": "市场购物练习插图（西红柿、青苹果、奶酪、鱼及价格标签）",
+    "box": {"ymin": 872, "xmin": 214, "ymax": 986, "xmax": 790}
+  },
+  {
+    "lesson_id": "EV2",
+    "book_page": 130,
+    "pdf_page": 138,
+    "anchor": "Refuser une proposition",
+    "caption": "手写花体邀请留言条（婚庆派对邀请）",
+    "box": {"ymin": 755, "xmin": 194, "ymax": 980, "xmax": 778}
+  },
+  {
+    "lesson_id": "L25",
+    "book_page": 132,
+    "pdf_page": 140,
+    "anchor": "QUESTIONNAIRE",
+    "caption": "街头调查问卷表单",
+    "box": {"ymin": 142, "xmin": 70, "ymax": 615, "xmax": 564}
+  },
+  {
+    "lesson_id": "L25",
+    "book_page": 132,
+    "pdf_page": 140,
+    "anchor": "Enquête",
+    "caption": "街头问卷调查场景插图",
+    "box": {"ymin": 112, "xmin": 518, "ymax": 528, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L25",
+    "book_page": 133,
+    "pdf_page": 141,
+    "anchor": "Les loisirs des Français",
+    "caption": "男子在吊床中阅读照片",
+    "box": {"ymin": 48, "xmin": 0, "ymax": 454, "xmax": 434}
+  }
+]

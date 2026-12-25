@@ -1,0 +1,1167 @@
+{
+  "id": "L06",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 2 · Portraits",
+  "unit_zh": "画像",
+  "code": "Leçon 6",
+  "title_fr": "Portrait-robot",
+  "title_zh": "模拟画像",
+  "book_pages": [
+    42,
+    45
+  ],
+  "page_images": [
+    {
+      "book_page": 42,
+      "pdf_page": 50,
+      "label": "P.42"
+    },
+    {
+      "book_page": 43,
+      "pdf_page": 51,
+      "label": "P.43"
+    },
+    {
+      "book_page": 44,
+      "pdf_page": 52,
+      "label": "P.44"
+    },
+    {
+      "book_page": 45,
+      "pdf_page": 53,
+      "label": "P.45"
+    }
+  ],
+  "audio_refs": [
+    "032",
+    "033",
+    "034"
+  ],
+  "pages": [
+    {
+      "book_page": 42,
+      "pdf_page": 50,
+      "label": "P.42 · 对话 / 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Portrait-robot",
+          "audio_file": "032.mp3",
+          "lines": [
+            {
+              "id": "L06_D1_1",
+              "fr": "– Alors… Ils sont grands ? petits ?",
+              "zh": "– 那么……，他们是高个儿还是矮个儿？",
+              "start": 10.67,
+              "end": 13.69
+            },
+            {
+              "id": "L06_D1_2",
+              "fr": "– Il y a un homme, grand et… blond. Oui, c'est ça, il est blond. L'autre homme, il est petit et brun.",
+              "zh": "– 有一个人身材高大，并且……一头金发。是的，是这样，他的头发是金色的。另一个人个子很矮，一头棕发。",
+              "start": 14.09,
+              "end": 23.03
+            },
+            {
+              "id": "L06_D1_3",
+              "fr": "– D'accord. Est-ce qu'ils ont des lunettes ?",
+              "zh": "– 好的。他们戴眼镜吗？",
+              "start": 23.61,
+              "end": 26.81
+            },
+            {
+              "id": "L06_D1_4",
+              "fr": "– Non, non, ils n'ont pas de lunettes.",
+              "zh": "– 不，不，他们不戴眼镜。",
+              "start": 27.15,
+              "end": 29.13
+            },
+            {
+              "id": "L06_D1_5",
+              "fr": "– Et leurs vêtements ?",
+              "zh": "– 他们穿什么样的衣服？",
+              "start": 29.75,
+              "end": 30.79
+            },
+            {
+              "id": "L06_D1_6",
+              "fr": "– L'homme blond porte un tee-shirt blanc et un pantalon noir… Non, bleu, un pantalon bleu. C'est un jean. L'homme brun, lui, il a un blouson.",
+              "zh": "– 金发男人穿了一件白色T恤衫和一条黑色长裤……哦，不，是蓝色的，一条蓝色长裤，是条牛仔裤。棕发男人呢，他穿了一件夹克衫。",
+              "start": 31.05,
+              "end": 43.03
+            },
+            {
+              "id": "L06_D1_7",
+              "fr": "– De quelle couleur ?",
+              "zh": "– 什么颜色的？",
+              "start": 43.29,
+              "end": 44.17
+            },
+            {
+              "id": "L06_D1_8",
+              "fr": "– La couleur de son blouson… noir… non, ce n'est pas noir… rouge… oui, rouge.",
+              "zh": "– 夹克衫的颜色……，黑色……不，不是黑色……，红色……，对，是红色的。",
+              "start": 44.67,
+              "end": 51.09
+            },
+            {
+              "id": "L06_D1_9",
+              "fr": "– Autre chose ?",
+              "zh": "– 还有别的吗？",
+              "start": 51.43,
+              "end": 52.09
+            },
+            {
+              "id": "L06_D1_10",
+              "fr": "– Oui, sa chemise est verte.",
+              "zh": "– 对了，他的衬衫是绿色的。",
+              "start": 52.23,
+              "end": 54.07
+            },
+            {
+              "id": "L06_D1_11",
+              "fr": "– Et ses chaussures ?",
+              "zh": "– 那他穿什么鞋？",
+              "start": 54.37,
+              "end": 55.75
+            },
+            {
+              "id": "L06_D1_12",
+              "fr": "– Ah ! ce sont des baskets.",
+              "zh": "– 啊！是运动鞋。",
+              "start": 55.81,
+              "end": 57.13
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L06_p042_1.jpg",
+              "caption": "模拟画像对话插图（目击者向警察描述1号、2号嫌疑人）"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "D'accord. 好的。",
+              "paragraphs": [
+                "d'accord 一般用来表示赞同对方的话。例如：",
+                "这里实际是表示听明白了对方的话。"
+              ],
+              "examples": [
+                {
+                  "fr": "– Demain, tu viens dans mon bureau, d'accord ?",
+                  "zh": "明天你来我办公室，好吗？",
+                  "mark": ""
+                },
+                {
+                  "fr": "– D'accord.",
+                  "zh": "行。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "chemise",
+              "paragraphs": [
+                "chemise 是阴性名词，但指男式衬衫；chemisier（[长袖]女衬衫）反而是个阳性名词。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "Non, non, ils n'ont pas de lunettes. 不，不，他们不戴眼镜。",
+              "paragraphs": [
+                "■ lunettes（眼镜）一般用复数，因为一副眼镜有两个镜片，如lunettes noires（墨镜），lunettes de soleil（太阳镜）；单数的lunette 常指单孔望远镜，如la lunette de Galilée（伽利略望远镜）。",
+                "■ 关于de在否定句中的用法参见本课语法 ❷。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "De quelle couleur ? 什么颜色的？",
+              "paragraphs": [
+                "这是一个省略句，完整的问句是 Son blouson est de quelle couleur ?"
+              ],
+              "examples": []
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 06 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L06_V01",
+              "word": "autre",
+              "speak": "autre",
+              "pos": "adj.",
+              "zh": "另一个的，别的，另外的",
+              "start": 1.77,
+              "end": 2.91
+            },
+            {
+              "id": "L06_V02",
+              "word": "basket",
+              "speak": "basket",
+              "pos": "n.f.",
+              "zh": "篮球鞋，运动鞋（一般用复数）",
+              "start": 4.17,
+              "end": 4.97
+            },
+            {
+              "id": "L06_V03",
+              "word": "blanc(che)",
+              "speak": "blanc, blanche",
+              "pos": "adj.",
+              "zh": "白的，白色的",
+              "start": 6.43,
+              "end": 8.31
+            },
+            {
+              "id": "L06_V04",
+              "word": "bleu(e)",
+              "speak": "bleu, bleue",
+              "pos": "adj.",
+              "zh": "蓝色的，青的",
+              "start": 9.01,
+              "end": 10.37
+            },
+            {
+              "id": "L06_V05",
+              "word": "blond(e)",
+              "speak": "blond, blonde",
+              "pos": "adj.",
+              "zh": "金色的；有金色头发的",
+              "start": 13.41,
+              "end": 14.17
+            },
+            {
+              "id": "L06_V06",
+              "word": "brun(e)",
+              "speak": "brun, brune",
+              "pos": "adj.",
+              "zh": "棕色的；有棕色头发的",
+              "start": 14.31,
+              "end": 17.31
+            },
+            {
+              "id": "L06_V07",
+              "word": "chaussure",
+              "speak": "chaussure",
+              "pos": "n.f.",
+              "zh": "鞋，靴",
+              "start": 18.53,
+              "end": 19.43
+            },
+            {
+              "id": "L06_V08",
+              "word": "chemise",
+              "speak": "chemise",
+              "pos": "n.f.",
+              "zh": "男式衬衫",
+              "start": 20.83,
+              "end": 21.59
+            },
+            {
+              "id": "L06_V09",
+              "word": "chose",
+              "speak": "chose",
+              "pos": "n.f.",
+              "zh": "事情，事物",
+              "start": 22.83,
+              "end": 23.47
+            },
+            {
+              "id": "L06_V10",
+              "word": "couleur",
+              "speak": "couleur",
+              "pos": "n.f.",
+              "zh": "色，颜色",
+              "start": 24.93,
+              "end": 25.65
+            },
+            {
+              "id": "L06_V11",
+              "word": "d'accord",
+              "speak": "d'accord",
+              "pos": "loc.adv.",
+              "zh": "同意，赞同",
+              "start": 27.07,
+              "end": 27.71
+            },
+            {
+              "id": "L06_V12",
+              "word": "grand(e)",
+              "speak": "grand, grande",
+              "pos": "adj.",
+              "zh": "高大的",
+              "start": 29.07,
+              "end": 30.81
+            },
+            {
+              "id": "L06_V13",
+              "word": "homme",
+              "speak": "homme",
+              "pos": "n.m.",
+              "zh": "人；男人，男子",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L06_V14",
+              "word": "jean",
+              "speak": "jean",
+              "pos": "n.m.",
+              "zh": "牛仔裤",
+              "start": 33.31,
+              "end": 34.63
+            },
+            {
+              "id": "L06_V15",
+              "word": "leur, leurs",
+              "speak": "leur, leurs",
+              "pos": "adj.poss.",
+              "zh": "他们的，她们的，它们的",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L06_V16",
+              "word": "lui",
+              "speak": "lui",
+              "pos": "pron.pers.",
+              "zh": "他（用作主语或宾语的同位语，表示加强语气）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L06_V17",
+              "word": "lunettes",
+              "speak": "lunettes",
+              "pos": "n.f.pl.",
+              "zh": "眼镜",
+              "start": 34.87,
+              "end": 36.79
+            },
+            {
+              "id": "L06_V18",
+              "word": "ne... pas",
+              "speak": "ne pas",
+              "pos": "",
+              "zh": "不；没有",
+              "start": 40.05,
+              "end": 41.01
+            },
+            {
+              "id": "L06_V19",
+              "word": "noir(e)",
+              "speak": "noir, noire",
+              "pos": "adj.",
+              "zh": "黑的，黑色的",
+              "start": 42.37,
+              "end": 43.09
+            },
+            {
+              "id": "L06_V20",
+              "word": "pantalon",
+              "speak": "pantalon",
+              "pos": "n.m.",
+              "zh": "长裤",
+              "start": 45.51,
+              "end": 46.21
+            },
+            {
+              "id": "L06_V21",
+              "word": "petit(e)",
+              "speak": "petit, petite",
+              "pos": "adj.",
+              "zh": "矮小的",
+              "start": 47.99,
+              "end": 51.51
+            },
+            {
+              "id": "L06_V22",
+              "word": "porter",
+              "speak": "porter",
+              "pos": "v.t.",
+              "zh": "穿戴，佩戴",
+              "start": 51.67,
+              "end": 53.55
+            },
+            {
+              "id": "L06_V23",
+              "word": "portrait-robot",
+              "speak": "portrait-robot",
+              "pos": "n.m.",
+              "zh": "(警方综合搜捕对象的特征所制的)模拟画像",
+              "start": 54.89,
+              "end": 56.05
+            },
+            {
+              "id": "L06_V24",
+              "word": "rouge",
+              "speak": "rouge",
+              "pos": "adj.",
+              "zh": "红色的",
+              "start": 58.95,
+              "end": 60.03
+            },
+            {
+              "id": "L06_V25",
+              "word": "tee-shirt",
+              "speak": "tee-shirt",
+              "pos": "n.m.",
+              "zh": "短袖圆领棉汗衫，T恤衫",
+              "start": 61.65,
+              "end": 62.23
+            },
+            {
+              "id": "L06_V26",
+              "word": "vert(e)",
+              "speak": "vert, verte",
+              "pos": "adj.",
+              "zh": "青的，绿色的",
+              "start": 63.79,
+              "end": 65.57
+            },
+            {
+              "id": "L06_V27",
+              "word": "vêtement",
+              "speak": "vêtement",
+              "pos": "n.m.",
+              "zh": "衣服，服装，衣裳",
+              "start": 67.07,
+              "end": 67.77
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 43,
+      "pdf_page": 51,
+      "label": "P.43 · 初识 / 语法",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Ils sont grands ? petits ?",
+          "title_zh": "他们是高个子还是矮个子？",
+          "audio_files": [
+            "032.mp3",
+            "033.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez le dialogue et observez le dessin. Identifiez les deux hommes.",
+              "zh": "听对话并观察画面，找出两个嫌疑人。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez les descriptions. Associez les descriptions aux portraits.",
+              "zh": "听目击者的描述，将她的描述与图中的人物对应起来。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L06_p043_1.jpg",
+              "caption": "模拟画像插图（3号、4号、5号嫌疑人）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1 Le pronom tonique (1)",
+          "title_zh": "重读人称代词(1)",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "重读人称代词 (1)",
+          "color": "orange",
+          "headers": [],
+          "rows": [
+            [
+              "我",
+              "moi"
+            ],
+            [
+              "你",
+              "toi"
+            ],
+            [
+              "他/她",
+              "lui / elle"
+            ],
+            [
+              "您",
+              "vous"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Emploi du pronom tonique (1)",
+          "title_zh": "重读人称代词(1)用法",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 位于介词后面，做介词的宾语，如：\nLa chemise verte est à lui. 绿色的衬衫是他的。\nTu viens avec moi ? 你和我一起来吗？",
+            "■ 做主语的同位语，用来强调主语，如：\nMoi, je m'appelle Paul. 我，我叫保罗。\nLa fille blonde, elle, a une robe bleue. 金发女孩穿了一条蓝裙子。",
+            "■ 位于c'est的后面，做表语，如：\n– C'est Sophie ? 是索菲吗？\n– Oui, c'est elle. 是的，是她。",
+            "■ 用在没有谓语的省略句中，如：\nJe suis journaliste, et vous ? 我是记者，您呢？"
+          ],
+          "items": [],
+          "tips": [
+            "→ 复数人称的重读人称代词见第9课语法 ❶。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2 La négation ne...pas",
+          "title_zh": "否定结构ne...pas",
+          "audio_files": [],
+          "paragraphs": [
+            "法语的否定句一般使用ne... pas这个结构，ne和pas分别位于谓语动词的两边，即“ne + 动词 + pas”。\nCe ne sont pas mes fleurs. 这不是我的花。\nJe n'habite pas ici. 我不住在这儿。",
+            "请注意：\n■ 在否定句中，当ne后面紧跟以元音或哑音h开头的动词时，ne要省音。如：\nJe n'aime pas cette ville. 我不喜欢这座城市。\nIl n'habite pas à Paris. 他不住在巴黎。",
+            "■ Non, ils n'ont pas de lunettes.\n该句中的de不是介词，而是不定冠词des在否定句中的替代者，表示“零概念”，即“一点儿也没有”。另外，不定冠词un, une在表示“零概念”的否定句中也都要被替代为de，如：\nJe n'ai pas de frère. 我没有兄弟。（对应的肯定句是J'ai un frère.）\nIl n'y a pas de table dans ma chambre. 我的卧室里没有桌子。（对应的肯定句是Il y a une table dans ma chambre.）"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "3 L'accord en genre et en nombre",
+          "title_zh": "性数配合",
+          "audio_files": [],
+          "paragraphs": [
+            "■ Accord（配合）是法语最基本的原则之一。",
+            "■ 法语的名词有阴阳性、单复数两大词形变化，用来限定或修饰名词的冠词和形容词（表示品质、数量、所有关系、指代关系等，做限定语、表语等），用来替代名词的代词（可以做主语、宾语、同位语等），都必须与其相关联的名词进行“配合”，保持性、数形式的一致。例如：\nElle a une robe verte et des chaussures noires. 她穿着绿裙子，脚上穿黑鞋。\nIl a des cheveux blonds. 他有一头金发。\nIl est grand, sa sœur est petite. 他很高，他妹妹个子不高。"
+          ],
+          "items": [],
+          "tips": [
+            "→ 名词和形容词的阴性形式变化规则见第2课语法 ❷和❸。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "4 Le pluriel des adjectifs",
+          "title_zh": "形容词的复数形式",
+          "audio_files": [],
+          "paragraphs": [
+            "单数形容词变复数的规则与名词基本相同："
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "形容词的复数形式（基本规则）",
+          "color": "purple",
+          "headers": [
+            "",
+            "",
+            "Singulier 单数",
+            "Pluriel 复数"
+          ],
+          "rows": [
+            [
+              "Cas général 基本规则",
+              "+ s",
+              "un tee-shirt blanc\nune fille blonde",
+              "des tee-shirts blancs\ndes filles blondes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 44,
+      "pdf_page": 52,
+      "label": "P.44 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "续表 · 形容词的复数形式（特殊规则）",
+          "color": "purple",
+          "headers": [
+            "",
+            "",
+            "Singulier 单数",
+            "Pluriel 复数"
+          ],
+          "rows": [
+            [
+              "Cas particulier 特殊规则",
+              "以-s, -x 结尾的形容词单复数同形",
+              "un cheval gris\nun homme heureux",
+              "des chevaux gris\ndes hommes heureux"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-eau → -eaux",
+              "un film nouveau",
+              "des films nouveaux"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-al → -aux",
+              "un drapeau national",
+              "des drapeaux nationaux"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "5 L'adjectif possessif (2)",
+          "title_zh": "主有形容词(2)",
+          "audio_files": [],
+          "paragraphs": [
+            "第3课出现了单数人称的主有形容词（“我的”、“你的”、“他/她/它的”、“您的”），复数人称的主有形容词分别为：\n“我们的”：notre, nos\n“你们的”：votre, vos\n“他们的/她们的/它们的”：leur, leurs\n下表包含了全部的主有形容词："
+          ],
+          "items": [],
+          "tips": [
+            "→ 名词的复数形式见第5课语法 ❸。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "主有形容词表",
+          "color": "orange",
+          "headers": [
+            "人称",
+            "Singulier 单数 · Masculin 阳性",
+            "Singulier 单数 · Féminin 阴性",
+            "Pluriel 复数"
+          ],
+          "rows": [
+            [
+              "我的",
+              "mon professeur",
+              "ma fille\nmon amie",
+              "mes professeurs\nmes filles"
+            ],
+            [
+              "你的",
+              "ton voisin",
+              "ta voisine\nton amie",
+              "tes voisins\ntes voisines"
+            ],
+            [
+              "他（她、它）的",
+              "son ami",
+              "sa fille\nson amie",
+              "ses amis\nses filles"
+            ],
+            [
+              "我们的",
+              "notre professeur\nnotre fille",
+              "notre professeur\nnotre fille",
+              "nos professeurs\nnos filles"
+            ],
+            [
+              "你们的/您的",
+              "votre ami\nvotre amie",
+              "votre ami\nvotre amie",
+              "vos amis\nvos amies"
+            ],
+            [
+              "他（她、它）们的",
+              "leur ami\nleur tante",
+              "leur ami\nleur tante",
+              "leurs amis\nleurs tantes"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Remarque",
+          "title_zh": "请注意",
+          "audio_files": [],
+          "paragraphs": [
+            "如果遇到以元音或哑音h开头的阴性单数名词或形容词（它修饰的名词自然是阴性单数形式），那么主有形容词应为mon, ton, son。例如：\nmon erreur (√)    ma erreur (×)\nton habitude (√)    ta habitude (×)\nson éclante victoire (√)    sa éclante victoire (×)"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 06 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Exprimer la possession",
+              "heading_zh": "表达所属关系",
+              "lines": [
+                {
+                  "fr": "– À qui est le tee-shirt rouge ? À Patrick ?",
+                  "zh": "",
+                  "start": 6.98,
+                  "end": 10.34
+                },
+                {
+                  "fr": "– Oui, il est à lui.",
+                  "zh": "",
+                  "start": 12.18,
+                  "end": 14.04
+                },
+                {
+                  "fr": "– La couleur de son blouson ? Rouge.",
+                  "zh": "",
+                  "start": 15.76,
+                  "end": 18.5
+                },
+                {
+                  "fr": "– Ses chaussures sont noires.",
+                  "zh": "",
+                  "start": 20.0,
+                  "end": 21.76
+                },
+                {
+                  "fr": "– Elle a une robe verte.",
+                  "zh": "",
+                  "start": 23.1,
+                  "end": 24.96
+                }
+              ]
+            },
+            {
+              "heading_fr": "Indiquer les couleurs",
+              "heading_zh": "表述颜色",
+              "lines": [
+                {
+                  "fr": "– Le pantalon est de quelle couleur ?",
+                  "zh": "",
+                  "start": 29.35,
+                  "end": 31.35
+                },
+                {
+                  "fr": "– Il est noir.",
+                  "zh": "",
+                  "start": 32.89,
+                  "end": 33.95
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Descriptions\nChoisissez la bonne réponse.",
+              "zh": "描述\n选择正确答案。",
+              "subitems": [
+                "1 La femme a une robe…   a vert.   b verte.",
+                "2 L'homme et la femme ont des chaussures…   a noirs.   b noires.",
+                "3 La femme n'a pas de lunettes…   a blancs.   b blanches.",
+                "4 L'homme et la femme sont…   a petits.   b petites.",
+                "5 L'homme porte une chemise…   a bleue.   b bleu."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Qu'est-ce que vous portez ?\nPosez une question à votre voisin(e). Il/Elle répond et pose une autre question.\nExemple : Moi, j'ai une chemise verte. Et toi ? → Moi, je n'ai pas de chemise verte, mais j'ai un tee-shirt rouge.",
+              "zh": "你穿的是什么衣服？\n向邻座同学提一个问题。他回答后再提另外一个问题。",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "À qui est-ce ?\nAssociez les phrases.",
+              "zh": "这是谁的？\n找出两组中相对应的句组。",
+              "subitems": [
+                "1 À qui est la robe bleue ? À vous ?",
+                "2 Il a des chaussures noires ?",
+                "3 Il porte des lunettes ? Oui ou non ?",
+                "4 À qui est le pull jaune ? À Lucie ?",
+                "5 Ce sont mes baskets !",
+                "a Non, il ne porte pas de lunettes.",
+                "b Non, elles sont blanches."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 45,
+      "pdf_page": 53,
+      "label": "P.45 · 练习 / 交际 / 发音",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous (suite)",
+          "title_zh": "练习（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "À qui est-ce ? (suite)",
+              "zh": "这是谁的？（续）",
+              "subitems": [
+                "c Mais non, ce ne sont pas tes baskets !",
+                "d Non, elle n'est pas à moi.",
+                "e Oui, c'est à elle."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "À qui sont les vêtements ?\nRépondez aux questions.\nExemple : Ils ont un blouson ? → Non, ils n'ont pas de blouson.",
+              "zh": "这些衣服是谁的？\n回答问题。",
+              "subitems": [
+                "1 Tu as son tee-shirt vert ?",
+                "2 Vous avez des chaussures noires ?",
+                "3 Elle porte une robe ?",
+                "4 Ils ont une chemise bleue ?",
+                "5 Vous avez ses baskets ?"
+              ]
+            }
+          ],
+          "tips": [
+            "插图衣物颜色标签：blanc, vert, noir, jaune, bleu, rouge"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L06_p045_1.jpg",
+              "caption": "晾衣绳上的六色T恤插图（blanc, vert, noir, jaune, bleu, rouge）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "6",
+              "fr": "Devinettes\nDécrivez une personne de la classe à votre voisin(e). Votre voisin(e) devine qui c'est.",
+              "zh": "猜谜\n向邻座同学描述另外一个同学，让他（她）猜猜这是谁。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ · La liaison en [z]",
+          "title_zh": "发音 · 联诵中的[z]",
+          "audio_files": [
+            "034.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez puis prononcez. Faites bien les liaisons en [z].",
+            "听录音，然后跟读。注意联诵中的[z]。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Ils‿ont des‿affiches.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Vous‿avez des‿étagères.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Nous‿avons des‿amis.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Ce sont vos‿amies.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Ils‿ont des sacs.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO pistes 20 et 21 · ▶ ACTIVITÉS 8 à 10"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "006.mp3",
+      "label": "006 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "032.mp3",
+      "label": "032 · 他们是高个子还是矮个子？",
+      "kind": "numbered"
+    },
+    {
+      "file": "033.mp3",
+      "label": "033 · 他们是高个子还是矮个子？",
+      "kind": "numbered"
+    },
+    {
+      "file": "034.mp3",
+      "label": "034 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 06 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 06 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "autre": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 1.77,
+      "end": 2.91,
+      "source": "vocab"
+    },
+    "basket": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 4.17,
+      "end": 4.97,
+      "source": "vocab"
+    },
+    "blancche": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 6.43,
+      "end": 8.31,
+      "source": "vocab"
+    },
+    "blanc": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 6.43,
+      "end": 8.31,
+      "source": "vocab"
+    },
+    "blanche": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 6.43,
+      "end": 8.31,
+      "source": "vocab"
+    },
+    "bleu": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 9.01,
+      "end": 10.37,
+      "source": "vocab"
+    },
+    "bleue": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 9.01,
+      "end": 10.37,
+      "source": "vocab"
+    },
+    "blond": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 13.41,
+      "end": 14.17,
+      "source": "vocab"
+    },
+    "blonde": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 13.41,
+      "end": 14.17,
+      "source": "vocab"
+    },
+    "brune": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 14.31,
+      "end": 17.31,
+      "source": "vocab"
+    },
+    "brun": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 14.31,
+      "end": 17.31,
+      "source": "vocab"
+    },
+    "chaussure": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 18.53,
+      "end": 19.43,
+      "source": "vocab"
+    },
+    "chemise": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 20.83,
+      "end": 21.59,
+      "source": "vocab"
+    },
+    "chose": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 22.83,
+      "end": 23.47,
+      "source": "vocab"
+    },
+    "couleur": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 24.93,
+      "end": 25.65,
+      "source": "vocab"
+    },
+    "d'accord": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 27.07,
+      "end": 27.71,
+      "source": "vocab"
+    },
+    "grande": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 29.07,
+      "end": 30.81,
+      "source": "vocab"
+    },
+    "grand": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 29.07,
+      "end": 30.81,
+      "source": "vocab"
+    },
+    "jean": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 33.31,
+      "end": 34.63,
+      "source": "vocab"
+    },
+    "lunettes": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 34.87,
+      "end": 36.79,
+      "source": "vocab"
+    },
+    "ne pas": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 40.05,
+      "end": 41.01,
+      "source": "vocab"
+    },
+    "ne... pas": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 40.05,
+      "end": 41.01,
+      "source": "vocab"
+    },
+    "noire": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 42.37,
+      "end": 43.09,
+      "source": "vocab"
+    },
+    "noir": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 42.37,
+      "end": 43.09,
+      "source": "vocab"
+    },
+    "pantalon": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 45.51,
+      "end": 46.21,
+      "source": "vocab"
+    },
+    "petit": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 47.99,
+      "end": 51.51,
+      "source": "vocab"
+    },
+    "petite": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 47.99,
+      "end": 51.51,
+      "source": "vocab"
+    },
+    "porter": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 51.67,
+      "end": 53.55,
+      "source": "vocab"
+    },
+    "portrait-robot": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 54.89,
+      "end": 56.05,
+      "source": "vocab"
+    },
+    "rouge": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 58.95,
+      "end": 60.03,
+      "source": "vocab"
+    },
+    "tee-shirt": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 61.65,
+      "end": 62.23,
+      "source": "vocab"
+    },
+    "vert": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 63.79,
+      "end": 65.57,
+      "source": "vocab"
+    },
+    "verte": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 63.79,
+      "end": 65.57,
+      "source": "vocab"
+    },
+    "vêtement": {
+      "track": "Lecon 06 Vocabulaire.mp3",
+      "start": 67.07,
+      "end": 67.77,
+      "source": "vocab"
+    }
+  }
+}

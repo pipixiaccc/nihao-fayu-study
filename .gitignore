@@ -1,0 +1,22 @@
+# Personal study records, notes, vocab SRS, mistakes, API keys & uploaded images
+web_app/user_data/
+
+# Generated runtime caches (TTS MP3s, rendered PDF pages, translation cache, drill audio)
+web_app/cache/
+
+# Intermediate audio transcription raw files
+web_app/data/whisper_raw/
+
+# Optional copyrighted textbook materials (users supply their own copies locally)
+*.pdf
+你好法语_A1听力/
+audio/
+
+# Python / OS / IDE artifacts
+**/__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

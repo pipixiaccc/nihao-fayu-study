@@ -1,0 +1,1109 @@
+{
+  "id": "L27",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 7 · Un peu, beaucoup, passionnément...",
+  "unit_zh": "一点儿，非常，特别……",
+  "code": "Leçon 27",
+  "title_fr": "Vivement les vacances !",
+  "title_zh": "假期快来吧！",
+  "book_pages": [
+    140,
+    143
+  ],
+  "page_images": [
+    {
+      "book_page": 140,
+      "pdf_page": 148,
+      "label": "P.140"
+    },
+    {
+      "book_page": 141,
+      "pdf_page": 149,
+      "label": "P.141"
+    },
+    {
+      "book_page": 142,
+      "pdf_page": 150,
+      "label": "P.142"
+    },
+    {
+      "book_page": 143,
+      "pdf_page": 151,
+      "label": "P.143"
+    }
+  ],
+  "audio_refs": [
+    "089",
+    "090",
+    "091"
+  ],
+  "pages": [
+    {
+      "book_page": 140,
+      "pdf_page": 148,
+      "label": "P.140 · 对话 / 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Vivement les vacances !",
+          "audio_file": "089.mp3",
+          "lines": [
+            {
+              "id": "L27_D1_1",
+              "fr": "– Alors, dites-moi, les filles, vous allez où pendant les vacances ?",
+              "zh": "– 那么，告诉我，姑娘们，你们假期都去哪里？",
+              "start": 10.42,
+              "end": 13.7
+            },
+            {
+              "id": "L27_D1_2",
+              "fr": "– Ah ! moi, je pars à Arcachon dans ma famille.",
+              "zh": "– 啊，我呀，我要去阿卡雄的家人那里。",
+              "start": 13.98,
+              "end": 16.3
+            },
+            {
+              "id": "L27_D1_3",
+              "fr": "– Ah bon ? Ta famille habite là-bas ?",
+              "zh": "– 啊，是吗？你家住那儿吗？",
+              "start": 17.32,
+              "end": 18.66
+            },
+            {
+              "id": "L27_D1_4",
+              "fr": "– Oui, enfin, mon frère et sa femme. Avec leurs deux enfants... Ah ! mais j'adore les vacances avec eux ! On va à la plage, on se baigne, on s'amuse, on mange des glaces, on se repose... Enfin, bref, les vacances, quoi !",
+              "zh": "– 其实是我哥哥和他妻子，还有他们的两个孩子。啊，我很喜欢假期和他们呆在一起！到沙滩上，游泳，玩儿，吃冰激凌，休息……总之假期嘛，就是这样！",
+              "start": 18.76,
+              "end": 31.56
+            },
+            {
+              "id": "L27_D1_5",
+              "fr": "– Eh bien, amuse-toi bien ! Mais moi, la plage, je ne peux pas. Je déteste ça ! Il fait trop chaud... Et je m'ennuie !",
+              "zh": "– 嗯，那祝你玩得好！我可不想去海边，我讨厌海边，太热了……而且很无聊！",
+              "start": 31.7,
+              "end": 40.44
+            },
+            {
+              "id": "L27_D1_6",
+              "fr": "– Ah bon ? Tu vas faire quoi, alors ?",
+              "zh": "– 啊，是吗？那你做什么呢？",
+              "start": 40.56,
+              "end": 42.52
+            },
+            {
+              "id": "L27_D1_7",
+              "fr": "– Cette année, avec Max, nous allons faire du camping dans le Cantal, à la campagne. Tu sais, nous, on aime",
+              "zh": "– 今年我和马克斯要去康塔尔省的乡间野营。你知道的，我们喜欢",
+              "start": 42.84,
+              "end": 49.3
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L27_p140_1.jpg",
+              "caption": "海滨港口与船只风景照片（右半部分）"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Enfin, bref, les vacances, quoi! 总之假期嘛，就是这样！",
+              "paragraphs": [
+                "quoi 用来加强语气或结束解释和列举，意为“总而言之，就是这样，就是这个”。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "C'est un policier, un flic quoi !",
+                  "zh": "他是个警察，一个公安什么的。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Il m'a donné sa maison, sa voiture, son argent, tout, quoi.",
+                  "zh": "他把他的房子、车、钱，总之，所有的一切都给了我。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "il fait trop chaud （天）太热了。",
+              "paragraphs": [
+                "表达天气的方法详见第33课的语法❷。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "arrêtez de rêver 停止做梦吧。",
+              "paragraphs": [
+                "“arrêter de + 动词不定式” 意为“停止做……”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Elle a arrêté d'écrire.",
+                  "zh": "她已停止写作了。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "title": "Allez, au travail ! 来吧，工作吧！",
+              "paragraphs": [
+                "aller的命令式可以用来加强语气或作为感叹词，带有俗语色彩，表示鼓励、怀疑、不耐烦等情绪：“来吧！干吧！哪里会！得啦！……”。如："
+              ],
+              "examples": [
+                {
+                  "fr": "Allez ! Fais un effort !",
+                  "zh": "来吧！努把力！",
+                  "mark": ""
+                },
+                {
+                  "fr": "Allons donc ! Tu plaisantes !",
+                  "zh": "哪会呢！你开玩笑吧！",
+                  "mark": ""
+                },
+                {
+                  "fr": "Allez, arrête de pleurer !",
+                  "zh": "得啦！别哭啦！",
+                  "mark": ""
+                },
+                {
+                  "fr": "Va te promener !",
+                  "zh": "〈俗〉滚开！",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 27 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L27_V01",
+              "word": "Arcachon",
+              "speak": "Arcachon",
+              "pos": "",
+              "zh": "阿卡雄（法国）",
+              "start": 2.17,
+              "end": 3.85
+            },
+            {
+              "id": "L27_V02",
+              "word": "amuser(s')",
+              "speak": "s'amuser",
+              "pos": "v.pr.",
+              "zh": "玩耍；游乐，自娱",
+              "start": 5.29,
+              "end": 6.07
+            },
+            {
+              "id": "L27_V03",
+              "word": "arrêter",
+              "speak": "arrêter",
+              "pos": "v.t.",
+              "zh": "停止",
+              "start": 7.53,
+              "end": 8.23
+            },
+            {
+              "id": "L27_V04",
+              "word": "arrêter de faire qch.",
+              "speak": "arrêter de faire quelque chose",
+              "pos": "",
+              "zh": "停止做某事",
+              "start": 8.73,
+              "end": 11.65
+            },
+            {
+              "id": "L27_V05",
+              "word": "baigner(se)",
+              "speak": "se baigner",
+              "pos": "v.pr.",
+              "zh": "游泳；洗澡，沐浴",
+              "start": 13.19,
+              "end": 14.05
+            },
+            {
+              "id": "L27_V06",
+              "word": "bref",
+              "speak": "bref",
+              "pos": "adv.",
+              "zh": "总而言之，简而言之",
+              "start": 15.61,
+              "end": 17.17
+            },
+            {
+              "id": "L27_V07",
+              "word": "calmer(se)",
+              "speak": "se calmer",
+              "pos": "v.pr.",
+              "zh": "冷静下来，镇定下来",
+              "start": 16.93,
+              "end": 19.09
+            },
+            {
+              "id": "L27_V08",
+              "word": "camping",
+              "speak": "camping",
+              "pos": "n.m.",
+              "zh": "野营",
+              "start": 19.13,
+              "end": 21.19
+            },
+            {
+              "id": "L27_V09",
+              "word": "faire du camping",
+              "speak": "faire du camping",
+              "pos": "",
+              "zh": "露营",
+              "start": 22.99,
+              "end": 24.33
+            },
+            {
+              "id": "L27_V10",
+              "word": "Cantal",
+              "speak": "Cantal",
+              "pos": "n.m.",
+              "zh": "康塔尔（法国中南部大区省份）",
+              "start": 26.01,
+              "end": 26.99
+            },
+            {
+              "id": "L27_V11",
+              "word": "enfin",
+              "speak": "enfin",
+              "pos": "adv.",
+              "zh": "最后，终于；总之；（表示更正前面的话）其实，至少，不过",
+              "start": 28.27,
+              "end": 29.13
+            },
+            {
+              "id": "L27_V12",
+              "word": "ennuyer(s')",
+              "speak": "s'ennuyer",
+              "pos": "v.pr.",
+              "zh": "感到厌倦；感到烦恼",
+              "start": 30.77,
+              "end": 31.63
+            },
+            {
+              "id": "L27_V13",
+              "word": "étranger",
+              "speak": "étranger",
+              "pos": "n.m.",
+              "zh": "外国，异国",
+              "start": 33.03,
+              "end": 33.93
+            },
+            {
+              "id": "L27_V14",
+              "word": "à l'étranger",
+              "speak": "à l'étranger",
+              "pos": "",
+              "zh": "去国外；在国外",
+              "start": 35.37,
+              "end": 36.51
+            },
+            {
+              "id": "L27_V15",
+              "word": "fini(e)",
+              "speak": "fini, finie",
+              "pos": "adj.",
+              "zh": "完成的，结束的",
+              "start": 37.27,
+              "end": 38.49
+            },
+            {
+              "id": "L27_V16",
+              "word": "glace",
+              "speak": "glace",
+              "pos": "n.f.",
+              "zh": "冰；冰淇淋",
+              "start": 39.95,
+              "end": 41.97
+            },
+            {
+              "id": "L27_V17",
+              "word": "habitude",
+              "speak": "habitude",
+              "pos": "n.f.",
+              "zh": "习惯",
+              "start": 43.37,
+              "end": 44.17
+            },
+            {
+              "id": "L27_V18",
+              "word": "pause",
+              "speak": "pause",
+              "pos": "n.f.",
+              "zh": "暂停，间断，休息",
+              "start": 45.65,
+              "end": 46.41
+            },
+            {
+              "id": "L27_V19",
+              "word": "pause-café",
+              "speak": "pause-café",
+              "pos": "n.f.",
+              "zh": "〈俗〉喝咖啡的休息时间",
+              "start": 47.87,
+              "end": 49.25
+            },
+            {
+              "id": "L27_V20",
+              "word": "rêver",
+              "speak": "rêver",
+              "pos": "v.i.",
+              "zh": "做梦",
+              "start": 50.71,
+              "end": 51.55
+            },
+            {
+              "id": "L27_V21",
+              "word": "Sicile(la)",
+              "speak": "la Sicile",
+              "pos": "",
+              "zh": "西西里岛（意大利）",
+              "start": 52.89,
+              "end": 54.27
+            },
+            {
+              "id": "L27_V22",
+              "word": "soleil",
+              "speak": "soleil",
+              "pos": "n.m.",
+              "zh": "太阳，阳光",
+              "start": 55.49,
+              "end": 56.73
+            },
+            {
+              "id": "L27_V23",
+              "word": "super",
+              "speak": "super",
+              "pos": "adj.inv.",
+              "zh": "〈俗〉棒极了，最棒的",
+              "start": 57.91,
+              "end": 58.81
+            },
+            {
+              "id": "L27_V24",
+              "word": "toujours",
+              "speak": "toujours",
+              "pos": "adv.",
+              "zh": "一直，总是",
+              "start": 60.39,
+              "end": 61.15
+            },
+            {
+              "id": "L27_V25",
+              "word": "vivement",
+              "speak": "vivement",
+              "pos": "adv.",
+              "zh": "快，赶快（用作感叹词，表示命令或愿望）",
+              "start": 60.91,
+              "end": 63.83
+            },
+            {
+              "id": "L27_V26",
+              "word": "vraiment",
+              "speak": "vraiment",
+              "pos": "adv.",
+              "zh": "真的，的确（用来加强肯定的语气或表示惊奇等）",
+              "start": 64.21,
+              "end": 65.89
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 141,
+      "pdf_page": 149,
+      "label": "P.141 · 对话（续）/ 初识 / 语法",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Vivement les vacances ! (suite)",
+          "audio_file": "089.mp3",
+          "lines": [
+            {
+              "id": "L27_D1_8",
+              "fr": "beaucoup le calme, la nature... et le camping. On adore ça !",
+              "zh": "安静，喜爱大自然。还有露营，哦，真是叫人喜欢！",
+              "start": 49.08,
+              "end": 53.4
+            },
+            {
+              "id": "L27_D1_9",
+              "fr": "– Ah ! oui, oui... Et toi, alors, Virginie, tu fais quoi ?",
+              "zh": "– 啊！是，是。维尔日妮，那你呢，你要做什么？",
+              "start": 53.48,
+              "end": 57.96
+            },
+            {
+              "id": "L27_D1_10",
+              "fr": "– Moi, je vais toujours à l'étranger. Cette année, je pars deux semaines en Sicile, dans un hôtel avec piscine. J'y suis allée deux fois. C'est vraiment beau et je me suis bien amusée.",
+              "zh": "– 我每次假期都要出国玩儿。今年我要去西西里岛玩儿两个礼拜，我住的酒店带游泳池。我已经去过两次了。那儿实在是太美了，玩儿得很开心。",
+              "start": 58.18,
+              "end": 68.32
+            },
+            {
+              "id": "L27_D1_11",
+              "fr": "– Bon, eh bien, les filles, calmez-vous maintenant, et arrêtez de rêver, parce que la pause-café, c'est fini. Allez, au travail !",
+              "zh": "– 嗯，好了，姑娘们，淡定淡定，停止做梦吧，因为咖啡时间已经结束了。来吧，工作吧！",
+              "start": 68.4,
+              "end": 74.18
+            },
+            {
+              "id": "L27_D1_12",
+              "fr": "– Oh ! là, là ! Vivement les vacances !",
+              "zh": "– 哎呀！假期快来吧！",
+              "start": 74.44,
+              "end": 76.74
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L27_p141_1.jpg",
+              "caption": "海滨小镇与港口风景照片（左半部分）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Vivement les vacances !",
+          "title_zh": "假期快来吧！",
+          "audio_files": [
+            "089.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez et répondez aux questions.",
+              "zh": "听录音回答问题。",
+              "subitems": [
+                "a Combien de personnes parlent ?",
+                "b Quel est le sujet de la conversation ?"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez à nouveau. Dites où chaque femme va et où elle dort pendant ses vacances.",
+              "zh": "再听一遍录音，说出每位女士假期要去哪儿以及在哪儿住宿。",
+              "subitems": [
+                "La première... ; la deuxième... ; la troisième..."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Relevez ce que chaque femme aime faire pendant ses vacances.",
+              "zh": "找出每位女士假期想要做的事情。",
+              "subitems": [
+                "La première... ; la deuxième... ; la troisième..."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1 Le verbe pronominal (2)",
+          "title_zh": "代词式动词（2）",
+          "audio_files": [],
+          "paragraphs": [
+            "第15课讲解了代词式动词的构成和意义，本课主要讲解代词式动词在命令式和复合过去时中的使用。",
+            "■ 代词式动词的命令式",
+            "■ 在肯定形式的命令式中，自反代词位于动词的后面，通过连字符“-”与动词连接，并且te要改写成 toi。",
+            "■ 在否定形式的命令式中，自反代词位于动词的前面、否定副词ne的后面。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "代词式动词的命令式",
+          "color": "purple",
+          "headers": [
+            "",
+            "肯定形式",
+            "否定形式"
+          ],
+          "rows": [
+            [
+              "se coucher 躺下，上床，睡觉",
+              "Couche-toi tôt. 早点儿上床。",
+              "Ne te couche pas très tard. 别睡得太晚。"
+            ],
+            [
+              "se lever 起身，起床",
+              "Levons-nous tôt. （我们）早点儿起。",
+              "Ne nous levons pas tard. （我们）别起晚了。"
+            ],
+            [
+              "se promener 散步",
+              "Promenez-vous. 你们（您）散散步吧。",
+              "Il pleut, ne vous promenez pas. 在下雨，你们（您）别散步了。"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "",
+          "title_zh": "代词式动词的复合过去时",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 代词式动词的复合过去时",
+            "■ 用être做助动词。",
+            "■ 自反代词如果是动词的直接宾语，过去分词要与主语进行性、数配合；若为间接宾语则分词不需要配合。见下页表格："
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 142,
+      "pdf_page": 150,
+      "label": "P.142 · 语法（续）/ 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "代词式动词的复合过去时",
+          "color": "amber",
+          "headers": [
+            "例句",
+            "语法说明"
+          ],
+          "rows": [
+            [
+              "Elles se sont rencontrées à Paris. 她们是在巴黎认识的。",
+              "rencontrer本身是及物动词，自反代词se是它的直接宾语，所以过去分词要与主语elles进行性、数配合。"
+            ],
+            [
+              "Hier, elles se sont parlé longuement. 昨天，她们交谈了很久。",
+              "自反代词se是 parler 的间接宾语（parler à qn），所以过去分词不需要配合。"
+            ],
+            [
+              "Elle s'est lavée avant le petit-déjeuner. 早餐前，她洗了澡。",
+              "se是laver的直接宾语，所以要与主语elle进行性、数配合。"
+            ],
+            [
+              "Elle s'est lavé les mains avant le petit-déjeuner. 早餐前，她洗了手。",
+              "laver的直接宾语是les mains，se相当于间接宾语（laver les mains à qn），所以过去分词不需要配合"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2 Les pronoms compléments d'objet direct (COD) à l'impératif",
+          "title_zh": "命令式中的直接宾语人称代词",
+          "audio_files": [],
+          "paragraphs": [
+            "命令式中直接宾语人称代词的位置与间接宾语人称代词（见第21课语法❸）相同：",
+            "■ 在肯定形式的命令式中，直接宾语人称代词位于动词的后面，通过连字符“-”与动词连接，并且me改为moi，te改为toi，其他代词的词形不变。例如："
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "肯定形式的命令式（直接宾语人称代词）",
+          "color": "purple",
+          "headers": [
+            "例句 1",
+            "例句 2"
+          ],
+          "rows": [
+            [
+              "Écoute-moi. （你）听我说。",
+              "Appelle-nous ce soir. （你）今晚给我们打电话吧。"
+            ],
+            [
+              "Lève-toi à 7 heures demain matin ! （你）明早七点起！",
+              "Regardez-vous dans la glace ! （您/你们）照照镜子吧！"
+            ],
+            [
+              "Excusez-le/la. （您/你们）原谅他/她吧。",
+              "Suivons-les ! （我们）跟着他们/她们！"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 在否定形式的命令式中，直接宾语人称代词位于动词的前面、否定副词ne的后面，没有词形的变化。例如：",
+            "Ne la crois pas, c'est une menteuse ! （你）别相信她，她是个爱说谎的人！",
+            "Ce billet est à Philippe, ne le prends pas ! 这张票是菲利普的，你别拿！"
+          ],
+          "items": [],
+          "tips": [
+            "➜ 本课语法❶和❷之间有共通的规则，你发现了吗？"
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 27 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Exprimer des goûts",
+              "heading_zh": "表达兴趣和喜好",
+              "lines": [
+                {
+                  "fr": "– J'adore les vacances avec les enfants !",
+                  "zh": "",
+                  "start": 7.03,
+                  "end": 9.53
+                },
+                {
+                  "fr": "– Moi, la plage, je déteste ça.",
+                  "zh": "",
+                  "start": 10.75,
+                  "end": 13.99
+                },
+                {
+                  "fr": "– On aime beaucoup la nature.",
+                  "zh": "",
+                  "start": 15.09,
+                  "end": 17.53
+                },
+                {
+                  "fr": "– C'est vraiment beau !",
+                  "zh": "",
+                  "start": 17.31,
+                  "end": 20.63
+                },
+                {
+                  "fr": "– À la plage, je m'ennuie.",
+                  "zh": "",
+                  "start": 21.81,
+                  "end": 24.77
+                }
+              ]
+            },
+            {
+              "heading_fr": "Donner des conseils",
+              "heading_zh": "提出建议",
+              "lines": [
+                {
+                  "fr": "– Calmez-vous, les filles, et arrêtez de rêver !",
+                  "zh": "",
+                  "start": 29.55,
+                  "end": 32.19
+                },
+                {
+                  "fr": "– Amuse-toi bien.",
+                  "zh": "",
+                  "start": 33.85,
+                  "end": 35.03
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Conseils — Complétez avec les verbes donnés.",
+              "zh": "建议 — 用给出的动词把句子补充完整。",
+              "subitems": [
+                "1 Tu es fatiguée, en ce moment. Alors ... (se reposer) pendant les vacances.",
+                "2 Vous avez trop chaud ? Eh bien, ... (se baigner) !",
+                "3 Bon, allez les filles, bon voyage ! Et puis, ... (s'amuser) bien !",
+                "4 Tu t'ennuies ? Bah, ... (se promener) sur la plage.",
+                "5 Votre train part à 6 heures du matin. Alors, ... (se coucher) assez tôt ce soir."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Ne faites pas ça ! — Imaginez cinq conseils donnés aux vacanciers. Utilisez les verbes suivants à l'impératif, comme dans l'exemple.",
+              "zh": "别这么做！ — 想出五条给度假者的建议。仿照例句，使用下列动词的命令式来编写建议。",
+              "subitems": [
+                "Exemple : Ne vous baignez pas dans la piscine de l'hôtel. Allez à la plage !",
+                "1 se lever",
+                "2 se coucher",
+                "3 s'habiller",
+                "4 s'acheter",
+                "5 se promener"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Habitudes de vacances — Écrivez le texte au passé composé.",
+              "zh": "假期的习惯 — 使用复合过去时改写这篇文章。",
+              "subitems": [
+                "Cette année, en vacances, je me lève tous les jours à 10 heures du matin. L'après-midi, je me baigne, je me repose. Et le soir, avec Luc, nous nous promenons un peu sur la plage. Ensuite, on va dans un bar ou en boîte, on s'amuse et on se couche tard. Les vacances, quoi !"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 143,
+      "pdf_page": 151,
+      "label": "P.143 · 交际 / 发音 / 课文译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "5. Alors, ces vacances ?",
+          "title_zh": "这个假期怎么样？",
+          "audio_files": [
+            "090.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez et dites si l'opinion de chaque personne est positive ou négative.",
+              "zh": "听录音，说出每人的意见是正面的还是负面的。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez une nouvelle fois et relevez les expressions d'opinion.",
+              "zh": "再听一遍录音，找出表明观点的表达方式。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "6. Souvenirs de vacances",
+          "title_zh": "假期回忆",
+          "audio_files": [],
+          "paragraphs": [
+            "Racontez vos dernières vacances à votre voisin(e). Faites des commentaires. 把你最近一次的假期经历讲给邻座同学听，并加以评价。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "L'alternance [ɛ] et [ə] dans quelques verbes",
+          "title_zh": "在某些动词中[ɛ]和[ə]的交替",
+          "audio_files": [
+            "091.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez et répétez.",
+              "zh": "听录音并重复。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Dites quelles personnes du verbe ont un [ ɛ ].",
+              "zh": "以下动词哪个人称的变位形式含有[ ɛ ]？",
+              "subitems": [
+                "a Tu te lèves. Vous vous levez.",
+                "b Nous nous promenons. Je me promène.",
+                "c Ils appellent. Nous appelons.",
+                "d Elle achète. Vous achetez.",
+                "e Il se lève. Nous nous levons."
+              ]
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO piste 45 · ACTIVITÉS 42 et 43"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L27_p143_1.jpg",
+              "caption": "沙滩遮阳伞、沙滩巾与太阳镜插图"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "027.mp3",
+      "label": "027 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "089.mp3",
+      "label": "089 · 假期快来吧！",
+      "kind": "numbered"
+    },
+    {
+      "file": "090.mp3",
+      "label": "090 · 这个假期怎么样？",
+      "kind": "numbered"
+    },
+    {
+      "file": "091.mp3",
+      "label": "091 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 27 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 27 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 27 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "arcachon": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 2.17,
+      "end": 3.85,
+      "source": "vocab"
+    },
+    "amuser": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 5.29,
+      "end": 6.07,
+      "source": "vocab"
+    },
+    "s'amuser": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 5.29,
+      "end": 6.07,
+      "source": "vocab"
+    },
+    "arrêter": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 7.53,
+      "end": 8.23,
+      "source": "vocab"
+    },
+    "arrêter de faire quelque chose": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 8.73,
+      "end": 11.65,
+      "source": "vocab"
+    },
+    "arrêter de faire qch.": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 8.73,
+      "end": 11.65,
+      "source": "vocab"
+    },
+    "baigner": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 13.19,
+      "end": 14.05,
+      "source": "vocab"
+    },
+    "se baigner": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 13.19,
+      "end": 14.05,
+      "source": "vocab"
+    },
+    "baignerse": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 13.19,
+      "end": 14.05,
+      "source": "vocab"
+    },
+    "bref": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 15.61,
+      "end": 17.17,
+      "source": "vocab"
+    },
+    "calmerse": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 16.93,
+      "end": 19.09,
+      "source": "vocab"
+    },
+    "calmer": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 16.93,
+      "end": 19.09,
+      "source": "vocab"
+    },
+    "se calmer": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 16.93,
+      "end": 19.09,
+      "source": "vocab"
+    },
+    "camping": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 19.13,
+      "end": 21.19,
+      "source": "vocab"
+    },
+    "faire du camping": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 22.99,
+      "end": 24.33,
+      "source": "vocab"
+    },
+    "cantal": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 26.01,
+      "end": 26.99,
+      "source": "vocab"
+    },
+    "enfin": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 28.27,
+      "end": 29.13,
+      "source": "vocab"
+    },
+    "ennuyer": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 30.77,
+      "end": 31.63,
+      "source": "vocab"
+    },
+    "s'ennuyer": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 30.77,
+      "end": 31.63,
+      "source": "vocab"
+    },
+    "étranger": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 33.03,
+      "end": 33.93,
+      "source": "vocab"
+    },
+    "à l'étranger": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 35.37,
+      "end": 36.51,
+      "source": "vocab"
+    },
+    "fini": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 37.27,
+      "end": 38.49,
+      "source": "vocab"
+    },
+    "finie": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 37.27,
+      "end": 38.49,
+      "source": "vocab"
+    },
+    "glace": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 39.95,
+      "end": 41.97,
+      "source": "vocab"
+    },
+    "habitude": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 43.37,
+      "end": 44.17,
+      "source": "vocab"
+    },
+    "pause": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 45.65,
+      "end": 46.41,
+      "source": "vocab"
+    },
+    "pause-café": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 47.87,
+      "end": 49.25,
+      "source": "vocab"
+    },
+    "rêver": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 50.71,
+      "end": 51.55,
+      "source": "vocab"
+    },
+    "sicilela": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 52.89,
+      "end": 54.27,
+      "source": "vocab"
+    },
+    "sicile": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 52.89,
+      "end": 54.27,
+      "source": "vocab"
+    },
+    "la sicile": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 52.89,
+      "end": 54.27,
+      "source": "vocab"
+    },
+    "soleil": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 55.49,
+      "end": 56.73,
+      "source": "vocab"
+    },
+    "super": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 57.91,
+      "end": 58.81,
+      "source": "vocab"
+    },
+    "toujours": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 60.39,
+      "end": 61.15,
+      "source": "vocab"
+    },
+    "vivement": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 60.91,
+      "end": 63.83,
+      "source": "vocab"
+    },
+    "vraiment": {
+      "track": "Lecon 27 Vocabulaire.mp3",
+      "start": 64.21,
+      "end": 65.89,
+      "source": "vocab"
+    }
+  }
+}

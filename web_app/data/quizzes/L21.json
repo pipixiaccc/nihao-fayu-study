@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L21",
+  "lesson_code": "Leçon 21",
+  "title_fr": "C'est interdit !",
+  "title_zh": "这是被禁止的！",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · Dialogue 1–3 场景定位、人物诉求与禁止事项（Dialogues 1–3 & Découvrez 1–2）",
+      "prompt": "Dans les trois situations d'interdiction (restaurant, hôtel, avion), quelle description est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Au restaurant, une dame ne peut pas fumer à l'intérieur : le serveur lui propose la terrasse, elle refuse, et il lui redit de ne pas fumer ici ; à l'hôtel, un homme réserve une chambre pour une personne et montre son passeport, mais il ne peut pas prendre son chien dans la chambre ; dans l'avion, une passagère ne peut pas utiliser son portable pour téléphoner à son fils, et l'hôtesse lui dit de l'appeler à l'aéroport, à l'arrivée.",
+        "Au restaurant, la dame accepte volontiers d'aller fumer sur la terrasse ; à l'hôtel, l'homme demande une chambre pour deux personnes mais n'a pas son passeport ; dans le train, une dame veut téléphoner à son mari.",
+        "Au café, il est même interdit de fumer sur la terrasse ; à l'hôtel, le réceptionniste accepte le chien s'il reste dans un sac ; dans l'avion, la dame veut appeler son médecin.",
+        "Au restaurant, comme il pleut dehors, le serveur autorise la dame à fumer à l'intérieur ; à l'aéroport, un homme ne peut pas embarquer avec son chien ; dans l'avion, l'hôtesse laisse la dame téléphoner une minute."
+      ],
+      "answer": 0,
+      "explanation": "逐一核对 P.112–113 三段对话及《Découvrez 1–2》：1）对话 1（au restaurant [ʁɛstɔʁɑ̃]）：女士不能在餐厅内吸烟（Elle ne peut pas fumer dans le restaurant.），服务员提出可去露天就餐位（Vous pouvez fumer sur la terrasse [tɛʁas].），女士拒绝去露天就餐位（Sur la terrasse ? Alors, ça ! Non merci !；结合教材 P.113 原图及 073.mp3 背景音效可知当时室外正在下雨），随后服务员再度阻止（Ne fumez pas ici !）；2）对话 2（à l'hôtel）：男士预订单人房（une chambre pour une personne），出示护照（passeport [paspɔʁ]）时被发现带着狗（chien [ʃjɛ̃]），前台礼貌拒绝他把狗带进房间（vous ne pouvez pas prendre votre chien avec vous dans la chambre）；3）对话 3（dans l'avion [avjɔ̃]）：女士不能在飞机上使用手机（portable [pɔʁtabl]）给儿子（fils [fis]，注意 l 不发音、s 必发 [s]）打电话，乘务员明确表示 ce n'est pas possible，并请她到达机场后再打（Téléphonez-lui à l'aéroport [aeʁɔpɔʁ], à l'arrivée [aʁive].）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · C'est interdit !、excusez-moi 与无人称句 il est interdit de + 不定式（Notes 1–3）",
+      "prompt": "Quelle explication sur « C'est interdit ! », « excusez-moi » et « il est interdit de + infinitif » est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « il est interdit de fumer », « il » renvoie à une personne ; on peut aussi dire « il est interdit à fumer » ou « il est interdit fumer ».",
+        "« C'est interdit ! » doit toujours être suivi de « de + infinitif » ; « excusez-moi » ne s'emploie jamais pour refuser quelque chose, et avec « tu » on écrit « excuses-moi ».",
+        "« C'est interdit ! » s'emploie quand les interlocuteurs savent déjà de quoi il s'agit ; « excusez-moi » (et « excuse-moi » sans « -s » avec « tu ») est une formule de politesse à l'impératif utilisée pour s'excuser ou exprimer un refus poli ; « il est interdit de + infinitif » est une tournure impersonnelle (« il » ne représente personne) où « de » devient « d' » devant une voyelle ou un h muet (« Il est interdit de fumer dans la classe. / Il est interdit d'entrer. »).",
+        "Pour interdire quelque chose à quelqu'un, on change le sujet de la tournure impersonnelle (« Vous êtes interdit de fumer dans la classe. ») et on ne fait pas d'élision devant une voyelle (« Il est interdit de entrer. »)."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.112 Notes 1–3：1）Note 1：`C'est interdit !` [sɛt‿ɛ̃tɛʁdi]（注意 t 与元音联诵读 [t]，interdit 词末 t 不发音）为简单判断句，用于双方已明确所指对象的语境；2）Note 2：`excusez-moi` [ɛkskyze mwa] 为命令式礼貌用语（既用于打扰他人时致歉，也用于拒绝或反对对方意愿时表遗憾），第一组动词 excuser 在对“你（tu）”发命令时必须去掉直陈式词尾 `-s`，写作 `excuse-moi` [ɛkskyz mwa]；另须留意 Note 2 提示：`excusez-moi` 中的 `moi` 实为直接宾语人称代词（将在第 23 课语法❷详学），注意勿与本课 `Donnez-moi` / `Raconte-moi` 中的间接宾语人称代词（COI）混淆；3）Note 3：`il est interdit de + 动词不定式` 属于无人称句式，`il` 只是形式主语，绝不可因对方是“您”而改为 `*Vous êtes interdit de...`；介词固定用 `de`，遇元音或哑音 h 开头的不定式须省音作 `d'`（`Il est interdit d'entrer.` [il ɛt‿ɛ̃tɛʁdi dɑ̃tʁe]）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 1 与变位 · 动词 pouvoir 的直陈式现在时全变位与不定式搭配（Grammaire 1 & Conjugaison）",
+      "prompt": "Dans quelle série toutes les formes du verbe « pouvoir » au présent et leurs constructions sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Je peus entrer ? / Tu peux téléphoner à Paul. / On peut fumer sur la terrasse. / Nous peuvons partir demain. / Vous pouvez utiliser votre portable.",
+        "Je peux entrer ? / Tu peux téléphoner à Paul. / Il peut prendre le train. / Nous pouvons partir demain. / Vous pouvez utiliser votre portable. / Elles peuvent dîner ici.",
+        "Je peut entrer ? / Tu peut téléphoner à Paul. / Elle peux prendre le train. / Nous pouvons partir demain. / Vous peuvez utiliser votre portable. / Ils pouvent dîner ici.",
+        "Je peux entrer ? / Vous pouvez d'utiliser votre portable. / Nous pouvons à partir demain. / Elles peuvent prennent le train."
+      ],
+      "answer": 1,
+      "explanation": "全面掌握第三组不规则动词 `pouvoir` [puvwaʁ]（能，会；可以）的直陈式现在时全变位与读音：单数第一、二人称词尾均是 `-x`（`je peux` [ʒə pø]、`tu peux` [ty pø]，切勿误写 `*peus` 或 `*peut`），第三人称词尾是 `-t`（`il/elle/on peut` [pø]，单数三人称全同音）；第一、二人称复数恢复词干 `pouv-`（`nous pouvons` [nu puvɔ̃]、`vous pouvez` [vu puve]）；第三人称复数改用词干 `peuv-`（`ils/elles peuvent` [pœv]，注意词尾 `-ent` 不发音，但须清晰读出 `[v]`）。此外，`pouvoir` 后直接跟动词不定式原形，中间绝不可多加介词 `de` 或 `à`，也不可接第二重变位动词。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法 1 与变位 · 动词 pouvoir 第三人称复数现在时拼写（Grammaire 1 & Conjugaison）",
+      "prompt": "À l'aéroport, Paul et Sophie ___ téléphoner à leurs parents. (pouvoir, présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：pouvons",
+      "acceptable_answers": [
+        "peuvent"
+      ],
+      "answer": "peuvent",
+      "explanation": "主语 `Paul et Sophie`（保罗和索菲）属于第三人称复数（`ils`），动词 `pouvoir` 在第三人称复数时词干由 `pouv-` 变为 `peuv-`，加上复数词尾 `-ent`，写作 `peuvent` [pœv]（切勿按 `nous pouvons / vous pouvez` 类推误写作 `*pouvent`）。全句意为“在机场，保罗和索菲可以给他们的父母打电话”。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 2 · 命令式的否定形式（La négation de l'impératif）",
+      "prompt": "Dans quelle série toutes les phrases à l'impératif négatif sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Entrons ne pas. / Ne entrez pas. / Ne fumes pas ici ! / Ne fais pas du bruit, il dort.",
+        "N'entrons pas. / N'entrez pas. / Ne fume pas ici ! / Ne fais pas de bruit, il dort.",
+        "Ne vous fumez pas ici ! / Ne tu entres pas. / Ne fumer pas ici ! / Ne fai pas de bruit, il dort.",
+        "Ne pas entrez ici ! / Ne pas fume ici ! / Ne faisons pas du bruit ! / Tu ne fume pas ici !"
+      ],
+      "answer": 1,
+      "explanation": "牢记本课 P.113 语法 2 否定命令式四大铁律：1）否定结构 `ne ... pas` 须分别放在变位动词前后两边，且 `ne` 遇元音或哑音 `h` 必须省音为 `n'`：`N'entrons pas.` [nɑ̃tʁɔ̃ pa]（咱们别进去）、`N'entrez pas.` [nɑ̃tʁe pa]（别进来），不可将 `ne pas` 一起挤在动词前或全部置于动词后；2）命令式绝不出现主语人称代词（排除 `*Ne vous fumez pas`、`*Ne tu entres pas`、`*Tu ne fume pas`）；3）以 `-er` 结尾的第一组动词在 `tu` 命令式中须去掉词尾 `-s`，否定形式也不例外，故写作 `Ne fume pas ici !`（不可写作 `*Ne fumes pas`），而非 `-er` 动词如 `faire` 则保留 `-s`（`Ne fais pas...` [nə fɛ pa]）；4）否定直接宾语前的部分冠词须变为 `de`：`Ne fais pas de bruit [bʁɥi], il dort.`（别出声，他在睡觉，不可用 `*du bruit`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 3 · 间接宾语人称代词（COI）词形、省音与陈述句/复合过去时语序（Grammaire 3 · Présent & Passé composé）",
+      "prompt": "Dans quelle série tous les pronoms compléments d'objet indirect (COI) au présent et au passé composé sont-ils corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Nous lui disons bonjour. (à Sophie) / Il ne leur parle pas. (à ses parents) / Paul lui a téléphoné hier matin. (à sa copine) / Je ne leur ai pas acheté ce livre. (pour mes enfants) / Il m'a téléphoné ce matin.",
+        "Nous elle disons bonjour. / Il ne leurs parle pas. / Paul l'a téléphoné hier matin. / Je ne leur ai pas achetés ce livre.",
+        "Nous lui disons bonjour. / Il parle ne leur pas. / Paul a lui téléphoné hier matin. / Je n'ai leur pas acheté ce livre. / Il me a téléphoné ce matin.",
+        "Nous lui-disons bonjour. / Il ne parle pas leur. / Paul lui a téléphonée hier matin. / Il te a donné ce livre."
+      ],
+      "answer": 0,
+      "explanation": "全面掌握 P.113–114 间接宾语人称代词（COI）五大核心铁律：1）替代对象与词形：代替以 `à` 或 `pour` 引导的**指人**间接宾语，共有 `me (m')`、`te (t')`、`lui`、`nous`、`vous`、`leur` 六种形式；其中 `lui` [lɥi]（给他/她）不分阴阳性且**永不省音**（绝非 `*l'`），`leur` [lœʁ]（给他们/她们）**永不加 `-s`**（绝非 `*leurs`）；2）省音规则：只有 `me` 和 `te` 在元音或哑音 `h` 前必须省音作 `m'` 和 `t'`（`Il m'a téléphoné` [il ma telefɔne]，不可写作 `*me a` 或 `*te a`）；3）语序（陈述句与复合过去时）：COI 原则上置于相关动词前（复合过去时中位于**助动词**前，而非助动词与过去分词之间），否定时 `ne` 须提到 COI 前面（`Il ne leur parle pas.` / `Je ne leur ai pas acheté ce livre.`）；4）连字符禁区：陈述句中 COI 与动词之间**绝不加连字符**（不可写 `*lui-disons`）；5）无过去分词配合：间接宾语人称代词**绝不引起**过去分词性数变化，故 `Paul lui a téléphoné`（即使代替 `à sa copine`）与 `Je ne leur ai pas acheté ce livre` 均保持原分词词尾。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 3 与练习 5 · 命令式肯定形式与否定形式中 COI 的位置、连字符与词形对比（Grammaire 3 & Entraînez-vous 5）",
+      "prompt": "Dans quelle série tous les pronoms COI à l'impératif (affirmatif et négatif) sont-ils corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Raconte-me cette histoire. / Prends-te une autre couleur ! / Lucie ! Anna ! Achetez-vous un CD. / Faites-leurs des pâtes.",
+        "Raconte-moi cette histoire. / Prends-toi une autre couleur ! / Lucie ! Anna ! Achetez-vous un CD. / Montre-lui tes photos d'Espagne. / Appelez-nous un taxi. / Faites-leur des pâtes. / Ne lui parle pas de ça ! / Ne leur donnons pas notre numéro de téléphone.",
+        "Raconte-moi cette histoire. / Ne parle-moi pas de ça ! / Ne téléphonez-lui pas ! / Ne donnons-leur pas notre numéro.",
+        "Moi raconte cette histoire. / Téléphonez lui. / Ne moi parle pas de ça ! / Ne parle pas leur de ça !"
+      ],
+      "answer": 1,
+      "explanation": "精准对比命令式肯定与否定两种状态下的 COI 规则（P.114 语法及练习 5）：1）**肯定命令式**（`动词-COI`）：COI 必须置于动词**后面**，且必须用**连字符“-”**连接（不可省去写成 `*Téléphonez lui`）；此时第一人称 `me` 改作 `moi`（`Raconte-moi cette histoire.` [ʁakɔ̃t mwa]）、第二人称 `te` 改作 `toi`（`Prends-toi une autre couleur !`），而 `vous`（`Lucie ! Anna ! Achetez-vous un CD.`）、`lui`（`Montre-lui tes photos d'Espagne.`）、`nous`（`Appelez-nous un taxi.`）与 `leur`（`Faites-leur des pâtes.`，切记不加 `-s`）词形不变；2）**否定命令式**（`Ne COI 动词 pas`）：COI 必须放回动词**前面**、`ne` 之后，不用连字符，且词形**不变为 moi/toi**（`Ne lui parle pas de ça !` / `Ne leur donnons pas notre numéro de téléphone.`）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法 3 · 否定命令式中的 COI 词形与位置（COI à l'impératif négatif）",
+      "prompt": "Il est 23 heures, je dors : ne ___ téléphone pas ce soir ! (pronom COI : à moi)",
+      "prompt_zh": "",
+      "placeholder": "例如：lui",
+      "acceptable_answers": [
+        "me"
+      ],
+      "answer": "me",
+      "explanation": "在**否定命令式**中，间接宾语人称代词位于变位动词之前、否定词 `ne` 之后，且第一、二人称代词保持基本词形（`me / m'`、`te / t'`），**绝不改为 `moi / toi`**。因此表达“别给我打电话”须写作 `ne me téléphone pas` [nə mə telefɔn pa]（不可受肯定命令式 `Téléphone-moi !` 干扰而误写 `*ne moi téléphone pas`）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "学会说与练习 3–4 · 请求、给予、拒绝许可及多句型表达禁令（Savoir dire & Entraînez-vous 3–4）",
+      "prompt": "Dans quelle série toutes les phrases pour demander, donner ou refuser une permission et exprimer une interdiction sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Où est-ce que je peux fumer ? / Vous pouvez fumer sur la terrasse. / Vous ne pouvez pas prendre votre chien. / Il est interdit de fumer. / Il est interdit d'entrer. / Il n'est pas permis d'entrer ici. / Ce n'est pas possible. / Ne fumez pas ! / N'entrez pas.",
+        "Il est interdit à fumer. / Il est interdit de entrer ici. / On ne peut pas de téléphoner dans l'avion.",
+        "Il est interdit fumer dans la classe. / Il n'est pas permis entrer ici. / Ne entrez pas ! / Vous ne pouvez pas de prendre votre chien.",
+        "Où est-ce que je peut fumer ? / Vous pouvez de fumer sur la terrasse. / Ne fumer pas ici ! / Il est permis à entrer."
+      ],
+      "answer": 0,
+      "explanation": "系统掌握 P.114《学会说》与练习 4 表达许可与禁令的核心句型：1）请求许可：`Où est-ce que je peux fumer ?` / `Est-ce qu'on peut entrer ?`；2）给予许可：`Vous pouvez fumer sur la terrasse.` / `Il est permis de...`；3）拒绝许可与表达禁令的五大常用句型：① `Vous ne pouvez pas / On ne peut pas + 动词不定式`（绝不在 `pouvoir` 后加 `de`）；② `Il est interdit de (d') + 动词不定式`（遇元音开头动词须省音 `d'`，不可省去 `de` 或改用 `à`）；③ `Il n'est pas permis de (d') + 动词不定式`（如 `Il n'est pas permis d'entrer ici.`）；④ `Ce n'est pas possible.`；⑤ 否定命令式 `Ne fumez pas !` / `N'entrez pas.`（须注意 `n'` 省音，且不可用动词原形 `*Ne fumer pas !` 代替命令式）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "交际 6 · 《Au régime (CHOLESTÉROL)》胆固醇饮食建议与看医生介词（Communiquez 6）",
+      "prompt": "À propos du régime contre le cholestérol et des expressions liées à la santé, quelle affirmation est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "On dit « aller au médecin » ; les aliments conseillés (feu vert) sont le beurre et le chocolat, et les aliments interdits (feu rouge) sont le poisson et les pâtes.",
+        "On dit « aller chez votre médecin » ; les aliments autorisés sont le poisson, les pâtes, les légumes et les fruits, tandis que le beurre, les pommes de terre, le chocolat et l'alcool sont interdits ; on peut aussi conseiller d'aller au travail à pied et de faire du sport, et à la forme négative on dit : « Vous ne pouvez pas manger de beurre / de chocolat / d'alcool. ».",
+        "Les aliments autorisés sont les pommes de terre et l'alcool, et les aliments interdits sont les légumes et les fruits ; à la forme négative, on garde l'article partitif : « Vous ne pouvez pas manger du beurre. ».",
+        "« Cholestérol » est féminin (« la cholestérol ») ; les pâtes et les fruits sont interdits ; on dit « aller au travail en pied » et « faire de sport »."
+      ],
+      "answer": 1,
+      "explanation": "全面核对 P.115《Communiquez 6 · Au régime》要点：1）看医生介词：`médecin` [medsɛ̃] 指人（职业），故“去看医生”必须用介词 **`chez`**（`aller chez votre médecin / chez le médecin`，不可说 `*aller au médecin`）；2）胆固醇（`le cholestérol` [kɔlɛsteʁɔl]，n.m.）红绿灯清单：绿灯可食 `le poisson` [pwasɔ̃]、`les pâtes` [pat]、`les légumes` [leɡym]、`les fruits` [fʁɥi]；红灯忌食 `le beurre` [bœʁ]、`les pommes de terre` [pɔm də tɛʁ]、`le chocolat` [ʃɔkɔla]、`l'alcool` [lalkɔl]（注意 `alcool` 中 `oo` 合并读 `[ɔ]`）；3）生活建议：`aller au travail à pied` [a pje]（步行必须用 `à pied`，不可用 `*en pied`）与 `faire du sport` [fɛʁ dy spɔʁ]；4）结合第 17 课部分冠词：否定句中不可数饮食宾语用 `de / d'` 代替 `du / de la / de l' / des`（`ne pouvez pas manger de beurre / de chocolat / d'alcool`）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · P.112 & P.115《词汇表》词性、词义及高频易错读音规则（Vocabulaire）",
+      "prompt": "Quelle série d'informations sur le genre, le sens et la prononciation du vocabulaire est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « cholestérol », « ch » se prononce [ʃ] ; le « t » final de « chocolat » se prononce ; dans « fils », le « l » se prononce et le « s » est muet ([fil]) ; « voiture » désigne uniquement un bus.",
+        "« Arrivée », « place », « classe » et « voiture » sont masculins ; au masculin, on prononce la consonne finale d'« interdit » ([ɛ̃tɛʁdit]) et de « permis » ([pɛʁmis]).",
+        "Le féminin « chienne » garde la voyelle nasale ([ʃjɛ̃n]) ; dans « excuser », le « s » se prononce [s] ; « important » est invariable au féminin (« une chose important »).",
+        "Noms féminins : arrivée [aʁive], classe [klas], place [plas] (siège dans une salle), voiture [vwatyʁ] (wagon de train) ; noms masculins : chocolat [ʃɔkɔla] (« t » muet), cholestérol [kɔlɛsteʁɔl] (« ch » = [k], « l » prononcé), médecin [medsɛ̃], portable [pɔʁtabl], fils [fis] (« l » muet, « s » = [s]) ; adjectifs : interdit(e) [ɛ̃tɛʁdi / ɛ̃tɛʁdit], permis(e) [pɛʁmi / pɛʁmiz], important(e) [ɛ̃pɔʁtɑ̃ / ɛ̃pɔʁtɑ̃t] ; chien [ʃjɛ̃] -> chienne [ʃjɛn]."
+      ],
+      "answer": 3,
+      "explanation": "全面梳理本课词汇四大高频陷阱：1）特殊拼读词：`cholestérol` [kɔlɛsteʁɔl] 虽以 `ch` 开头但发清塞音 **`[k]`**（同源医学/希腊语词根，对比 `chocolat [ʃɔkɔla]`、`chien [ʃjɛ̃]` 发 `[ʃ]`）；Dialogue 3 中的 `fils` [fis] 字母 `l` 不发音而词末 `s` 必发 **`[s]`**；`excuser` [ɛkskyze] 中 `ex-` 后接辅音读 `[ɛks]`、元音间单 `s` 读浊音 `[z]`；2）阴阳性与特色词义：`arrivée`、`classe`、`place`、`voiture` 均为阴性（`voiture` 在本课专门扩展为“（火车）车厢”，`place` 为“（演出场地的）座位”），`chocolat`、`cholestérol`、`médecin`、`portable`、`fils` 均为阳性；3）形容词阴阳对比：`interdit` / `important` 阳性末 `t` 不发音，阴性 `interdite` / `importante` 发出 `[t]`；`permis` 阳性末 `s` 不发音，阴性 `permise` 发出浊音 `[z]`；4）`chien` [ʃjɛ̃] → `chienne` [ʃjɛn] 由鼻腔元音去鼻化为 `[jɛn]`。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "knowledge_point": "词汇与词法 · 形容词 interdit 的阴阳性配合与词尾变化（Vocabulaire · interdit / interdite）",
+      "prompt": "Téléphoner dans l'avion, c'est une chose ___ ! (interdit)",
+      "prompt_zh": "",
+      "placeholder": "例如：interdit",
+      "acceptable_answers": [
+        "interdite"
+      ],
+      "answer": "interdite",
+      "explanation": "名词 `chose`（事情）为阴性单数（`une chose`），因此修饰它的形容词 `interdit` 须变为阴性单数形式，在词尾加 `-e` 写作 `interdite`。发音对比提醒：阳性 `interdit` 词末字母 `t` 不发音，读作 `[ɛ̃tɛʁdi]`（如 `C'est interdit !`）；变为阴性 `interdite` 后，词末 `[t]` 音必须清晰读出，写作 `[ɛ̃tɛʁdit]`。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.115《发音（Prononcez）》区别 [ʃ] 与 [ʒ] 及清化同化现象（076.mp3 · 第 3 句）",
+      "prompt": "Écoutez l'audio. Quel son consonne entendez-vous au début de la phrase et pourquoi ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "076.mp3",
+        "start": 19.6,
+        "end": 21.5
+      },
+      "transcript": "J(e) peux l(e) faire.",
+      "options": [
+        "On entend [ʃ], car le « e » de « je » tombe à l'oral et le [ʒ] s'assourdit devant le [p] sourd ([ʃpø l fɛʁ]).",
+        "On entend [ʒ], car la lettre « j » se prononce toujours [ʒ] et la phrase est articulée *[ʒə pø lə fɛʁ].",
+        "On entend [ʃ], parce que le verbe « faire » commence par le son [ʃ].",
+        "On entend [ʒ], parce que le verbe « peux » commence par le son [ʒ]."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.115《Prononcez》第 3 句 `J(e) peux l(e) faire.`，实际语流读作 `[ʃpø l fɛʁ]`。这是法语真实听力（TCF CO）的高频陷阱：当 `je` 弱读脱落哑音 `e` 后，若后面紧接**清辅音**（如本句 `J(e) peux` 的 `[p]`、第 6 句 `J(e) sais pas` 的 `[s]`、第 8 句 `J(e) prends` 的 `[p]`），原本的浊擦音 `[ʒ]` 会受到清辅音同化而清化为 **`[ʃ]`**；相反，若后面紧接**浊辅音**（如第 4 句 `J(e) veux partir.` 中的 `[v]`），则仍保持浊擦音 **`[ʒ]`**（`[ʒvø paʁtiʁ]`）。对比第 1–2 句 `choix [ʃwa]`、`chez [ʃe]` 为拼写固有的 `[ʃ]`，第 5、7 句 `léger [leʒe]`、`joie [ʒwa]` 为拼写固有的 `[ʒ]`。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 动词 pouvoir 第三人称单复数听辨（il peut vs ils peuvent）（Lecon 21 Conjugaison.mp3）",
+      "prompt": "Écoutez l'audio. Quelle forme du verbe « pouvoir » au présent entendez-vous ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 21 Conjugaison.mp3",
+        "start": 12.5,
+        "end": 13.95
+      },
+      "transcript": "ils peuvent",
+      "options": [
+        "3e personne du singulier (il peut) : le verbe se termine par [ø] et le « t » est muet ([il pø]).",
+        "1re personne du pluriel (nous pouvons) : le verbe se termine par la voyelle nasale [ɔ̃] ([nu puvɔ̃]).",
+        "3e personne du pluriel (ils peuvent) : « il » et « ils » se prononcent pareil devant « p », mais la voyelle devient [œ] et on entend le [v] final ([il pœv]).",
+        "3e personne du pluriel (elles peuvent) : on entend une liaison [z] entre « elles » et « peuvent » (*[ɛlz pœv])."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 `ils peuvent` [il pœv]（他们能/可以）。这是 TCF 听力中最关键的单复数辨音题之一：主语 `il` 与 `ils` 在以辅音 `p` 开头的 `peut / peuvent` 前读音完全一致（均读作 `[il]`，绝无 `[z]` 联诵），因此仅靠主语无法分辨单复数；必须紧盯动词核心音节变化——单数 `il peut` 收尾在圆唇闭元音 **`[ø]`**（`[il pø]`，词末 `t` 不发音），而复数 `ils peuvent` 元音开化为 **`[œ]`** 并清晰发出词尾辅音 **`[v]`**（`[il pœv]`，词尾 `-ent` 不发音）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · Dialogue 3 机舱内禁用手机对话原声细节解码（075.mp3）",
+      "prompt": "Écoutez le dialogue. Quelle est la situation et que propose l'hôtesse à la passagère ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "075.mp3",
+        "start": 6.6,
+        "end": 22.15
+      },
+      "transcript": "– Pardon, madame, vous ne pouvez pas utiliser votre portable. – Comment ça, je ne peux pas ? Mais je téléphone à mon fils, hein ! C'est très important ! – Non madame, je suis désolée. Ce n'est pas possible. On ne peut pas téléphoner dans l'avion. Téléphonez-lui à l'aéroport, à l'arrivée.",
+      "options": [
+        "Dans l'avion, la femme veut téléphoner à son fils pour une affaire très importante ; l'hôtesse refuse poliment et lui conseille de l'appeler à l'arrivée, à l'aéroport.",
+        "Dans l'avion, la femme veut envoyer un message à son médecin sur son ordinateur ; comme c'est urgent, l'hôtesse l'autorise à l'utiliser deux minutes avant le décollage.",
+        "À l'aéroport, la femme téléphone à ses parents ; l'hôtesse lui demande d'attendre d'être à l'hôtel pour les rappeler.",
+        "Dans le train, la femme veut appeler sa fille ; le contrôleur refuse parce qu'il n'y a pas de réseau."
+      ],
+      "answer": 0,
+      "explanation": "录音逐句解码：1）礼貌阻止：`Pardon, madame, vous ne pouvez pas utiliser votre portable.` [paʁdɔ̃ madam, vu nə puve pa ytilize vɔtʁ pɔʁtabl]（请原谅，夫人，您不能使用手机）；2）女士申辩：`Comment ça, je ne peux pas ? Mais je téléphone à mon fils, hein ! C'est très important !`（注意 `fils` 读作 `[fis]`，字母 `l` 不发音而 `s` 须发 `[s]`，口语语气词 `hein` 加强语气，教材印本略去）；3）拒绝与替代方案：`Non madame, je suis désolée. Ce n'est pas possible. On ne peut pas téléphoner dans l'avion. Téléphonez-lui à l'aéroport, à l'arrivée.` [telefɔne lɥi a laeʁɔpɔʁ, a laʁive]（句中肯定命令式 `Téléphonez-lui` 用连字符连接间接宾语代词 `lui`，指代前面的 `à son fils`）。"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L16",
+  "lesson_code": "Leçon 16",
+  "title_fr": "Une journée avec Laure Manaudou",
+  "title_zh": "和洛儿·马纳多共度的一天",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · 洛儿·马纳多身份、工作日作息顺序及《初识 1》正误判断（Dialogue 1 & Découvrez 1–2）",
+      "prompt": "D'après le texte sur Laure Manaudou, quelle proposition résume exactement sa journée et les réponses (vrai / faux / on ne sait pas) ?",
+      "prompt_zh": "",
+      "options": [
+        "À 22 ans, elle est championne de France et d'Europe, mais pas encore du monde ; le matin, elle se lève vers 6 h, prend son petit déjeuner avant sa toilette et ne s'entraîne pas l'après-midi.",
+        "À 22 ans, elle est championne de France, d'Europe et du monde de natation ; elle se lève vers 6 h, fait sa toilette, s'habille puis prend son petit déjeuner (fruit, yaourt, céréales, jus d'orange), s'entraîne de 7 h à 10 h puis rentre à son appartement près de la piscine ; elle reprend à 15 h 30, nage 15 km par jour et finit vers 19 h 30. Pour « Le soir, elle lit » et « Tous les mercredis, elle sort avec des amis », la réponse est « on ne sait pas ».",
+        "Elle habite loin de la piscine, se lève à 7 h et s'entraîne jusqu'à midi ; l'affirmation « Elle se lève tôt le matin » est donc fausse.",
+        "Elle commence l'entraînement à 19 h 30, nage 15 km et lit tous les soirs jusqu'à 22 h ; l'affirmation « Le soir, elle lit » est donc vraie."
+      ],
+      "answer": 1,
+      "explanation": "逐一核对 P.88 课文与 P.90《初识 1–2》：1）人物成就：“À 22 ans, elle est championne de France, d'Europe et du monde de natation.”（法国、欧洲和世界游泳冠军 [natasjɔ̃]）；2）工作日作息链：约 6 点起床（se lève vers 6 heures）→ 洗漱（fait sa toilette）→ 穿衣（s'habille）→ 吃早饭（fruit, yaourt, céréales et jus d'orange）→ 7 点至 10 点在泳池训练 → 回泳池旁公寓（à côté de la piscine）→ 15 点 30 分恢复训练 → 日游 15 公里 → 约 19 点 30 分结束训练；3）《初识 1.2》判断：a 句（早上早起）为 vrai；b 句（先吃早饭）为 faux（应先洗漱穿衣）；c 句（下午不训练）为 faux；e 句（每周三出门）与 f 句（晚上读书）文中均未提及，故判为 on ne sait pas。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · faire sa toilette 与 les toilettes 区分、前缀 re- 及 d'après 用法（Notes 1, 2 & 4）",
+      "prompt": "Concernant « faire sa toilette » / « les toilettes », le préfixe « re- » et l'expression « d'après », quelle affirmation est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Faire sa toilette » signifie nettoyer les WC ; le préfixe « re- » indique le contraire (ex. : recommencer = arrêter) ; « d'après » exprime uniquement la succession dans le temps.",
+        "On dit *aller à la toilette au singulier ; dans « reprendre l'entraînement », « re- » signifie « en arrière » ; « D'après lui, tout va bien » signifie « après son départ, tout va bien ».",
+        "« Faire sa toilette » signifie se laver (ex. : Elle fait sa toilette), tandis que « les toilettes » au pluriel désigne les WC (aller aux toilettes) ; le préfixe « re- » (reprendre, recommencer) marque la répétition ; « d'après » signifie « selon » ou « sur le modèle de » (D'après lui, tout va bien / peindre d'après nature).",
+        "Dans « faire sa toilette », « sa » est invariable (*Je fais sa toilette) ; on écrit *aller à les toilettes sans contraction ; « peindre d'après nature » signifie peindre après une promenade."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.89 Notes 1, 2 & 4：1）Note 1：单数 faire sa toilette [fɛʁ sa twalɛt] 意为“洗漱”（主有形容词随主语人称变为 ma / ta / sa 等），而复数形式 les toilettes [le twalɛt] 指“洗手间、厕所”，搭配 à + les 缩合为 aller aux toilettes [ale o twalɛt]（去厕所）；2）Note 2：动词 reprendre [ʁəpʁɑ̃dʁ]（重新从事）与 recommencer [ʁəkɔmɑ̃se]（重新开始）中的前缀 re- 表示“再，重复，重新”；3）Note 4：d'après [dapʁɛ]（词末 s 不发音）意为“根据；按照，模仿”，如 D'après Actuelles, janvier 2008（根据 2008 年 1 月《今日女性》报道改编）、D'après lui, tout va bien.（据他说，一切顺利）及 peindre d'après nature（写生，写实）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "knowledge_point": "注释 · peu 与 un peu 的语义对立（Note 3 & 请注意）",
+      "prompt": "Elle aime un peu la musique, mais elle aime ___ l'opéra. (contraire de « un peu »)",
+      "prompt_zh": "",
+      "placeholder": "例如：beaucoup",
+      "acceptable_answers": [
+        "peu"
+      ],
+      "answer": "peu",
+      "explanation": "根据本课 P.89 Note 3 与《请注意》：un peu [œ̃ pø] 意为“一点儿”（偏肯定倾向，如 elle regarde un peu la télé / Elle aime un peu l'opéra. 她有点儿喜欢歌剧）；而不带不定冠词 un 的 peu [pø] 意为“少，不多；不大，不太”，与 un peu 恰好相反（如 Elle aime peu l'opéra. 她不太喜欢歌剧）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "课文与交际 · 《Pour se détendre…》放松方式、pour + 不定式及运动/娱乐搭配（Dialogue 2 & Communiquez 4）",
+      "prompt": "Concernant les activités de détente de Laure Manaudou, la structure « pour + verbe pronominal à l'infinitif » et les verbes employés, quelle proposition est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Pour se détendre, Laure écoute de la musique, joue aux cartes et dort peu ; on demande *Que faites-vous pour se détendre ? et on dit *écouter à la musique et *jouer des cartes.",
+        "Pour se détendre, Laure écoute de la musique, joue aux cartes et dort beaucoup ; après « pour », le pronom réfléchi de l'infinitif s'accorde avec le sujet (Pour vous détendre, que faites-vous ? / Pour me détendre, je dors beaucoup) ; « écouter » est transitif direct (sans « à ») et « jouer » prend « aux » devant « cartes ».",
+        "Dans « pour se détendre », le pronom « se » ne change jamais (*Pour se détendre, je joue au piano) ; pour les cartes, on utilise la préposition « de » (*Elle joue des cartes).",
+        "Pour se détendre, Laure lit et va en boîte ; « beaucoup » se place avant le verbe (*Elle beaucoup dort) et on dit *Elle écoute une musique."
+      ],
+      "answer": 1,
+      "explanation": "逐条核对 P.88《Pour se détendre…》与 P.90《交际 4》：1）洛儿的三种放松方式：Elle écoute de la musique.（听音乐，écouter [ekute] 直接及物，不加 à）、Elle joue aux cartes.（玩儿牌，jouer + à + 棋牌项目缩合为 aux cartes [o kaʁt]）、Elle dort beaucoup.（睡得很多，beaucoup [boku] 置于变位动词 dort [dɔʁ] 之后）；2）pour + 代词式动词不定式：表达“为了做某事”，介词 pour 后接动词原形，但代词式动词的自反代词必须随句中逻辑主语人称变化（Pour se détendre → elle；Pour vous détendre → vous；Pour me détendre → je），切忌机械照搬 se。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "动词变位 · détendre、manger 与 promener 的直陈式现在时变位规律（Conjugaison）",
+      "prompt": "Quelle série présente correctement la conjugaison au présent et la prononciation des verbes « détendre », « manger » et « promener » ?",
+      "prompt_zh": "",
+      "options": [
+        "Je me détends, il se détend [detɑ̃], nous nous détendons et ils se détendent [detɑ̃d] (on prononce [d] à la 3e pers. du pluriel) ; je mange, nous mangeons [mɑ̃ʒɔ̃] (on garde le « e » devant « -ons »), ils mangent ; je me promène [pʁɔmɛn], nous nous promenons [pʁɔmnɔ̃], vous vous promenez, elles se promènent (« e » seulement avec « nous » et « vous », « è » ailleurs).",
+        "Il se détends et ils se détendent [detɑ̃] (le « d » est muet) ; nous mangons [mɑ̃ɡɔ̃] des fruits ; nous nous promènons [pʁɔmɛnɔ̃] et vous vous promènez (avec « è » partout).",
+        "Je détend après le match et elles détend aussi ; nous mangeon un yaourt et vous mangeons des céréales ; il se promène [pʁɔmən] avec le même son que « nous promenons ».",
+        "Nous nous détenons [detənɔ̃] après l'entraînement ; tu manges vite et ils mange beaucoup ; je me promene sans accent et ils se promènent."
+      ],
+      "answer": 0,
+      "explanation": "全面核对本课《Conjugaison》原声三大动词现在时规则：1）détendre [detɑ̃dʁ]：单数词尾 -ds, -ds, -d（je/tu détends, il/elle détend，末尾 ds/d 不发音，均读 [detɑ̃]）；复数保留词干 d（nous détendons, vous détendez, ils/elles détendent [detɑ̃d]，第三人称复数须清晰读出 [d] 音）；2）manger [mɑ̃ʒe]：以 -ger 结尾的第一组动词，在 nous 变位时须保留字母 e 写作 nous mangeons [nu mɑ̃ʒɔ̃]，防止 g 在 o 前发成硬音 [ɡ]；3）promener [pʁɔmne]：词干倒数第二个音节为哑音 e，除 nous promenons [pʁɔmnɔ̃]（或 [pʁɔmənɔ̃]）与 vous promenez [pʁɔmne] 外，其余四个人称均须改写为带开音符的 è，读作 [ɛ]（je promène, tu promènes, il/elle promène, ils/elles promènent [pʁɔmɛn]），规律同第 15 课 se lever。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "动词变位 · 以 -ger 结尾的动词在 nous 变位中的拼写保留 e（nager / manger）",
+      "prompt": "Tous les matins, nous ___ (nager) deux kilomètres à la piscine.",
+      "prompt_zh": "",
+      "placeholder": "例如：nagez",
+      "acceptable_answers": [
+        "nageons"
+      ],
+      "answer": "nageons",
+      "explanation": "动词 nager [naʒe]（游泳）与本课变位原声中的 manger [mɑ̃ʒe]（吃）同属以 -ger 结尾的第一组动词。配合第一人称复数 nous 变位时，为使字母 g 在词尾 -ons 的元音 o 前仍保持擦音 [ʒ]（避免读作 *[naɡɔ̃]），必须在 g 与 o 之间保留字母 e，写作 nous nageons [nu naʒɔ̃]（同理 nous mangeons [nu mɑ̃ʒɔ̃]）。其余人称不保留 e：je nage, tu nages, il/elle nage, vous nagez, ils/elles nagent。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "动词变位 · 本课核心动词 sortir、s'endormir、reprendre 与 recommencer 现在时变位（Vocabulaire & Dialogue）",
+      "prompt": "Quelle série présente correctement la conjugaison au présent et la prononciation des verbes « sortir », « s'endormir », « reprendre » et « recommencer » ?",
+      "prompt_zh": "",
+      "options": [
+        "Je sort tôt, elle sors avec des amis, ils sortent [sɔʁ] (le « t » est muet) ; nous reprenons et ils reprendent ; nous recommencons [ʁəkɔmɑ̃kɔ̃] le lundi.",
+        "Je sors le samedi, il endort vite, nous nous endormons et elles s'endors tard ; vous reprenez le travail et ils reprenent avec un seul « n ».",
+        "Tu sortes avec des amis, nous sorons tôt ; elle s'endorme vers 22 heures ; je reprend le sport et nous reprendons l'entraînement.",
+        "Je sors [sɔʁ], il sort [sɔʁ], nous sortons, ils sortent [sɔʁt] (le [t] se prononce au pluriel) ; je m'endors, elle s'endort [sɑ̃dɔʁ], nous nous endormons, elles s'endorment [sɑ̃dɔʁm] ; je reprends, elle reprend, nous reprenons, ils reprennent [ʁəpʁɛn] ; nous recommençons [ʁəkɔmɑ̃sɔ̃] (avec « ç » devant « o »)."
+      ],
+      "answer": 3,
+      "explanation": "逐一核对本课高频动词变位家族：1）sortir [sɔʁtiʁ]（规律同第 13 课 partir）：单数去掉词干 t（je sors, tu sors, il/elle sort [sɔʁ]），复数恢复 t（nous sortons, vous sortez, ils/elles sortent [sɔʁt]，第三人称复数清晰读出 [t]）；2）s'endormir [sɑ̃dɔʁmiʁ]（规律同第 15 课 dormir，遇元音省音）：je m'endors, tu t'endors, il/elle s'endort [sɑ̃dɔʁ], nous nous endormons, vous vous endormez, ils/elles s'endorment [sɑ̃dɔʁm]；3）reprendre [ʁəpʁɑ̃dʁ]（前缀 re- + 第 10 课 prendre）：je/tu reprends, il/elle reprend, nous reprenons, vous reprenez, ils/elles reprennent [ʁəpʁɛn]（注意 nous/vous 去 d 单写 n，ils/elles 去 d 双写 n）；4）recommencer [ʁəkɔmɑ̃se]：以 -cer 结尾的第一组动词在 nous 词尾 -ons 前须将 c 改写为 ç 以维持 [s] 音，写作 nous recommençons [nu ʁəkɔmɑ̃sɔ̃]。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "初识与交际 · 记者采访提问句式（est-ce que + 代词式动词）与第一人称 je 叙事改写（Découvrez 3 & Communiquez 6）",
+      "prompt": "Quelle série associe des questions d'interview correctes (à « vous ») et une réécriture correcte de la journée à la première personne (« je ») ?",
+      "prompt_zh": "",
+      "options": [
+        "Questions : À quelle heure est-ce que vous levez le matin ? / Réécriture : Je me lève vers 6 heures, je fais sa toilette, je me habille et je rentre chez elle.",
+        "Questions : À quelle heure vous vous levez-vous le matin ? / Réécriture : Je me lève vers 6 heures, je fais ma toilette, je m'habille, je prend mon petit déjeuner et je rentre chez je.",
+        "Questions : À quelle heure est-ce que vous vous levez le matin ? / Que faites-vous pour vous détendre ? / Réécriture : Je me lève vers 6 heures. Je fais ma toilette. Ensuite, je m'habille et je prends mon petit déjeuner. Puis je retourne à mon appartement, et le soir je rentre chez moi.",
+        "Questions : À quelle heure est-ce que vous se levez le matin ? / Réécriture : Je me lève vers 6 heures, je fait ma toilette, je m'habille, je prends son petit déjeuner et je retourne à ma appartement."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.90《初识 3》与《交际 6》人称转换四大易错点：1）采访提问（vous）：代词式动词 se lever 配合主语 vous 时两个 vous 缺一不可（À quelle heure est-ce que vous vous levez le matin ? [vu vu ləve]），使用 est-ce que 后不再倒装；2）省音与变位：elle s'habille → je m'habille [ʒə mabij]（me 遇哑音 h 必须省音为 m'），elle fait → je fais，elle prend → je prends [ʒə pʁɑ̃]；3）主有形容词联动转换：sa toilette → ma toilette（阴性）、son petit déjeuner → mon petit déjeuner（阳性）、son appartement → mon appartement（阳性且元音开头，不可用 *ma appartement）；4）重读人称代词：elle rentre chez elle → je rentre chez moi [ʃe mwa]（介词 chez 后必须用重读代词 moi，不可用 *chez je 或保留 *chez elle）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "课文与词法 · 形容词 nouveau / nouvelle 的阴阳性变化及课文原句运用（Dialogue 1 & Vocabulaire）",
+      "prompt": "Et, le lundi, une ___ (nouveau) semaine recommence…",
+      "prompt_zh": "",
+      "placeholder": "例如：grande",
+      "acceptable_answers": [
+        "nouvelle"
+      ],
+      "answer": "nouvelle",
+      "explanation": "本句出自 P.88 课文末尾：“Et, le lundi, une nouvelle semaine recommence…”（然后，周一，新的一个星期又开始了……）。形容词 nouveau [nuvo]（新的）具有特殊性数变化：1）修饰辅音开头的阳性单数名词用 nouveau（如 un nouveau match）；2）修饰元音或哑音 h 开头的阳性单数名词用 nouvel [nuvɛl]（如 un nouvel appartement）；3）修饰阴性单数名词（如 semaine [səmɛn] 星期）须用 nouvelle [nuvɛl]（复数分别写作 nouveaux / nouvelles）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "语法整合 · 时间介词（à / vers / jusqu'à / par）、习惯性时段表达与主有形容词（Unité 4 综合运用）",
+      "prompt": "Quelle série de phrases emploie correctement les prépositions de temps (« à », « vers », « jusqu'à », « par »), les expressions d'habitude et les adjectifs possessifs ?",
+      "prompt_zh": "",
+      "options": [
+        "Elle se lève tous les matins vers 6 heures. / À 7 heures, elle est à la piscine et elle s'entraîne jusqu'à 10 heures. / Elle nage 15 kilomètres par jour et dort huit heures par nuit. / Elle retourne à son appartement à côté de la piscine.",
+        "Elle se lève tous matins vers 6 heures. / À 7 heures, elle s'entraîne jusqu'à de 10 heures. / Elle nage 15 kilomètres pour jour et dort huit heures dans nuit.",
+        "Elle se lève toutes les matins à 6 heures. / Elle reprend l'entraînement en après-midi, à 15 heures 30. / Elle retourne à sa appartement.",
+        "Elle se lève chaque matins dans 6 heures. / Elle nage 15 kilomètres par le jour et dort huit heures par la nuit. / Le lundi, une nouveau semaine recommence."
+      ],
+      "answer": 0,
+      "explanation": "全面核对本课整合的第 4 单元时间与限定词核心规则：1）习惯性频率：tous les matins [tu le matɛ̃]（matin 为阳性复数，用 tous 且不可省去 les）、l'après-midi（每天下午，用定冠词 l'，不可用 *en après-midi）、le lundi（每个周一）；2）时间介词区分：à 7 heures / à 15 heures 30（准确时刻用 à）、vers 6 heures / vers 22 heures（大约几点用 vers [vɛʁ]）、jusqu'à 10 heures（一直到……用 jusqu'à [ʒyska]，后面直接接时刻或地点，不加 de）；3）单位频率“每天 / 每晚”：par jour / par nuit（par 后直接接无冠词单数名词）；4）主有形容词：appartement [apaʁtəmɑ̃] 为阳性名词，故用 son appartement [sɔ̃napaʁtəmɑ̃]（须联诵 [n]）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · 本课核心词阴阳性、形容词阴性变化与高频易错读音（Vocabulaire）",
+      "prompt": "Concernant le genre des noms, l'accord des adjectifs au féminin et la prononciation, quelle proposition est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Entraînement », « fruit » et « match » sont féminins (*une entraînement, *la fruit, *une match) ; « céréales » est masculin singulier ; « -ill- » dans « famille » se prononce [l] (*[famil]).",
+        "On prononce le « s » de « jus » (*[ʒys]), le « t » de « fruit » (*[fʁɥit]) et le « r » de « janvier » (*[ʒɑ̃vjɛʁ]), mais le « t » de « yaourt » est muet (*[jauʁ]).",
+        "Le féminin de « champion » s'écrit *champione ; celui de « actuel » et « habituel » s'écrit *actuele et *habituele ; le « ss » de « stress » est muet (*[stʁɛ]) ; « musculation » est masculin.",
+        "« Entraînement », « fruit » [fʁɥi] (« t » muet), « jus » [ʒy] (« s » muet), « janvier » [ʒɑ̃vje] (« r » muet), « match » [matʃ], « stress » [stʁɛs] et « yaourt » [jauʁt] (« t » prononcé) sont masculins ; « céréales » (f. pl.), « famille » [famij] (« -ill- » = [j]) et « musculation » [myskylasjɔ̃] sont féminins ; au féminin on écrit « actuelle », « habituelle » et « championne » [ʃɑ̃pjɔn]."
+      ],
+      "answer": 3,
+      "explanation": "本课 P.89《词汇表》词性与拼读五大考点汇总：1）易错阳性名词（n.m.）：entraînement [ɑ̃tʁɛnmɑ̃]（以 -ment 结尾通常阳性，末 t 不发音）、fruit [fʁɥi]（末 t 不发音）、jus [ʒy]（末 s 不发音）、janvier [ʒɑ̃vje]（月份名均阳性且小写，词尾 -ier 中的 r 不发音）、match [matʃ]（ch 发 [tʃ]）、stress [stʁɛs]（末 ss 清晰发 [s]）、yaourt [jauʁt]（末 t 清晰发音且通常不省音作 le yaourt）；2）阴性名词（n.f.）：céréales [seʁeal]（常用阴性复数 n.f.pl.）、famille [famij]（-ill- 发半元音 [j]）、musculation [myskylasjɔ̃]（-tion 发 [sjɔ̃]）；3）形容词规则变化：以 -el 结尾的 actuel(le) [aktɥɛl] 与 habituel(le) [abitɥɛl] 变阴性双写 l 加 e；以 -on 结尾的 champion [ʃɑ̃pjɔ̃] 变阴性双写 n 加 e（championne [ʃɑ̃pjɔn]），由鼻腔元音 [ɔ̃] 去鼻化为清晰 [ɔn]。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "文化一瞥 · 法国 11 个法定假日分类、“搭桥”休假（faire le pont）与度假习惯（Aperçu culturel）",
+      "prompt": "Concernant les jours fériés en France, l'expression « faire le pont » et les habitudes de vacances, quelle proposition est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "La France compte 11 jours fériés : le 14 juillet et le 11 novembre sont des fêtes religieuses, tandis que Pâques et Noël sont des fêtes civiles ; « faire le pont » s'applique quand il y a deux ou trois jours entre un jour férié et le week-end.",
+        "La majorité des Français partent en grandes vacances en mai et juin ; avec la crise, ils préfèrent les hôtels de luxe et les voyages lointains en Amérique ou en Asie plutôt que la campagne ou la montagne.",
+        "La France compte 11 jours fériés : 5 fêtes non religieuses (1er janvier, 1er mai, 8 mai, 14 juillet, 11 novembre) et 6 fêtes religieuses (Lundi de Pâques, Ascension, Lundi de Pentecôte, 15 août, 1er novembre, 25 décembre) ; on « fait le pont » quand un seul jour sépare un jour férié du week-end ; la plupart des Français partent en juillet-août et, quand le budget baisse, privilégient la famille, la location ou le camping en France (mer, campagne, montagne).",
+        "La France compte 15 jours fériés ; on ne « fait le pont » qu'à Noël et au 1er mai ; l'Ascension tombe toujours le 15 août et l'Assomption 39 jours après Pâques."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.90–91《文化一瞥 · 法国的节假日》核心事实：1）11 个法定假日分类：5 个非宗教节日为元旦（1er janvier, Jour de l'an）、五一劳动节（1er mai, fête du Travail）、二战停战日（8 mai）、国庆节（14 juillet, Fête nationale française）、一战停战日（11 novembre）；6 个宗教节日为复活节（Lundi de Pâques，3 或 4 月）、耶稣升天节（Jeudi de l'Ascension，复活节后第 39 天）、圣灵降临节（Lundi de Pentecôte，复活节后第 50 天）、圣母升天节（15 août, Assomption）、万圣节（1er novembre, la Toussaint）、圣诞节（25 décembre, le Noël）；2）“搭桥”（faire le pont [fɛʁ lə pɔ̃]）：法定假日与周末之间只隔一天时连休（如 5 月 1 日若为周四，则周五为“桥”）；3）长假习俗：Les grandes vacances sont sacrées ! 大多数人在七、八月度假（冬季主要是滑雪游客）；预算减少时更愿投靠亲友、租房或露营以省钱，目的地偏爱本土海滨、乡间、山区或其他城市（少数人赴国外或印度洋岛屿体验异国情调 exotisme）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 词汇表原声形容词 long / longue 词形与词末辅音读音对立（Lecon 16 Vocabulaire.mp3）",
+      "prompt": "Écoutez l'audio. Quelle proposition correspond exactement aux mots entendus et à leur prononciation ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 16 Vocabulaire.mp3",
+        "start": 40.57,
+        "end": 43.95
+      },
+      "transcript": "long, longue",
+      "options": [
+        "long / longe : le « g » final de « long » se prononce [ɡ], et au féminin on ajoute « e » et le « g » se prononce [ʒ].",
+        "long / longue : au masculin le « g » est muet ([lɔ̃]), et au féminin on écrit « -gue » et on prononce clairement [ɡ] ([lɔ̃ɡ]).",
+        "libre / libre : le masculin et le féminin ont exactement la même forme et la même prononciation.",
+        "long / longue : les deux formes gardent la voyelle nasale [ɔ̃] et le « g » reste muet dans les deux mots ([lɔ̃])."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “long, longue” [lɔ̃, lɔ̃ɡ]（长的）。核心拼读与词法规律：1）阳性单数 long [lɔ̃] 词末辅音字母 g 不发音（仅保留鼻腔元音 [ɔ̃]），切勿按英语习惯读成 *[lɔŋɡ]；2）变为阴性时，为防止字母 g 在 e 前按拼读规则改发擦音 [ʒ]（如 *longe [lɔ̃ʒ]），必须在 g 与 e 之间加入不发音的字母 u，写作 longue [lɔ̃ɡ]，从而清晰发出硬音 [ɡ]（例如：une longue journée 漫长的一天）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 动词变位原声第三人称单复数听辨（ils détendent vs il détend）（Lecon 16 Conjugaison.mp3）",
+      "prompt": "Écoutez l'audio. La forme entendue du verbe « détendre » est-elle au singulier ou au pluriel, et comment la reconnaît-on ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 16 Conjugaison.mp3",
+        "start": 13.65,
+        "end": 15.92
+      },
+      "transcript": "ils détendent",
+      "options": [
+        "Au singulier (il détend) : on entend seulement la voyelle nasale [ɑ̃] à la fin, le « d » est muet ([il detɑ̃]).",
+        "Au pluriel (elles détendent) : on entend le pronom « elles » [ɛl] au début et le son [d] à la fin.",
+        "Au pluriel (ils détendent) : « il » et « ils » se prononcent pareil [il], mais on entend clairement le [d] final du verbe ([il detɑ̃d]).",
+        "Au pluriel (ils détendent) : il y a une liaison obligatoire en [z] entre « ils » et « détendent » (*[ilz detɑ̃])."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “ils détendent” [il detɑ̃d]（他们放松）。在辅音开头的动词（如 détendre）前，单数主语 il 与复数主语 ils 读音完全相同（均为 [il]，不存在联诵 [z]），因此听力中分辨“他放松”与“他们放松”的唯一语音标志在于动词词尾：第三人称单数 il détend 词末字母 d 不发音，停在鼻腔元音（[il detɑ̃]）；第三人称复数 ils détendent 虽不读词尾 -ent，但字母 d 必须清晰发音（[il detɑ̃d]）。同理本课所学 il dort [dɔʁ] vs ils dorment [dɔʁm]、elle sort [sɔʁ] vs elles sortent [sɔʁt] 均依赖词干末尾辅音辨别单复数。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 洛儿·马纳多周末（周六晚与周日）作息细节解码（Lecon 16.mp3）",
+      "prompt": "Écoutez l'extrait audio. Que fait-elle le samedi soir et le dimanche ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 16.mp3",
+        "start": 70.9,
+        "end": 88.35
+      },
+      "transcript": "Le samedi soir, elle est libre. Elle sort, elle va au restaurant ou au cinéma avec des amis. Le dimanche, elle dort jusqu'à midi. Elle passe l'après-midi avec des amis ou avec sa famille.",
+      "options": [
+        "Le samedi soir, elle est libre et sort au restaurant ou au cinéma avec des amis ; le dimanche, elle dort jusqu'à midi et passe l'après-midi avec ses amis ou sa famille.",
+        "Le samedi soir, elle s'entraîne à la piscine tard le soir ; le dimanche, elle se lève à 6 heures et déjeune au restaurant avec sa famille.",
+        "Le samedi soir, elle regarde la télévision seule à la maison ; le dimanche, elle dort jusqu'à 15 heures et va au cinéma le soir.",
+        "Le samedi soir, elle va à la piscine avec sa famille ; le dimanche, elle est libre seulement le matin et s'entraîne l'après-midi."
+      ],
+      "answer": 0,
+      "explanation": "录音逐句解码：1）周六晚间：“Le samedi soir, elle est libre. Elle sort, elle va au restaurant ou au cinéma avec des amis.” [lə samdi swaʁ, ɛl ɛ libʁ / ɛl sɔʁ, ɛl va o ʁɛstoʁɑ̃ u o sinema avɛk dezami]（每个周六晚上她都有空，出门和朋友们去餐馆或电影院；注意 au = à + le，avec des‿amis 须联诵 [z]）；2）周日安排：“Le dimanche, elle dort jusqu'à midi. Elle passe l'après-midi avec des amis ou avec sa famille.” [lə dimɑ̃ʃ, ɛl dɔʁ ʒyska midi / ɛl pas lapʁɛmidi avɛk dezami u avɛk sa famij]（每周日她睡到中午 12 点，下午和朋友或家人共度；注意 famille 读作 [famij]，其中 -ill- 发半元音 [j]）。"
+    }
+  ]
+}

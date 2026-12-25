@@ -1,0 +1,957 @@
+{
+  "basket|f": {
+    "example_fr": "Je porte des baskets blanches pour marcher en ville.",
+    "example_zh": "我在城里走路时穿白色的运动鞋。",
+    "blank_form": "baskets"
+  },
+  "secrétaire": {
+    "example_fr": "Le directeur travaille avec une secrétaire très organisée.",
+    "example_zh": "主任和一位非常有条理的女秘书一起工作。",
+    "blank_form": "secrétaire"
+  },
+  "rendez-vous": {
+    "example_fr": "J'ai un rendez-vous chez le médecin demain matin.",
+    "example_zh": "我明天上午有个看医生的预约。",
+    "blank_form": "rendez-vous"
+  },
+  "fils": {
+    "example_fr": "Ils ont un fils de huit ans qui adore le football.",
+    "example_zh": "他们有一个八岁的儿子，非常喜欢足球。",
+    "blank_form": "fils"
+  },
+  "notre-dame": {
+    "example_fr": "Cette petite ville abrite une Notre-Dame très ancienne.",
+    "example_zh": "这座小城有一座非常古老的圣母院。",
+    "blank_form": "Notre-Dame"
+  },
+  "affiche": {
+    "example_fr": "Il colle une affiche de concert sur le mur du salon.",
+    "example_zh": "他在客厅墙上贴了一张音乐会海报。",
+    "blank_form": "affiche"
+  },
+  "assiette": {
+    "example_fr": "Pose une assiette propre devant chaque invité.",
+    "example_zh": "在每位客人面前放一个干净的盘子。",
+    "blank_form": "assiette"
+  },
+  "blouson": {
+    "example_fr": "Il fait frais ce soir, prends un blouson chaud.",
+    "example_zh": "今晚有点凉，带一件暖和的夹克衫吧。",
+    "blank_form": "blouson"
+  },
+  "chaise": {
+    "example_fr": "La chaise en bois est près de la fenêtre.",
+    "example_zh": "那把木头椅子在窗户旁边。",
+    "blank_form": "chaise"
+  },
+  "chapeau": {
+    "example_fr": "Elle achète un chapeau léger pour les vacances d'été.",
+    "example_zh": "她买了一顶轻便的帽子去过暑假。",
+    "blank_form": "chapeau"
+  },
+  "chat": {
+    "example_fr": "Mes voisins ont un chat noir très calme.",
+    "example_zh": "我的邻居养了一只很安静的黑猫。",
+    "blank_form": "chat"
+  },
+  "côté": {
+    "example_fr": "Regarde le côté gauche de la rue pour trouver la boulangerie.",
+    "example_zh": "看街道的左边就能找到面包店。",
+    "blank_form": "côté"
+  },
+  "droite": {
+    "example_fr": "Tournez vers la droite juste après le cinéma.",
+    "example_zh": "过了电影院马上往右边转。",
+    "blank_form": "droite"
+  },
+  "fauteuil": {
+    "example_fr": "Mon grand-père lit le journal dans un fauteuil confortable.",
+    "example_zh": "我爷爷坐在一张舒适的扶手椅里看报。",
+    "blank_form": "fauteuil"
+  },
+  "gauche": {
+    "example_fr": "La pharmacie se trouve sur la gauche de la place.",
+    "example_zh": "药店在广场的左边。",
+    "blank_form": "gauche"
+  },
+  "lit": {
+    "example_fr": "Dans cette chambre, le lit est très grand et confortable.",
+    "example_zh": "在这个房间里，这张床又大又舒服。",
+    "blank_form": "lit"
+  },
+  "objet": {
+    "example_fr": "J'ai trouvé un objet bizarre sur la table du café.",
+    "example_zh": "我在咖啡馆桌子上发现了一个奇怪的物品。",
+    "blank_form": "objet"
+  },
+  "ordinateur": {
+    "example_fr": "Elle utilise un ordinateur portable pour ses cours de français.",
+    "example_zh": "她用一台笔记本电脑上法语课。",
+    "blank_form": "ordinateur"
+  },
+  "sac": {
+    "example_fr": "Il porte un sac lourd rempli de livres.",
+    "example_zh": "他背着一个装满书的沉重包。",
+    "blank_form": "sac"
+  },
+  "chaussure": {
+    "example_fr": "J'ai besoin de choisir des chaussures confortables pour voyager.",
+    "example_zh": "我需要挑一双适合旅行的舒服鞋子。",
+    "blank_form": "chaussures"
+  },
+  "chemise": {
+    "example_fr": "Paul met une chemise bleue pour son entretien aujourd'hui.",
+    "example_zh": "保罗今天穿一件蓝色衬衫去面试。",
+    "blank_form": "chemise"
+  },
+  "homme": {
+    "example_fr": "Un homme souriant attend devant l'entrée du musée.",
+    "example_zh": "一位面带微笑的男子在博物馆入口前等候。",
+    "blank_form": "homme"
+  },
+  "jean": {
+    "example_fr": "Je cherche un jean simple et pas trop cher.",
+    "example_zh": "我在找一条款式简单、不太贵的牛仔裤。",
+    "blank_form": "jean"
+  },
+  "pantalon": {
+    "example_fr": "Le pantalon gris va très bien avec cette veste.",
+    "example_zh": "这条灰色长裤配这件外套很好看。",
+    "blank_form": "pantalon"
+  },
+  "portrait-robot": {
+    "example_fr": "La police dessine un portrait-robot grâce aux témoins.",
+    "example_zh": "警方根据目击者的描述画了一张模拟画像。",
+    "blank_form": "portrait-robot"
+  },
+  "tee-shirt": {
+    "example_fr": "En été, je mets souvent un tee-shirt blanc.",
+    "example_zh": "夏天我经常穿一件白色T恤衫。",
+    "blank_form": "tee-shirt"
+  },
+  "euro": {
+    "example_fr": "Il me manque un euro pour acheter ce billet de métro.",
+    "example_zh": "我差一欧元买这张地铁票。",
+    "blank_form": "euro"
+  },
+  "pull": {
+    "example_fr": "Elle préfère le pull rouge pour l'hiver.",
+    "example_zh": "冬天她更喜欢那件红色毛衣。",
+    "blank_form": "pull"
+  },
+  "robe": {
+    "example_fr": "Marie choisit une robe élégante pour le mariage de sa sœur.",
+    "example_zh": "玛丽挑了一条优雅的连衣裙参加姐姐的婚礼。",
+    "blank_form": "robe"
+  },
+  "shopping": {
+    "example_fr": "Elle adore le shopping avec ses amies le samedi.",
+    "example_zh": "她很喜欢周六和朋友们一起逛街购物。",
+    "blank_form": "shopping"
+  },
+  "taille": {
+    "example_fr": "Quelle est la taille exacte de cette veste ?",
+    "example_zh": "这件外套的确切尺码是多少？",
+    "blank_form": "taille"
+  },
+  "type": {
+    "example_fr": "Quel est le type de musique que tu préfères ?",
+    "example_zh": "你最喜欢哪种类型的音乐？",
+    "blank_form": "type"
+  },
+  "artiste": {
+    "example_fr": "Nous avons rencontré un artiste célèbre dans cette galerie.",
+    "example_zh": "我们在这家画廊遇到了一位著名艺术家。",
+    "blank_form": "artiste"
+  },
+  "môme": {
+    "example_fr": "Un môme joue au ballon dans la cour de l'école.",
+    "example_zh": "一个小家伙在学校院子里踢球。",
+    "blank_form": "môme"
+  },
+  "orange": {
+    "example_fr": "Je mange une orange fraîche tous les matins.",
+    "example_zh": "我每天早上吃一个新鲜橙子。",
+    "blank_form": "orange"
+  },
+  "poème": {
+    "example_fr": "L'élève récite un poème court devant toute la classe.",
+    "example_zh": "这位学生在全班面前朗诵一首短诗。",
+    "blank_form": "poème"
+  },
+  "tapis": {
+    "example_fr": "Nous avons acheté un tapis doux pour le salon.",
+    "example_zh": "我们给客厅买了一块柔软的地毯。",
+    "blank_form": "tapis"
+  },
+  "annonce": {
+    "example_fr": "J'ai lu une annonce intéressante pour un studio à Lyon.",
+    "example_zh": "我看到一则关于里昂单间公寓的有趣启事。",
+    "blank_form": "annonce"
+  },
+  "avenue": {
+    "example_fr": "Nous marchons sur une avenue bordée de grands arbres.",
+    "example_zh": "我们走在一条两旁种满大树的大街上。",
+    "blank_form": "avenue"
+  },
+  "bout": {
+    "example_fr": "La boulangerie se trouve vers le bout de cette rue.",
+    "example_zh": "面包店在这条街的尽头附近。",
+    "blank_form": "bout"
+  },
+  "bureau": {
+    "example_fr": "Mon frère range ses cahiers sur le bureau chaque soir.",
+    "example_zh": "我哥哥每天晚上把本子整理在写字台上。",
+    "blank_form": "bureau"
+  },
+  "couloir": {
+    "example_fr": "Le couloir de l'appartement est long et très lumineux.",
+    "example_zh": "这套公寓的走廊又长又明亮。",
+    "blank_form": "couloir"
+  },
+  "douche": {
+    "example_fr": "Je prends toujours une douche chaude après le sport.",
+    "example_zh": "我运动后总是洗一个热水淋浴。",
+    "blank_form": "douche"
+  },
+  "étage": {
+    "example_fr": "L'immeuble a un étage entier réservé aux bureaux.",
+    "example_zh": "这栋大楼有一整层专门用于办公。",
+    "blank_form": "étage"
+  },
+  "face": {
+    "example_fr": "Regardez la face nord de ce bâtiment historique.",
+    "example_zh": "看看这座历史建筑的北面。",
+    "blank_form": "face"
+  },
+  "immeuble": {
+    "example_fr": "Ils habitent dans un immeuble moderne près de la gare.",
+    "example_zh": "他们住在火车站附近一栋现代大楼里。",
+    "blank_form": "immeuble"
+  },
+  "mètre": {
+    "example_fr": "La table mesure exactement un mètre de largeur.",
+    "example_zh": "这张桌子宽度正好是一米。",
+    "blank_form": "mètre"
+  },
+  "parking": {
+    "example_fr": "Il y a un parking gratuit derrière le supermarché.",
+    "example_zh": "超市后面有一个免费停车场。",
+    "blank_form": "parking"
+  },
+  "placard": {
+    "example_fr": "Range les manteaux dans le placard de l'entrée.",
+    "example_zh": "把大衣收进玄关的壁橱里。",
+    "blank_form": "placard"
+  },
+  "plan": {
+    "example_fr": "Prenez un plan gratuit à l'office de tourisme.",
+    "example_zh": "去旅游局拿一张免费地图吧。",
+    "blank_form": "plan"
+  },
+  "responsable": {
+    "example_fr": "Je dois parler avec un responsable du magasin.",
+    "example_zh": "我需要和商店的一位负责人谈谈。",
+    "blank_form": "responsable"
+  },
+  "rez-de-chaussée": {
+    "example_fr": "Le café se trouve sur le rez-de-chaussée de l'hôtel.",
+    "example_zh": "咖啡厅位于酒店的一楼底层。",
+    "blank_form": "rez-de-chaussée"
+  },
+  "toilettes": {
+    "example_fr": "Excusez-moi, où sont les toilettes, s'il vous plaît ?",
+    "example_zh": "请问，卫生间在哪里？",
+    "blank_form": "toilettes"
+  },
+  "jardin": {
+    "example_fr": "Les enfants jouent dans le jardin après l'école.",
+    "example_zh": "孩子们放学后在花园里玩耍。",
+    "blank_form": "jardin"
+  },
+  "ligne": {
+    "example_fr": "Prenez la ligne quatre pour aller directement à la gare.",
+    "example_zh": "乘坐四号线可以直接到火车站。",
+    "blank_form": "ligne"
+  },
+  "moto": {
+    "example_fr": "Mon cousin conduit une moto rouge depuis deux ans.",
+    "example_zh": "我表哥骑一辆红色摩托车已经两年了。",
+    "blank_form": "moto"
+  },
+  "opéra": {
+    "example_fr": "Ce soir, nous allons voir un opéra célèbre à Paris.",
+    "example_zh": "今晚我们去巴黎看一部著名歌剧。",
+    "blank_form": "opéra"
+  },
+  "pardon": {
+    "example_fr": "Il demande le pardon après son erreur d'hier.",
+    "example_zh": "他在昨天的错误之后请求原谅。",
+    "blank_form": "pardon"
+  },
+  "pied": {
+    "example_fr": "Il s'est fait mal quand il a tapé le pied contre la porte.",
+    "example_zh": "他脚撞到门上时弄伤了。",
+    "blank_form": "pied"
+  },
+  "poste": {
+    "example_fr": "Je passe devant la poste pour envoyer ce colis.",
+    "example_zh": "我路过邮局去寄这个包裹。",
+    "blank_form": "poste"
+  },
+  "rollers": {
+    "example_fr": "Dimanche, nous mettons des rollers pour aller au parc.",
+    "example_zh": "周日我们穿上轮滑鞋去公园。",
+    "blank_form": "rollers"
+  },
+  "air": {
+    "example_fr": "À la montagne, l'air est toujours très pur.",
+    "example_zh": "在山上，空气总是非常清新。",
+    "blank_form": "air"
+  },
+  "bar": {
+    "example_fr": "On se retrouve dans un bar tranquille près du port.",
+    "example_zh": "我们在港口附近一家安静的酒吧碰面吧。",
+    "blank_form": "bar"
+  },
+  "bord": {
+    "example_fr": "Nous aimons marcher le long de la plage sur le bord de la mer.",
+    "example_zh": "我们喜欢沿着沙滩在海边散步。",
+    "blank_form": "bord"
+  },
+  "circuit": {
+    "example_fr": "L'agence propose un circuit culturel de trois jours.",
+    "example_zh": "旅行社推荐一条三天的文化旅游线路。",
+    "blank_form": "circuit"
+  },
+  "conseil": {
+    "example_fr": "Merci beaucoup, tu m'as donné un conseil très utile.",
+    "example_zh": "非常感谢，你给了我一个很有用的建议。",
+    "blank_form": "conseil"
+  },
+  "est": {
+    "example_fr": "Le soleil se lève toujours vers l'est le matin.",
+    "example_zh": "太阳早上总是从东边升起。",
+    "blank_form": "est"
+  },
+  "hélicoptère": {
+    "example_fr": "Nous avons vu un hélicoptère voler au-dessus de la baie.",
+    "example_zh": "我们看到一架直升机在海湾上空飞行。",
+    "blank_form": "hélicoptère"
+  },
+  "ouest": {
+    "example_fr": "Vancouver se trouve dans l'ouest du Canada.",
+    "example_zh": "温哥华位于加拿大西部。",
+    "blank_form": "ouest"
+  },
+  "piscine": {
+    "example_fr": "Le mardi soir, je nage à la piscine municipale.",
+    "example_zh": "周二晚上我在市立游泳池游泳。",
+    "blank_form": "piscine"
+  },
+  "réception": {
+    "example_fr": "Laissez votre clé à la réception avant de partir.",
+    "example_zh": "离开前请把钥匙留在接待处。",
+    "blank_form": "réception"
+  },
+  "aquarium": {
+    "example_fr": "Les enfants adorent visiter un aquarium pendant le week-end.",
+    "example_zh": "孩子们周末非常喜欢去参观水族馆。",
+    "blank_form": "aquarium"
+  },
+  "archéologie": {
+    "example_fr": "Elle étudie l'archéologie à l'université depuis trois ans.",
+    "example_zh": "她在大学学考古学已经三年了。",
+    "blank_form": "archéologie"
+  },
+  "art": {
+    "example_fr": "Ce musée présente l'art moderne du vingtième siècle.",
+    "example_zh": "这座博物馆展出二十世纪的现代艺术。",
+    "blank_form": "art"
+  },
+  "bise": {
+    "example_fr": "En France, les amis se font souvent une bise pour se saluer.",
+    "example_zh": "在法国，朋友们见面常亲脸颊打招呼。",
+    "blank_form": "bise"
+  },
+  "centre": {
+    "example_fr": "Le restaurant se situe dans le centre historique de la ville.",
+    "example_zh": "这家餐厅位于城市的历史中心。",
+    "blank_form": "centre"
+  },
+  "château": {
+    "example_fr": "Nous avons visité un château magnifique dans la Loire.",
+    "example_zh": "我们在卢瓦尔河谷参观了一座壮丽的城堡。",
+    "blank_form": "château"
+  },
+  "destination": {
+    "example_fr": "Quelle est la destination de votre prochain voyage ?",
+    "example_zh": "你们下次旅行的目的地是哪里？",
+    "blank_form": "destination"
+  },
+  "kilomètre": {
+    "example_fr": "La gare est à peine à un kilomètre d'ici.",
+    "example_zh": "火车站离这里还不到一千米。",
+    "blank_form": "kilomètre"
+  },
+  "office": {
+    "example_fr": "Il travaille dans un office notarial au centre-ville.",
+    "example_zh": "他在市中心一家公证事务所工作。",
+    "blank_form": "office"
+  },
+  "palais": {
+    "example_fr": "Les touristes photographient le palais royal toute la journée.",
+    "example_zh": "游客们一整天都在拍这座王宫。",
+    "blank_form": "palais"
+  },
+  "port": {
+    "example_fr": "Les bateaux rentrent dans le port avant la nuit.",
+    "example_zh": "船只在天黑前回到港口。",
+    "blank_form": "port"
+  },
+  "prison": {
+    "example_fr": "Le château d'If était autrefois une prison célèbre.",
+    "example_zh": "伊夫堡曾经是一座著名的监狱。",
+    "blank_form": "prison"
+  },
+  "quai": {
+    "example_fr": "Les voyageurs attendent le train sur le quai numéro trois.",
+    "example_zh": "旅客们在三号站台等火车。",
+    "blank_form": "quai"
+  },
+  "tourisme": {
+    "example_fr": "Le tourisme est très important dans cette région ensoleillée.",
+    "example_zh": "旅游业在这个阳光明媚的地区非常重要。",
+    "blank_form": "tourisme"
+  },
+  "vitesse": {
+    "example_fr": "Ce train roule à une vitesse impressionnante.",
+    "example_zh": "这列火车以惊人的速度行驶。",
+    "blank_form": "vitesse"
+  },
+  "départ": {
+    "example_fr": "Tout est prêt pour le départ demain à sept heures.",
+    "example_zh": "明天七点出发的一切都准备好了。",
+    "blank_form": "départ"
+  },
+  "employé": {
+    "example_fr": "Un employé aimable m'a aidé à trouver mon billet.",
+    "example_zh": "一位友善的雇员帮我找到了车票。",
+    "blank_form": "employé"
+  },
+  "jeudi": {
+    "example_fr": "Le jeudi, nous avons cours de grammaire le matin.",
+    "example_zh": "每周四上午我们都有语法课。",
+    "blank_form": "jeudi"
+  },
+  "lundi": {
+    "example_fr": "Le lundi, la bibliothèque ouvre seulement à midi.",
+    "example_zh": "每周一图书馆中午才开门。",
+    "blank_form": "lundi"
+  },
+  "mardi": {
+    "example_fr": "Je fais du sport le mardi après le travail.",
+    "example_zh": "我每周二下班后运动。",
+    "blank_form": "mardi"
+  },
+  "mercredi": {
+    "example_fr": "Les enfants n'ont pas classe le mercredi après-midi.",
+    "example_zh": "孩子们每周三下午不上课。",
+    "blank_form": "mercredi"
+  },
+  "tarif": {
+    "example_fr": "Pouvez-vous me donner le tarif pour un aller-retour ?",
+    "example_zh": "您能告诉我往返票的定价吗？",
+    "blank_form": "tarif"
+  },
+  "vendredi": {
+    "example_fr": "Nous dînons souvent au restaurant le vendredi soir.",
+    "example_zh": "我们经常周五晚上去餐厅吃晚饭。",
+    "blank_form": "vendredi"
+  },
+  "voie": {
+    "example_fr": "Le train pour Lyon part sur la voie numéro cinq.",
+    "example_zh": "开往里昂的火车在五号轨道发车。",
+    "blank_form": "voie"
+  },
+  "acteur": {
+    "example_fr": "Un acteur français a gagné le premier prix ce soir.",
+    "example_zh": "一位法国演员今晚赢得了一等奖。",
+    "blank_form": "acteur"
+  },
+  "agenda": {
+    "example_fr": "Je note toujours mes rendez-vous dans un agenda papier.",
+    "example_zh": "我总是把预约记在一个纸质日程本里。",
+    "blank_form": "agenda"
+  },
+  "cabinet": {
+    "example_fr": "Il travaille dans un cabinet d'avocats à Montréal.",
+    "example_zh": "他在蒙特利尔一家律师事务所工作。",
+    "blank_form": "cabinet"
+  },
+  "coiffure": {
+    "example_fr": "J'aime beaucoup la coiffure de Sophie aujourd'hui.",
+    "example_zh": "我今天很喜欢索菲的发型。",
+    "blank_form": "coiffure"
+  },
+  "docteur": {
+    "example_fr": "Le docteur reçoit ses patients sans rendez-vous le matin.",
+    "example_zh": "这位医生上午接诊不需要预约。",
+    "blank_form": "docteur"
+  },
+  "guitare": {
+    "example_fr": "Mon frère apprend à jouer avec une guitare acoustique.",
+    "example_zh": "我哥哥正用一把木吉他学弹琴。",
+    "blank_form": "guitare"
+  },
+  "informaticien": {
+    "example_fr": "L'entreprise recrute un informaticien parlant français et anglais.",
+    "example_zh": "这家公司正在招聘一名会法语和英语的计算机工程师。",
+    "blank_form": "informaticien"
+  },
+  "institut": {
+    "example_fr": "Elle suit des cours intensifs dans un institut de langues.",
+    "example_zh": "她在一家语言学院上强化班。",
+    "blank_form": "institut"
+  },
+  "journal": {
+    "example_fr": "Tous les matins, il lit le journal avec son café.",
+    "example_zh": "每天早上他一边喝咖啡一边看报纸。",
+    "blank_form": "journal"
+  },
+  "réunion": {
+    "example_fr": "Nous avons une réunion importante avec l'équipe à dix heures.",
+    "example_zh": "我们十点钟和团队有一场重要会议。",
+    "blank_form": "réunion"
+  },
+  "société": {
+    "example_fr": "Marc travaille pour une société internationale depuis cinq ans.",
+    "example_zh": "马克在一家跨国公司工作了五年。",
+    "blank_form": "société"
+  },
+  "surprise": {
+    "example_fr": "Nous préparons une surprise pour l'anniversaire de Julie.",
+    "example_zh": "我们在为朱莉的生日准备一个惊喜。",
+    "blank_form": "surprise"
+  },
+  "athlétisme": {
+    "example_fr": "Elle pratique l'athlétisme trois fois par semaine au stade.",
+    "example_zh": "她每周在体育场练三次田径。",
+    "blank_form": "athlétisme"
+  },
+  "boîte": {
+    "example_fr": "Il range ses vieilles photos dans une boîte en carton.",
+    "example_zh": "他把老照片收在一个纸盒子里。",
+    "blank_form": "boîte"
+  },
+  "gymnastique": {
+    "example_fr": "Ma petite sœur adore la gymnastique depuis l'âge de six ans.",
+    "example_zh": "我妹妹从六岁起就非常喜欢体操。",
+    "blank_form": "gymnastique"
+  },
+  "marché": {
+    "example_fr": "J'achète mes légumes frais sur le marché le dimanche matin.",
+    "example_zh": "我每周日上午在集市上买新鲜蔬菜。",
+    "blank_form": "marché"
+  },
+  "natation": {
+    "example_fr": "La natation est un excellent sport pour le dos.",
+    "example_zh": "游泳是对背部非常好的运动。",
+    "blank_form": "natation"
+  },
+  "témoignage": {
+    "example_fr": "Son livre raconte un témoignage touchant sur sa vie.",
+    "example_zh": "他的书讲述了一段关于人生的感人见证。",
+    "blank_form": "témoignage"
+  },
+  "champion": {
+    "example_fr": "C'est un champion olympique très respecté en France.",
+    "example_zh": "他是一位在法国备受尊敬的奥运冠军。",
+    "blank_form": "champion"
+  },
+  "entraînement": {
+    "example_fr": "Les joueurs font un entraînement intensif avant la finale.",
+    "example_zh": "队员们在决赛前进行高强度训练。",
+    "blank_form": "entraînement"
+  },
+  "janvier": {
+    "example_fr": "Nous avons eu un janvier très froid cette année.",
+    "example_zh": "今年我们经历了一个非常寒冷的一月。",
+    "blank_form": "janvier"
+  },
+  "match": {
+    "example_fr": "Ce soir, nous regardons le match de football ensemble.",
+    "example_zh": "今晚我们一起看这场足球比赛。",
+    "blank_form": "match"
+  },
+  "musculation": {
+    "example_fr": "Il fait souvent la musculation en salle après le bureau.",
+    "example_zh": "他下班后经常在健身房做肌肉锻炼。",
+    "blank_form": "musculation"
+  },
+  "toilette": {
+    "example_fr": "Le matin, je fais la toilette rapidement avant le petit déjeuner.",
+    "example_zh": "早上我在吃早饭前很快梳洗完毕。",
+    "blank_form": "toilette"
+  },
+  "yaourt": {
+    "example_fr": "Comme dessert, je prends simplement un yaourt nature.",
+    "example_zh": "甜点我就只吃一杯原味酸奶。",
+    "blank_form": "yaourt"
+  },
+  "beurre": {
+    "example_fr": "Passe-moi le beurre pour mes tartines, s'il te plaît.",
+    "example_zh": "请把黄油递给我抹面包片。",
+    "blank_form": "beurre"
+  },
+  "bouteille": {
+    "example_fr": "Apporte une bouteille d'eau fraîche pour le pique-nique.",
+    "example_zh": "带一瓶冰水去野餐吧。",
+    "blank_form": "bouteille"
+  },
+  "cidre": {
+    "example_fr": "En Bretagne, on boit souvent le cidre avec les crêpes.",
+    "example_zh": "在布列塔尼，人们吃可丽饼时常喝苹果酒。",
+    "blank_form": "cidre"
+  },
+  "coca": {
+    "example_fr": "Je voudrais un coca bien frais avec des glaçons.",
+    "example_zh": "我想要一杯加冰块的冰镇可乐。",
+    "blank_form": "coca"
+  },
+  "fromage": {
+    "example_fr": "La France est célèbre pour le fromage et le bon pain.",
+    "example_zh": "法国以奶酪和美味的面包闻名。",
+    "blank_form": "fromage"
+  },
+  "gramme": {
+    "example_fr": "Cette pièce de monnaie pèse exactement un gramme.",
+    "example_zh": "这枚硬币正好重一克。",
+    "blank_form": "gramme"
+  },
+  "lait": {
+    "example_fr": "N'oublie pas d'acheter le lait pour demain matin.",
+    "example_zh": "别忘了买明天早上的牛奶。",
+    "blank_form": "lait"
+  },
+  "liste": {
+    "example_fr": "Je prépare toujours une liste avant d'aller au supermarché.",
+    "example_zh": "我去超市前总是先写一份清单。",
+    "blank_form": "liste"
+  },
+  "riz": {
+    "example_fr": "Le riz accompagne très bien ce plat de poisson.",
+    "example_zh": "米饭配这道鱼非常合适。",
+    "blank_form": "riz"
+  },
+  "salade": {
+    "example_fr": "Pour le déjeuner, elle commande une salade verte.",
+    "example_zh": "午饭她点了一份绿色蔬菜沙拉。",
+    "blank_form": "salade"
+  },
+  "sucre": {
+    "example_fr": "Je bois mon café sans mettre le sucre dedans.",
+    "example_zh": "我喝咖啡不放糖。",
+    "blank_form": "sucre"
+  },
+  "supermarché": {
+    "example_fr": "Le supermarché du quartier ferme à vingt heures.",
+    "example_zh": "街区的超市晚上八点关门。",
+    "blank_form": "supermarché"
+  },
+  "viande": {
+    "example_fr": "Mon ami ne mange pas la viande, il est végétarien.",
+    "example_zh": "我朋友不吃肉，他是素食主义者。",
+    "blank_form": "viande"
+  },
+  "inspecteur": {
+    "example_fr": "Un inspecteur vérifie la sécurité dans tous les restaurants.",
+    "example_zh": "一位视察员在所有餐厅检查安全情况。",
+    "blank_form": "inspecteur"
+  },
+  "bisou": {
+    "example_fr": "La maman fait un bisou à son bébé avant de dormir.",
+    "example_zh": "妈妈睡前亲了宝宝一下。",
+    "blank_form": "bisou"
+  },
+  "parc": {
+    "example_fr": "Nous faisons un pique-nique dans le parc quand il fait beau.",
+    "example_zh": "天气好的时候我们在公园里野餐。",
+    "blank_form": "parc"
+  },
+  "république": {
+    "example_fr": "La France est une république depuis plus d'un siècle.",
+    "example_zh": "法国成为共和国已经一个多世纪了。",
+    "blank_form": "république"
+  },
+  "arc": {
+    "example_fr": "Les visiteurs admirent un arc ancien au milieu de la place.",
+    "example_zh": "游客们欣赏着广场中央一座古老的拱门。",
+    "blank_form": "arc"
+  },
+  "copain": {
+    "example_fr": "Samedi soir, je dîne chez un copain de lycée.",
+    "example_zh": "周六晚上我去一位高中朋友家吃晚饭。",
+    "blank_form": "copain"
+  },
+  "enquête": {
+    "example_fr": "Les étudiants réalisent une enquête sur les loisirs des jeunes.",
+    "example_zh": "学生们正在做一项关于年轻人休闲活动的调查。",
+    "blank_form": "enquête"
+  },
+  "fac": {
+    "example_fr": "Je vais à la fac tous les jours en métro.",
+    "example_zh": "我每天坐地铁去大学。",
+    "blank_form": "fac"
+  },
+  "fête": {
+    "example_fr": "Nous organisons une fête samedi pour célébrer notre diplôme.",
+    "example_zh": "我们周六举办一场晚会庆祝毕业。",
+    "blank_form": "fête"
+  },
+  "feu": {
+    "example_fr": "En hiver, ils allument un feu dans la cheminée.",
+    "example_zh": "冬天他们在壁炉里生起一堆火。",
+    "blank_form": "feu"
+  },
+  "gâteau": {
+    "example_fr": "Ma grand-mère prépare un gâteau au chocolat délicieux.",
+    "example_zh": "我奶奶做了一个非常好吃的巧克力蛋糕。",
+    "blank_form": "gâteau"
+  },
+  "groupe": {
+    "example_fr": "Un groupe de rock joue sur la place ce soir.",
+    "example_zh": "今晚有一支摇滚乐队在广场上演出。",
+    "blank_form": "groupe"
+  },
+  "juin": {
+    "example_fr": "Nous avons passé un juin très ensoleillé à Vancouver.",
+    "example_zh": "我们在温哥华度过了一个阳光灿烂的六月。",
+    "blank_form": "juin"
+  },
+  "juillet": {
+    "example_fr": "C'était un juillet particulièrement chaud dans le sud.",
+    "example_zh": "那年南方度过了一个格外炎热的七月。",
+    "blank_form": "juillet"
+  },
+  "magazine": {
+    "example_fr": "Elle feuillette un magazine de mode dans le train.",
+    "example_zh": "她在火车上翻看一本时尚杂志。",
+    "blank_form": "magazine"
+  },
+  "mariage": {
+    "example_fr": "Toute la famille est invitée pour le mariage de Paul.",
+    "example_zh": "全家都受邀参加保罗的婚礼。",
+    "blank_form": "mariage"
+  },
+  "muguet": {
+    "example_fr": "Le premier mai, on offre souvent le muguet pour porter bonheur.",
+    "example_zh": "五月一日，人们常送铃兰以祈求好运。",
+    "blank_form": "muguet"
+  },
+  "noël": {
+    "example_fr": "Je vous souhaite un Noël plein de joie en famille.",
+    "example_zh": "祝你们和家人度过一个充满欢乐的圣诞节。",
+    "blank_form": "Noël"
+  },
+  "papa": {
+    "example_fr": "C'est un papa très patient avec ses deux enfants.",
+    "example_zh": "他是一位对两个孩子非常有耐心的爸爸。",
+    "blank_form": "papa"
+  },
+  "pâtisserie": {
+    "example_fr": "J'achète des croissants à la pâtisserie du coin.",
+    "example_zh": "我在街角的糕点店买牛角包。",
+    "blank_form": "pâtisserie"
+  },
+  "saint-valentin": {
+    "example_fr": "Beaucoup de couples fêtent la Saint-Valentin au restaurant.",
+    "example_zh": "很多情侣在餐厅庆祝情人节。",
+    "blank_form": "Saint-Valentin"
+  },
+  "souvenir": {
+    "example_fr": "Elle rapporte des souvenirs de chaque pays qu'elle visite.",
+    "example_zh": "她从每个去过的国家都带回纪念品。",
+    "blank_form": "souvenirs"
+  },
+  "triomphe": {
+    "example_fr": "Ce spectacle a été un triomphe devant un public enthousiaste.",
+    "example_zh": "这场演出在热情的观众面前大获成功。",
+    "blank_form": "triomphe"
+  },
+  "chien": {
+    "example_fr": "Il promène le chien dans le parc tous les matins.",
+    "example_zh": "他每天早上在公园里遛狗。",
+    "blank_form": "chien"
+  },
+  "chocolat": {
+    "example_fr": "Les enfants adorent le chocolat chaud en hiver.",
+    "example_zh": "孩子们冬天非常喜欢喝热巧克力。",
+    "blank_form": "chocolat"
+  },
+  "portable": {
+    "example_fr": "J'ai oublié le portable sur la table de la cuisine.",
+    "example_zh": "我把手机忘在厨房桌子上了。",
+    "blank_form": "portable"
+  },
+  "italien": {
+    "example_fr": "Elle apprend l'italien avant son voyage à Rome.",
+    "example_zh": "她在去罗马旅行前学习意大利语。",
+    "blank_form": "italien"
+  },
+  "langue": {
+    "example_fr": "Le français est une langue très utile au Canada.",
+    "example_zh": "法语在加拿大是一门非常有用的语言。",
+    "blank_form": "langue"
+  },
+  "mot": {
+    "example_fr": "Je note les mots nouveaux dans mon carnet chaque soir.",
+    "example_zh": "我每天晚上把新词语记在笔记本里。",
+    "blank_form": "mots"
+  },
+  "promenade": {
+    "example_fr": "Après le dîner, nous faisons une promenade près du lac.",
+    "example_zh": "晚饭后我们在湖边散步。",
+    "blank_form": "promenade"
+  },
+  "réceptionniste": {
+    "example_fr": "Un réceptionniste souriant nous a donné les clés de la chambre.",
+    "example_zh": "一位面带微笑的接待员给了我们房间钥匙。",
+    "blank_form": "réceptionniste"
+  },
+  "anniversaire": {
+    "example_fr": "Nous organisons un anniversaire inoubliable pour notre mère.",
+    "example_zh": "我们正在为母亲筹办一个难忘的生日。",
+    "blank_form": "anniversaire"
+  },
+  "cd": {
+    "example_fr": "Il écoute un CD de musique classique dans sa voiture.",
+    "example_zh": "他在车里听一张古典音乐光盘。",
+    "blank_form": "CD"
+  },
+  "collègue": {
+    "example_fr": "Je déjeune souvent avec une collègue sympathique à midi.",
+    "example_zh": "我中午经常和一位友善的女同事一起吃午饭。",
+    "blank_form": "collègue"
+  },
+  "goût": {
+    "example_fr": "Les goûts changent souvent avec l'âge et les voyages.",
+    "example_zh": "爱好和品位常会随着年龄与旅行而改变。",
+    "blank_form": "goûts"
+  },
+  "invité": {
+    "example_fr": "Tous les invités arrivent vers dix-neuf heures ce soir.",
+    "example_zh": "所有来宾今晚七点左右到达。",
+    "blank_form": "invités"
+  },
+  "lieu": {
+    "example_fr": "Ce café calme est un lieu idéal pour lire.",
+    "example_zh": "这家安静的咖啡馆是读书的理想地点。",
+    "blank_form": "lieu"
+  },
+  "plat": {
+    "example_fr": "Le chef prépare un plat traditionnel pour ce soir.",
+    "example_zh": "主厨为今晚准备了一道传统菜肴。",
+    "blank_form": "plat"
+  },
+  "attention": {
+    "example_fr": "Le professeur demande une attention totale pendant l'exercice.",
+    "example_zh": "老师要求做练习时全神贯注。",
+    "blank_form": "attention"
+  },
+  "candidat": {
+    "example_fr": "Un candidat motivé répond clairement à toutes les questions.",
+    "example_zh": "一位积极的应聘者清晰地回答了所有问题。",
+    "blank_form": "candidat"
+  },
+  "cheveux": {
+    "example_fr": "Elle a les cheveux longs et très brillants.",
+    "example_zh": "她有一头又长又亮泽的头发。",
+    "blank_form": "cheveux"
+  },
+  "phrase": {
+    "example_fr": "Écrivez une phrase simple avec ce nouveau verbe.",
+    "example_zh": "用这个新动词写一个简单句子。",
+    "blank_form": "phrase"
+  },
+  "présentation": {
+    "example_fr": "Pour un entretien, la présentation est aussi importante que le CV.",
+    "example_zh": "面试时，仪表和简历一样重要。",
+    "blank_form": "présentation"
+  },
+  "discothèque": {
+    "example_fr": "Le samedi soir, ils sortent parfois dans une discothèque.",
+    "example_zh": "周六晚上他们有时去迪斯科舞厅玩。",
+    "blank_form": "discothèque"
+  },
+  "internet": {
+    "example_fr": "Cet appartement offre un Internet très rapide pour le télétravail.",
+    "example_zh": "这套公寓提供适合远程办公的超快网络。",
+    "blank_form": "Internet"
+  },
+  "questionnaire": {
+    "example_fr": "Les passants remplissent un questionnaire court dans la rue.",
+    "example_zh": "路人在街上填写一份简短的调查问卷。",
+    "blank_form": "questionnaire"
+  },
+  "sexe": {
+    "example_fr": "Cochez la case correspondant au genre ou indiquez le sexe ici.",
+    "example_zh": "在这里勾选对应栏或填写性别。",
+    "blank_form": "sexe"
+  },
+  "théâtre": {
+    "example_fr": "Nous aimons beaucoup aller voir une pièce dans le théâtre municipal.",
+    "example_zh": "我们很喜欢去市立剧场看话剧。",
+    "blank_form": "théâtre"
+  },
+  "avantage": {
+    "example_fr": "Habiter près du métro est un avantage énorme au quotidien.",
+    "example_zh": "住在地铁附近在日常生活中是一个巨大的优势。",
+    "blank_form": "avantage"
+  },
+  "espace": {
+    "example_fr": "Cet appartement lumineux offre un espace agréable pour travailler.",
+    "example_zh": "这套明亮的公寓提供了一个舒适的工作空间。",
+    "blank_form": "espace"
+  },
+  "inconvénient": {
+    "example_fr": "Le bruit de la rue est un inconvénient pour dormir.",
+    "example_zh": "街道的噪音对睡眠来说是一个弊端。",
+    "blank_form": "inconvénient"
+  },
+  "raison": {
+    "example_fr": "Je voudrais connaître la raison exacte de ce retard.",
+    "example_zh": "我想知道这次延误的确切原因。",
+    "blank_form": "raison"
+  },
+  "camping|m": {
+    "example_fr": "Le camping est près de la plage.",
+    "example_zh": "露营地就在海滩附近。",
+    "blank_form": "camping"
+  },
+  "étranger|m": {
+    "example_fr": "Il travaille à l'étranger cette année.",
+    "example_zh": "他今年在国外工作。",
+    "blank_form": "étranger"
+  },
+  "glace|f": {
+    "example_fr": "Je voudrais une glace au chocolat, s'il vous plaît.",
+    "example_zh": "请给我来一份巧克力冰淇淋。",
+    "blank_form": "glace"
+  },
+  "habitude|f": {
+    "example_fr": "Elle a l'habitude de se lever tôt.",
+    "example_zh": "她习惯早起。",
+    "blank_form": "habitude"
+  },
+  "sicile|f": {
+    "example_fr": "La Sicile est une belle île d'Italie.",
+    "example_zh": "西西里岛是意大利的一座美丽岛屿。",
+    "blank_form": "Sicile"
+  },
+  "soleil|m": {
+    "example_fr": "Le soleil brille aujourd'hui.",
+    "example_zh": "今天阳光明媚。",
+    "blank_form": "soleil"
+  }
+}

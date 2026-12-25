@@ -1,0 +1,247 @@
+{
+  "id": "SF1",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 1 · Rencontres",
+  "unit_zh": "相遇",
+  "code": "Savoir-faire",
+  "title_fr": "Savoir-faire 1",
+  "title_zh": "学以致用",
+  "book_pages": [
+    36,
+    36
+  ],
+  "page_images": [
+    {
+      "book_page": 36,
+      "pdf_page": 44,
+      "label": "P.36"
+    }
+  ],
+  "audio_refs": [
+    "026"
+  ],
+  "pages": [
+    {
+      "book_page": 36,
+      "pdf_page": 44,
+      "label": "P.36 · Savoir-faire 学以致用",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "1. Bingo-Bingo",
+          "title_zh": "大满贯",
+          "audio_files": [
+            "026.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "a",
+              "fr": "Écoutez le document et complétez la fiche pour chaque personne. (▶ 26)",
+              "zh": "听录音，填写每个人物的信息卡片。",
+              "subitems": []
+            },
+            {
+              "num": "b",
+              "fr": "Vous voulez participer à Bingo-Bingo. Complétez la fiche.",
+              "zh": "你也想参加“大满贯”游戏？请填写信息卡片吧。",
+              "subitems": []
+            },
+            {
+              "num": "c",
+              "fr": "Deux étudiants de votre classe participent à Bingo-Bingo. Lisez leurs fiches et présentez-les.",
+              "zh": "你班上的两名同学要参加“大满贯”，请阅读他们的卡片，介绍他们。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF1_p036_1.jpg",
+              "caption": "大满贯节目照片与个人信息卡片"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "BINGO-BINGO 信息卡片",
+          "color": "purple",
+          "headers": [
+            "Rubrique 栏目",
+            "Information 信息"
+          ],
+          "rows": [
+            [
+              "Prénom",
+              ""
+            ],
+            [
+              "Âge",
+              ""
+            ],
+            [
+              "Nationalité",
+              ""
+            ],
+            [
+              "Profession",
+              ""
+            ],
+            [
+              "Adresse",
+              ""
+            ],
+            [
+              "J'aime",
+              ""
+            ],
+            [
+              "Je parle",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "2. Rendez-vous",
+          "title_zh": "诊疗预约",
+          "audio_files": [],
+          "paragraphs": [
+            "Un ami vous demande l'adresse et le numéro de téléphone d'un dentiste. Lisez le document. Choisissez un dentiste et donnez-lui les informations. 朋友向你要一位牙医的地址和电话号码。请阅读材料，选择一名牙医介绍给他/她。",
+            "Jouez la scène : 情景表演："
+          ],
+          "items": [
+            {
+              "num": "a",
+              "fr": "avec votre voisin(e);",
+              "zh": "和邻座同学配合；",
+              "subitems": []
+            },
+            {
+              "num": "b",
+              "fr": "avec une autre personne de la classe.",
+              "zh": "和班上的另一名同学配合",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF1_p036_2.jpg",
+              "caption": "牙医诊所网页名录（3位牙医信息）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "DENTISTES 牙医名录",
+          "color": "purple",
+          "headers": [
+            "Dentiste 牙医",
+            "Adresse 地址",
+            "Téléphone 电话"
+          ],
+          "rows": [
+            [
+              "Barbou Pascal",
+              "33, rue Madame 33000 BORDEAUX",
+              "tél : 05 56 41 00 44"
+            ],
+            [
+              "Nivet Anne",
+              "18, rue du Canada 33000 BORDEAUX",
+              "tél : 05 56 34 35 46"
+            ],
+            [
+              "Piron Bernard",
+              "2, rue de Paris 33000 BORDEAUX",
+              "tél : 05 56 42 74 75"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "3. Présentez une amie.",
+          "title_zh": "介绍一位朋友。",
+          "audio_files": [],
+          "paragraphs": [
+            "Lisez la fiche d'Andrea Santi. Dans un e-mail, présentez Andrea à un(e) ami(e). 请阅读安德丽娅·桑迪的个人信息表。通过电子邮件向你的朋友介绍她。"
+          ],
+          "items": [],
+          "tips": [
+            "De : | À : delphine@webmail.fr | Bonjour Delphine, Tu vas bien ? J'ai une amie. Elle..."
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/SF1_p036_3.jpg",
+              "caption": "安德丽娅·桑迪手写个人信息表"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Fiche d'Andrea Santi 安德丽娅·桑迪个人信息表",
+          "color": "purple",
+          "headers": [
+            "Rubrique 栏目",
+            "Information 信息"
+          ],
+          "rows": [
+            [
+              "Nom",
+              "Santi"
+            ],
+            [
+              "Prénom",
+              "Andrea"
+            ],
+            [
+              "Âge",
+              "23 ans"
+            ],
+            [
+              "Nationalité",
+              "italienne"
+            ],
+            [
+              "Profession",
+              "étudiante"
+            ],
+            [
+              "Adresse",
+              "15, rue Mazarine - 75006 Paris"
+            ],
+            [
+              "Profession du père",
+              "professeur"
+            ],
+            [
+              "Nationalité du père",
+              "italien"
+            ],
+            [
+              "Profession de la mère",
+              "directrice commerciale"
+            ],
+            [
+              "Nationalité de la mère",
+              "française"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "026.mp3",
+      "label": "026 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

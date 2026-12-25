@@ -1,0 +1,313 @@
+{
+  "id": "D02_u1_grammaire_fill",
+  "order": 2,
+  "category": "grammar",
+  "unit": "Unité 1",
+  "title": "易混语法纯填空营 · 冠词 / 介词 / 阴阳性 / 主有形容词",
+  "subtitle": "直击 Unité 1 高频失分点 · 告别“看选项蒙对”",
+  "description": "专攻国名介词缩合（à / en / au / aux）、名词与形容词阴阳性变换、主有形容词（含元音前阴性用 mon/ton/son）及疑问词 quel。",
+  "lesson_ids": [
+    "L01",
+    "L02",
+    "L03",
+    "L04"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法 · 介词 + 辅音开头阳性国名 (au)",
+      "prompt": "Kenji habite à Tokyo, ___ Japon.",
+      "prompt_zh": "请填入“在日本”对应的介词/缩合冠词（Japon 为辅音开头阳性国名 le Japon）",
+      "placeholder": "如：en / au / aux",
+      "acceptable_answers": [
+        "au"
+      ],
+      "answer": "au",
+      "speak_text": "Kenji habite à Tokyo, au Japon.",
+      "explanation": "辅音开头的阳性单数国名（le Japon, le Canada, le Brésil）前用缩合冠词 au（= à + le）：au Japon [o ʒapɔ̃]；城市名 Tokyo 前无冠词，直接用 à。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法 · 介词 + 阴性国名 (en)",
+      "prompt": "Alice et Yves habitent ___ France.",
+      "prompt_zh": "请填入“在法国”对应的介词（France 为阴性国名 la France）",
+      "placeholder": "如：à / en / au",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "speak_text": "Alice et Yves habitent en France.",
+      "explanation": "所有阴性国名（以 -e 结尾居多，如 la France, la Chine, l'Italie）及元音开头的阳性单数国名前，统一用介词 en（不带冠词）：en France [ɑ̃ fʁɑ̃s]。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法 · 介词 + 复数国名 (aux)",
+      "prompt": "Mon ami travaille ___ États-Unis.",
+      "prompt_zh": "请填入“在美国”对应的缩合冠词（États-Unis 为复数国名 les États-Unis）",
+      "placeholder": "如：en / au / aux",
+      "acceptable_answers": [
+        "aux"
+      ],
+      "answer": "aux",
+      "speak_text": "Mon ami travaille aux États-Unis.",
+      "explanation": "复数国名（les États-Unis）前用缩合冠词 aux（= à + les），且 aux 与 États 必须联诵读作 [ozetazyni]！"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法 · 介词 + 元音开头阴性国名 (en)",
+      "prompt": "Aldo et Carla habitent ___ Italie.",
+      "prompt_zh": "请填入“在意大利”对应的介词",
+      "placeholder": "如：à / en / au",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "speak_text": "Aldo et Carla habitent en Italie.",
+      "explanation": "Italie 是阴性且元音开头的国名（l'Italie），前面用 en，且 en 与 Italie 联诵读作 [ɑ̃nitali]。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法 · 介词 + 城市名 (à)",
+      "prompt": "Nous allons ___ Montréal ce week-end.",
+      "prompt_zh": "请填入“去蒙特利尔”对应的介词（注意重音符号）",
+      "placeholder": "填入 1 个法语介词",
+      "acceptable_answers": [
+        "à"
+      ],
+      "answer": "à",
+      "speak_text": "Nous allons à Montréal ce week-end.",
+      "explanation": "绝大多数城市名（Paris, Montréal, Tokyo, Rome）前一律用介词 à [a]（必须带抑音符 `，不能写成动词变位 a）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法 · 名词阴性词尾 -er → -ère",
+      "prompt": "Paul est boulanger et Marie est ___.",
+      "prompt_zh": "请写出职业名词 boulanger（面包师）的阴性形式（注意重音符号）",
+      "placeholder": "填入阴性职业名词",
+      "acceptable_answers": [
+        "boulangère"
+      ],
+      "answer": "boulangère",
+      "speak_text": "Paul est boulanger et Marie est boulangère.",
+      "explanation": "以 -er 结尾的阳性名词变阴性时，将 -er 变为 -ère（加抑音符 è 并加 e）：boulanger [bulɑ̃ʒe] → boulangère [bulɑ̃ʒɛʁ]；infirmier → infirmière。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法 · 名词阴性词尾 -teur → -trice",
+      "prompt": "M. Devaux est directeur ; Mme Lebon est ___.",
+      "prompt_zh": "请写出职业名词 directeur（经理/主任）的阴性形式",
+      "placeholder": "填入阴性职业名词",
+      "acceptable_answers": [
+        "directrice"
+      ],
+      "answer": "directrice",
+      "speak_text": "Monsieur Devaux est directeur ; madame Lebon est directrice.",
+      "explanation": "以 -teur 结尾的职业名词变阴性常变为 -trice：directeur [diʁɛktœʁ] → directrice [diʁɛktʁis]；acteur → actrice。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "语法 · 国籍形容词阴性 -ien → -ienne",
+      "prompt": "Aldo est italien et Carla est ___.",
+      "prompt_zh": "请写出国籍形容词 italien 的阴性形式（作表语不大写）",
+      "placeholder": "填入阴性形容词",
+      "acceptable_answers": [
+        "italienne"
+      ],
+      "answer": "italienne",
+      "speak_text": "Aldo est italien et Carla est italienne.",
+      "explanation": "以 -ien 结尾的形容词/名词变阴性需双写 n 加 e：italien [italjɛ̃] → italienne [italjɛn]；canadien → canadienne。作表语形容词时首字母小写。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法 · 阴阳性同形形容词（sympa）",
+      "prompt": "David est sympa et Céline est aussi ___.",
+      "prompt_zh": "请写出形容词 sympa（友善的）配合阴性主语 Céline 的形式",
+      "placeholder": "填入正确形式",
+      "acceptable_answers": [
+        "sympa"
+      ],
+      "answer": "sympa",
+      "speak_text": "David est sympa et Céline est aussi sympa.",
+      "explanation": "sympa（sympathique 的口语简称）属于阴阳性同形形容词，无论修饰男性还是女性都写作 sympa [sɛ̃pa]（千万不要多加 e！）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "语法 · 主有形容词（元音开头阴性名词用 mon）",
+      "prompt": "Voici ___ amie, Sophie. Elle est très sympa.",
+      "prompt_zh": "请填入“我的”对应主有形容词（注意 amie 是元音开头的阴性名词！）",
+      "placeholder": "mon / ma / mes",
+      "acceptable_answers": [
+        "mon"
+      ],
+      "answer": "mon",
+      "speak_text": "Voici mon amie, Sophie. Elle est très sympa.",
+      "explanation": "超高频陷阱！虽然 amie（女性朋友）和 école（学校）、histoire（故事）都是阴性名词，但因为以元音或哑音 h 开头，为避免两个元音连读拗口，必须用阳性形式 mon / ton / son！即 mon amie [mɔ̃nami]（联诵）、mon école、son histoire。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "语法 · 主有形容词（复数 mes）",
+      "prompt": "Je présente ___ deux voisins, Lucas et Marc.",
+      "prompt_zh": "请填入“我的”配合复数名词 deux voisins 的主有形容词",
+      "placeholder": "mon / ma / mes",
+      "acceptable_answers": [
+        "mes"
+      ],
+      "answer": "mes",
+      "speak_text": "Je présente mes deux voisins, Lucas et Marc.",
+      "explanation": "主有形容词看【被修饰名词】的性数：deux voisins 是复数，因此用复数形式 mes [me]（复数不分阴阳性，男女复数都用 mes / tes / ses）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "语法 · 主有形容词（您的/你们的 votre）",
+      "prompt": "Bonjour, monsieur. Quel est ___ nom, s'il vous plaît ?",
+      "prompt_zh": "请填入“您的”配合单数名词 nom 的主有形容词",
+      "placeholder": "votre / vos",
+      "acceptable_answers": [
+        "votre"
+      ],
+      "answer": "votre",
+      "speak_text": "Bonjour, monsieur. Quel est votre nom, s'il vous plaît ?",
+      "explanation": "vous 对应的主有形容词只有两个：单数（不分阴阳性）用 votre [vɔtʁ]，复数用 vos [vo]。nom（姓氏）是单数，故填 votre。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "语法 · 主有形容词（他们的复数 leurs）",
+      "prompt": "Aldo et Nicole aiment ___ amis français.",
+      "prompt_zh": "请填入“他们的”配合复数名词 amis 的主有形容词",
+      "placeholder": "leur / leurs",
+      "acceptable_answers": [
+        "leurs"
+      ],
+      "answer": "leurs",
+      "speak_text": "Aldo et Nicole aiment leurs amis français.",
+      "explanation": "ils / elles 对应的主有形容词：单数用 leur [lœʁ]，复数加 s 用 leurs。在元音开头的 amis 前必须联诵读作 [lœʁzami]。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "语法 · 疑问形容词 quel 的阴性形式",
+      "prompt": "___ est votre nationalité, madame ?",
+      "prompt_zh": "请用疑问形容词 quel 配合阴性单数名词 nationalité 填空（句首首字母大小写均可）",
+      "placeholder": "Quel / Quelle / Quels / Quelles",
+      "acceptable_answers": [
+        "Quelle",
+        "quelle"
+      ],
+      "answer": "Quelle",
+      "speak_text": "Quelle est votre nationalité, madame ?",
+      "explanation": "疑问形容词 quel 必须与所问名词性数配合：nationalité 是阴性单数（la nationalité），因此用 Quelle [kɛl]（双写 l 加 e）。对比阳性单数 Quel est votre nom ?。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "语法 · 不定冠词复数 des",
+      "prompt": "J'ai ___ amis canadiens à Montréal.",
+      "prompt_zh": "请填入表示“一些”的复数不定冠词",
+      "placeholder": "un / une / des",
+      "acceptable_answers": [
+        "des"
+      ],
+      "answer": "des",
+      "speak_text": "J'ai des amis canadiens à Montréal.",
+      "explanation": "不定冠词复数不分阴阳性，统一用 des。在元音开头的 amis 前必须联诵读作 [dezami]！"
+    },
+    {
+      "id": "Q16",
+      "type": "choice",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法辨析 · 职业名词省略 vs 保留冠词",
+      "prompt": "Dans quelle série l'emploi de l'article devant la profession est-il entièrement correct ?",
+      "prompt_zh": "",
+      "options": [
+        "Il est un professeur. / C'est professeur sympa.",
+        "Il est professeur. / C'est un professeur sympa.",
+        "Il est le professeur. / C'est professeur.",
+        "Il est un professeur. / C'est un professeur sympa."
+      ],
+      "answer": 1,
+      "speak_text": "Il est professeur. C'est un professeur sympa.",
+      "explanation": "Leçon 2 核心规则：① 「主语 + être + 职业」直接表职业时不加冠词（Il est professeur.）；② 用 C'est 介绍，或职业带形容词修饰时，必须加冠词（C'est un professeur sympa.）。"
+    },
+    {
+      "id": "Q17",
+      "type": "choice",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "语法辨析 · 定冠词 le / la / l' / les",
+      "prompt": "Dans quelle série les articles définis devant les noms sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "la école / le ami / l'homme / les enfants",
+        "l'école / l'ami / l'homme / les enfants",
+        "le école / la amie / le homme / les enfants",
+        "l'école / le ami / le homme / des enfants"
+      ],
+      "answer": 1,
+      "speak_text": "l'école, l'ami, l'homme, les enfants",
+      "explanation": "单数定冠词 le / la 在元音或哑音 h 开头名词前必须省音为 l'：l'école [lekɔl]、l'ami [lami]、l'homme [lɔm]；复数用 les（les enfants 联诵 [lezɑ̃fɑ̃]）。"
+    },
+    {
+      "id": "Q18",
+      "type": "choice",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "语法辨析 · 主有形容词看“拥有物”而非“拥有者”",
+      "prompt": "Paul présente sa femme Alice, puis mentionne le mari et la fille d'Alice. Quelle phrase est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Voici mon femme Alice ; je suis sa mari et voici sa fille.",
+        "Voici ma femme Alice ; je suis son mari et voici sa fille.",
+        "Voici ma femme Alice ; je suis sa mari et voici son fille.",
+        "Voici mon femme Alice ; je suis son mari et voici son fille."
+      ],
+      "answer": 1,
+      "speak_text": "Voici ma femme Alice ; je suis son mari et voici sa fille.",
+      "explanation": "法语主有形容词（mon/ma, son/sa）只看后面【被修饰名词】的阴阳性，绝不看主人的性别！femme 是阴性 → ma femme；mari 是阳性 → son mari（即使是“她的丈夫”也用 son！）；fille 是阴性 → sa fille。"
+    }
+  ]
+}

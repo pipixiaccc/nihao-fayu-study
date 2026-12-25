@@ -1,0 +1,5882 @@
+{
+  "s'appeler": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 2.99,
+    "end": 4.63,
+    "source": "vocab"
+  },
+  "appeler": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 1.51,
+    "end": 2.89,
+    "source": "vocab"
+  },
+  "bienvenue": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 4.39,
+    "end": 7.01,
+    "source": "vocab"
+  },
+  "bonjour": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 6.77,
+    "end": 9.33,
+    "source": "vocab"
+  },
+  "ce": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 9.09,
+    "end": 11.19,
+    "source": "vocab"
+  },
+  "et": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 12.97,
+    "end": 15.07,
+    "source": "vocab"
+  },
+  "être": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 14.83,
+    "end": 17.19,
+    "source": "vocab"
+  },
+  "étudiant": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 16.95,
+    "end": 20.81,
+    "source": "vocab"
+  },
+  "étudiante": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 16.95,
+    "end": 20.81,
+    "source": "vocab"
+  },
+  "femme": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 21.57,
+    "end": 22.85,
+    "source": "vocab"
+  },
+  "français": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 48.87,
+    "end": 50.43,
+    "source": "vocab"
+  },
+  "française": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 27.57,
+    "end": 30.43,
+    "source": "vocab"
+  },
+  "italienne": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 36.57,
+    "end": 39.95,
+    "source": "vocab"
+  },
+  "italien": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 35.2,
+    "end": 38.0,
+    "source": "vocab"
+  },
+  "ma": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 42.23,
+    "end": 44.27,
+    "source": "vocab"
+  },
+  "madame": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 44.57,
+    "end": 46.49,
+    "source": "vocab"
+  },
+  "mari": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 50.89,
+    "end": 52.15,
+    "source": "vocab"
+  },
+  "mon": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 52.89,
+    "end": 54.19,
+    "source": "vocab"
+  },
+  "monsieur": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 54.89,
+    "end": 56.47,
+    "source": "vocab"
+  },
+  "nationalité": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 56.89,
+    "end": 59.23,
+    "source": "vocab"
+  },
+  "nom": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 59.89,
+    "end": 61.19,
+    "source": "vocab"
+  },
+  "non": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 61.89,
+    "end": 63.15,
+    "source": "vocab"
+  },
+  "oui": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 63.89,
+    "end": 65.07,
+    "source": "vocab"
+  },
+  "prénom": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 65.89,
+    "end": 67.21,
+    "source": "vocab"
+  },
+  "qui": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 67.89,
+    "end": 69.05,
+    "source": "vocab"
+  },
+  "voici": {
+    "track": "Lecon 01 Vocabulaire.mp3",
+    "start": 69.89,
+    "end": 71.29,
+    "source": "vocab"
+  },
+  "à": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 1.71,
+    "end": 2.65,
+    "source": "vocab"
+  },
+  "ah": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 3.61,
+    "end": 4.55,
+    "source": "vocab"
+  },
+  "assistant": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 5.73,
+    "end": 8.23,
+    "source": "vocab"
+  },
+  "assistante": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 5.73,
+    "end": 8.23,
+    "source": "vocab"
+  },
+  "belge": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 14.09,
+    "end": 15.03,
+    "source": "vocab"
+  },
+  "café": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 15.53,
+    "end": 16.47,
+    "source": "vocab"
+  },
+  "chinois": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 26.17,
+    "end": 28.47,
+    "source": "vocab"
+  },
+  "chinoise": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 26.17,
+    "end": 28.47,
+    "source": "vocab"
+  },
+  "cours": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 28.87,
+    "end": 30.39,
+    "source": "vocab"
+  },
+  "directeur": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 34.87,
+    "end": 38.41,
+    "source": "vocab"
+  },
+  "directrice": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 34.87,
+    "end": 38.41,
+    "source": "vocab"
+  },
+  "en": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 11.51,
+    "end": 11.91,
+    "source": "vocab"
+  },
+  "espagnole": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 42.51,
+    "end": 44.31,
+    "source": "vocab"
+  },
+  "espagnol": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 40.31,
+    "end": 41.21,
+    "source": "vocab"
+  },
+  "france": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 50.87,
+    "end": 52.55,
+    "source": "vocab"
+  },
+  "genève": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 52.87,
+    "end": 55.17,
+    "source": "vocab"
+  },
+  "habiter": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 54.93,
+    "end": 57.31,
+    "source": "vocab"
+  },
+  "japon": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 57.07,
+    "end": 59.55,
+    "source": "vocab"
+  },
+  "japonaise": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 61.67,
+    "end": 63.23,
+    "source": "vocab"
+  },
+  "japonais": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 61.67,
+    "end": 63.23,
+    "source": "vocab"
+  },
+  "ou": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 66.97,
+    "end": 69.17,
+    "source": "vocab"
+  },
+  "professeur": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 72.37,
+    "end": 73.31,
+    "source": "vocab"
+  },
+  "rendez-vous": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 73.77,
+    "end": 76.31,
+    "source": "vocab"
+  },
+  "sur rendez-vous": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 76.07,
+    "end": 78.87,
+    "source": "vocab"
+  },
+  "secrétaire": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 78.63,
+    "end": 79.57,
+    "source": "vocab"
+  },
+  "s'il vous plaît": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 81.27,
+    "end": 83.41,
+    "source": "vocab"
+  },
+  "il vous plaît": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 81.27,
+    "end": 83.41,
+    "source": "vocab"
+  },
+  "sympa": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 86.91,
+    "end": 87.95,
+    "source": "vocab"
+  },
+  "téléphone": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 88.69,
+    "end": 89.63,
+    "source": "vocab"
+  },
+  "thé": {
+    "track": "Lecon 02 Vocabulaire.mp3",
+    "start": 90.67,
+    "end": 91.61,
+    "source": "vocab"
+  },
+  "adresse": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 2.02,
+    "end": 3.32,
+    "source": "vocab"
+  },
+  "âge": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 4.14,
+    "end": 5.64,
+    "source": "vocab"
+  },
+  "aller": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 1.92,
+    "end": 3.4,
+    "source": "vocab"
+  },
+  "alors": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 8.42,
+    "end": 9.64,
+    "source": "vocab"
+  },
+  "amie": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 10.56,
+    "end": 13.44,
+    "source": "vocab"
+  },
+  "ami": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 10.56,
+    "end": 13.44,
+    "source": "vocab"
+  },
+  "avec": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 8.16,
+    "end": 9.64,
+    "source": "vocab"
+  },
+  "avoir": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 20.28,
+    "end": 21.2,
+    "source": "vocab"
+  },
+  "bébé": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 23.04,
+    "end": 23.7,
+    "source": "vocab"
+  },
+  "bien": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 1.92,
+    "end": 3.3,
+    "source": "vocab"
+  },
+  "ça": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 29.28,
+    "end": 31.24,
+    "source": "vocab"
+  },
+  "canada": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 32.54,
+    "end": 33.38,
+    "source": "vocab"
+  },
+  "comment": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 12.68,
+    "end": 13.32,
+    "source": "vocab"
+  },
+  "fille": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 38.58,
+    "end": 39.92,
+    "source": "vocab"
+  },
+  "fils [fis]": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 41.22,
+    "end": 42.02,
+    "source": "vocab"
+  },
+  "fils": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 41.22,
+    "end": 42.02,
+    "source": "vocab"
+  },
+  "garçon": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 43.72,
+    "end": 44.72,
+    "source": "vocab"
+  },
+  "journée": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 48.38,
+    "end": 49.18,
+    "source": "vocab"
+  },
+  "maintenant": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 51.3,
+    "end": 53.34,
+    "source": "vocab"
+  },
+  "merci": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 54.26,
+    "end": 55.84,
+    "source": "vocab"
+  },
+  "montréal": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 57.02,
+    "end": 58.34,
+    "source": "vocab"
+  },
+  "montréal [mɔ̃real]": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 57.02,
+    "end": 58.34,
+    "source": "vocab"
+  },
+  "notre-dame": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 59.76,
+    "end": 61.06,
+    "source": "vocab"
+  },
+  "paris": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 67.1,
+    "end": 69.38,
+    "source": "vocab"
+  },
+  "parler": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 52.51,
+    "end": 53.47,
+    "source": "vocab"
+  },
+  "quel": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 37.84,
+    "end": 40.06,
+    "source": "vocab"
+  },
+  "quelle": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 37.84,
+    "end": 40.06,
+    "source": "vocab"
+  },
+  "rue": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 76.92,
+    "end": 79.34,
+    "source": "vocab"
+  },
+  "salut": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 80.7,
+    "end": 81.58,
+    "source": "vocab"
+  },
+  "toi": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 83.18,
+    "end": 83.7,
+    "source": "vocab"
+  },
+  "vous": {
+    "track": "Lecon 03 Vocabulaire.mp3",
+    "start": 85.22,
+    "end": 85.94,
+    "source": "vocab"
+  },
+  "aimer": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 1.85,
+    "end": 2.97,
+    "source": "vocab"
+  },
+  "an": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 12.37,
+    "end": 12.79,
+    "source": "vocab"
+  },
+  "boulanger": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 14.15,
+    "end": 15.27,
+    "source": "vocab"
+  },
+  "boulangère": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 14.15,
+    "end": 15.27,
+    "source": "vocab"
+  },
+  "bruxelles": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 16.95,
+    "end": 18.67,
+    "source": "vocab"
+  },
+  "cayenne": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 19.83,
+    "end": 20.71,
+    "source": "vocab"
+  },
+  "chercher": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 22.07,
+    "end": 22.57,
+    "source": "vocab"
+  },
+  "cinéma": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 23.99,
+    "end": 24.85,
+    "source": "vocab"
+  },
+  "classique": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 26.07,
+    "end": 27.05,
+    "source": "vocab"
+  },
+  "correspondance": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 28.47,
+    "end": 29.47,
+    "source": "vocab"
+  },
+  "correspondant": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 29.23,
+    "end": 31.89,
+    "source": "vocab"
+  },
+  "correspondante": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 29.23,
+    "end": 31.89,
+    "source": "vocab"
+  },
+  "dakar": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 33.05,
+    "end": 35.27,
+    "source": "vocab"
+  },
+  "danse": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 36.07,
+    "end": 37.43,
+    "source": "vocab"
+  },
+  "de": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 37.96,
+    "end": 38.5,
+    "source": "vocab"
+  },
+  "europe": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 42.43,
+    "end": 43.11,
+    "source": "vocab"
+  },
+  "golf": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 48.63,
+    "end": 50.11,
+    "source": "vocab"
+  },
+  "guyanaise": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 50.81,
+    "end": 52.55,
+    "source": "vocab"
+  },
+  "guyanais": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 50.81,
+    "end": 52.55,
+    "source": "vocab"
+  },
+  "lecture": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 56.83,
+    "end": 58.13,
+    "source": "vocab"
+  },
+  "moi": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 63.79,
+    "end": 64.39,
+    "source": "vocab"
+  },
+  "monde": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 41.24,
+    "end": 41.92,
+    "source": "vocab"
+  },
+  "musique": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 67.79,
+    "end": 68.35,
+    "source": "vocab"
+  },
+  "nature": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 69.03,
+    "end": 70.63,
+    "source": "vocab"
+  },
+  "photo": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 72.93,
+    "end": 74.75,
+    "source": "vocab"
+  },
+  "québécois": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 76.03,
+    "end": 78.29,
+    "source": "vocab"
+  },
+  "québécoise": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 76.03,
+    "end": 78.29,
+    "source": "vocab"
+  },
+  "sénégal": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 79.73,
+    "end": 80.45,
+    "source": "vocab"
+  },
+  "sœur": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 88.97,
+    "end": 90.97,
+    "source": "vocab"
+  },
+  "souvent": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 91.85,
+    "end": 92.69,
+    "source": "vocab"
+  },
+  "sport": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 93.97,
+    "end": 94.77,
+    "source": "vocab"
+  },
+  "un peu": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 96.13,
+    "end": 96.81,
+    "source": "vocab"
+  },
+  "volley-ball": {
+    "track": "Lecon 04 Vocabulaire.mp3",
+    "start": 98.21,
+    "end": 98.67,
+    "source": "vocab"
+  },
+  "affiche": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 2.08,
+    "end": 4.0,
+    "source": "vocab"
+  },
+  "assiette": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 5.46,
+    "end": 7.02,
+    "source": "vocab"
+  },
+  "au-dessous": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 7.84,
+    "end": 8.7,
+    "source": "vocab"
+  },
+  "au-dessus": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 10.0,
+    "end": 10.9,
+    "source": "vocab"
+  },
+  "blouson": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 14.44,
+    "end": 15.56,
+    "source": "vocab"
+  },
+  "chaise": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 16.78,
+    "end": 17.86,
+    "source": "vocab"
+  },
+  "chambre": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 19.08,
+    "end": 20.1,
+    "source": "vocab"
+  },
+  "chapeau": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 19.86,
+    "end": 22.6,
+    "source": "vocab"
+  },
+  "chatte": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 22.76,
+    "end": 24.6,
+    "source": "vocab"
+  },
+  "chat": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 22.76,
+    "end": 24.6,
+    "source": "vocab"
+  },
+  "contre": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 16.24,
+    "end": 17.38,
+    "source": "vocab"
+  },
+  "côté": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 29.08,
+    "end": 30.12,
+    "source": "vocab"
+  },
+  "à côté de": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 33.04,
+    "end": 34.34,
+    "source": "vocab"
+  },
+  "à côté": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 33.04,
+    "end": 34.34,
+    "source": "vocab"
+  },
+  "devant": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 39.14,
+    "end": 40.7,
+    "source": "vocab"
+  },
+  "droite": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 41.46,
+    "end": 42.72,
+    "source": "vocab"
+  },
+  "à droite": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 45.28,
+    "end": 47.18,
+    "source": "vocab"
+  },
+  "à droite de": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 45.28,
+    "end": 47.18,
+    "source": "vocab"
+  },
+  "étagère": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 47.28,
+    "end": 49.58,
+    "source": "vocab"
+  },
+  "fauteuil": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 50.56,
+    "end": 51.98,
+    "source": "vocab"
+  },
+  "fenêtre": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 53.3,
+    "end": 54.46,
+    "source": "vocab"
+  },
+  "gauche": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 57.72,
+    "end": 58.74,
+    "source": "vocab"
+  },
+  "à gauche de": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 61.74,
+    "end": 63.08,
+    "source": "vocab"
+  },
+  "à gauche": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 61.74,
+    "end": 63.08,
+    "source": "vocab"
+  },
+  "il y a": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 63.38,
+    "end": 65.3,
+    "source": "vocab"
+  },
+  "là": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 29.32,
+    "end": 30.02,
+    "source": "vocab"
+  },
+  "lit": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 68.54,
+    "end": 69.28,
+    "source": "vocab"
+  },
+  "livre": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 49.92,
+    "end": 51.1,
+    "source": "vocab"
+  },
+  "mur": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 75.58,
+    "end": 76.3,
+    "source": "vocab"
+  },
+  "objet": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 79.1,
+    "end": 81.02,
+    "source": "vocab"
+  },
+  "ordinateur": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 84.7,
+    "end": 85.96,
+    "source": "vocab"
+  },
+  "que": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 93.04,
+    "end": 93.96,
+    "source": "vocab"
+  },
+  "sac": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 95.42,
+    "end": 96.1,
+    "source": "vocab"
+  },
+  "sous": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 97.64,
+    "end": 98.48,
+    "source": "vocab"
+  },
+  "sur": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 51.51,
+    "end": 52.27,
+    "source": "vocab"
+  },
+  "table": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 102.08,
+    "end": 102.94,
+    "source": "vocab"
+  },
+  "trouver": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 46.46,
+    "end": 47.26,
+    "source": "vocab"
+  },
+  "verre": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 110.38,
+    "end": 111.88,
+    "source": "vocab"
+  },
+  "voilà": {
+    "track": "Lecon 05 Vocabulaire.mp3",
+    "start": 112.76,
+    "end": 113.4,
+    "source": "vocab"
+  },
+  "autre": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 1.77,
+    "end": 2.91,
+    "source": "vocab"
+  },
+  "basket": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 6.62,
+    "end": 8.2,
+    "source": "vocab"
+  },
+  "blancche": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 6.43,
+    "end": 8.31,
+    "source": "vocab"
+  },
+  "blanc": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 6.43,
+    "end": 8.31,
+    "source": "vocab"
+  },
+  "blanche": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 6.43,
+    "end": 8.31,
+    "source": "vocab"
+  },
+  "bleu": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 9.01,
+    "end": 10.37,
+    "source": "vocab"
+  },
+  "bleue": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 9.01,
+    "end": 10.37,
+    "source": "vocab"
+  },
+  "blond": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 13.41,
+    "end": 14.17,
+    "source": "vocab"
+  },
+  "blonde": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 13.41,
+    "end": 14.17,
+    "source": "vocab"
+  },
+  "brune": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 14.31,
+    "end": 17.31,
+    "source": "vocab"
+  },
+  "brun": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 14.31,
+    "end": 17.31,
+    "source": "vocab"
+  },
+  "chaussure": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 18.53,
+    "end": 19.43,
+    "source": "vocab"
+  },
+  "chemise": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 20.83,
+    "end": 21.59,
+    "source": "vocab"
+  },
+  "chose": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 22.83,
+    "end": 23.47,
+    "source": "vocab"
+  },
+  "couleur": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 24.93,
+    "end": 25.65,
+    "source": "vocab"
+  },
+  "d'accord": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 27.07,
+    "end": 27.71,
+    "source": "vocab"
+  },
+  "grande": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 29.07,
+    "end": 30.81,
+    "source": "vocab"
+  },
+  "grand": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 29.07,
+    "end": 30.81,
+    "source": "vocab"
+  },
+  "jean": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 33.31,
+    "end": 34.63,
+    "source": "vocab"
+  },
+  "lunettes": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 34.87,
+    "end": 36.79,
+    "source": "vocab"
+  },
+  "ne pas": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 40.05,
+    "end": 41.01,
+    "source": "vocab"
+  },
+  "ne... pas": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 40.05,
+    "end": 41.01,
+    "source": "vocab"
+  },
+  "noire": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 42.37,
+    "end": 43.09,
+    "source": "vocab"
+  },
+  "noir": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 42.37,
+    "end": 43.09,
+    "source": "vocab"
+  },
+  "pantalon": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 45.51,
+    "end": 46.21,
+    "source": "vocab"
+  },
+  "petit": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 47.99,
+    "end": 51.51,
+    "source": "vocab"
+  },
+  "petite": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 47.99,
+    "end": 51.51,
+    "source": "vocab"
+  },
+  "porter": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 51.67,
+    "end": 53.55,
+    "source": "vocab"
+  },
+  "portrait-robot": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 54.89,
+    "end": 56.05,
+    "source": "vocab"
+  },
+  "rouge": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 58.95,
+    "end": 60.03,
+    "source": "vocab"
+  },
+  "tee-shirt": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 61.65,
+    "end": 62.23,
+    "source": "vocab"
+  },
+  "vert": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 63.79,
+    "end": 65.57,
+    "source": "vocab"
+  },
+  "verte": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 63.79,
+    "end": 65.57,
+    "source": "vocab"
+  },
+  "vêtement": {
+    "track": "Lecon 06 Vocabulaire.mp3",
+    "start": 67.07,
+    "end": 67.77,
+    "source": "vocab"
+  },
+  "bonne": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 42.23,
+    "end": 43.31,
+    "source": "vocab"
+  },
+  "bon": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 42.23,
+    "end": 43.31,
+    "source": "vocab"
+  },
+  "cher": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 7.8,
+    "end": 10.88,
+    "source": "vocab"
+  },
+  "chère": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 7.8,
+    "end": 10.88,
+    "source": "vocab"
+  },
+  "combien": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 11.2,
+    "end": 12.7,
+    "source": "vocab"
+  },
+  "coûter": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 14.26,
+    "end": 15.24,
+    "source": "vocab"
+  },
+  "euro": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 17.92,
+    "end": 18.98,
+    "source": "vocab"
+  },
+  "gris": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 22.84,
+    "end": 24.8,
+    "source": "vocab"
+  },
+  "grise": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 22.84,
+    "end": 24.8,
+    "source": "vocab"
+  },
+  "joli": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 28.0,
+    "end": 29.64,
+    "source": "vocab"
+  },
+  "jolie": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 28.0,
+    "end": 29.64,
+    "source": "vocab"
+  },
+  "pour": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 52.88,
+    "end": 53.3,
+    "source": "vocab"
+  },
+  "pull": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 35.66,
+    "end": 36.64,
+    "source": "vocab"
+  },
+  "shopping": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 39.66,
+    "end": 40.78,
+    "source": "vocab"
+  },
+  "taille": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 42.06,
+    "end": 43.1,
+    "source": "vocab"
+  },
+  "type": {
+    "track": "Lecon 07 Vocabulaire.mp3",
+    "start": 49.12,
+    "end": 49.36,
+    "source": "vocab"
+  },
+  "artiste": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 2.1,
+    "end": 4.04,
+    "source": "vocab"
+  },
+  "coin": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 3.8,
+    "end": 5.06,
+    "source": "vocab"
+  },
+  "écrivain": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 6.38,
+    "end": 7.16,
+    "source": "vocab"
+  },
+  "entre": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 8.3,
+    "end": 8.98,
+    "source": "vocab"
+  },
+  "film": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 10.1,
+    "end": 11.06,
+    "source": "vocab"
+  },
+  "môme": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 12.36,
+    "end": 13.18,
+    "source": "vocab"
+  },
+  "musicienne": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 14.44,
+    "end": 16.64,
+    "source": "vocab"
+  },
+  "musicien": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 14.44,
+    "end": 16.64,
+    "source": "vocab"
+  },
+  "orange": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 16.4,
+    "end": 18.58,
+    "source": "vocab"
+  },
+  "peintre": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 19.2,
+    "end": 20.7,
+    "source": "vocab"
+  },
+  "poème": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 21.72,
+    "end": 22.62,
+    "source": "vocab"
+  },
+  "poète": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 23.82,
+    "end": 24.68,
+    "source": "vocab"
+  },
+  "sculpteurtrice": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 25.98,
+    "end": 28.42,
+    "source": "vocab"
+  },
+  "sculpteur": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 25.98,
+    "end": 28.42,
+    "source": "vocab"
+  },
+  "sculptrice": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 25.98,
+    "end": 28.42,
+    "source": "vocab"
+  },
+  "tableau¹": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 29.72,
+    "end": 30.5,
+    "source": "vocab"
+  },
+  "tableau": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 31.28,
+    "end": 32.38,
+    "source": "vocab"
+  },
+  "tableau²": {
+    "track": "Lecon 08 Vocabulaire.mp3",
+    "start": 31.28,
+    "end": 32.38,
+    "source": "vocab"
+  },
+  "agence": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 1.7,
+    "end": 3.34,
+    "source": "vocab"
+  },
+  "agence immobilière": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 3.82,
+    "end": 6.78,
+    "source": "vocab"
+  },
+  "ancien": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 7.18,
+    "end": 10.4,
+    "source": "vocab"
+  },
+  "ancienne": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 7.18,
+    "end": 10.4,
+    "source": "vocab"
+  },
+  "annonce": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 10.58,
+    "end": 12.64,
+    "source": "vocab"
+  },
+  "petite annonce": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 13.94,
+    "end": 15.32,
+    "source": "vocab"
+  },
+  "appartement": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 15.08,
+    "end": 17.94,
+    "source": "vocab"
+  },
+  "avenue": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 21.2,
+    "end": 22.6,
+    "source": "vocab"
+  },
+  "bout": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 24.12,
+    "end": 24.54,
+    "source": "vocab"
+  },
+  "bruyante": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 26.14,
+    "end": 28.46,
+    "source": "vocab"
+  },
+  "bruyant": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 26.14,
+    "end": 28.46,
+    "source": "vocab"
+  },
+  "bureau": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 29.9,
+    "end": 30.58,
+    "source": "vocab"
+  },
+  "chez": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 32.42,
+    "end": 34.64,
+    "source": "vocab"
+  },
+  "claire": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 35.22,
+    "end": 36.66,
+    "source": "vocab"
+  },
+  "clair": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 35.22,
+    "end": 36.66,
+    "source": "vocab"
+  },
+  "couloir": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 38.74,
+    "end": 40.5,
+    "source": "vocab"
+  },
+  "cuisine": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 41.86,
+    "end": 42.46,
+    "source": "vocab"
+  },
+  "douche": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 44.12,
+    "end": 45.14,
+    "source": "vocab"
+  },
+  "entrée": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 46.34,
+    "end": 47.34,
+    "source": "vocab"
+  },
+  "étage": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 48.7,
+    "end": 49.72,
+    "source": "vocab"
+  },
+  "face": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 51.14,
+    "end": 51.74,
+    "source": "vocab"
+  },
+  "immeuble": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 53.08,
+    "end": 54.46,
+    "source": "vocab"
+  },
+  "immobilière": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 56.0,
+    "end": 56.94,
+    "source": "vocab"
+  },
+  "immobilier": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 56.0,
+    "end": 56.94,
+    "source": "vocab"
+  },
+  "louer": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 60.18,
+    "end": 61.82,
+    "source": "vocab"
+  },
+  "mètre": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 61.58,
+    "end": 63.22,
+    "source": "vocab"
+  },
+  "mètre carré": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 64.4,
+    "end": 65.26,
+    "source": "vocab"
+  },
+  "mois": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 66.42,
+    "end": 67.88,
+    "source": "vocab"
+  },
+  "où": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 68.94,
+    "end": 69.88,
+    "source": "vocab"
+  },
+  "parking": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 71.16,
+    "end": 71.96,
+    "source": "vocab"
+  },
+  "placard": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 73.2,
+    "end": 74.76,
+    "source": "vocab"
+  },
+  "plan": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 75.64,
+    "end": 76.66,
+    "source": "vocab"
+  },
+  "première": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 77.98,
+    "end": 80.36,
+    "source": "vocab"
+  },
+  "premier": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 77.98,
+    "end": 80.36,
+    "source": "vocab"
+  },
+  "récente": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 80.12,
+    "end": 82.82,
+    "source": "vocab"
+  },
+  "récent": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 80.12,
+    "end": 82.82,
+    "source": "vocab"
+  },
+  "responsable": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 84.7,
+    "end": 86.78,
+    "source": "vocab"
+  },
+  "salle": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 90.54,
+    "end": 91.64,
+    "source": "vocab"
+  },
+  "salle de bains": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 92.96,
+    "end": 93.78,
+    "source": "vocab"
+  },
+  "sombre": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 97.64,
+    "end": 99.14,
+    "source": "vocab"
+  },
+  "toilettes": {
+    "track": "Lecon 09 Vocabulaire.mp3",
+    "start": 100.48,
+    "end": 101.4,
+    "source": "vocab"
+  },
+  "après": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 2.01,
+    "end": 2.91,
+    "source": "vocab"
+  },
+  "banque": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 5.43,
+    "end": 7.23,
+    "source": "vocab"
+  },
+  "bien sûr": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 9.69,
+    "end": 10.35,
+    "source": "vocab"
+  },
+  "bus": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 10.67,
+    "end": 11.25,
+    "source": "vocab"
+  },
+  "continuer": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 12.45,
+    "end": 13.45,
+    "source": "vocab"
+  },
+  "direct": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 14.81,
+    "end": 16.09,
+    "source": "vocab"
+  },
+  "directe": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 14.81,
+    "end": 16.09,
+    "source": "vocab"
+  },
+  "droit": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 17.91,
+    "end": 18.85,
+    "source": "vocab"
+  },
+  "ensuite": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 19.45,
+    "end": 20.83,
+    "source": "vocab"
+  },
+  "entrer": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 21.59,
+    "end": 23.15,
+    "source": "vocab"
+  },
+  "jardin": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 24.01,
+    "end": 25.13,
+    "source": "vocab"
+  },
+  "jusque": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 26.11,
+    "end": 27.27,
+    "source": "vocab"
+  },
+  "ligne": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 29.99,
+    "end": 30.89,
+    "source": "vocab"
+  },
+  "loin": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 31.99,
+    "end": 32.89,
+    "source": "vocab"
+  },
+  "métro": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 34.11,
+    "end": 34.89,
+    "source": "vocab"
+  },
+  "moto": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 36.25,
+    "end": 36.81,
+    "source": "vocab"
+  },
+  "musée": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 38.11,
+    "end": 38.93,
+    "source": "vocab"
+  },
+  "opéra": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 40.25,
+    "end": 40.83,
+    "source": "vocab"
+  },
+  "par": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 40.59,
+    "end": 42.71,
+    "source": "vocab"
+  },
+  "pardon": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 43.27,
+    "end": 44.71,
+    "source": "vocab"
+  },
+  "passer": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 40.37,
+    "end": 41.21,
+    "source": "vocab"
+  },
+  "pied": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 47.53,
+    "end": 48.53,
+    "source": "vocab"
+  },
+  "place": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 32.44,
+    "end": 34.22,
+    "source": "vocab"
+  },
+  "pont": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 53.77,
+    "end": 55.19,
+    "source": "vocab"
+  },
+  "prendre": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 55.81,
+    "end": 56.59,
+    "source": "vocab"
+  },
+  "rollers": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 57.95,
+    "end": 58.65,
+    "source": "vocab"
+  },
+  "tout": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 41.65,
+    "end": 42.13,
+    "source": "vocab"
+  },
+  "travail": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 63.55,
+    "end": 64.15,
+    "source": "vocab"
+  },
+  "traverser": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 63.91,
+    "end": 66.57,
+    "source": "vocab"
+  },
+  "vélo": {
+    "track": "Lecon 10 Vocabulaire.mp3",
+    "start": 66.97,
+    "end": 68.41,
+    "source": "vocab"
+  },
+  "voiture": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 42.16,
+    "end": 43.1,
+    "source": "vocab"
+  },
+  "air": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 1.83,
+    "end": 3.23,
+    "source": "vocab"
+  },
+  "air conditionné": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 4.55,
+    "end": 6.09,
+    "source": "vocab"
+  },
+  "bar": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 7.13,
+    "end": 7.99,
+    "source": "vocab"
+  },
+  "carte": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 20.17,
+    "end": 21.83,
+    "source": "vocab"
+  },
+  "île": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 69.51,
+    "end": 70.25,
+    "source": "vocab"
+  },
+  "sud": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 9.75,
+    "end": 10.35,
+    "source": "vocab"
+  },
+  "ville": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 32.09,
+    "end": 32.69,
+    "source": "vocab"
+  },
+  "visiter": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 71.67,
+    "end": 72.41,
+    "source": "vocab"
+  },
+  "voyage": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 73.65,
+    "end": 74.29,
+    "source": "vocab"
+  },
+  "agence de voyages": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 76.47,
+    "end": 77.05,
+    "source": "vocab"
+  },
+  "week-end": {
+    "track": "Lecon 11 Vocabulaire.mp3",
+    "start": 79.45,
+    "end": 80.19,
+    "source": "vocab"
+  },
+  "aéroport": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 2.01,
+    "end": 3.21,
+    "source": "vocab"
+  },
+  "aquarium": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 4.51,
+    "end": 5.19,
+    "source": "vocab"
+  },
+  "archéologie": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 6.55,
+    "end": 7.69,
+    "source": "vocab"
+  },
+  "art": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 9.15,
+    "end": 9.63,
+    "source": "vocab"
+  },
+  "avion": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 11.07,
+    "end": 11.65,
+    "source": "vocab"
+  },
+  "autour de": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 13.07,
+    "end": 13.85,
+    "source": "vocab"
+  },
+  "bateau": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 14.85,
+    "end": 15.95,
+    "source": "vocab"
+  },
+  "billet": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 17.19,
+    "end": 17.81,
+    "source": "vocab"
+  },
+  "bise": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 17.57,
+    "end": 19.87,
+    "source": "vocab"
+  },
+  "centre": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 23.59,
+    "end": 24.09,
+    "source": "vocab"
+  },
+  "château": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 25.61,
+    "end": 26.33,
+    "source": "vocab"
+  },
+  "contemporain": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 27.59,
+    "end": 29.95,
+    "source": "vocab"
+  },
+  "contemporaine": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 27.59,
+    "end": 29.95,
+    "source": "vocab"
+  },
+  "destination": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 31.25,
+    "end": 31.99,
+    "source": "vocab"
+  },
+  "gratuit": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 33.43,
+    "end": 35.45,
+    "source": "vocab"
+  },
+  "gratuite": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 33.43,
+    "end": 35.45,
+    "source": "vocab"
+  },
+  "hôtel": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 36.21,
+    "end": 37.75,
+    "source": "vocab"
+  },
+  "hôtel de ville": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 38.03,
+    "end": 40.13,
+    "source": "vocab"
+  },
+  "intéressant": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 43.47,
+    "end": 45.87,
+    "source": "vocab"
+  },
+  "intéressante": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 43.47,
+    "end": 45.87,
+    "source": "vocab"
+  },
+  "kilomètre": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 46.73,
+    "end": 48.21,
+    "source": "vocab"
+  },
+  "marseille": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 49.59,
+    "end": 50.47,
+    "source": "vocab"
+  },
+  "méditerranéenne": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 52.87,
+    "end": 54.51,
+    "source": "vocab"
+  },
+  "méditerranéen": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 52.87,
+    "end": 54.51,
+    "source": "vocab"
+  },
+  "méditerranéenenne": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 52.87,
+    "end": 54.51,
+    "source": "vocab"
+  },
+  "office": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 56.07,
+    "end": 56.41,
+    "source": "vocab"
+  },
+  "palais": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 57.43,
+    "end": 58.81,
+    "source": "vocab"
+  },
+  "port": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 60.01,
+    "end": 60.63,
+    "source": "vocab"
+  },
+  "postal": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 63.37,
+    "end": 63.97,
+    "source": "vocab"
+  },
+  "postale": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 63.37,
+    "end": 63.97,
+    "source": "vocab"
+  },
+  "carte postale": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 65.51,
+    "end": 66.51,
+    "source": "vocab"
+  },
+  "prison": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 67.81,
+    "end": 68.51,
+    "source": "vocab"
+  },
+  "quai": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 69.75,
+    "end": 70.49,
+    "source": "vocab"
+  },
+  "quartier": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 71.87,
+    "end": 72.63,
+    "source": "vocab"
+  },
+  "sncf": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 73.65,
+    "end": 75.09,
+    "source": "vocab"
+  },
+  "tgv": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 79.09,
+    "end": 80.67,
+    "source": "vocab"
+  },
+  "tourisme": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 83.75,
+    "end": 85.19,
+    "source": "vocab"
+  },
+  "train": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 86.63,
+    "end": 87.27,
+    "source": "vocab"
+  },
+  "vieux": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 88.65,
+    "end": 89.47,
+    "source": "vocab"
+  },
+  "vieille": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 88.65,
+    "end": 89.47,
+    "source": "vocab"
+  },
+  "vitesse": {
+    "track": "Lecon 12 Vocabulaire.mp3",
+    "start": 91.65,
+    "end": 92.63,
+    "source": "vocab"
+  },
+  "aller-retour": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 4.0,
+    "end": 6.02,
+    "source": "vocab"
+  },
+  "après-midi": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 7.42,
+    "end": 8.36,
+    "source": "vocab"
+  },
+  "classe": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 10.38,
+    "end": 11.92,
+    "source": "vocab"
+  },
+  "complet": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 11.54,
+    "end": 14.4,
+    "source": "vocab"
+  },
+  "complète": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 11.54,
+    "end": 14.4,
+    "source": "vocab"
+  },
+  "départ": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 15.9,
+    "end": 16.42,
+    "source": "vocab"
+  },
+  "désolée": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 18.0,
+    "end": 18.8,
+    "source": "vocab"
+  },
+  "désolé": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 18.0,
+    "end": 18.8,
+    "source": "vocab"
+  },
+  "deuxième": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 20.46,
+    "end": 22.42,
+    "source": "vocab"
+  },
+  "dimanche": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 23.62,
+    "end": 25.22,
+    "source": "vocab"
+  },
+  "employée": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 26.18,
+    "end": 27.78,
+    "source": "vocab"
+  },
+  "employé": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 26.18,
+    "end": 27.78,
+    "source": "vocab"
+  },
+  "gare": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 29.42,
+    "end": 31.32,
+    "source": "vocab"
+  },
+  "heure": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 32.54,
+    "end": 33.24,
+    "source": "vocab"
+  },
+  "horaire": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 34.76,
+    "end": 35.48,
+    "source": "vocab"
+  },
+  "jeudi": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 37.16,
+    "end": 37.88,
+    "source": "vocab"
+  },
+  "lundi": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 39.18,
+    "end": 40.16,
+    "source": "vocab"
+  },
+  "mardi": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 40.92,
+    "end": 42.3,
+    "source": "vocab"
+  },
+  "matin": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 43.08,
+    "end": 44.52,
+    "source": "vocab"
+  },
+  "mercredi": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 45.86,
+    "end": 46.98,
+    "source": "vocab"
+  },
+  "pendule": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 48.12,
+    "end": 49.18,
+    "source": "vocab"
+  },
+  "prochaine": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 52.72,
+    "end": 55.1,
+    "source": "vocab"
+  },
+  "prochain": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 52.72,
+    "end": 55.1,
+    "source": "vocab"
+  },
+  "renseignement": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 58.38,
+    "end": 59.48,
+    "source": "vocab"
+  },
+  "samedi": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 61.0,
+    "end": 61.8,
+    "source": "vocab"
+  },
+  "simple": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 61.56,
+    "end": 63.96,
+    "source": "vocab"
+  },
+  "tarif": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 64.6,
+    "end": 66.2,
+    "source": "vocab"
+  },
+  "vendredi": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 67.5,
+    "end": 68.56,
+    "source": "vocab"
+  },
+  "voie": {
+    "track": "Lecon 13 Vocabulaire.mp3",
+    "start": 69.74,
+    "end": 70.62,
+    "source": "vocab"
+  },
+  "acteurtrice": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 1.5,
+    "end": 3.78,
+    "source": "vocab"
+  },
+  "acteur": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 1.5,
+    "end": 3.78,
+    "source": "vocab"
+  },
+  "actrice": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 1.5,
+    "end": 3.78,
+    "source": "vocab"
+  },
+  "agenda": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 4.66,
+    "end": 5.76,
+    "source": "vocab"
+  },
+  "agenda[aʒɛ̃da]": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 4.66,
+    "end": 5.76,
+    "source": "vocab"
+  },
+  "cabinet": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 6.82,
+    "end": 7.8,
+    "source": "vocab"
+  },
+  "ben": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 9.16,
+    "end": 9.76,
+    "source": "vocab"
+  },
+  "coiffure": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 10.66,
+    "end": 11.96,
+    "source": "vocab"
+  },
+  "commencer": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 13.18,
+    "end": 13.94,
+    "source": "vocab"
+  },
+  "docteur": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 15.4,
+    "end": 16.14,
+    "source": "vocab"
+  },
+  "donc": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 17.36,
+    "end": 17.94,
+    "source": "vocab"
+  },
+  "faire": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 17.7,
+    "end": 20.08,
+    "source": "vocab"
+  },
+  "guitare": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 20.76,
+    "end": 22.26,
+    "source": "vocab"
+  },
+  "informaticienienne": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 23.4,
+    "end": 26.14,
+    "source": "vocab"
+  },
+  "informaticienne": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 23.4,
+    "end": 26.14,
+    "source": "vocab"
+  },
+  "informaticien": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 23.4,
+    "end": 26.14,
+    "source": "vocab"
+  },
+  "journal": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 26.92,
+    "end": 28.0,
+    "source": "vocab"
+  },
+  "londres": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 31.26,
+    "end": 32.06,
+    "source": "vocab"
+  },
+  "mais": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 33.3,
+    "end": 33.9,
+    "source": "vocab"
+  },
+  "possible": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 37.0,
+    "end": 38.08,
+    "source": "vocab"
+  },
+  "rentrer": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 40.58,
+    "end": 42.68,
+    "source": "vocab"
+  },
+  "reste": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 43.54,
+    "end": 44.74,
+    "source": "vocab"
+  },
+  "réunion": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 46.12,
+    "end": 46.76,
+    "source": "vocab"
+  },
+  "semaine": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 48.06,
+    "end": 48.8,
+    "source": "vocab"
+  },
+  "seulement": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 50.18,
+    "end": 51.04,
+    "source": "vocab"
+  },
+  "société": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 52.02,
+    "end": 53.18,
+    "source": "vocab"
+  },
+  "soir": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 54.54,
+    "end": 55.18,
+    "source": "vocab"
+  },
+  "surprise": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 56.68,
+    "end": 57.44,
+    "source": "vocab"
+  },
+  "tard": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 57.2,
+    "end": 59.54,
+    "source": "vocab"
+  },
+  "tôt": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 60.38,
+    "end": 61.38,
+    "source": "vocab"
+  },
+  "tous, toutes": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 60.74,
+    "end": 62.18,
+    "source": "vocab"
+  },
+  "toutes": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 60.74,
+    "end": 62.18,
+    "source": "vocab"
+  },
+  "tous": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 60.74,
+    "end": 62.18,
+    "source": "vocab"
+  },
+  "travailler": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 64.08,
+    "end": 66.26,
+    "source": "vocab"
+  },
+  "vacances": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 67.6,
+    "end": 68.6,
+    "source": "vocab"
+  },
+  "vendôme": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 69.92,
+    "end": 70.74,
+    "source": "vocab"
+  },
+  "vers": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 72.0,
+    "end": 73.06,
+    "source": "vocab"
+  },
+  "vie": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 76.26,
+    "end": 77.86,
+    "source": "vocab"
+  },
+  "voir": {
+    "track": "Lecon 14 Vocabulaire.mp3",
+    "start": 75.92,
+    "end": 76.64,
+    "source": "vocab"
+  },
+  "athlétisme": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 2.07,
+    "end": 4.23,
+    "source": "vocab"
+  },
+  "boîte": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 5.57,
+    "end": 6.21,
+    "source": "vocab"
+  },
+  "campagne": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 6.97,
+    "end": 8.35,
+    "source": "vocab"
+  },
+  "course": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 9.73,
+    "end": 10.25,
+    "source": "vocab"
+  },
+  "faire des courses": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 11.89,
+    "end": 14.75,
+    "source": "vocab"
+  },
+  "faire les courses": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 11.89,
+    "end": 14.75,
+    "source": "vocab"
+  },
+  "faire des / les courses": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 11.89,
+    "end": 14.75,
+    "source": "vocab"
+  },
+  "d'abord": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 15.51,
+    "end": 17.07,
+    "source": "vocab"
+  },
+  "déjeuner": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 21.09,
+    "end": 21.61,
+    "source": "vocab"
+  },
+  "dormir": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 23.13,
+    "end": 23.73,
+    "source": "vocab"
+  },
+  "écouter": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 25.47,
+    "end": 26.13,
+    "source": "vocab"
+  },
+  "écrire": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 27.37,
+    "end": 28.27,
+    "source": "vocab"
+  },
+  "enfant": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 29.01,
+    "end": 30.59,
+    "source": "vocab"
+  },
+  "foot": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 31.39,
+    "end": 32.55,
+    "source": "vocab"
+  },
+  "footing": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 35.11,
+    "end": 36.09,
+    "source": "vocab"
+  },
+  "général, pl.m. généraux": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 36.91,
+    "end": 38.57,
+    "source": "vocab"
+  },
+  "général": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 36.91,
+    "end": 38.57,
+    "source": "vocab"
+  },
+  "générale": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 36.91,
+    "end": 38.57,
+    "source": "vocab"
+  },
+  "généraux": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 36.91,
+    "end": 38.57,
+    "source": "vocab"
+  },
+  "en général": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 41.55,
+    "end": 44.01,
+    "source": "vocab"
+  },
+  "gymnastique": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 44.73,
+    "end": 46.77,
+    "source": "vocab"
+  },
+  "s'habiller": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 52.69,
+    "end": 52.99,
+    "source": "vocab"
+  },
+  "habiller": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 52.69,
+    "end": 52.99,
+    "source": "vocab"
+  },
+  "jouer": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 69.65,
+    "end": 70.51,
+    "source": "vocab"
+  },
+  "se laver": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 76.47,
+    "end": 76.87,
+    "source": "vocab"
+  },
+  "laver": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 76.47,
+    "end": 76.87,
+    "source": "vocab"
+  },
+  "laverse": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 76.47,
+    "end": 76.87,
+    "source": "vocab"
+  },
+  "ménage": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 81.01,
+    "end": 82.31,
+    "source": "vocab"
+  },
+  "tennis": {
+    "track": "Lecon 15 Vocabulaire.mp3",
+    "start": 83.73,
+    "end": 84.23,
+    "source": "vocab"
+  },
+  "actuel": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 2.25,
+    "end": 3.19,
+    "source": "vocab"
+  },
+  "actuelle": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 2.25,
+    "end": 3.19,
+    "source": "vocab"
+  },
+  "bravo": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 5.35,
+    "end": 6.45,
+    "source": "vocab"
+  },
+  "céréales": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 7.35,
+    "end": 8.49,
+    "source": "vocab"
+  },
+  "championne": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 9.35,
+    "end": 12.21,
+    "source": "vocab"
+  },
+  "champion": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 9.35,
+    "end": 12.21,
+    "source": "vocab"
+  },
+  "se coucher": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 11.97,
+    "end": 13.97,
+    "source": "vocab"
+  },
+  "coucher": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 11.97,
+    "end": 13.97,
+    "source": "vocab"
+  },
+  "coucherse": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 11.97,
+    "end": 13.97,
+    "source": "vocab"
+  },
+  "se détendre": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 14.77,
+    "end": 16.21,
+    "source": "vocab"
+  },
+  "détendre": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 14.77,
+    "end": 16.21,
+    "source": "vocab"
+  },
+  "détendrese": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 14.77,
+    "end": 16.21,
+    "source": "vocab"
+  },
+  "difficile": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 17.35,
+    "end": 18.33,
+    "source": "vocab"
+  },
+  "endormir": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 19.27,
+    "end": 20.77,
+    "source": "vocab"
+  },
+  "s’endormir": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 19.27,
+    "end": 20.77,
+    "source": "vocab"
+  },
+  "entraînement": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 21.35,
+    "end": 22.99,
+    "source": "vocab"
+  },
+  "s’entraîner": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 23.35,
+    "end": 25.17,
+    "source": "vocab"
+  },
+  "entraîner": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 23.35,
+    "end": 25.17,
+    "source": "vocab"
+  },
+  "éviter": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 26.29,
+    "end": 27.23,
+    "source": "vocab"
+  },
+  "famille": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 27.99,
+    "end": 29.25,
+    "source": "vocab"
+  },
+  "fruit": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 29.99,
+    "end": 31.29,
+    "source": "vocab"
+  },
+  "habituelle": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 31.99,
+    "end": 33.55,
+    "source": "vocab"
+  },
+  "habituel": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 31.99,
+    "end": 33.55,
+    "source": "vocab"
+  },
+  "janvier": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 35.27,
+    "end": 36.23,
+    "source": "vocab"
+  },
+  "jus": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 36.67,
+    "end": 38.23,
+    "source": "vocab"
+  },
+  "libre": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 38.55,
+    "end": 40.73,
+    "source": "vocab"
+  },
+  "long": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 40.49,
+    "end": 43.97,
+    "source": "vocab"
+  },
+  "longue": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 40.49,
+    "end": 43.97,
+    "source": "vocab"
+  },
+  "manger": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 43.73,
+    "end": 45.75,
+    "source": "vocab"
+  },
+  "match": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 45.51,
+    "end": 47.87,
+    "source": "vocab"
+  },
+  "musculation": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 47.63,
+    "end": 50.35,
+    "source": "vocab"
+  },
+  "nager": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 50.11,
+    "end": 52.39,
+    "source": "vocab"
+  },
+  "nouveaunouvelle": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 52.15,
+    "end": 55.47,
+    "source": "vocab"
+  },
+  "nouvelle": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 38.33,
+    "end": 38.89,
+    "source": "vocab"
+  },
+  "nouveau": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 52.15,
+    "end": 55.47,
+    "source": "vocab"
+  },
+  "peu": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 56.13,
+    "end": 57.37,
+    "source": "vocab"
+  },
+  "promenerse": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 58.13,
+    "end": 59.65,
+    "source": "vocab"
+  },
+  "se promener": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 58.13,
+    "end": 59.65,
+    "source": "vocab"
+  },
+  "promener": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 58.13,
+    "end": 59.65,
+    "source": "vocab"
+  },
+  "recommencer": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 60.13,
+    "end": 62.11,
+    "source": "vocab"
+  },
+  "regarder": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 61.87,
+    "end": 64.23,
+    "source": "vocab"
+  },
+  "reprendre": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 63.99,
+    "end": 66.55,
+    "source": "vocab"
+  },
+  "retourner": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 66.31,
+    "end": 68.87,
+    "source": "vocab"
+  },
+  "sortir": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 54.63,
+    "end": 56.93,
+    "source": "vocab"
+  },
+  "stress": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 70.61,
+    "end": 72.37,
+    "source": "vocab"
+  },
+  "se terminer": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 72.97,
+    "end": 75.75,
+    "source": "vocab"
+  },
+  "terminerse": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 72.97,
+    "end": 75.75,
+    "source": "vocab"
+  },
+  "terminer": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 72.97,
+    "end": 75.75,
+    "source": "vocab"
+  },
+  "toilette": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 75.51,
+    "end": 76.45,
+    "source": "vocab"
+  },
+  "yaourt": {
+    "track": "Lecon 16 Vocabulaire.mp3",
+    "start": 78.27,
+    "end": 79.91,
+    "source": "vocab"
+  },
+  "acheter": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 1.96,
+    "end": 3.46,
+    "source": "vocab"
+  },
+  "assez": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 4.92,
+    "end": 5.62,
+    "source": "vocab"
+  },
+  "beurre": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 7.1,
+    "end": 8.18,
+    "source": "vocab"
+  },
+  "boire": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 9.08,
+    "end": 10.1,
+    "source": "vocab"
+  },
+  "bouteille": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 11.7,
+    "end": 12.5,
+    "source": "vocab"
+  },
+  "chandeleur": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 13.78,
+    "end": 14.94,
+    "source": "vocab"
+  },
+  "cidre": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 16.14,
+    "end": 17.18,
+    "source": "vocab"
+  },
+  "coca": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 18.54,
+    "end": 19.24,
+    "source": "vocab"
+  },
+  "confiture": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 20.44,
+    "end": 21.64,
+    "source": "vocab"
+  },
+  "crêpe": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 24.32,
+    "end": 25.96,
+    "source": "vocab"
+  },
+  "eau": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 25.72,
+    "end": 27.36,
+    "source": "vocab"
+  },
+  "il faut": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 27.34,
+    "end": 28.12,
+    "source": "vocab"
+  },
+  "farine": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 30.8,
+    "end": 31.82,
+    "source": "vocab"
+  },
+  "fromage": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 33.12,
+    "end": 34.32,
+    "source": "vocab"
+  },
+  "gramme": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 35.48,
+    "end": 37.26,
+    "source": "vocab"
+  },
+  "inviter": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 37.86,
+    "end": 38.7,
+    "source": "vocab"
+  },
+  "kilo": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 40.16,
+    "end": 40.7,
+    "source": "vocab"
+  },
+  "lait": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 43.9,
+    "end": 44.46,
+    "source": "vocab"
+  },
+  "légumes": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 45.22,
+    "end": 46.64,
+    "source": "vocab"
+  },
+  "liste": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 47.08,
+    "end": 49.52,
+    "source": "vocab"
+  },
+  "litre": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 52.52,
+    "end": 53.54,
+    "source": "vocab"
+  },
+  "minéral": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 54.24,
+    "end": 55.78,
+    "source": "vocab"
+  },
+  "minérale": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 54.24,
+    "end": 55.78,
+    "source": "vocab"
+  },
+  "eau minérale": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 58.2,
+    "end": 59.14,
+    "source": "vocab"
+  },
+  "œuf": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 60.6,
+    "end": 62.06,
+    "source": "vocab"
+  },
+  "œuf [œf]": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 60.6,
+    "end": 62.06,
+    "source": "vocab"
+  },
+  "pain": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 63.5,
+    "end": 64.66,
+    "source": "vocab"
+  },
+  "poisson": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 65.86,
+    "end": 66.8,
+    "source": "vocab"
+  },
+  "pomme": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 67.56,
+    "end": 68.6,
+    "source": "vocab"
+  },
+  "pomme de terre": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 68.36,
+    "end": 69.24,
+    "source": "vocab"
+  },
+  "repas": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 69.62,
+    "end": 71.38,
+    "source": "vocab"
+  },
+  "riz": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 72.5,
+    "end": 73.24,
+    "source": "vocab"
+  },
+  "salade": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 74.48,
+    "end": 75.54,
+    "source": "vocab"
+  },
+  "sucre": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 76.66,
+    "end": 77.76,
+    "source": "vocab"
+  },
+  "supermarché": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 79.12,
+    "end": 80.28,
+    "source": "vocab"
+  },
+  "téléphoner": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 81.64,
+    "end": 82.56,
+    "source": "vocab"
+  },
+  "téléphoner à qn": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 82.82,
+    "end": 85.92,
+    "source": "vocab"
+  },
+  "téléphoner à quelqu'un": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 82.82,
+    "end": 85.92,
+    "source": "vocab"
+  },
+  "viande": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 88.28,
+    "end": 89.54,
+    "source": "vocab"
+  },
+  "vin": {
+    "track": "Lecon 17 Vocabulaire.mp3",
+    "start": 91.18,
+    "end": 91.6,
+    "source": "vocab"
+  },
+  "beau": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 3.61,
+    "end": 5.21,
+    "source": "vocab"
+  },
+  "cadeau": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 4.39,
+    "end": 6.25,
+    "source": "vocab"
+  },
+  "cadeaux": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 4.39,
+    "end": 6.25,
+    "source": "vocab"
+  },
+  "chaude": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 7.97,
+    "end": 9.11,
+    "source": "vocab"
+  },
+  "chaud": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 7.97,
+    "end": 9.11,
+    "source": "vocab"
+  },
+  "dessert": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 10.09,
+    "end": 12.07,
+    "source": "vocab"
+  },
+  "excellente": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 13.67,
+    "end": 15.73,
+    "source": "vocab"
+  },
+  "excellent": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 13.67,
+    "end": 15.73,
+    "source": "vocab"
+  },
+  "hier": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 16.55,
+    "end": 17.63,
+    "source": "vocab"
+  },
+  "inspectrice": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 18.61,
+    "end": 21.45,
+    "source": "vocab"
+  },
+  "inspecteurtrice": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 18.61,
+    "end": 21.45,
+    "source": "vocab"
+  },
+  "inspecteur": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 18.61,
+    "end": 21.45,
+    "source": "vocab"
+  },
+  "inspecteur de police": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 22.63,
+    "end": 24.13,
+    "source": "vocab"
+  },
+  "magasin": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 23.89,
+    "end": 26.91,
+    "source": "vocab"
+  },
+  "maison": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 27.03,
+    "end": 28.39,
+    "source": "vocab"
+  },
+  "ouais": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 29.41,
+    "end": 30.33,
+    "source": "vocab"
+  },
+  "pâtes": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 31.47,
+    "end": 32.49,
+    "source": "vocab"
+  },
+  "pizza": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 33.45,
+    "end": 34.29,
+    "source": "vocab"
+  },
+  "seul": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 35.83,
+    "end": 36.35,
+    "source": "vocab"
+  },
+  "seule": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 35.83,
+    "end": 36.35,
+    "source": "vocab"
+  },
+  "toute": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 38.95,
+    "end": 40.31,
+    "source": "vocab"
+  },
+  "waouh [wau]": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 48.43,
+    "end": 49.37,
+    "source": "vocab"
+  },
+  "waouh": {
+    "track": "Lecon 18 Vocabulaire.mp3",
+    "start": 48.43,
+    "end": 49.37,
+    "source": "vocab"
+  },
+  "année": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 2.35,
+    "end": 3.39,
+    "source": "vocab"
+  },
+  "barcelone": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 4.35,
+    "end": 5.93,
+    "source": "vocab"
+  },
+  "bordeaux": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 6.35,
+    "end": 8.65,
+    "source": "vocab"
+  },
+  "bisou": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 8.41,
+    "end": 10.33,
+    "source": "vocab"
+  },
+  "descendre": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 10.09,
+    "end": 13.09,
+    "source": "vocab"
+  },
+  "fois": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 12.85,
+    "end": 14.59,
+    "source": "vocab"
+  },
+  "là-bas": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 14.89,
+    "end": 16.75,
+    "source": "vocab"
+  },
+  "magnifique": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 16.51,
+    "end": 18.59,
+    "source": "vocab"
+  },
+  "marcher": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 18.97,
+    "end": 20.59,
+    "source": "vocab"
+  },
+  "minute": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 21.07,
+    "end": 22.59,
+    "source": "vocab"
+  },
+  "monter": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 24.31,
+    "end": 25.25,
+    "source": "vocab"
+  },
+  "parc": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 26.27,
+    "end": 27.21,
+    "source": "vocab"
+  },
+  "république": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 28.65,
+    "end": 30.29,
+    "source": "vocab"
+  },
+  "rester": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 66.6,
+    "end": 67.54,
+    "source": "vocab"
+  },
+  "revenir": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 32.61,
+    "end": 34.67,
+    "source": "vocab"
+  },
+  "soirée": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 36.09,
+    "end": 37.73,
+    "source": "vocab"
+  },
+  "tomber": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 37.49,
+    "end": 38.43,
+    "source": "vocab"
+  },
+  "venir": {
+    "track": "Lecon 19 Vocabulaire.mp3",
+    "start": 39.47,
+    "end": 40.41,
+    "source": "vocab"
+  },
+  "arc": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 1.43,
+    "end": 2.89,
+    "source": "vocab"
+  },
+  "arc de triomphe": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 2.65,
+    "end": 6.05,
+    "source": "vocab"
+  },
+  "bonne année !": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 5.81,
+    "end": 7.79,
+    "source": "vocab"
+  },
+  "copaincopine": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 7.55,
+    "end": 10.93,
+    "source": "vocab"
+  },
+  "copine": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 7.55,
+    "end": 10.93,
+    "source": "vocab"
+  },
+  "copain": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 7.55,
+    "end": 10.93,
+    "source": "vocab"
+  },
+  "dernier": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 10.69,
+    "end": 14.19,
+    "source": "vocab"
+  },
+  "dernière": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 10.69,
+    "end": 14.19,
+    "source": "vocab"
+  },
+  "enquête": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 13.95,
+    "end": 16.45,
+    "source": "vocab"
+  },
+  "exister": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 16.21,
+    "end": 18.95,
+    "source": "vocab"
+  },
+  "fac": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 18.71,
+    "end": 20.53,
+    "source": "vocab"
+  },
+  "fête": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 21.83,
+    "end": 23.93,
+    "source": "vocab"
+  },
+  "fêter": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 23.69,
+    "end": 26.57,
+    "source": "vocab"
+  },
+  "feu": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 26.33,
+    "end": 27.77,
+    "source": "vocab"
+  },
+  "feu d'artifice": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 27.53,
+    "end": 30.17,
+    "source": "vocab"
+  },
+  "gâteau": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 29.93,
+    "end": 32.93,
+    "source": "vocab"
+  },
+  "groupe": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 32.69,
+    "end": 34.31,
+    "source": "vocab"
+  },
+  "juin": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 34.07,
+    "end": 36.29,
+    "source": "vocab"
+  },
+  "juillet": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 36.05,
+    "end": 38.31,
+    "source": "vocab"
+  },
+  "magazine": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 38.07,
+    "end": 40.25,
+    "source": "vocab"
+  },
+  "mariage": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 40.01,
+    "end": 42.81,
+    "source": "vocab"
+  },
+  "moment": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 42.57,
+    "end": 44.67,
+    "source": "vocab"
+  },
+  "muguet": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 44.43,
+    "end": 47.05,
+    "source": "vocab"
+  },
+  "noël": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 46.81,
+    "end": 48.73,
+    "source": "vocab"
+  },
+  "nouvel an": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 48.49,
+    "end": 50.77,
+    "source": "vocab"
+  },
+  "papa": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 50.53,
+    "end": 52.53,
+    "source": "vocab"
+  },
+  "pâtisserie": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 52.29,
+    "end": 54.77,
+    "source": "vocab"
+  },
+  "petit ami": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 54.53,
+    "end": 56.89,
+    "source": "vocab"
+  },
+  "romantique": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 56.65,
+    "end": 59.37,
+    "source": "vocab"
+  },
+  "saint-valentinla": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 59.13,
+    "end": 61.77,
+    "source": "vocab"
+  },
+  "la saint-valentin": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 59.13,
+    "end": 61.77,
+    "source": "vocab"
+  },
+  "saint-valentin": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 59.13,
+    "end": 61.77,
+    "source": "vocab"
+  },
+  "souvenir": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 25.23,
+    "end": 26.11,
+    "source": "vocab"
+  },
+  "triomphe": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 63.77,
+    "end": 67.09,
+    "source": "vocab"
+  },
+  "vienne": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 66.85,
+    "end": 68.55,
+    "source": "vocab"
+  },
+  "viennois": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 68.31,
+    "end": 72.03,
+    "source": "vocab"
+  },
+  "viennoise": {
+    "track": "Lecon 20 Vocabulaire.mp3",
+    "start": 68.31,
+    "end": 72.03,
+    "source": "vocab"
+  },
+  "arrivée": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 2.38,
+    "end": 4.06,
+    "source": "vocab"
+  },
+  "chien": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 4.38,
+    "end": 7.56,
+    "source": "vocab"
+  },
+  "chienne": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 4.38,
+    "end": 7.56,
+    "source": "vocab"
+  },
+  "chocolat": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 8.38,
+    "end": 9.96,
+    "source": "vocab"
+  },
+  "donner": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 12.38,
+    "end": 14.18,
+    "source": "vocab"
+  },
+  "excuser": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 13.94,
+    "end": 16.8,
+    "source": "vocab"
+  },
+  "interdite": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 18.3,
+    "end": 22.4,
+    "source": "vocab"
+  },
+  "interdit": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 18.3,
+    "end": 22.4,
+    "source": "vocab"
+  },
+  "importante": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 22.16,
+    "end": 26.42,
+    "source": "vocab"
+  },
+  "important": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 22.16,
+    "end": 26.42,
+    "source": "vocab"
+  },
+  "médecin": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 26.18,
+    "end": 28.68,
+    "source": "vocab"
+  },
+  "permise": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 28.44,
+    "end": 32.16,
+    "source": "vocab"
+  },
+  "permis": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 28.44,
+    "end": 32.16,
+    "source": "vocab"
+  },
+  "portable": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 33.98,
+    "end": 36.74,
+    "source": "vocab"
+  },
+  "pouvoir": {
+    "track": "Lecon 21 Vocabulaire.mp3",
+    "start": 39.86,
+    "end": 40.8,
+    "source": "vocab"
+  },
+  "client": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 5.09,
+    "end": 7.11,
+    "source": "vocab"
+  },
+  "cliente": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 5.09,
+    "end": 7.11,
+    "source": "vocab"
+  },
+  "contacter": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 7.45,
+    "end": 10.27,
+    "source": "vocab"
+  },
+  "déjà": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 10.03,
+    "end": 12.23,
+    "source": "vocab"
+  },
+  "dire": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 11.99,
+    "end": 14.31,
+    "source": "vocab"
+  },
+  "dynamique": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 14.07,
+    "end": 16.71,
+    "source": "vocab"
+  },
+  "école": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 16.47,
+    "end": 18.75,
+    "source": "vocab"
+  },
+  "entretien": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 18.51,
+    "end": 21.01,
+    "source": "vocab"
+  },
+  "étranger": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 33.03,
+    "end": 33.93,
+    "source": "vocab"
+  },
+  "étrangère": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 20.77,
+    "end": 24.07,
+    "source": "vocab"
+  },
+  "expérience": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 23.83,
+    "end": 26.23,
+    "source": "vocab"
+  },
+  "indispensable": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 33.04,
+    "end": 35.44,
+    "source": "vocab"
+  },
+  "langue": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 37.76,
+    "end": 39.92,
+    "source": "vocab"
+  },
+  "lettre": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 39.68,
+    "end": 42.38,
+    "source": "vocab"
+  },
+  "mot": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 42.14,
+    "end": 44.18,
+    "source": "vocab"
+  },
+  "parfois": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 45.94,
+    "end": 48.42,
+    "source": "vocab"
+  },
+  "privée": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 55.34,
+    "end": 57.6,
+    "source": "vocab"
+  },
+  "privé": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 55.34,
+    "end": 57.6,
+    "source": "vocab"
+  },
+  "problème": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 59.2,
+    "end": 60.26,
+    "source": "vocab"
+  },
+  "promenade": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 60.02,
+    "end": 62.68,
+    "source": "vocab"
+  },
+  "qualité": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 62.44,
+    "end": 64.84,
+    "source": "vocab"
+  },
+  "réceptionniste": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 64.6,
+    "end": 67.38,
+    "source": "vocab"
+  },
+  "réserver": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 67.14,
+    "end": 70.04,
+    "source": "vocab"
+  },
+  "savoir": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 72.2,
+    "end": 74.52,
+    "source": "vocab"
+  },
+  "souriant": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 74.28,
+    "end": 77.8,
+    "source": "vocab"
+  },
+  "souriante": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 74.28,
+    "end": 77.8,
+    "source": "vocab"
+  },
+  "vouloir": {
+    "track": "Lecon 22 Vocabulaire.mp3",
+    "start": 77.56,
+    "end": 80.08,
+    "source": "vocab"
+  },
+  "anniversaire": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 2.59,
+    "end": 3.71,
+    "source": "vocab"
+  },
+  "choisir": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 7.29,
+    "end": 8.31,
+    "source": "vocab"
+  },
+  "collègue": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 9.69,
+    "end": 10.53,
+    "source": "vocab"
+  },
+  "connaître": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 11.67,
+    "end": 12.83,
+    "source": "vocab"
+  },
+  "fleur": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 22.87,
+    "end": 24.51,
+    "source": "vocab"
+  },
+  "mauvaise": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 26.09,
+    "end": 28.29,
+    "source": "vocab"
+  },
+  "mauvais": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 26.09,
+    "end": 28.29,
+    "source": "vocab"
+  },
+  "offrir": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 28.43,
+    "end": 30.45,
+    "source": "vocab"
+  },
+  "originale": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 31.81,
+    "end": 32.77,
+    "source": "vocab"
+  },
+  "original": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 31.81,
+    "end": 32.77,
+    "source": "vocab"
+  },
+  "peinture": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 30.13,
+    "end": 31.67,
+    "source": "vocab"
+  },
+  "plat": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 38.11,
+    "end": 38.65,
+    "source": "vocab"
+  },
+  "pourquoi": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 39.75,
+    "end": 40.77,
+    "source": "vocab"
+  },
+  "quelque chose": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 40.53,
+    "end": 43.47,
+    "source": "vocab"
+  },
+  "quitter": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 43.89,
+    "end": 45.53,
+    "source": "vocab"
+  },
+  "quoi": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 46.97,
+    "end": 47.63,
+    "source": "vocab"
+  },
+  "retraite": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 49.17,
+    "end": 50.13,
+    "source": "vocab"
+  },
+  "tenir": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 53.79,
+    "end": 54.43,
+    "source": "vocab"
+  },
+  "vrai": {
+    "track": "Lecon 23 Vocabulaire.mp3",
+    "start": 56.11,
+    "end": 56.69,
+    "source": "vocab"
+  },
+  "attention": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 1.74,
+    "end": 2.68,
+    "source": "vocab"
+  },
+  "faire attention à...": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 3.88,
+    "end": 5.82,
+    "source": "vocab"
+  },
+  "faire attention à": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 3.88,
+    "end": 5.82,
+    "source": "vocab"
+  },
+  "avant": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 6.16,
+    "end": 7.72,
+    "source": "vocab"
+  },
+  "calme": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 10.16,
+    "end": 12.02,
+    "source": "vocab"
+  },
+  "candidat": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 11.78,
+    "end": 14.22,
+    "source": "vocab"
+  },
+  "candidate": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 11.78,
+    "end": 14.22,
+    "source": "vocab"
+  },
+  "cheveux": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 16.16,
+    "end": 17.96,
+    "source": "vocab"
+  },
+  "correctement": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 17.72,
+    "end": 19.7,
+    "source": "vocab"
+  },
+  "courte": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 20.16,
+    "end": 22.92,
+    "source": "vocab"
+  },
+  "court": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 20.16,
+    "end": 22.92,
+    "source": "vocab"
+  },
+  "entreprise": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 23.98,
+    "end": 24.92,
+    "source": "vocab"
+  },
+  "exactement": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 26.08,
+    "end": 27.02,
+    "source": "vocab"
+  },
+  "familier": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 26.78,
+    "end": 30.8,
+    "source": "vocab"
+  },
+  "familière": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 26.78,
+    "end": 30.8,
+    "source": "vocab"
+  },
+  "idéal": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 30.56,
+    "end": 32.86,
+    "source": "vocab"
+  },
+  "idéale": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 30.56,
+    "end": 32.86,
+    "source": "vocab"
+  },
+  "imaginer": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 34.78,
+    "end": 36.6,
+    "source": "vocab"
+  },
+  "œil": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 42.22,
+    "end": 43.16,
+    "source": "vocab"
+  },
+  "yeux": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 42.22,
+    "end": 43.16,
+    "source": "vocab"
+  },
+  "œil [œj]": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 42.22,
+    "end": 43.16,
+    "source": "vocab"
+  },
+  "pendant": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 44.58,
+    "end": 46.7,
+    "source": "vocab"
+  },
+  "peut-être": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 46.46,
+    "end": 48.98,
+    "source": "vocab"
+  },
+  "phrase": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 48.74,
+    "end": 51.06,
+    "source": "vocab"
+  },
+  "poser": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 50.82,
+    "end": 53.1,
+    "source": "vocab"
+  },
+  "présentation": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 52.86,
+    "end": 55.5,
+    "source": "vocab"
+  },
+  "raconter": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 57.28,
+    "end": 59.9,
+    "source": "vocab"
+  },
+  "rechercher": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 59.66,
+    "end": 61.5,
+    "source": "vocab"
+  },
+  "répondre": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 64.82,
+    "end": 66.84,
+    "source": "vocab"
+  },
+  "répondre à": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 64.82,
+    "end": 66.84,
+    "source": "vocab"
+  },
+  "réussir": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 69.84,
+    "end": 71.48,
+    "source": "vocab"
+  },
+  "utiliser": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 71.24,
+    "end": 72.18,
+    "source": "vocab"
+  },
+  "vendre": {
+    "track": "Lecon 24 Vocabulaire.mp3",
+    "start": 74.86,
+    "end": 76.5,
+    "source": "vocab"
+  },
+  "activité": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 2.86,
+    "end": 3.88,
+    "source": "vocab"
+  },
+  "adorer": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 4.8,
+    "end": 5.94,
+    "source": "vocab"
+  },
+  "aujourd'hui": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 7.42,
+    "end": 8.44,
+    "source": "vocab"
+  },
+  "détester": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 9.62,
+    "end": 10.64,
+    "source": "vocab"
+  },
+  "discothèque": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 12.16,
+    "end": 13.28,
+    "source": "vocab"
+  },
+  "internet": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 14.64,
+    "end": 15.32,
+    "source": "vocab"
+  },
+  "préférée": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 16.94,
+    "end": 17.92,
+    "source": "vocab"
+  },
+  "préféré": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 16.94,
+    "end": 17.92,
+    "source": "vocab"
+  },
+  "préférer": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 18.48,
+    "end": 20.12,
+    "source": "vocab"
+  },
+  "questionnaire": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 22.12,
+    "end": 23.76,
+    "source": "vocab"
+  },
+  "sexe": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 25.24,
+    "end": 26.76,
+    "source": "vocab"
+  },
+  "théâtre": {
+    "track": "Lecon 25 Vocabulaire.mp3",
+    "start": 27.56,
+    "end": 28.4,
+    "source": "vocab"
+  },
+  "albi": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 1.68,
+    "end": 2.96,
+    "source": "vocab"
+  },
+  "attendre": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 6.24,
+    "end": 7.18,
+    "source": "vocab"
+  },
+  "avantage": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 8.42,
+    "end": 9.06,
+    "source": "vocab"
+  },
+  "comprendre": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 14.58,
+    "end": 15.4,
+    "source": "vocab"
+  },
+  "ensemble": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 18.64,
+    "end": 19.38,
+    "source": "vocab"
+  },
+  "espace": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 20.14,
+    "end": 21.7,
+    "source": "vocab"
+  },
+  "espace vert": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 21.82,
+    "end": 24.1,
+    "source": "vocab"
+  },
+  "fatiguée": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 24.5,
+    "end": 26.4,
+    "source": "vocab"
+  },
+  "fatigué": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 24.5,
+    "end": 26.4,
+    "source": "vocab"
+  },
+  "gagner": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 27.86,
+    "end": 29.58,
+    "source": "vocab"
+  },
+  "gens": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 29.88,
+    "end": 31.36,
+    "source": "vocab"
+  },
+  "ici": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 32.6,
+    "end": 33.3,
+    "source": "vocab"
+  },
+  "inconvénient": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 36.22,
+    "end": 37.86,
+    "source": "vocab"
+  },
+  "marier": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 39.26,
+    "end": 39.96,
+    "source": "vocab"
+  },
+  "marierse": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 39.26,
+    "end": 39.96,
+    "source": "vocab"
+  },
+  "se marier": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 39.26,
+    "end": 39.96,
+    "source": "vocab"
+  },
+  "ouvert": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 43.26,
+    "end": 45.28,
+    "source": "vocab"
+  },
+  "ouverte": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 43.26,
+    "end": 45.28,
+    "source": "vocab"
+  },
+  "parce que": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 46.28,
+    "end": 47.44,
+    "source": "vocab"
+  },
+  "penser": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 47.2,
+    "end": 49.32,
+    "source": "vocab"
+  },
+  "pollution": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 49.76,
+    "end": 51.42,
+    "source": "vocab"
+  },
+  "raison": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 54.7,
+    "end": 55.24,
+    "source": "vocab"
+  },
+  "avoir raison": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 56.62,
+    "end": 57.6,
+    "source": "vocab"
+  },
+  "trop": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 58.44,
+    "end": 59.4,
+    "source": "vocab"
+  },
+  "vivre": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 63.78,
+    "end": 64.28,
+    "source": "vocab"
+  },
+  "voyager": {
+    "track": "Lecon 26 Vocabulaire.mp3",
+    "start": 65.74,
+    "end": 66.44,
+    "source": "vocab"
+  },
+  "arcachon": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 2.17,
+    "end": 3.85,
+    "source": "vocab"
+  },
+  "amuser": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 5.29,
+    "end": 6.07,
+    "source": "vocab"
+  },
+  "s'amuser": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 5.29,
+    "end": 6.07,
+    "source": "vocab"
+  },
+  "arrêter": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 7.53,
+    "end": 8.23,
+    "source": "vocab"
+  },
+  "arrêter de faire quelque chose": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 8.73,
+    "end": 11.65,
+    "source": "vocab"
+  },
+  "arrêter de faire qch.": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 8.73,
+    "end": 11.65,
+    "source": "vocab"
+  },
+  "baigner": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 13.19,
+    "end": 14.05,
+    "source": "vocab"
+  },
+  "se baigner": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 13.19,
+    "end": 14.05,
+    "source": "vocab"
+  },
+  "baignerse": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 13.19,
+    "end": 14.05,
+    "source": "vocab"
+  },
+  "bref": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 15.61,
+    "end": 17.17,
+    "source": "vocab"
+  },
+  "calmerse": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 16.93,
+    "end": 19.09,
+    "source": "vocab"
+  },
+  "calmer": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 16.93,
+    "end": 19.09,
+    "source": "vocab"
+  },
+  "se calmer": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 16.93,
+    "end": 19.09,
+    "source": "vocab"
+  },
+  "camping": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 19.13,
+    "end": 21.19,
+    "source": "vocab"
+  },
+  "faire du camping": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 22.99,
+    "end": 24.33,
+    "source": "vocab"
+  },
+  "cantal": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 26.01,
+    "end": 26.99,
+    "source": "vocab"
+  },
+  "enfin": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 28.27,
+    "end": 29.13,
+    "source": "vocab"
+  },
+  "ennuyer": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 30.77,
+    "end": 31.63,
+    "source": "vocab"
+  },
+  "s'ennuyer": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 30.77,
+    "end": 31.63,
+    "source": "vocab"
+  },
+  "à l'étranger": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 35.37,
+    "end": 36.51,
+    "source": "vocab"
+  },
+  "fini": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 37.27,
+    "end": 38.49,
+    "source": "vocab"
+  },
+  "finie": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 37.27,
+    "end": 38.49,
+    "source": "vocab"
+  },
+  "glace": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 39.95,
+    "end": 41.97,
+    "source": "vocab"
+  },
+  "habitude": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 43.37,
+    "end": 44.17,
+    "source": "vocab"
+  },
+  "pause": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 45.65,
+    "end": 46.41,
+    "source": "vocab"
+  },
+  "pause-café": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 47.87,
+    "end": 49.25,
+    "source": "vocab"
+  },
+  "rêver": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 50.71,
+    "end": 51.55,
+    "source": "vocab"
+  },
+  "sicilela": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 52.89,
+    "end": 54.27,
+    "source": "vocab"
+  },
+  "sicile": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 52.89,
+    "end": 54.27,
+    "source": "vocab"
+  },
+  "la sicile": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 52.89,
+    "end": 54.27,
+    "source": "vocab"
+  },
+  "soleil": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 55.49,
+    "end": 56.73,
+    "source": "vocab"
+  },
+  "super": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 57.91,
+    "end": 58.81,
+    "source": "vocab"
+  },
+  "toujours": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 60.39,
+    "end": 61.15,
+    "source": "vocab"
+  },
+  "vivement": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 60.91,
+    "end": 63.83,
+    "source": "vocab"
+  },
+  "vraiment": {
+    "track": "Lecon 27 Vocabulaire.mp3",
+    "start": 64.21,
+    "end": 65.89,
+    "source": "vocab"
+  },
+  "août [u]": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 1.49,
+    "end": 2.85,
+    "source": "vocab"
+  },
+  "août": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 1.49,
+    "end": 2.85,
+    "source": "vocab"
+  },
+  "chiffre": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 3.75,
+    "end": 4.83,
+    "source": "vocab"
+  },
+  "couple": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 6.01,
+    "end": 6.61,
+    "source": "vocab"
+  },
+  "culturelle": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 7.97,
+    "end": 8.95,
+    "source": "vocab"
+  },
+  "culturel": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 7.97,
+    "end": 8.95,
+    "source": "vocab"
+  },
+  "mai": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 14.69,
+    "end": 15.67,
+    "source": "vocab"
+  },
+  "ministère": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 17.05,
+    "end": 17.87,
+    "source": "vocab"
+  },
+  "montagne": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 19.15,
+    "end": 19.89,
+    "source": "vocab"
+  },
+  "organisée": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 20.65,
+    "end": 22.31,
+    "source": "vocab"
+  },
+  "organisé": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 20.65,
+    "end": 22.31,
+    "source": "vocab"
+  },
+  "plusieurs": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 23.71,
+    "end": 25.35,
+    "source": "vocab"
+  },
+  "point de vue": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 25.11,
+    "end": 27.27,
+    "source": "vocab"
+  },
+  "pourcentage": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 28.49,
+    "end": 29.91,
+    "source": "vocab"
+  },
+  "pratique": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 31.23,
+    "end": 31.83,
+    "source": "vocab"
+  },
+  "principalement": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 33.43,
+    "end": 34.51,
+    "source": "vocab"
+  },
+  "rencontrer": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 35.47,
+    "end": 36.57,
+    "source": "vocab"
+  },
+  "réponse": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 36.33,
+    "end": 38.51,
+    "source": "vocab"
+  },
+  "résidence": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 39.39,
+    "end": 41.09,
+    "source": "vocab"
+  },
+  "résultat": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 42.49,
+    "end": 43.49,
+    "source": "vocab"
+  },
+  "retrouver": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 44.53,
+    "end": 45.57,
+    "source": "vocab"
+  },
+  "sondage": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 46.77,
+    "end": 47.69,
+    "source": "vocab"
+  },
+  "secondaire": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 48.81,
+    "end": 49.93,
+    "source": "vocab"
+  },
+  "sportive": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 82.01,
+    "end": 83.09,
+    "source": "vocab"
+  },
+  "sportif": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 82.01,
+    "end": 83.09,
+    "source": "vocab"
+  },
+  "sportifive": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 51.25,
+    "end": 53.55,
+    "source": "vocab"
+  },
+  "tranquille": {
+    "track": "Lecon 28 Vocabulaire.mp3",
+    "start": 54.91,
+    "end": 55.71,
+    "source": "vocab"
+  },
+  "album": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 1.94,
+    "end": 3.2,
+    "source": "vocab"
+  },
+  "article": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 4.88,
+    "end": 5.96,
+    "source": "vocab"
+  },
+  "chanson": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 11.18,
+    "end": 12.28,
+    "source": "vocab"
+  },
+  "chaton": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 13.68,
+    "end": 14.52,
+    "source": "vocab"
+  },
+  "comme": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 15.82,
+    "end": 16.4,
+    "source": "vocab"
+  },
+  "corps": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 17.72,
+    "end": 18.52,
+    "source": "vocab"
+  },
+  "demander": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 20.1,
+    "end": 20.94,
+    "source": "vocab"
+  },
+  "demander à qn de faire qch.": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 21.5,
+    "end": 25.64,
+    "source": "vocab"
+  },
+  "enfance": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 25.4,
+    "end": 28.2,
+    "source": "vocab"
+  },
+  "époque": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 28.2,
+    "end": 30.52,
+    "source": "vocab"
+  },
+  "fan": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 31.96,
+    "end": 32.4,
+    "source": "vocab"
+  },
+  "grands-mères": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 33.9,
+    "end": 34.42,
+    "source": "vocab"
+  },
+  "grand-mère": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 33.9,
+    "end": 34.42,
+    "source": "vocab"
+  },
+  "grand-père": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 35.42,
+    "end": 35.96,
+    "source": "vocab"
+  },
+  "grands-pères": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 35.42,
+    "end": 35.96,
+    "source": "vocab"
+  },
+  "heureuse": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 41.09,
+    "end": 42.71,
+    "source": "vocab"
+  },
+  "heureux": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 41.09,
+    "end": 42.71,
+    "source": "vocab"
+  },
+  "interview": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 44.29,
+    "end": 44.71,
+    "source": "vocab"
+  },
+  "jouet": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 45.65,
+    "end": 47.17,
+    "source": "vocab"
+  },
+  "malade": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 48.41,
+    "end": 49.51,
+    "source": "vocab"
+  },
+  "parents": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 50.65,
+    "end": 51.35,
+    "source": "vocab"
+  },
+  "parler de quelque chose": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 53.81,
+    "end": 58.79,
+    "source": "vocab"
+  },
+  "parler de qn / qch.": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 53.81,
+    "end": 58.79,
+    "source": "vocab"
+  },
+  "parler de quelqu'un": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 53.81,
+    "end": 58.79,
+    "source": "vocab"
+  },
+  "parler à qn": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 58.79,
+    "end": 62.55,
+    "source": "vocab"
+  },
+  "parler à quelqu'un": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 58.79,
+    "end": 62.55,
+    "source": "vocab"
+  },
+  "parler de ... à qn": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 62.31,
+    "end": 63.85,
+    "source": "vocab"
+  },
+  "parler de ... à quelqu'un": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 62.31,
+    "end": 63.85,
+    "source": "vocab"
+  },
+  "particulière": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 65.71,
+    "end": 69.79,
+    "source": "vocab"
+  },
+  "particulier": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 65.71,
+    "end": 69.79,
+    "source": "vocab"
+  },
+  "prof": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 71.27,
+    "end": 71.69,
+    "source": "vocab"
+  },
+  "remercier": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 75.35,
+    "end": 76.21,
+    "source": "vocab"
+  },
+  "slam": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 75.97,
+    "end": 78.35,
+    "source": "vocab"
+  },
+  "sportiftive": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 82.01,
+    "end": 83.09,
+    "source": "vocab"
+  },
+  "texte": {
+    "track": "Lecon 29 Vocabulaire.mp3",
+    "start": 84.67,
+    "end": 86.77,
+    "source": "vocab"
+  },
+  "accident": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 1.73,
+    "end": 2.77,
+    "source": "vocab"
+  },
+  "arriver": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 3.67,
+    "end": 5.01,
+    "source": "vocab"
+  },
+  "au-dessus de": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 6.31,
+    "end": 7.09,
+    "source": "vocab"
+  },
+  "autoroute": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 8.41,
+    "end": 9.35,
+    "source": "vocab"
+  },
+  "blessé": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 10.91,
+    "end": 11.53,
+    "source": "vocab"
+  },
+  "blessée": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 10.91,
+    "end": 11.53,
+    "source": "vocab"
+  },
+  "camion": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 13.81,
+    "end": 14.43,
+    "source": "vocab"
+  },
+  "circonstance": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 14.19,
+    "end": 16.83,
+    "source": "vocab"
+  },
+  "du jour": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 17.27,
+    "end": 18.97,
+    "source": "vocab"
+  },
+  "en plus [plys]": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 20.25,
+    "end": 20.97,
+    "source": "vocab"
+  },
+  "en plus": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 20.25,
+    "end": 20.97,
+    "source": "vocab"
+  },
+  "fait": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 21.89,
+    "end": 22.95,
+    "source": "vocab"
+  },
+  "fait divers": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 23.79,
+    "end": 24.77,
+    "source": "vocab"
+  },
+  "glissant": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 26.79,
+    "end": 28.63,
+    "source": "vocab"
+  },
+  "glissante": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 26.79,
+    "end": 28.63,
+    "source": "vocab"
+  },
+  "*heurter": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 30.01,
+    "end": 30.65,
+    "source": "vocab"
+  },
+  "heurter": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 30.01,
+    "end": 30.65,
+    "source": "vocab"
+  },
+  "journaliste": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 31.41,
+    "end": 33.01,
+    "source": "vocab"
+  },
+  "midi": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 33.09,
+    "end": 34.97,
+    "source": "vocab"
+  },
+  "nîmes": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 36.19,
+    "end": 36.95,
+    "source": "vocab"
+  },
+  "passerse": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 40.37,
+    "end": 41.21,
+    "source": "vocab"
+  },
+  "se passer": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 40.37,
+    "end": 41.21,
+    "source": "vocab"
+  },
+  "pleuvoir": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 42.51,
+    "end": 43.31,
+    "source": "vocab"
+  },
+  "radio": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 44.51,
+    "end": 45.29,
+    "source": "vocab"
+  },
+  "reportage": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 46.69,
+    "end": 47.63,
+    "source": "vocab"
+  },
+  "rouler": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 49.13,
+    "end": 49.67,
+    "source": "vocab"
+  },
+  "route": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 49.43,
+    "end": 51.71,
+    "source": "vocab"
+  },
+  "suivre": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 52.11,
+    "end": 54.07,
+    "source": "vocab"
+  },
+  "sur place": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 55.41,
+    "end": 56.37,
+    "source": "vocab"
+  },
+  "terrible": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 57.05,
+    "end": 58.41,
+    "source": "vocab"
+  },
+  "terrifiée": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 59.87,
+    "end": 60.87,
+    "source": "vocab"
+  },
+  "terrifié": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 59.87,
+    "end": 60.87,
+    "source": "vocab"
+  },
+  "vite": {
+    "track": "Lecon 30 Vocabulaire.mp3",
+    "start": 63.05,
+    "end": 63.77,
+    "source": "vocab"
+  },
+  "amour": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 1.93,
+    "end": 3.35,
+    "source": "vocab"
+  },
+  "amoureux": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 3.93,
+    "end": 7.13,
+    "source": "vocab"
+  },
+  "amoureuse": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 3.93,
+    "end": 7.13,
+    "source": "vocab"
+  },
+  "amoureuxeuse": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 3.93,
+    "end": 7.13,
+    "source": "vocab"
+  },
+  "à partir de": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 7.69,
+    "end": 8.81,
+    "source": "vocab"
+  },
+  "apprendre": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 10.23,
+    "end": 11.79,
+    "source": "vocab"
+  },
+  "casting": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 12.97,
+    "end": 14.21,
+    "source": "vocab"
+  },
+  "été": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 15.25,
+    "end": 16.51,
+    "source": "vocab"
+  },
+  "histoire": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 17.63,
+    "end": 18.87,
+    "source": "vocab"
+  },
+  "irlande": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 20.43,
+    "end": 21.31,
+    "source": "vocab"
+  },
+  "jupe": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 22.87,
+    "end": 23.55,
+    "source": "vocab"
+  },
+  "se rencontrer": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 25.07,
+    "end": 25.47,
+    "source": "vocab"
+  },
+  "souvenirse": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 25.23,
+    "end": 26.11,
+    "source": "vocab"
+  },
+  "se souvenir": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 25.23,
+    "end": 26.11,
+    "source": "vocab"
+  },
+  "voisine": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 25.87,
+    "end": 29.95,
+    "source": "vocab"
+  },
+  "voisin": {
+    "track": "Lecon 31 Vocabulaire.mp3",
+    "start": 25.87,
+    "end": 29.95,
+    "source": "vocab"
+  },
+  "baguette": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 4.03,
+    "end": 4.99,
+    "source": "vocab"
+  },
+  "camembert": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 6.31,
+    "end": 7.43,
+    "source": "vocab"
+  },
+  "célèbre": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 8.57,
+    "end": 9.41,
+    "source": "vocab"
+  },
+  "champagne": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 10.81,
+    "end": 11.41,
+    "source": "vocab"
+  },
+  "cheval": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 12.47,
+    "end": 14.93,
+    "source": "vocab"
+  },
+  "chevaux": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 12.47,
+    "end": 14.93,
+    "source": "vocab"
+  },
+  "construction": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 14.69,
+    "end": 16.99,
+    "source": "vocab"
+  },
+  "coq": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 17.61,
+    "end": 19.11,
+    "source": "vocab"
+  },
+  "croissant": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 20.27,
+    "end": 21.13,
+    "source": "vocab"
+  },
+  "couture": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 22.45,
+    "end": 23.25,
+    "source": "vocab"
+  },
+  "haute couture": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 24.49,
+    "end": 25.59,
+    "source": "vocab"
+  },
+  "deux-chevaux": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 26.35,
+    "end": 27.87,
+    "source": "vocab"
+  },
+  "fabriquer": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 28.81,
+    "end": 30.07,
+    "source": "vocab"
+  },
+  "finalement": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 30.79,
+    "end": 32.03,
+    "source": "vocab"
+  },
+  "finlande": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 33.09,
+    "end": 34.67,
+    "source": "vocab"
+  },
+  "guerre": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 35.35,
+    "end": 36.43,
+    "source": "vocab"
+  },
+  "*haut": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 37.53,
+    "end": 39.37,
+    "source": "vocab"
+  },
+  "haute": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 37.53,
+    "end": 39.37,
+    "source": "vocab"
+  },
+  "haut": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 37.53,
+    "end": 39.37,
+    "source": "vocab"
+  },
+  "hollande": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 40.57,
+    "end": 41.35,
+    "source": "vocab"
+  },
+  "*hollande": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 40.57,
+    "end": 41.35,
+    "source": "vocab"
+  },
+  "marianne": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 42.51,
+    "end": 44.15,
+    "source": "vocab"
+  },
+  "octobre": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 44.29,
+    "end": 45.79,
+    "source": "vocab"
+  },
+  "parapluie": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 47.03,
+    "end": 48.17,
+    "source": "vocab"
+  },
+  "pays": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 49.17,
+    "end": 49.69,
+    "source": "vocab"
+  },
+  "présenter": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 51.05,
+    "end": 51.89,
+    "source": "vocab"
+  },
+  "roue": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 53.27,
+    "end": 54.23,
+    "source": "vocab"
+  },
+  "septembre": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 55.11,
+    "end": 55.93,
+    "source": "vocab"
+  },
+  "symbole": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 59.47,
+    "end": 60.33,
+    "source": "vocab"
+  },
+  "taxi": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 61.49,
+    "end": 62.25,
+    "source": "vocab"
+  },
+  "tour": {
+    "track": "Lecon 32 Vocabulaire.mp3",
+    "start": 63.51,
+    "end": 64.11,
+    "source": "vocab"
+  },
+  "allumer": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 1.67,
+    "end": 3.15,
+    "source": "vocab"
+  },
+  "brest": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 6.53,
+    "end": 7.53,
+    "source": "vocab"
+  },
+  "bretagne": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 9.01,
+    "end": 9.91,
+    "source": "vocab"
+  },
+  "briller": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 10.85,
+    "end": 12.27,
+    "source": "vocab"
+  },
+  "certain": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 12.53,
+    "end": 16.01,
+    "source": "vocab"
+  },
+  "certaine": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 12.53,
+    "end": 16.01,
+    "source": "vocab"
+  },
+  "certainement": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 16.89,
+    "end": 18.43,
+    "source": "vocab"
+  },
+  "chance": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 19.19,
+    "end": 20.39,
+    "source": "vocab"
+  },
+  "croire": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 21.25,
+    "end": 22.99,
+    "source": "vocab"
+  },
+  "degré": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 24.21,
+    "end": 25.07,
+    "source": "vocab"
+  },
+  "erreur": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 27.67,
+    "end": 29.09,
+    "source": "vocab"
+  },
+  "fixe": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 29.75,
+    "end": 30.91,
+    "source": "vocab"
+  },
+  "beau fixe": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 31.81,
+    "end": 33.91,
+    "source": "vocab"
+  },
+  "s'inquiéter": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 34.49,
+    "end": 35.53,
+    "source": "vocab"
+  },
+  "inquiéter": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 34.49,
+    "end": 35.53,
+    "source": "vocab"
+  },
+  "lille": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 37.19,
+    "end": 37.71,
+    "source": "vocab"
+  },
+  "météo": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 38.47,
+    "end": 40.03,
+    "source": "vocab"
+  },
+  "bulletin météo": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 41.95,
+    "end": 44.89,
+    "source": "vocab"
+  },
+  "nuage": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 45.09,
+    "end": 47.25,
+    "source": "vocab"
+  },
+  "pluie": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 48.45,
+    "end": 49.45,
+    "source": "vocab"
+  },
+  "rochelle": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 50.87,
+    "end": 51.83,
+    "source": "vocab"
+  },
+  "la rochelle": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 50.87,
+    "end": 51.83,
+    "source": "vocab"
+  },
+  "strasbourg": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 58.59,
+    "end": 59.63,
+    "source": "vocab"
+  },
+  "sûr": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 61.05,
+    "end": 61.81,
+    "source": "vocab"
+  },
+  "sûre": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 61.05,
+    "end": 61.81,
+    "source": "vocab"
+  },
+  "température": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 64.53,
+    "end": 65.61,
+    "source": "vocab"
+  },
+  "temps": {
+    "track": "Lecon 33 Vocabulaire.mp3",
+    "start": 67.07,
+    "end": 67.61,
+    "source": "vocab"
+  },
+  "bouche": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 2.13,
+    "end": 3.37,
+    "source": "vocab"
+  },
+  "changement": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 4.13,
+    "end": 5.67,
+    "source": "vocab"
+  },
+  "changer": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 6.13,
+    "end": 7.77,
+    "source": "vocab"
+  },
+  "cheminée": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 8.13,
+    "end": 10.21,
+    "source": "vocab"
+  },
+  "dépense": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 9.97,
+    "end": 12.63,
+    "source": "vocab"
+  },
+  "envie": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 12.39,
+    "end": 14.77,
+    "source": "vocab"
+  },
+  "avoir envie de qch. / faire qch.": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 14.53,
+    "end": 22.49,
+    "source": "vocab"
+  },
+  "avoir envie de quelque chose": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 14.53,
+    "end": 22.49,
+    "source": "vocab"
+  },
+  "avoir envie de faire quelque chose": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 14.53,
+    "end": 22.49,
+    "source": "vocab"
+  },
+  "facilement": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 23.65,
+    "end": 24.59,
+    "source": "vocab"
+  },
+  "installer": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 25.05,
+    "end": 26.37,
+    "source": "vocab"
+  },
+  "mettre": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 26.77,
+    "end": 28.37,
+    "source": "vocab"
+  },
+  "salon": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 38.13,
+    "end": 39.17,
+    "source": "vocab"
+  },
+  "supprimer": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 40.13,
+    "end": 41.75,
+    "source": "vocab"
+  },
+  "travaux": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 42.13,
+    "end": 44.13,
+    "source": "vocab"
+  },
+  "faire des travaux": {
+    "track": "Lecon 35 Vocabulaire.mp3",
+    "start": 43.89,
+    "end": 46.65,
+    "source": "vocab"
+  },
+  "boulangerie": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 1.88,
+    "end": 3.1,
+    "source": "vocab"
+  },
+  "commerce": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 4.0,
+    "end": 5.06,
+    "source": "vocab"
+  },
+  "document": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 6.7,
+    "end": 7.44,
+    "source": "vocab"
+  },
+  "fantastique": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 8.72,
+    "end": 9.74,
+    "source": "vocab"
+  },
+  "goût": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 10.5,
+    "end": 11.8,
+    "source": "vocab"
+  },
+  "même": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 12.96,
+    "end": 13.64,
+    "source": "vocab"
+  },
+  "moyenne": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 15.0,
+    "end": 15.82,
+    "source": "vocab"
+  },
+  "en moyenne": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 17.18,
+    "end": 18.02,
+    "source": "vocab"
+  },
+  "nombre": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 18.92,
+    "end": 19.82,
+    "source": "vocab"
+  },
+  "page": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 21.14,
+    "end": 21.9,
+    "source": "vocab"
+  },
+  "probable": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 23.1,
+    "end": 24.0,
+    "source": "vocab"
+  },
+  "publicité": {
+    "track": "Lecon 36 Vocabulaire.mp3",
+    "start": 25.42,
+    "end": 26.26,
+    "source": "vocab"
+  }
+}

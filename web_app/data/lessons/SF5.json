@@ -1,0 +1,177 @@
+{
+  "id": "SF5",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 5 · La vie de tous les jours",
+  "unit_zh": "日常生活",
+  "code": "Savoir-faire",
+  "title_fr": "Savoir-faire 5",
+  "title_zh": "学以致用",
+  "book_pages": [
+    110,
+    110
+  ],
+  "page_images": [
+    {
+      "book_page": 110,
+      "pdf_page": 118,
+      "label": "P.110"
+    }
+  ],
+  "audio_refs": [
+    "072"
+  ],
+  "pages": [
+    {
+      "book_page": 110,
+      "pdf_page": 118,
+      "label": "P.110 · Savoir-faire 学以致用",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "1. Vous avez deux messages.",
+          "title_zh": "你有两条语音留言。",
+          "audio_files": [
+            "072.mp3"
+          ],
+          "paragraphs": [
+            "Vous avez deux messages sur votre messagerie de téléphone portable. Écoutez-les et écrivez la liste des courses à faire.",
+            "你的电话答录机记录了两条留言信息。听留言，记下要买的物品。"
+          ],
+          "items": [],
+          "tips": [
+            "COURSES"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/SF5_p110_1.jpg",
+              "caption": "购物清单便签插图（COURSES）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "2. Habitudes alimentaires",
+          "title_zh": "饮食习惯",
+          "audio_files": [],
+          "paragraphs": [
+            "Le magazine Elle à Table publie un article sur les habitudes alimentaires des étrangers pour le petit déjeuner. Vous écrivez, pour ce magazine, quelques lignes sur votre pays et sur vous. Aidez-vous du modèle suivant.",
+            "《餐桌上的她》杂志要登载一篇关于外国人早餐饮食习惯的文章。你向该杂志投稿，简述你们国家和你自己的饮食习惯。可以参照以下句式。"
+          ],
+          "items": [],
+          "tips": [
+            "➔ En général dans mon pays, pour le petit déjeuner, on prend...",
+            "Pour mon petit déjeuner, moi, je prends..."
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/SF5_p110_2.jpg",
+              "caption": "早餐饮食习惯示例照片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "3. Une bonne journée ?",
+          "title_zh": "美好的一天？",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous avez fait les magasins. Un(e) ami(e) vous téléphone. Racontez-lui :",
+            "你今天去购物了。一个朋友给你打来电话，请向他/她讲述：",
+            "Votre ami(e) vous pose des questions (➔ Il est de quelle couleur ?...). 你的朋友会问你一些问题。",
+            "Jouez la scène avec votre voisin(e). 和邻座同学一起表演该场景。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "– quand vous avez fait les magasins ;",
+              "zh": "你是什么时候逛的商店；",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "– avec qui vous avez fait du shopping ;",
+              "zh": "你和谁一起去购物的；",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "– dans quels magasins vous êtes allé(e) ;",
+              "zh": "你都去了哪些商店；",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "– ce que vous avez acheté.",
+              "zh": "你买了什么。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "4. Une belle fête !",
+          "title_zh": "欢乐的派对！",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous avez organisé une fête chez vous. Vous racontez la soirée dans un e-mail à un(e) de vos ami(e)s.",
+            "你在家中组织了一个派对。写封邮件向朋友讲述派对的情况。",
+            "Pensez à donner les renseignements suivants. 邮件应包含以下内容："
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "– À quelle occasion est-ce que vous avez organisé la fête (jour de fête nationale, départ ou retour d'un(e) ami(e)...) ?",
+              "zh": "举行派对的缘由是什么（国庆节、好友告别、久别重逢……）？",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "– Qui est-ce que vous avez invité ?",
+              "zh": "你都邀请了谁？",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "– Qu'est-ce que vous avez acheté et préparé ?",
+              "zh": "你买了什么，准备了什么？",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "– Qu'est-ce que vos invités ont fait pendant la soirée ?",
+              "zh": "你的客人们聚会时都做了什么？",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "– Quand sont-ils partis ?",
+              "zh": "他们是几点离开的？",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF5_p110_3.jpg",
+              "caption": "欢乐派对烟花庆祝照片"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "072.mp3",
+      "label": "072 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

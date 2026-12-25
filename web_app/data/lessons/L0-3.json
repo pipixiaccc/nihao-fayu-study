@@ -1,0 +1,461 @@
+{
+  "id": "L0-3",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 0 · Phonétique",
+  "unit_zh": "语音",
+  "code": "Leçon 0-3",
+  "title_fr": "Phonétique 0-3",
+  "title_zh": "语音 0-3",
+  "book_pages": [
+    13,
+    15
+  ],
+  "page_images": [
+    {
+      "book_page": 13,
+      "pdf_page": 21,
+      "label": "P.13"
+    },
+    {
+      "book_page": 14,
+      "pdf_page": 22,
+      "label": "P.14"
+    },
+    {
+      "book_page": 15,
+      "pdf_page": 23,
+      "label": "P.15"
+    }
+  ],
+  "audio_refs": [
+    "005",
+    "006"
+  ],
+  "pages": [
+    {
+      "book_page": 13,
+      "pdf_page": 21,
+      "label": "P.13 · 语音知识 / 语音规则",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "NOTIONS À SAVOIR",
+          "title_zh": "语音知识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "半元音：也叫做“半辅音”，法语共有三个半元音：[j], [ɥ]和[w]，其发音部位分别与相对应的三个元音音素[i], [y]和[u]相同，但发音时肌肉更紧张，空气通道更窄，从而摩擦更大。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "字母h的读音规则：法语字母h在单词中不发音，但有哑音和虚音之分。哑音h可被视为不存在（但书写时不能丢掉），以哑音h开头的单词其读音规则与元音开头的单词完全一样。例如：un homme, l'homme, les hommes；而虚音h则可被视为隐蔽地存在，以虚音h开头的名词，h后面的元音不可以与单词前面的限定词进行省音、联诵等，例如：un héros, le héros, les héros。以虚音h开头的单词在教材词汇表和词典中以星号（*）标记。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "RÈGLES À SAVOIR",
+          "title_zh": "语音规则",
+          "audio_files": [
+            "005.mp3"
+          ],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "* 发鼻腔元音的字母组合后面不能有元音字母，也不能有字母m或n，因为它们的出现会破坏前面的鼻腔元音，例如：un [œ̃] – une [yn], son [sɔ̃] – sone [sɔn]",
+            "** 字母y前后均为元音字母时，y相当于“i+i”，第一个i与前面的元音字母组合发音，后一个i读[j]。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "*4个鼻腔元音",
+          "color": "red",
+          "headers": [
+            "类别",
+            "音素",
+            "拼读规则",
+            "例词"
+          ],
+          "rows": [
+            [
+              "*4个鼻腔元音",
+              "[ɑ̃]",
+              "字母组合an, am, en, em",
+              "maman, champ, enfant, tempête"
+            ],
+            [
+              "*4个鼻腔元音",
+              "[ɔ̃]",
+              "字母组合on, om",
+              "honte, bombe"
+            ],
+            [
+              "*4个鼻腔元音",
+              "[ɛ̃]",
+              "字母组合en在字母e, i, y之后",
+              "coréen, bien, moyen"
+            ],
+            [
+              "*4个鼻腔元音",
+              "[ɛ̃]",
+              "字母组合en在少数情况下",
+              "examen"
+            ],
+            [
+              "*4个鼻腔元音",
+              "[ɛ̃]",
+              "字母组合im, ym, aim, eim",
+              "simple, sympathique, daim, Reims"
+            ],
+            [
+              "*4个鼻腔元音",
+              "[ɛ̃]",
+              "字母组合in, yn, ain, ein",
+              "dinde, lynx, pain, ceinture"
+            ],
+            [
+              "*4个鼻腔元音",
+              "[œ̃]",
+              "字母组合un, um",
+              "lundi, parfum"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "3个半元音",
+          "color": "orange",
+          "headers": [
+            "类别",
+            "音素",
+            "拼读规则",
+            "例词"
+          ],
+          "rows": [
+            [
+              "3个半元音",
+              "[j]",
+              "字母i在元音前",
+              "miel, bien, nation, question"
+            ],
+            [
+              "3个半元音",
+              "[j]",
+              "字母组合il在词末且在元音后",
+              "ail, œil, travail"
+            ],
+            [
+              "3个半元音",
+              "[j]",
+              "字母组合ill在元音后",
+              "taille, mouiller"
+            ],
+            [
+              "3个半元音",
+              "[j]",
+              "字母组合ill在辅音后读[ij]",
+              "famille, sillage"
+            ],
+            [
+              "3个半元音",
+              "[j]",
+              "字母i在辅音群和元音之间读[ij]",
+              "prier, triable"
+            ],
+            [
+              "3个半元音",
+              "[j]",
+              "字母y在两个元音字母之间读[...+j]**",
+              "essayer, payer, moyen"
+            ],
+            [
+              "3个半元音",
+              "[ɥ]",
+              "字母u在元音前",
+              "lui, nuage"
+            ],
+            [
+              "3个半元音",
+              "[w]",
+              "字母组合ou在元音前",
+              "oui, douane"
+            ],
+            [
+              "3个半元音",
+              "[w]",
+              "字母组合oi, oy读 [wa]",
+              "soi, Leroy, noyer"
+            ],
+            [
+              "3个半元音",
+              "[w]",
+              "字母组合oin读 [wɛ̃]",
+              "point, lointain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 14,
+      "pdf_page": 22,
+      "label": "P.14 · 语音练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "EXERCICES DE PHONÉTIQUE · Comment ça se prononce ?",
+          "title_zh": "语音练习 · 这个读什么？",
+          "audio_files": [
+            "006.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Lisez horizontalement, puis verticalement, les mots dans ce tableau.",
+              "zh": "请分别按横向和纵向朗读下表中的单词。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Lisez horizontalement, puis verticalement, les mots dans ce tableau.",
+              "zh": "请分别按横向和纵向朗读下表中的单词。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "1. Comment ça se prononce ?（鼻腔元音拼读表）",
+          "color": "teal",
+          "headers": [
+            "",
+            "[ɑ̃]",
+            "[ɔ̃]",
+            "[ɛ̃]",
+            "[œ̃]"
+          ],
+          "rows": [
+            [
+              "[p]-[b]",
+              "pente – bande",
+              "pompe – bombe",
+              "le pin – le bain",
+              "emprunt – humble"
+            ],
+            [
+              "[t]-[d]",
+              "entend – dedans",
+              "tombe – donc",
+              "Tintin – dindon",
+              ""
+            ],
+            [
+              "[k]-[g]",
+              "quand – gant",
+              "conter – gonder",
+              "quinte – gain",
+              "aucun"
+            ],
+            [
+              "[f]-[v]",
+              "défense – devance",
+              "défonce – devons",
+              "enfin – en vain",
+              "défunt"
+            ],
+            [
+              "[s]-[z]",
+              "le sens – les anges",
+              "les sondes – les ondes",
+              "cinq – zinc",
+              ""
+            ],
+            [
+              "[ʃ]-[ʒ]",
+              "chant – gens",
+              "bouchon – donjon",
+              "chimpanzé – gingembre",
+              "jungle"
+            ],
+            [
+              "[j]",
+              "ayant, science, viande, étudiant",
+              "crayon, réveillon, nation, question",
+              "bien, lien, tien, revient",
+              ""
+            ],
+            [
+              "[ɥ]",
+              "tuant, puant, buanderie",
+              "suons, muons",
+              "juin,",
+              ""
+            ],
+            [
+              "[w]",
+              "Rouan, Rwanda",
+              "louons, jouons",
+              "moins, jointe",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "2. Comment ça se prononce ?（半元音与元音拼读表）",
+          "color": "teal",
+          "headers": [
+            "",
+            "[a]",
+            "[i]",
+            "[e-ɛ]",
+            "[o-ɔ]",
+            "[ø-œ]"
+          ],
+          "rows": [
+            [
+              "[j]",
+              "diable / travail",
+              "",
+              "nier – bière / layer – soleil",
+              "miose – myope / bio – biologie",
+              "mieux – meilleur / pieux – pieuvre"
+            ],
+            [
+              "[ɥ]",
+              "nuage, muable",
+              "huile, puissant,",
+              "suer – Suède / muer – muette",
+              "fluo – fluor / duo – duopole",
+              "luxueux – sueur / luxueuse – lueur"
+            ],
+            [
+              "[w]",
+              "voir, royal",
+              "oui, Louis",
+              "jouer – jouet / vouer – ouest",
+              "",
+              "joueuse – joueur / boueux – boueur"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Qu'est-ce que c'est ?",
+          "title_zh": "这是什么？",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Regardez les images, lisez les mots et écrivez leur prononciation.",
+              "zh": "看图，读单词并写出音标。",
+              "subitems": [
+                "un lapin [    ]",
+                "un chien [    ]",
+                "un éléphant [    ]",
+                "un papillon [    ]",
+                "une montagne [    ]"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L0-3_p014_1.jpg",
+              "caption": "看图读单词（5张插图：un lapin, un chien, un éléphant, un papillon, une montagne）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 15,
+      "pdf_page": 23,
+      "label": "P.15 · 看图写音标（续） / 我来说法语",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Qu'est-ce que c'est ? (suite)",
+          "title_zh": "这是什么？（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Regardez les images, lisez les mots et écrivez leur prononciation.",
+              "zh": "看图，读单词并写出音标。",
+              "subitems": [
+                "un bonbon [    ]",
+                "une voiture [    ]",
+                "un parapluie [    ]",
+                "le soleil [    ]",
+                "un avion [    ]"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L0-3_p015_1.jpg",
+              "caption": "看图读单词（续，5张插图：un bonbon, une voiture, un parapluie, le soleil, un avion）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Je parle français.",
+          "title_zh": "我来说法语。",
+          "audio_files": [
+            "006.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Écoutez et répétez les phrases suivantes.",
+              "zh": "听录音并重复下列短句。",
+              "subitems": [
+                "– C'est un avion. / 这是一架飞机。",
+                "– Ce sont des voitures. / 这些是小轿车。",
+                "– Ce sont des éléphants. / 这些是大象。",
+                "– Au revoir, mademoiselle. / 小姐，再见！",
+                "– Vouloir, c'est pouvoir. / 〈谚〉想要就可以做到。（有志者事竟成。）"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "005.mp3",
+      "label": "005 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "006.mp3",
+      "label": "006 · 发音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

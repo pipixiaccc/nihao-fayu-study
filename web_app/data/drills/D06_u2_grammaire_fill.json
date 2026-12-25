@@ -1,0 +1,314 @@
+{
+  "id": "D06_u2_grammaire_fill",
+  "order": 6,
+  "category": "grammar",
+  "unit": "Unité 2",
+  "title": "易混语法纯填空营 · 否定 / 代词 / 指示 / 缩合与配合",
+  "subtitle": "直击 Unité 2 高频失分点 · 告别“看选项蒙对”",
+  "description": "专攻名词复数 (-eau/-al)、否定零概念 pas de、重读人称代词、主有形容词 leur/leurs/nos、指示形容词 cet/cette、副词 cher、缩合冠词 du/des 及 70–1000 数字拼写。",
+  "lesson_ids": [
+    "L05",
+    "L06",
+    "L07",
+    "L08"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "语法 · 名词复数 (-eau → -eaux)",
+      "prompt": "Sur le mur, il y a trois beaux ___ français.",
+      "prompt_zh": "请写出名词 tableau（画）对应的复数形式填空",
+      "placeholder": "输入 tableau 的复数形式",
+      "acceptable_answers": [
+        "tableaux"
+      ],
+      "answer": "tableaux",
+      "speak_text": "Sur le mur, il y a trois beaux tableaux français.",
+      "explanation": "以 -au、-eau、-eu 结尾的名词变复数时词尾加 -x：tableau → tableaux [tablo]（如 chapeau → chapeaux、feu → feux）。词末字母 x 不发音，trois beaux tableaux 读作 [tʁwa bo tablo]（trois 词末 s 在辅音 b 前不联诵），靠数词 trois 表明复数。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "语法 · 名词复数 (-al → -aux)",
+      "prompt": "Sur cette photo, il y a deux ___ blancs.",
+      "prompt_zh": "请写出名词 cheval（马）对应的复数形式填空",
+      "placeholder": "输入 cheval 的复数形式",
+      "acceptable_answers": [
+        "chevaux"
+      ],
+      "answer": "chevaux",
+      "speak_text": "Sur cette photo, il y a deux chevaux blancs.",
+      "explanation": "以 -al 结尾的名词变复数时一般改 -al 为 -aux：un cheval [œ̃ ʃəval] → deux chevaux [dø ʃəvo]。注意形容词 blanc 修饰阳性复数 chevaux 时也加 -s 写作 blancs [blɑ̃]（词末 cs 不发音）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "语法 · 疑问句倒装增音字母 (-t-)",
+      "prompt": "Aime-___-elle ce pull vert et blanc ?",
+      "prompt_zh": "请填入元音结尾动词 aime 与主语 elle 倒装时，中间添加的增音字母",
+      "placeholder": "输入 1 个字母",
+      "acceptable_answers": [
+        "t"
+      ],
+      "answer": "t",
+      "speak_text": "Aime-t-elle ce pull vert et blanc ?",
+      "explanation": "在主谓倒装疑问句中，当动词以元音字母结尾、后面紧跟 il 或 elle 时，出于发音需要必须在两者之间加连字符与无实际意义的增音字母 -t-：Aime-t-elle [ɛmtɛl]（她喜欢……吗？），同理还有 Qu'y a-t-il ? [kjatil]。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "语法 · 方位表达 à droite de",
+      "prompt": "L'étagère est à droite ___ la fenêtre.",
+      "prompt_zh": "请填入“在窗户右边”所需的介词（fenêtre 为阴性单数名词）",
+      "placeholder": "填入 1 个介词",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "L'étagère est à droite de la fenêtre.",
+      "explanation": "方位表达 à côté / à gauche / à droite 后面接具体参照物时必须带介词 de（若不接对象则不加 de，如 Il habite à côté.）。这里 la fenêtre 为阴性单数，de 不缩合，写作 à droite de la fenêtre [a dʁwat də la fənɛtʁ]。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "语法 · 否定句零概念 (pas de)",
+      "prompt": "Marc porte un jean bleu, mais il n'a pas ___ blouson.",
+      "prompt_zh": "请填入否定句中替代不定冠词 un、表示“一点也没有”的词",
+      "placeholder": "de / un / du",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Marc porte un jean bleu, mais il n'a pas de blouson.",
+      "explanation": "根据 Leçon 6 语法 2：在表示“零概念”的否定句中，直接宾语或 il y a 后的不定冠词 un / une / des 必须替代为 de（遇元音改为 d'）：il n'a pas de blouson [il na pa də bluzɔ̃]。注意该规则不适用于 être 作谓语的句型（如 Ce n'est pas un blouson.）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "语法 · 重读人称代词 (1) (à lui)",
+      "prompt": "– Ce sac noir est à Thomas ? – Oui, il est à ___.",
+      "prompt_zh": "请用指代男性 Thomas 的重读人称代词填空",
+      "placeholder": "moi / toi / lui / elle",
+      "acceptable_answers": [
+        "lui"
+      ],
+      "answer": "lui",
+      "speak_text": "– Ce sac noir est à Thomas ? – Oui, il est à lui.",
+      "explanation": "介词 à 后面必须接重读人称代词（不能用主语代词 il）。Thomas 为男性单数，对应的重读人称代词为 lui [lɥi]（对比女性用 elle [ɛl]，第一人称用 moi [mwa]）。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "语法 · 重读人称代词 (1) (省略句 et toi ?)",
+      "prompt": "J'aime beaucoup cette chemise verte, et ___ ?",
+      "prompt_zh": "请在没有谓语动词的省略反问句中填入“你（呢）？”对应的重读人称代词",
+      "placeholder": "tu / toi / vous",
+      "acceptable_answers": [
+        "toi"
+      ],
+      "answer": "toi",
+      "speak_text": "J'aime beaucoup cette chemise verte, et toi ?",
+      "explanation": "在没有谓语动词的省略句（……，你呢？）中绝不能用主语代词 tu，必须改用重读人称代词 toi [twa]（若是尊称“您呢？”则用 vous）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "语法 · 主有形容词 (2) (leur vs leurs)",
+      "prompt": "Paul et Julie aiment beaucoup ___ professeur de français.",
+      "prompt_zh": "请填入“他们的（同一位法语老师）”对应的主有形容词（注意被修饰词为单数！）",
+      "placeholder": "leur / leurs",
+      "acceptable_answers": [
+        "leur"
+      ],
+      "answer": "leur",
+      "speak_text": "Paul et Julie aiment beaucoup leur professeur de français.",
+      "explanation": "主有形容词 leur / leurs 的单复数【只看后面被修饰名词的单复数】，与拥有者人数无关！虽然拥有者 Paul et Julie 是两个人，但 professeur 是单数（只有一位老师），因此必须填不加 s 的 leur [lœʁ]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "语法 · 主有形容词 (2) (nos)",
+      "prompt": "Nous portons ___ pulls bleus et gris.",
+      "prompt_zh": "请填入“我们的”配合复数名词 pulls 的主有形容词",
+      "placeholder": "notre / nos",
+      "acceptable_answers": [
+        "nos"
+      ],
+      "answer": "nos",
+      "speak_text": "Nous portons nos pulls bleus et gris.",
+      "explanation": "“我们的”对应主有形容词为 notre（后接单数）和 nos [no]（后接复数，不分阴阳性）。这里 pulls 是复数，故填 nos（若后面名词以元音开头，须联诵读出 [z]，如 nos amis [nozami]）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "语法 · 性数配合 (chemise 阴性 + blanc 不规则变化)",
+      "prompt": "Marc porte souvent des chemises ___.",
+      "prompt_zh": "请写出形容词 blanc（白色的）配合名词 chemises 的正确阴性复数形式填空",
+      "placeholder": "注意 chemise 的词性与单复数",
+      "acceptable_answers": [
+        "blanches"
+      ],
+      "answer": "blanches",
+      "speak_text": "Marc porte souvent des chemises blanches.",
+      "explanation": "双重考点！① 男式衬衫 chemise [ʃəmiz] 在法语中是【阴性名词】（une chemise），此处为复数 des chemises；② blanc [blɑ̃] 变为阴性是不规则变化 blanche [blɑ̃ʃ]，复数加 -s 写作 blanches [blɑ̃ʃ]（词尾清晰发出 [ʃ] 音）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "语法 · 指示形容词 (阳性哑音 h 前用 cet)",
+      "prompt": "___ hôtel à côté du cinéma est très joli.",
+      "prompt_zh": "请填入指示形容词（ce / cet / cette / ces）的正确形式（hôtel 为哑音 h 开头的阳性单数名词，句首大小写均可）",
+      "placeholder": "Ce / Cet / Cette / Ces",
+      "acceptable_answers": [
+        "Cet",
+        "cet"
+      ],
+      "answer": "Cet",
+      "speak_text": "Cet hôtel à côté du cinéma est très joli.",
+      "explanation": "hôtel [otɛl] 是阳性单数名词（un hôtel），且词首 h 为哑音 h，因此阳性指示形容词 ce 必须变为 cet [sɛt]，写作 Cet hôtel [sɛtotɛl]（词末 t 与元音 o 连读成一个音节）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "语法 · 指示形容词 (阴性元音前仍用 cette)",
+      "prompt": "Comment trouves-tu ___ affiche jaune sur le mur ?",
+      "prompt_zh": "请填入指示形容词（ce / cet / cette / ces）的正确形式（提示：affiche 为阴性单数名词）",
+      "placeholder": "ce / cet / cette / ces",
+      "acceptable_answers": [
+        "cette"
+      ],
+      "answer": "cette",
+      "speak_text": "Comment trouves-tu cette affiche jaune sur le mur ?",
+      "explanation": "高频陷阱对比！虽然 affiche 以元音 a 开头，但它是【阴性】单数名词（une affiche）。所有阴性单数名词无论首字母是辅音还是元音/哑音 h，指示形容词一律用 cette [sɛt]（cette affiche [sɛtafiʃ]），千万别误用 *cet！"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "语法 · 副词 cher 修饰 coûter 不变",
+      "prompt": "Cette belle voiture bleue ne coûte pas très ___.",
+      "prompt_zh": "请填入“昂贵”的正确形式（提示：此处修饰动词 coûte，按 Leçon 7 注释 6 规则作答）",
+      "placeholder": "cher / chère / chers / chères",
+      "acceptable_answers": [
+        "cher"
+      ],
+      "answer": "cher",
+      "speak_text": "Cette belle voiture bleue ne coûte pas très cher.",
+      "explanation": "根据 Leçon 7 Note 6：在「coûter + (très) cher」中，cher [ʃɛʁ] 作为副词修饰动词 coûter，没有性数变化，即使主语 cette belle voiture 是阴性也固定写作 cher！对比：作 être 表语时才配合主语写作 Cette voiture n'est pas très chère."
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L08",
+      "lesson_code": "Leçon 8",
+      "knowledge_point": "语法 · 缩合冠词 du (de + le)",
+      "prompt": "La petite table est à gauche ___ fauteuil vert.",
+      "prompt_zh": "请填入“在绿色扶手椅左边”所需的缩合冠词（fauteuil 为阳性单数名词）",
+      "placeholder": "de / du / de la / des",
+      "acceptable_answers": [
+        "du"
+      ],
+      "answer": "du",
+      "speak_text": "La petite table est à gauche du fauteuil vert.",
+      "explanation": "介词 de 与阳性单数定冠词 le 相遇必须缩合为 du [dy]（de + le = du），写作 à gauche du fauteuil [a ɡoʃ dy fotœj]，绝不可拆写作 *de le fauteuil。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "语法 · 疑问形容词 quel 阳性复数 (quels)",
+      "prompt": "___ vêtements est-ce que Paul cherche ?",
+      "prompt_zh": "请填入疑问形容词 quel 配合阳性复数名词 vêtements 的正确词形（句首大小写均可）",
+      "placeholder": "Quel / Quelle / Quels / Quelles",
+      "acceptable_answers": [
+        "Quels",
+        "quels"
+      ],
+      "answer": "Quels",
+      "speak_text": "Quels vêtements est-ce que Paul cherche ?",
+      "explanation": "vêtement 是阳性名词（un vêtement），复数 vêtements 须搭配疑问形容词阳性复数 quels [kɛl]（词尾 -s 在辅音 v 前不发音，读作 [kɛl vɛtmɑ̃]）。对比阴性复数 quelles couleurs。"
+    },
+    {
+      "id": "Q16",
+      "type": "choice",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "语法辨析 · 疑问词 que / qu'est-ce que / quoi 语序",
+      "prompt": "Dans quelle série les trois façons de demander ce qu'il y a sur la table sont-elles toutes correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Qu'est-ce qu'il y a sur la table ? / Qu'y a-t-il sur la table ? / Il y a quoi sur la table ?",
+        "Qu'est-ce qu'y a-t-il sur la table ? / Que il y a sur la table ? / Quoi il y a sur la table ?",
+        "Qu'est-ce que il y a sur la table ? / Qu'y a-il sur la table ? / Il y a que sur la table ?",
+        "Que est-ce qu'il y a sur la table ? / Qu'y a-t-il sur la table ? / Il y a quoi sur la table ?"
+      ],
+      "answer": 0,
+      "speak_text": "Qu'est-ce qu'il y a sur la table ? Qu'y a-t-il sur la table ? Il y a quoi sur la table ?",
+      "explanation": "Leçon 5 语法 5 核心语序铁律：① qu'est-ce que 后必须接“主语 + 谓语”陈述句语序并省音为 qu'est-ce qu'il y a...，不可叠加倒装；② que 放句首须主谓倒装、省音并加增音字母 -t-，写作 Qu'y a-t-il ... ? [kjatil]；③ 重读形式 quoi [kwa] 口语中置于动词之后（Il y a quoi ... ?）。"
+    },
+    {
+      "id": "Q17",
+      "type": "choice",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "语法辨析 · 数字 70–1 000 拼写规则",
+      "prompt": "Dans quelle série tous les nombres sont-ils correctement écrits en lettres ?",
+      "prompt_zh": "",
+      "options": [
+        "75 : soixante-quinze / 81 : quatre-vingts-un / 90 : quatre-vingt-dix / 300 : trois cent",
+        "75 : soixante-quinze / 81 : quatre-vingt-un / 90 : quatre-vingt-dix / 300 : trois cents",
+        "75 : soixante et quinze / 81 : quatre-vingt et un / 90 : quatre-vingts-dix / 300 : trois cents",
+        "75 : soixante-cinq / 81 : quatre-vingt-un / 90 : quatre-vingt-dix / 2 000 : deux milles"
+      ],
+      "answer": 1,
+      "speak_text": "soixante-quinze, quatre-vingt-un, quatre-vingt-dix, trois cents",
+      "explanation": "法语数字核心规则：① 75 = 60+15 → soixante-quinze（70–79 中唯独 71 用 et 写作 soixante et onze）；② 80 单独作结尾写 quatre-vingts，一旦后面接其他数字就去掉 s 且不用 et，故 81 写 quatre-vingt-un、90 写 quatre-vingt-dix；③ 整百 300 末尾加 s（trois cents [tʁwa sɑ̃]），后接其他数字时才去掉 s；④ mille 永远不加 s（如 deux mille）。"
+    },
+    {
+      "id": "Q18",
+      "type": "choice",
+      "lesson_id": "L08",
+      "lesson_code": "Leçon 8",
+      "knowledge_point": "语法辨析 · 缩合冠词 du/des、à côté d'elle 与 entre ... et ...",
+      "prompt": "Quelle phrase emploie correctement les articles contractés et les prépositions de lieu ?",
+      "prompt_zh": "",
+      "options": [
+        "Le sculpteur est à droite de le peintre et à côté de elle.",
+        "Le sculpteur est entre du poète et de l'écrivain.",
+        "Le peintre est à côté de l'écrivain et le poète est entre l'homme et la femme.",
+        "C'est le coin de les artistes : Marion est à gauche du table."
+      ],
+      "answer": 2,
+      "speak_text": "Le peintre est à côté de l'écrivain et le poète est entre l'homme et la femme.",
+      "explanation": "① de + le 必须缩合为 du，de + les 必须缩合为 des，绝不能拆写作 *de le / *de les；② 在省音定冠词 l' 与阴性定冠词 la 前不缩合，保持 de l'écrivain [də lekʁivɛ̃]、de la table；③ 阴性重读代词 elle 前 de 省音为 d'elle（à côté d'elle [a kote dɛl]）；④ entre [ɑ̃tʁ] 直接连接并列宾语 entre A et B，不加 de。"
+    }
+  ]
+}

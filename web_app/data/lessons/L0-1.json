@@ -1,0 +1,715 @@
+{
+  "id": "L0-1",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 0 · Phonétique",
+  "unit_zh": "语音",
+  "code": "Leçon 0-1",
+  "title_fr": "Alphabet & Notions",
+  "title_zh": "字母表与语音入门",
+  "book_pages": [
+    6,
+    9
+  ],
+  "page_images": [
+    {
+      "book_page": 6,
+      "pdf_page": 14,
+      "label": "P.6"
+    },
+    {
+      "book_page": 7,
+      "pdf_page": 15,
+      "label": "P.7"
+    },
+    {
+      "book_page": 8,
+      "pdf_page": 16,
+      "label": "P.8"
+    },
+    {
+      "book_page": 9,
+      "pdf_page": 17,
+      "label": "P.9"
+    }
+  ],
+  "audio_refs": [
+    "001",
+    "002"
+  ],
+  "pages": [
+    {
+      "book_page": 6,
+      "pdf_page": 14,
+      "label": "P.6 · 字母表与语音知识",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "ALPHABET",
+          "title_zh": "字母表",
+          "audio_files": [
+            "001.mp3"
+          ],
+          "paragraphs": [
+            "手写体练习：a b c d e f g h i j k l m / n o p q r s t u v w x y z"
+          ],
+          "items": [],
+          "tips": [
+            "注：▶ 01 代表附赠光盘中CD pour classe 里 MP3文件的序列号。"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L0-1_p006_1.jpg",
+              "caption": "手写体小写字母表（a-z）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "ALPHABET 字母表 (▶ 01)",
+          "color": "blue",
+          "headers": [
+            "字母",
+            "音标",
+            "字母",
+            "音标",
+            "字母",
+            "音标"
+          ],
+          "rows": [
+            [
+              "A a",
+              "[a]",
+              "H h",
+              "[aʃ]",
+              "O o",
+              "[o]"
+            ],
+            [
+              "B b",
+              "[be]",
+              "I i",
+              "[i]",
+              "P p",
+              "[pe]"
+            ],
+            [
+              "C c",
+              "[se]",
+              "J j",
+              "[ʒi]",
+              "Q q",
+              "[ky]"
+            ],
+            [
+              "D d",
+              "[de]",
+              "K k",
+              "[ka]",
+              "R r",
+              "[ɛ:r]"
+            ],
+            [
+              "E e",
+              "[ə]",
+              "L l",
+              "[ɛl]",
+              "S s",
+              "[ɛs]"
+            ],
+            [
+              "F f",
+              "[ɛf]",
+              "M m",
+              "[ɛm]",
+              "T t",
+              "[te]"
+            ],
+            [
+              "G g",
+              "[ʒe]",
+              "N n",
+              "[ɛn]",
+              "U u",
+              "[y]"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              "V v",
+              "[ve]"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              "W w",
+              "[dublve]"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              "X x",
+              "[iks]"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              "Y y",
+              "[igrɛk]"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              "Z z",
+              "[zɛd]"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "NOTIONS À SAVOIR",
+          "title_zh": "语音知识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "音素与音标：音素（phonème）是构成语音的最小单位，表示音素的符号叫做音标，一般位于方括号内或斜杠内，用于标注发音，例如：[f]，/ə/。法语总共有35个音素，其中有15个元音（voyelle）、17个辅音（consonne）和3个半元音（semi-voyelle，也称半辅音semi-consonne）。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "音节：一个元音音素就构成一个音节（syllabe）。法语单词可以由一个或几个音节构成，例如：单词ma有一个音节，单词été有两个音节。",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "",
+              "zh": "开音节与闭音节：以元音结尾的音节叫做“开音节”，如[ma]；以辅音结尾的音节叫做“闭音节”，如[mal]。",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "",
+              "zh": "拼读规则：在法语中，什么样的字母组合读什么音都是有一定规律的。学习法语语音，除了要学会正确发出每一个音素，还要掌握这些拼读规则，这样才能正确拼读单词，这对下一步的学习至关重要。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 7,
+      "pdf_page": 15,
+      "label": "P.7 · 语音规则",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "RÈGLES À SAVOIR",
+          "title_zh": "语音规则",
+          "audio_files": [
+            "001.mp3"
+          ],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "6个元音",
+          "color": "orange",
+          "headers": [
+            "类别",
+            "音素",
+            "拼读规则",
+            "例词"
+          ],
+          "rows": [
+            [
+              "6个元音",
+              "[a]",
+              "字母a",
+              "la"
+            ],
+            [
+              "6个元音",
+              "[a]",
+              "字母à, â",
+              "là, âne"
+            ],
+            [
+              "6个元音",
+              "[a]",
+              "字母e在字母mm前",
+              "femme"
+            ],
+            [
+              "6个元音",
+              "[ɛ]",
+              "字母è, ê, ë",
+              "mère, fête, Noël"
+            ],
+            [
+              "6个元音",
+              "[ɛ]",
+              "字母e在闭音节中",
+              "sel, merci"
+            ],
+            [
+              "6个元音",
+              "[ɛ]",
+              "字母e在两个相同的辅音字母前",
+              "baguette"
+            ],
+            [
+              "6个元音",
+              "[ɛ]",
+              "字母组合et在词末",
+              "ticket"
+            ],
+            [
+              "6个元音",
+              "[ɛ]",
+              "字母组合ai, aî, ei, ay, ey",
+              "mai, maître, peine, Orsay, jersey"
+            ],
+            [
+              "6个元音",
+              "[e]",
+              "字母é",
+              "été"
+            ],
+            [
+              "6个元音",
+              "[e]",
+              "字母e在词首且后面接-ff, -ss, -ll时",
+              "effet, essai, ellipse"
+            ],
+            [
+              "6个元音",
+              "[e]",
+              "字母组合ai在少数词词末或作为动词第一人称变位的结尾",
+              "quai, j'irai"
+            ],
+            [
+              "6个元音",
+              "[e]",
+              "字母组合er在包含两个或多个音节的单词词末时",
+              "laisser, répéter"
+            ],
+            [
+              "6个元音",
+              "[e]",
+              "字母组合es在单音节词末",
+              "des, mes"
+            ],
+            [
+              "6个元音",
+              "[e]",
+              "字母组合ez在词末",
+              "chez, allez"
+            ],
+            [
+              "6个元音",
+              "[i]",
+              "字母i, î, ï, y",
+              "si, île, maïs, lycée"
+            ],
+            [
+              "6个元音",
+              "[y]",
+              "字母u, û",
+              "une, sûr"
+            ],
+            [
+              "6个元音",
+              "[u]",
+              "字母组合ou, où, oû, aoû",
+              "nous, où, coût, août"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "10个辅音",
+          "color": "orange",
+          "headers": [
+            "类别",
+            "音素",
+            "拼读规则",
+            "例词"
+          ],
+          "rows": [
+            [
+              "10个辅音",
+              "[p]",
+              "字母p, pp",
+              "pipe, appel"
+            ],
+            [
+              "10个辅音",
+              "[t]",
+              "字母t, tt",
+              "tête, attaque"
+            ],
+            [
+              "10个辅音",
+              "[k]",
+              "字母c在字母a, o, u之前",
+              "cassette, cou, cube"
+            ],
+            [
+              "10个辅音",
+              "[k]",
+              "字母c在辅音字母前或在词末时",
+              "acte, sac"
+            ],
+            [
+              "10个辅音",
+              "[k]",
+              "字母组合ch在少数单词中",
+              "technique, archéologie"
+            ],
+            [
+              "10个辅音",
+              "[k]",
+              "字母k",
+              "kaki"
+            ],
+            [
+              "10个辅音",
+              "[k]",
+              "字母q在词末",
+              "coq"
+            ],
+            [
+              "10个辅音",
+              "[k]",
+              "字母组合qu在元音字母e, i, y前",
+              "quel, casque"
+            ],
+            [
+              "10个辅音",
+              "[f]",
+              "字母f, ff",
+              "faire, paf, effet"
+            ],
+            [
+              "10个辅音",
+              "[f]",
+              "字母组合ph",
+              "phare, Sisyphe"
+            ],
+            [
+              "10个辅音",
+              "[s]",
+              "字母c在字母e, i, y前",
+              "cesser, ici, cycle"
+            ],
+            [
+              "10个辅音",
+              "[s]",
+              "字母ç",
+              "ça, leçon"
+            ],
+            [
+              "10个辅音",
+              "[s]",
+              "字母s（不在两个元音之间）, ss",
+              "site, passe"
+            ],
+            [
+              "10个辅音",
+              "[s]",
+              "字母组合ti遇到另外一个元音字母时t读[s]",
+              "initiative, partiel"
+            ],
+            [
+              "10个辅音",
+              "[s]",
+              "字母x在少数情况下",
+              "six"
+            ],
+            [
+              "10个辅音",
+              "[ʃ]",
+              "字母组合ch, sch",
+              "cher, fiche, schéma"
+            ],
+            [
+              "10个辅音",
+              "[l]",
+              "字母l, ll",
+              "les, elle, animal"
+            ],
+            [
+              "10个辅音",
+              "[m]",
+              "字母m, mm",
+              "masse, lime, immaculé"
+            ],
+            [
+              "10个辅音",
+              "[n]",
+              "字母n, nn",
+              "nul, année"
+            ],
+            [
+              "10个辅音",
+              "[r]",
+              "字母r, rr",
+              "rire, hurle, terrible"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 8,
+      "pdf_page": 16,
+      "label": "P.8 · 语音练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "EXERCICES DE PHONÉTIQUE · Comment ça se prononce ?",
+          "title_zh": "语音练习 · 这个读什么？",
+          "audio_files": [
+            "002.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Lisez les sigles suivants.",
+              "zh": "请朗读下列缩写形式。",
+              "subitems": [
+                "AFP 法新社",
+                "CGT 法国总工会",
+                "ENS 法国高师",
+                "HLM 低租金住房",
+                "JO 奥运会",
+                "OMC 世贸组织",
+                "OGM 转基因生物",
+                "ONG 非政府组织",
+                "ONU 联合国",
+                "PCC 中国共产党",
+                "RER 巴黎大区快速铁路网",
+                "RFI 法国国际广播电台",
+                "TVA 增值税"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Lisez horizontalement, puis verticalement, les mots dans ce tableau.",
+              "zh": "请分别按横向和纵向朗读表中的单词。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "拼读练习表 (横向与纵向朗读)",
+          "color": "blue",
+          "headers": [
+            "",
+            "[a]",
+            "[e]",
+            "[ɛ]",
+            "[i]",
+            "[y]",
+            "[u]"
+          ],
+          "rows": [
+            [
+              "[p]",
+              "pape",
+              "épée",
+              "père",
+              "pipe",
+              "puce",
+              "pour"
+            ],
+            [
+              "[t]",
+              "tasse",
+              "été",
+              "terre",
+              "style",
+              "têtu",
+              "toute"
+            ],
+            [
+              "[k]",
+              "car",
+              "pique-niquer",
+              "caisse",
+              "qui",
+              "piqûre",
+              "écouter"
+            ],
+            [
+              "[f]",
+              "phare",
+              "fée",
+              "fête",
+              "fil",
+              "futur",
+              "fou"
+            ],
+            [
+              "[s]",
+              "salle",
+              "cesser",
+              "Seine",
+              "système",
+              "sur",
+              "soupe"
+            ],
+            [
+              "[ʃ]",
+              "chasse",
+              "chercher",
+              "chaîne",
+              "schisme",
+              "chute",
+              "chouchou"
+            ],
+            [
+              "[l]",
+              "la",
+              "les",
+              "laine",
+              "Lille",
+              "lune",
+              "louche"
+            ],
+            [
+              "[m]",
+              "ma",
+              "mes",
+              "mer",
+              "mille",
+              "mur",
+              "mouche"
+            ],
+            [
+              "[n]",
+              "nape",
+              "nez",
+              "nef",
+              "Nice",
+              "nul",
+              "nourrice"
+            ],
+            [
+              "[r]",
+              "rare",
+              "réel",
+              "reste",
+              "rime",
+              "ruche",
+              "route"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "Qu'est-ce que c'est ?",
+          "title_zh": "这是什么？",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Regardez les images, lisez les mots et écrivez leur prononciation.",
+              "zh": "看图，读单词并写出音标。",
+              "subitems": [
+                "une clé [ ]",
+                "une clé USB [ ]",
+                "une piscine [ ]",
+                "une pastèque [ ]",
+                "la Tour Eiffel [ ]",
+                "une fourchette [ ]",
+                "une pharmacie [ ]",
+                "parachute [ ]",
+                "nounours [ ]",
+                "lait [ ]"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L0-1_p008_1.jpg",
+              "caption": "看图读单词（10张插图）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 9,
+      "pdf_page": 17,
+      "label": "P.9 · 我来说法语",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "Je parle français.",
+          "title_zh": "我来说法语。",
+          "audio_files": [
+            "002.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Écoutez et répétez les phrases suivantes.",
+              "zh": "听录音并重复下列短句。",
+              "subitems": [
+                "– C'est une clé. | 这是一把钥匙。",
+                "– C'est une clé USB. | 这是一个USB闪存盘。",
+                "– C'est la Tour Eiffel. | 这是埃菲尔铁塔。",
+                "– Merci, madame. | 夫人，谢谢您。",
+                "– La nuit, tous les chats sont gris. | （谚）夜里猫都是灰色的。（情况不明时很难看出差别。）"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "001.mp3",
+      "label": "001 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "002.mp3",
+      "label": "002 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

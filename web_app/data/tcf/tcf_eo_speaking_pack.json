@@ -1,0 +1,943 @@
+{
+  "schema_version": "1.0",
+  "pack_id": "tcf_canada_eo_nclc5_pack",
+  "title": "TCF Canada 口语 EO 实战演练库（Tâche 1 / 2 / 3 · NCLC 5 冲刺版）",
+  "created_at": "2026-12-15",
+  "target_score": "6–8 / 20 (NCLC 5–6)",
+  "exam_rules": {
+    "total_minutes": 12,
+    "tache1": {
+      "name": "Entretien dirigé（引导式对话）",
+      "prep_sec": 0,
+      "speak_sec": 120
+    },
+    "tache2": {
+      "name": "Exercice en interaction（信息咨询提问）",
+      "prep_sec": 120,
+      "speak_sec": 210
+    },
+    "tache3": {
+      "name": "Expression d'un point de vue（观点论述）",
+      "prep_sec": 0,
+      "speak_sec": 270
+    }
+  },
+  "tache1": {
+    "strategy": "真实 TCF Tâche 1 是 2 分钟引导式对话，不是演讲！先自然介绍 30–45 秒，随时接考官插话追问；不要用 D'abord/Merci de votre attention 演讲腔。",
+    "yaoxuan_intro_chunks": [
+      {
+        "label": "开场与基本身份",
+        "fr": "Bonjour ! Je m'appelle Yaoxuan. J'ai trente-deux ans, je suis chinois et maintenant j'habite à Vancouver, au Canada.",
+        "zh": "您好！我叫耀轩。我 32 岁，中国人，现在住在加拿大温哥华。"
+      },
+      {
+        "label": "职业与软件项目",
+        "fr": "Dans la vie, je travaille dans la technologie : je développe un logiciel en ligne à la maison. En plus, je cherche aussi de nouvelles opportunités de travail au Canada.",
+        "zh": "平时我在科技行业工作：我在家开发一款线上软件。此外，我也在加拿大寻找新的工作机会。"
+      },
+      {
+        "label": "兴趣与温哥华生活",
+        "fr": "Pendant mon temps libre, j'aime beaucoup le sport, la musique et la randonnée. J'aime vraiment Vancouver parce que c'est une belle ville entre la mer et les montagnes.",
+        "zh": "空闲时我非常喜欢运动、音乐和徒步。我真的很喜欢温哥华，因为这是一座依山傍海的美丽城市。"
+      },
+      {
+        "label": "学法语动机与自然收尾",
+        "fr": "Aujourd'hui, j'apprends le français chaque jour parce que je veux bien parler français et rester au Canada. Voilà, c'est à peu près tout !",
+        "zh": "现在我每天学法语，因为我想把法语说好并留在加拿大。差不多就是这些！"
+      }
+    ],
+    "follow_up_questions": [
+      {
+        "id": "T1_Q01",
+        "examiner_fr": "Bonjour, présentez-vous en quelques phrases, s'il vous plaît.",
+        "examiner_zh": "您好，请用几句话介绍一下自己。",
+        "sample_answer_fr": "Bonjour ! Je m'appelle Yaoxuan, j'ai trente-deux ans et je suis chinois. J'habite à Vancouver et je travaille dans la technologie.",
+        "sample_answer_zh": "您好！我叫耀轩，32 岁，中国人。我住在温哥华，在科技行业工作。"
+      },
+      {
+        "id": "T1_Q02",
+        "examiner_fr": "Qu'est-ce que vous faites exactement dans la vie ?",
+        "examiner_zh": "您具体是做什么工作的？",
+        "sample_answer_fr": "Je travaille dans le domaine de la technologie. Actuellement, je développe un logiciel en ligne et je m'occupe aussi des clients.",
+        "sample_answer_zh": "我在科技领域工作。目前我在开发一款线上软件，同时也负责客户对接。"
+      },
+      {
+        "id": "T1_Q03",
+        "examiner_fr": "Vous préférez travailler à la maison ou au bureau ?",
+        "examiner_zh": "您更喜欢在家工作还是在办公室工作？",
+        "sample_answer_fr": "J'aime travailler à la maison parce que je gagne du temps, mais j'aime aussi aller au bureau pour rencontrer des collègues.",
+        "sample_answer_zh": "我喜欢在家办公因为省时间，但也喜欢去办公室见同事。"
+      },
+      {
+        "id": "T1_Q04",
+        "examiner_fr": "Pourquoi apprenez-vous le français ?",
+        "examiner_zh": "您为什么学习法语？",
+        "sample_answer_fr": "J'apprends le français parce que je veux rester et travailler au Canada. Parler français est très utile ici, surtout pour ma carrière.",
+        "sample_answer_zh": "我学法语是因为想留在加拿大工作。在这里会说法语非常有用，尤其是对我的职业发展。"
+      },
+      {
+        "id": "T1_Q05",
+        "examiner_fr": "Comment apprenez-vous le français ? Est-ce difficile ?",
+        "examiner_zh": "您是怎么学法语的？难吗？",
+        "sample_answer_fr": "J'étudie tous les jours environ cinq heures avec des vidéos, des exercices d'écoute et des dialogues. La prononciation est un peu difficile au début, mais j'aime beaucoup cette langue.",
+        "sample_answer_zh": "我每天用视频课、听力练习和对话学大约五小时。发音一开始有点难，但我很喜欢这门语言。"
+      },
+      {
+        "id": "T1_Q06",
+        "examiner_fr": "Est-ce que vous aimez vivre à Vancouver ? Pourquoi ?",
+        "examiner_zh": "您喜欢住在温哥华吗？为什么？",
+        "sample_answer_fr": "Oui, j'aime beaucoup Vancouver parce que la nature est magnifique et les gens sont très gentils. Par contre, il pleut souvent en hiver et le loyer est assez cher.",
+        "sample_answer_zh": "是的，我很喜欢温哥华，自然风景极美且人们很友善。不过冬天经常下雨，而且房租挺贵。"
+      },
+      {
+        "id": "T1_Q07",
+        "examiner_fr": "Qu'est-ce que vous faites pendant votre temps libre ou le week-end ?",
+        "examiner_zh": "您空闲时间或者周末一般做什么？",
+        "sample_answer_fr": "Pendant mon temps libre, je fais du sport pour rester en forme, j'écoute de la musique et parfois je fais de la randonnée quand il fait beau.",
+        "sample_answer_zh": "空闲时我运动保持状态、听音乐，天气好的时候有时去徒步。"
+      },
+      {
+        "id": "T1_Q08",
+        "examiner_fr": "Parlez-moi un peu de votre parcours d'études.",
+        "examiner_zh": "跟我讲讲您的学历/学习背景吧。",
+        "sample_answer_fr": "J'ai fait un master en commerce international dans une école de commerce en France. C'était une très bonne expérience.",
+        "sample_answer_zh": "我在法国一所商学院读了国际商务硕士。那是一段非常好的经历。"
+      },
+      {
+        "id": "T1_Q09",
+        "examiner_fr": "Aimez-vous voyager ? Quelle ville préférez-vous ?",
+        "examiner_zh": "您喜欢旅行吗？您最喜欢哪座城市？",
+        "sample_answer_fr": "Oui, j'aime voyager parce que cela permet de découvrir de nouvelles cultures et de goûter de nouveaux plats.",
+        "sample_answer_zh": "喜欢，我喜欢旅行，因为可以了解新文化、品尝新美食。"
+      },
+      {
+        "id": "T1_Q10",
+        "examiner_fr": "Quels sont vos projets pour les prochaines années ?",
+        "examiner_zh": "您未来几年有什么计划？",
+        "sample_answer_fr": "D'abord, je veux améliorer mon niveau de français. Ensuite, je voudrais trouver un bon emploi au Canada et développer mon projet technologique.",
+        "sample_answer_zh": "首先我想提高法语水平。然后我想在加拿大找一份好工作并继续发展我的科技项目。"
+      },
+      {
+        "id": "T1_Q11",
+        "examiner_fr": "Quelle est votre journée typique ?",
+        "examiner_zh": "您典型的一天是怎么安排的？",
+        "sample_answer_fr": "D'habitude, je me lève vers huit heures. Le matin, j'étudie le français. L'après-midi, je travaille sur mon logiciel, et le soir, je fais du sport et je prépare le dîner.",
+        "sample_answer_zh": "通常我八点左右起床。上午学法语，下午做我的软件项目，晚上运动并做晚饭。"
+      },
+      {
+        "id": "T1_Q12",
+        "examiner_fr": "Est-ce que vous aimez cuisiner ?",
+        "examiner_zh": "您喜欢做饭吗？",
+        "sample_answer_fr": "Oui, je fais souvent la cuisine à la maison parce que c'est plus sain et moins cher que le restaurant.",
+        "sample_answer_zh": "喜欢，我经常在家做饭，因为比去餐厅更健康也更省钱。"
+      }
+    ]
+  },
+  "tache2": {
+    "strategy": "准备 2 分钟，提问 3 分 30 秒，目标提出 7–9 个自然连贯的问题！先看清称谓（陌生人/客服用 vous；朋友用 tu），然后按 7 大万能维度依次发问，并针对考官的回答顺手追问 1–2 句。",
+    "seven_universal_dimensions": [
+      {
+        "dimension": "1. 时间 / 排期 / 时长",
+        "vous": [
+          "Quels sont les horaires d'ouverture ?",
+          "À quelle date cela commence-t-il ?",
+          "Combien de temps dure le cours / le séjour ?",
+          "Est-ce ouvert le week-end ?",
+          "À partir de quand est-ce disponible ?",
+          "Quelle est la date limite d'inscription ?"
+        ],
+        "tu": [
+          "Ça commence quand exactement ?",
+          "Tu es libre à quelle heure ?",
+          "Ça dure combien de temps ?",
+          "On se retrouve quel jour ?"
+        ]
+      },
+      {
+        "dimension": "2. 价格 / 费用 / 折扣 / 付款",
+        "vous": [
+          "Combien coûte l'abonnement / le loyer par mois ?",
+          "Y a-t-il des frais d'inscription supplémentaires ?",
+          "Est-ce que tout est inclus dans le prix ?",
+          "Proposez-vous une réduction pour les étudiants / les groupes ?",
+          "Est-ce que je peux payer par carte bancaire ?",
+          "Faut-il payer une caution ?"
+        ],
+        "tu": [
+          "Ça coûte combien à peu près ?",
+          "On partage les frais comment ?",
+          "C'est cher ou raisonnable ?"
+        ]
+      },
+      {
+        "dimension": "3. 地点 / 交通 / 停车",
+        "vous": [
+          "Où se trouve exactement votre établissement / l'appartement ?",
+          "Est-ce facile d'accès en transports en commun ?",
+          "Y a-t-il un arrêt de bus ou de métro à proximité ?",
+          "Est-ce qu'il y a un parking gratuit ?"
+        ],
+        "tu": [
+          "C'est situé dans quel quartier ?",
+          "Comment est-ce qu'on y va ? En bus ou en voiture ?"
+        ]
+      },
+      {
+        "dimension": "4. 条件 / 资格 / 报名流程",
+        "vous": [
+          "Comment puis-je m'inscrire ?",
+          "Quelles sont les conditions pour participer / louer ?",
+          "Faut-il avoir un niveau particulier ou de l'expérience ?",
+          "Quels documents dois-je apporter ?",
+          "Faut-il réserver à l'avance ?"
+        ],
+        "tu": [
+          "Est-ce qu'il faut réserver avant ?",
+          "Je dois m'inscrire sur un site web ?"
+        ]
+      },
+      {
+        "dimension": "5. 具体内容 / 设施 / 包含服务",
+        "vous": [
+          "Qu'est-ce qui est inclus exactement ?",
+          "Combien de personnes y a-t-il par groupe ?",
+          "Quelles activités proposez-vous ?",
+          "Est-ce qu'il y a le Wi-Fi / le chauffage / du matériel sur place ?"
+        ],
+        "tu": [
+          "Qu'est-ce qu'on va faire exactement ?",
+          "Qui d'autre vient avec nous ?"
+        ]
+      },
+      {
+        "dimension": "6. 准备事项 / 需要带什么",
+        "vous": [
+          "Qu'est-ce que je dois apporter le premier jour ?",
+          "Faut-il acheter un livre ou un équipement spécial ?"
+        ],
+        "tu": [
+          "Est-ce que je dois apporter quelque chose à manger ou à boire ?",
+          "Quels vêtements est-ce que je dois prendre ?"
+        ]
+      },
+      {
+        "dimension": "7. 退改 / 取消 / 联系方式 / 收尾",
+        "vous": [
+          "Est-ce qu'on peut annuler ou changer la date en cas de problème ?",
+          "Y a-t-il une garantie ou un remboursement possible ?",
+          "Avez-vous un site web ou un numéro de téléphone pour plus d'informations ?",
+          "Merci beaucoup pour tous ces renseignements, bonne journée !"
+        ],
+        "tu": [
+          "Et s'il pleut, on annule ou on fait autre chose ?",
+          "Super, merci beaucoup ! On s'appelle demain !"
+        ]
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "T2_S01",
+        "title": "租房咨询（Logement / Appartement）",
+        "register": "vous",
+        "prompt_fr": "Vous avez vu une annonce pour un appartement à louer. Vous appelez le propriétaire (l'examinateur) pour obtenir des informations (loyer, quartier, charges, visite, etc.).",
+        "prompt_zh": "你看到一则公寓出租广告，打电话给房东（考官）了解详情（房租、社区、水电杂费、看房时间等）。",
+        "opening_fr": "Bonjour monsieur/madame, je vous appelle au sujet de votre annonce pour l'appartement à louer. Est-il toujours disponible ?",
+        "questions": [
+          {
+            "fr": "Dans quel quartier se trouve l'appartement exactement ?",
+            "zh": "公寓具体在哪个社区？"
+          },
+          {
+            "fr": "Est-ce que le quartier est calme et proche des transports en commun ?",
+            "zh": "社区安静且靠近公交吗？"
+          },
+          {
+            "fr": "Quelle est la surface de l'appartement et est-il meublé ?",
+            "zh": "公寓面积多大？带家具吗？"
+          },
+          {
+            "fr": "Quel est le montant du loyer par mois ?",
+            "zh": "每月房租是多少？"
+          },
+          {
+            "fr": "Est-ce que les charges, le chauffage et Internet sont inclus ?",
+            "zh": "水电杂费、暖气和网费都包含吗？"
+          },
+          {
+            "fr": "Faut-il payer une caution et signer un bail d'un an ?",
+            "zh": "需要交押金和签一年租约吗？"
+          },
+          {
+            "fr": "Quels documents dois-je préparer pour le dossier ?",
+            "zh": "申请需要准备哪些材料？"
+          },
+          {
+            "fr": "Quand est-ce que je pourrais visiter l'appartement ?",
+            "zh": "我什么时候可以来看房？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S02",
+        "title": "报法语强化班（Cours de français）",
+        "register": "vous",
+        "prompt_fr": "Vous voulez suivre des cours intensifs de français dans une école de langues. Vous demandez des renseignements à l'accueil (l'examinateur).",
+        "prompt_zh": "你想在语言学校报一个法语强化班，向前台（考官）咨询详情。",
+        "opening_fr": "Bonjour, je voudrais avoir des renseignements sur vos cours intensifs de français, s'il vous plaît.",
+        "questions": [
+          {
+            "fr": "Quels niveaux proposez-vous et y a-t-il un test avant de commencer ?",
+            "zh": "你们有哪些级别？开课前有分班测试吗？"
+          },
+          {
+            "fr": "Quels sont les horaires des cours ? Y a-t-il des cours le soir ?",
+            "zh": "上课时间是怎样的？有晚班吗？"
+          },
+          {
+            "fr": "Combien d'étudiants y a-t-il par classe ?",
+            "zh": "每班有多少名学生？"
+          },
+          {
+            "fr": "Quelle est la durée d'une session ?",
+            "zh": "一期课程多长时间？"
+          },
+          {
+            "fr": "Combien coûte le programme ? Les livres sont-ils inclus ?",
+            "zh": "学费多少？包含教材吗？"
+          },
+          {
+            "fr": "Est-ce que les cours sont en présentiel ou en ligne ?",
+            "zh": "是线下课还是线上课？"
+          },
+          {
+            "fr": "Comment puis-je m'inscrire et quelle est la date limite ?",
+            "zh": "怎么报名？截止日期是什么时候？"
+          },
+          {
+            "fr": "Est-ce qu'on reçoit un certificat à la fin du cours ?",
+            "zh": "结业后有证书吗？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S03",
+        "title": "应聘工作岗位（Offre d'emploi）",
+        "register": "vous",
+        "prompt_fr": "Vous appelez une entreprise pour obtenir plus d'informations sur une offre d'emploi avant de postuler.",
+        "prompt_zh": "你在投简历前致电一家公司，进一步了解招聘岗位的详情。",
+        "opening_fr": "Bonjour, j'ai vu votre offre d'emploi en ligne et je souhaiterais avoir quelques précisions avant de postuler.",
+        "questions": [
+          {
+            "fr": "Est-ce que le poste est toujours disponible ?",
+            "zh": "这个职位还在招吗？"
+          },
+          {
+            "fr": "Quelles sont les tâches principales de ce poste ?",
+            "zh": "这个岗位的主要工作内容是什么？"
+          },
+          {
+            "fr": "S'agit-il d'un emploi à temps plein ou à temps partiel ?",
+            "zh": "这是全职还是兼职？"
+          },
+          {
+            "fr": "Quels sont les horaires de travail et le télétravail est-il possible ?",
+            "zh": "工作时间如何？可以远程办公吗？"
+          },
+          {
+            "fr": "Quelles compétences ou expériences sont demandées ?",
+            "zh": "需要什么技能或经验？"
+          },
+          {
+            "fr": "Quel est le salaire proposé ?",
+            "zh": "薪资范围大概是多少？"
+          },
+          {
+            "fr": "Est-ce que vous offrez une formation au début ?",
+            "zh": "入职初期提供培训吗？"
+          },
+          {
+            "fr": "À quelle adresse dois-je envoyer mon CV et quand aura lieu l'entretien ?",
+            "zh": "简历发去哪里？大概何时面试？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S04",
+        "title": "加入健身俱乐部（Club de sport）",
+        "register": "vous",
+        "prompt_fr": "Vous voulez vous inscrire dans une salle de sport près de chez vous. Posez des questions à l'employé (l'examinateur).",
+        "prompt_zh": "你想在家附近的健身房办卡，向工作人员（考官）咨询信息。",
+        "opening_fr": "Bonjour ! Je cherche une salle de sport dans le quartier et je voudrais connaître vos formules d'abonnement.",
+        "questions": [
+          {
+            "fr": "Quels sont vos horaires d'ouverture pendant la semaine et le week-end ?",
+            "zh": "工作日和周末的营业时间是？"
+          },
+          {
+            "fr": "Quelles activités ou cours collectifs proposez-vous ?",
+            "zh": "你们提供哪些项目或团课？"
+          },
+          {
+            "fr": "Combien coûte l'abonnement par mois ou par an ?",
+            "zh": "月卡或年卡多少钱？"
+          },
+          {
+            "fr": "Y a-t-il des frais d'inscription supplémentaires ?",
+            "zh": "还有额外注册费吗？"
+          },
+          {
+            "fr": "Est-ce que je peux faire une séance d'essai gratuite ?",
+            "zh": "我可以先免费试课一次吗？"
+          },
+          {
+            "fr": "Avez-vous des vestiaires avec des douches et des casiers ?",
+            "zh": "有带淋浴和储物柜的更衣室吗？"
+          },
+          {
+            "fr": "Faut-il un certificat médical pour s'inscrire ?",
+            "zh": "报名需要体检证明吗？"
+          },
+          {
+            "fr": "Est-ce qu'on peut suspendre ou annuler l'abonnement facilement ?",
+            "zh": "会员卡容易暂停或取消吗？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S05",
+        "title": "合租房间咨询（Colocation avec un ami / étudiant）",
+        "register": "tu",
+        "prompt_fr": "Un étudiant (l'examinateur) cherche un colocataire pour partager son appartement. Tu l'appelles pour poser des questions.",
+        "prompt_zh": "一名学生（考官）在找室友合租公寓，你用 tu 的语域向他咨询细节。",
+        "opening_fr": "Salut ! J'ai vu ton annonce pour la colocation. Est-ce que la chambre est toujours libre ?",
+        "questions": [
+          {
+            "fr": "Dans quel quartier est situé l'appartement ? C'est loin du métro ?",
+            "zh": "公寓在哪个区？离地铁远吗？"
+          },
+          {
+            "fr": "Combien coûte le loyer par personne, avec les charges ?",
+            "zh": "算上杂费每人房租多少？"
+          },
+          {
+            "fr": "La chambre est-elle meublée ? Il y a un bureau ?",
+            "zh": "房间带家具和书桌吗？"
+          },
+          {
+            "fr": "Combien de personnes habitent déjà dans l'appartement ?",
+            "zh": "现在公寓里住了几个人？"
+          },
+          {
+            "fr": "Comment vous organisez-vous pour le ménage et les courses ?",
+            "zh": "你们怎么安排打扫卫生和买日用品？"
+          },
+          {
+            "fr": "Est-ce qu'il y a des règles particulières, par exemple pour les invités ou le bruit ?",
+            "zh": "有什么特别规矩吗，比如带客人或噪音？"
+          },
+          {
+            "fr": "À partir de quand la chambre est-elle disponible ?",
+            "zh": "房间从什么时候可以入住？"
+          },
+          {
+            "fr": "Est-ce que je peux passer visiter cette semaine ?",
+            "zh": "我这周能过来看看房吗？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S06",
+        "title": "报名周末旅行团（Agence de voyages）",
+        "register": "vous",
+        "prompt_fr": "Vous souhaitez partir en voyage organisé pour un week-end. Vous demandez des détails à l'agent de voyages (l'examinateur).",
+        "prompt_zh": "你想参加一个周末跟团游，向旅行社顾问（考官）询问详情。",
+        "opening_fr": "Bonjour, je voudrais organiser un court séjour ce mois-ci. Quelles destinations proposez-vous ?",
+        "questions": [
+          {
+            "fr": "Quelles sont les dates disponibles pour ce voyage ?",
+            "zh": "这个团有哪些出发日期？"
+          },
+          {
+            "fr": "Quel est l'itinéraire et quelles visites sont prévues ?",
+            "zh": "行程路线和参观安排是什么？"
+          },
+          {
+            "fr": "Quel moyen de transport utilisez-vous ? Le départ est où ?",
+            "zh": "用什么交通工具？在哪儿集合出发？"
+          },
+          {
+            "fr": "Quel type d'hébergement est prévu ? Un hôtel au centre-ville ?",
+            "zh": "安排什么住宿？市中心酒店吗？"
+          },
+          {
+            "fr": "Quel est le prix total ? Est-ce que les repas sont inclus ?",
+            "zh": "总价多少？包含餐食吗？"
+          },
+          {
+            "fr": "Combien de personnes y a-t-il dans le groupe ?",
+            "zh": "团里有多少人？"
+          },
+          {
+            "fr": "Que dois-je apporter comme vêtements ou documents ?",
+            "zh": "需要带什么衣物或证件？"
+          },
+          {
+            "fr": "Quelles sont les conditions d'annulation en cas de mauvais temps ?",
+            "zh": "天气不好怎么退改？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S07",
+        "title": "买二手物品/二手车（Achat d'occasion）",
+        "register": "vous",
+        "prompt_fr": "Vous voulez acheter un vélo ou une voiture d'occasion vu(e) sur Internet. Vous posez des questions au vendeur (l'examinateur).",
+        "prompt_zh": "你想买网上看到的一辆二手自行车/二手车，向卖家（考官）核实车况与价格。",
+        "opening_fr": "Bonjour, j'ai vu votre annonce en ligne pour la voiture/le vélo. Est-ce toujours à vendre ?",
+        "questions": [
+          {
+            "fr": "De quelle année date le véhicule et combien de kilomètres a-t-il ?",
+            "zh": "哪一年的车？跑了多少公里？"
+          },
+          {
+            "fr": "Est-il en bon état ? Y a-t-il des réparations à faire ?",
+            "zh": "车况好吗？有没有需要修理的地方？"
+          },
+          {
+            "fr": "Pourquoi vendez-vous cet article ?",
+            "zh": "您为什么出售它？"
+          },
+          {
+            "fr": "Est-ce que vous avez la facture d'achat ou les documents d'entretien ?",
+            "zh": "您有购买发票或保养记录吗？"
+          },
+          {
+            "fr": "Quel est votre prix ? Est-ce négociable ?",
+            "zh": "您开价多少？可以议价吗？"
+          },
+          {
+            "fr": "Est-ce que des accessoires sont inclus ?",
+            "zh": "包含其他配件吗？"
+          },
+          {
+            "fr": "Où et quand puis-je venir le voir et l'essayer ?",
+            "zh": "我何时何地可以来看车试驾？"
+          },
+          {
+            "fr": "Préférez-vous un paiement en espèces ou par virement ?",
+            "zh": "您更倾向现金还是转账？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S08",
+        "title": "做社区/艺术节志愿者（Bénévolat）",
+        "register": "vous",
+        "prompt_fr": "Un festival culturel cherche des bénévoles. Vous contactez l'organisateur (l'examinateur) pour vous informer.",
+        "prompt_zh": "一个文化节正在招募志愿者，你联系主办方（考官）了解报名和职责。",
+        "opening_fr": "Bonjour, j'aimerais devenir bénévole pour votre festival. Pouvez-vous me donner plus d'informations ?",
+        "questions": [
+          {
+            "fr": "Quelles sont les dates exactes du festival ?",
+            "zh": "艺术节确切日期是哪几天？"
+          },
+          {
+            "fr": "Quelles missions les bénévoles doivent-ils faire ?",
+            "zh": "志愿者主要负责哪些任务？"
+          },
+          {
+            "fr": "Combien d'heures par jour faut-il être disponible ?",
+            "zh": "每天需要空出几个小时？"
+          },
+          {
+            "fr": "Faut-il avoir une expérience particulière ou parler plusieurs langues ?",
+            "zh": "需要特殊经验或会多种语言吗？"
+          },
+          {
+            "fr": "Est-ce qu'il y a une réunion de formation avant le début ?",
+            "zh": "开始前有培训会吗？"
+          },
+          {
+            "fr": "Est-ce que les repas ou les transports sont pris en charge ?",
+            "zh": "包餐食或交通补贴吗？"
+          },
+          {
+            "fr": "Les bénévoles peuvent-ils assister aux spectacles gratuitement ?",
+            "zh": "志愿者能免费看演出吗？"
+          },
+          {
+            "fr": "Comment dois-je faire pour m'inscrire officiellement ?",
+            "zh": "正式报名流程是什么？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S09",
+        "title": "向朋友打听新城市生活（Installation au Canada）",
+        "register": "tu",
+        "prompt_fr": "Tu vas bientôt déménager dans la ville où habite ton ami(e) (l'examinateur). Pose-lui des questions sur la vie là-bas.",
+        "prompt_zh": "你很快要搬去朋友（考官）所在的城市生活，用 tu 向他打听当地生活情况。",
+        "opening_fr": "Salut ! Comme tu sais, je vais bientôt m'installer dans ta ville. Tu peux me donner quelques conseils ?",
+        "questions": [
+          {
+            "fr": "Quels quartiers me conseilles-tu pour trouver un appartement calme ?",
+            "zh": "找安静公寓你推荐哪些社区？"
+          },
+          {
+            "fr": "Combien coûte la vie là-bas, surtout le loyer et les courses ?",
+            "zh": "那边生活费大概多少，尤其是房租和买菜？"
+          },
+          {
+            "fr": "Est-ce que les transports en commun sont pratiques ou il faut une voiture ?",
+            "zh": "公共交通方便吗，还是必须买车？"
+          },
+          {
+            "fr": "Comment est le climat en hiver ? Il faut acheter des vêtements spéciaux ?",
+            "zh": "冬天天气怎么样？需要买特殊衣物吗？"
+          },
+          {
+            "fr": "Est-ce facile de trouver un travail dans mon domaine ?",
+            "zh": "在我这个领域找工作容易吗？"
+          },
+          {
+            "fr": "Où est-ce qu'on peut faire du sport ou rencontrer des gens ?",
+            "zh": "在哪可以运动或交朋友？"
+          },
+          {
+            "fr": "Quels sont les bons restaurants ou endroits à visiter ?",
+            "zh": "有什么好餐厅或值得逛的地方？"
+          },
+          {
+            "fr": "Est-ce que tu connais un bon site pour chercher un logement ?",
+            "zh": "你知道好用的找房网站吗？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S10",
+        "title": "订酒店/民宿（Réservation d'hôtel）",
+        "register": "vous",
+        "prompt_fr": "Vous préparez un voyage d'affaires ou de loisirs et vous appelez un hôtel pour réserver une chambre.",
+        "prompt_zh": "你计划出差/旅游，打电话给酒店咨询并预订房间。",
+        "opening_fr": "Bonjour, je voudrais réserver une chambre pour deux nuits le week-end prochain. Avez-vous des disponibilités ?",
+        "questions": [
+          {
+            "fr": "Quel est le tarif par nuit pour une chambre simple / double ?",
+            "zh": "单人间/双人间每晚多少钱？"
+          },
+          {
+            "fr": "Est-ce que le petit-déjeuner et le Wi-Fi sont compris dans le prix ?",
+            "zh": "含早餐和 Wi-Fi 吗？"
+          },
+          {
+            "fr": "À quelle heure peut-on arriver et quitter la chambre ?",
+            "zh": "几点办理入住和退房？"
+          },
+          {
+            "fr": "L'hôtel est-il proche de la gare ou du centre-ville ?",
+            "zh": "酒店离火车站或市中心近吗？"
+          },
+          {
+            "fr": "Avez-vous un parking pour les clients ?",
+            "zh": "有住客停车场吗？"
+          },
+          {
+            "fr": "Est-ce qu'il y a un restaurant dans l'hôtel ?",
+            "zh": "酒店里有餐厅吗？"
+          },
+          {
+            "fr": "Puis-je annuler gratuitement si mes plans changent ?",
+            "zh": "如果计划变了能免费取消吗？"
+          },
+          {
+            "fr": "Dois-je payer maintenant ou sur place à mon arrivée ?",
+            "zh": "需要现在付款还是到店付？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S11",
+        "title": "预约看病/牙医（Rendez-vous médical）",
+        "register": "vous",
+        "prompt_fr": "Vous ne vous sentez pas bien et vous appelez une clinique pour prendre rendez-vous avec un médecin.",
+        "prompt_zh": "你身体不舒服，致电诊所预约医生。",
+        "opening_fr": "Bonjour, je ne me sens pas très bien depuis hier et je voudrais prendre rendez-vous avec un médecin, s'il vous plaît.",
+        "questions": [
+          {
+            "fr": "Avez-vous une disponibilité aujourd'hui ou demain matin ?",
+            "zh": "今天或明天上午有空位吗？"
+          },
+          {
+            "fr": "Où se trouve exactement la clinique ?",
+            "zh": "诊所具体在哪里？"
+          },
+          {
+            "fr": "Quels documents ou carte d'assurance dois-je apporter ?",
+            "zh": "需要带什么证件或医保卡？"
+          },
+          {
+            "fr": "Combien coûte la consultation et est-elle remboursée ?",
+            "zh": "挂号费多少？能报销吗？"
+          },
+          {
+            "fr": "Combien de temps dure le rendez-vous environ ?",
+            "zh": "看诊大概需要多久？"
+          },
+          {
+            "fr": "Est-ce que le médecin parle aussi anglais si nécessaire ?",
+            "zh": "需要的话医生也会说英语吗？"
+          },
+          {
+            "fr": "Y a-t-il une pharmacie juste à côté de la clinique ?",
+            "zh": "诊所旁边有药店吗？"
+          },
+          {
+            "fr": "Comment faire si je dois déplacer le rendez-vous ?",
+            "zh": "如果我要改时间怎么操作？"
+          }
+        ]
+      },
+      {
+        "id": "T2_S12",
+        "title": "咨询社区活动/厨艺兴趣班（Atelier / Activité culturelle）",
+        "register": "vous",
+        "prompt_fr": "Un centre communautaire organise un atelier (cuisine, photographie, informatique). Vous appelez pour vous renseigner.",
+        "prompt_zh": "社区中心举办一个兴趣工作坊（烹饪/摄影/电脑），你打电话咨询报名细节。",
+        "opening_fr": "Bonjour, j'ai vu que votre centre organise un atelier le samedi. Je voudrais avoir plus de détails.",
+        "questions": [
+          {
+            "fr": "Quel est le programme exact de l'atelier ?",
+            "zh": "工作坊的具体安排是什么？"
+          },
+          {
+            "fr": "À quelle heure cela commence-t-il et combien de temps ça dure ?",
+            "zh": "几点开始？持续多久？"
+          },
+          {
+            "fr": "Est-ce que cet atelier est adapté aux débutants ?",
+            "zh": "这个工作坊适合零基础吗？"
+          },
+          {
+            "fr": "Combien coûte la participation ? Est-ce gratuit pour les résidents ?",
+            "zh": "费用多少？本地居民免费吗？"
+          },
+          {
+            "fr": "Est-ce que le matériel est fourni ou je dois apporter quelque chose ?",
+            "zh": "材料由你们提供还是我要自带？"
+          },
+          {
+            "fr": "Combien de places reste-t-il ?",
+            "zh": "还剩多少名额？"
+          },
+          {
+            "fr": "Puis-je venir avec un ami ?",
+            "zh": "我可以带一位朋友一起来吗？"
+          },
+          {
+            "fr": "Comment puis-je réserver ma place ?",
+            "zh": "怎么预约名额？"
+          }
+        ]
+      }
+    ]
+  },
+  "tache3": {
+    "strategy": "无准备时间，4 分 30 秒表达观点！冲 NCLC 5（6–8/20）绝对不要追求华丽词藻，死守「五段保命结构 + 2 个清晰理由 + 个人例子 + 轻微让步 + 收尾」，讲满 2.5–3.5 分钟再接考官追问即稳过！",
+    "five_step_frame": [
+      {
+        "step": "1. 开场破题 + 亮明立场（20s）",
+        "fr": "C'est une question très intéressante et actuelle. Personnellement, je pense que...",
+        "zh": "这是一个非常有趣且贴合当下的问题。就我个人而言，我认为……"
+      },
+      {
+        "step": "2. 第一个理由 + 简单例子（50s）",
+        "fr": "Tout d'abord, ... Par exemple, dans ma vie quotidienne / au Canada, ...",
+        "zh": "首先，…… 例如在我的日常生活/在加拿大……"
+      },
+      {
+        "step": "3. 第二个理由 + 深入一点（50s）",
+        "fr": "Ensuite / De plus, ... Cela permet de...",
+        "zh": "其次/另外，…… 这能让人……"
+      },
+      {
+        "step": "4. 轻微让步 + 转折（35s）",
+        "fr": "Bien sûr, il y a aussi quelques inconvénients, comme... Cependant, je trouve que les avantages sont plus importants.",
+        "zh": "当然，也有一些缺点，比如…… 不过我觉得优点更重要。"
+      },
+      {
+        "step": "5. 简短总结（15s）",
+        "fr": "En conclusion, pour moi, ... Il faut simplement trouver un bon équilibre.",
+        "zh": "总之，对我来说…… 我们只需要找到一个好的平衡。"
+      }
+    ],
+    "twelve_universal_reasons": [
+      {
+        "tag": "省时间",
+        "fr": "Cela permet de gagner beaucoup de temps, surtout quand on travaille.",
+        "zh": "这能省下很多时间，尤其是上班时。"
+      },
+      {
+        "tag": "省钱/经济",
+        "fr": "C'est une bonne solution pour économiser de l'argent, car la vie coûte cher aujourd'hui.",
+        "zh": "这是省钱的好办法，因为如今生活成本很高。"
+      },
+      {
+        "tag": "健康与减压",
+        "fr": "C'est très bon pour la santé physique et mentale, et cela aide à réduire le stress.",
+        "zh": "这对身心健康非常好，而且有助于减压。"
+      },
+      {
+        "tag": "社交与人际",
+        "fr": "Cela permet de rencontrer de nouvelles personnes et de ne pas rester isolé.",
+        "zh": "这能让人结识新朋友，不至于感到孤立。"
+      },
+      {
+        "tag": "环保",
+        "fr": "C'est mieux pour l'environnement parce que cela réduit la pollution et les déchets.",
+        "zh": "这对环境更好，因为减少了污染和垃圾。"
+      },
+      {
+        "tag": "科技便利",
+        "fr": "Grâce à Internet et à la technologie, tout devient plus rapide et plus pratique.",
+        "zh": "多亏了互联网和科技，一切变得更快更方便。"
+      },
+      {
+        "tag": "职业与机会",
+        "fr": "Cela ouvre beaucoup d'opportunités pour la carrière et le travail.",
+        "zh": "这为职业和工作打开了很多机会。"
+      },
+      {
+        "tag": "开阔眼界",
+        "fr": "Cela permet de découvrir d'autres cultures et d'apprendre de nouvelles choses.",
+        "zh": "这能让人了解不同文化、学习新事物。"
+      },
+      {
+        "tag": "过度依赖/健康风险",
+        "fr": "Cependant, si on en abuse, cela peut nuire à la santé ou créer une dépendance.",
+        "zh": "不过如果过度使用，可能损害健康或产生依赖。"
+      },
+      {
+        "tag": "缺少面对面交流",
+        "fr": "Le problème, c'est qu'on perd parfois le contact humain direct.",
+        "zh": "问题在于有时会失去人与人直接的交流。"
+      },
+      {
+        "tag": "需要平衡",
+        "fr": "À mon avis, tout dépend de la situation : il faut trouver un juste équilibre.",
+        "zh": "在我看来一切看情况：需要找到恰当的平衡。"
+      },
+      {
+        "tag": "个人与政府责任",
+        "fr": "Chacun doit faire des efforts, mais le gouvernement doit aussi proposer des solutions.",
+        "zh": "每个人都要努力，但政府也必须提供解决方案。"
+      }
+    ],
+    "topics": [
+      {
+        "id": "T3_01",
+        "theme": "职业",
+        "prompt_fr": "Pensez-vous que le télétravail soit une bonne chose pour les employés ?",
+        "prompt_zh": "你认为远程办公对员工来说是好事吗？",
+        "model_b1_fr": "C'est une question très actuelle. Personnellement, je pense que le télétravail est surtout une très bonne chose. Tout d'abord, cela permet de gagner beaucoup de temps parce qu'on évite les embouteillages et les longs trajets chaque matin. Par exemple, moi-même, je travaille souvent à la maison et j'ai plus de temps pour faire du sport et cuisiner. De plus, le télétravail réduit le stress et offre plus de flexibilité pour équilibrer la vie professionnelle et la vie personnelle. Bien sûr, il y a aussi des inconvénients : parfois on se sent un peu seul et on communique moins avec les collègues. Cependant, je pense que le travail hybride, deux ou trois jours à la maison, est la meilleure solution. En conclusion, le télétravail est très positif si on garde un bon équilibre."
+      },
+      {
+        "id": "T3_02",
+        "theme": "科技",
+        "prompt_fr": "Faut-il interdire les téléphones portables à l'école ?",
+        "prompt_zh": "应该在学校禁止手机吗？",
+        "model_b1_fr": "À mon avis, il est préférable de limiter ou d'interdire le téléphone portable en classe. Tout d'abord, les écrans distraient beaucoup les élèves : s'ils regardent les réseaux sociaux pendant le cours, ils ne peuvent pas se concentrer et leurs résultats baissent. Ensuite, sans téléphone pendant la pause, les jeunes parlent plus entre eux face à face, ce qui est meilleur pour les relations sociales. Bien sûr, le téléphone est parfois utile pour les urgences ou pour faire des recherches sur Internet. Cependant, les parents peuvent toujours contacter l'école en cas de problème. En conclusion, interdire le portable pendant les cours aide les élèves à mieux apprendre."
+      },
+      {
+        "id": "T3_03",
+        "theme": "环保与交通",
+        "prompt_fr": "Faut-il rendre les transports en commun gratuits dans les grandes villes ?",
+        "prompt_zh": "应该让大城市的公共交通免费吗？",
+        "model_b1_fr": "Je pense que rendre les transports en commun gratuits est une très bonne idée. Premièrement, cela encourage les gens à laisser leur voiture à la maison, ce qui réduit la pollution et les embouteillages en ville. Deuxièmement, c'est une aide financière importante pour les étudiants et les familles, surtout aujourd'hui où la vie coûte cher. Bien sûr, les transports gratuits coûtent beaucoup d'argent à la ville et il faut payer cela avec les impôts. Par contre, si la qualité de l'air s'améliore, toute la société en profite. En conclusion, même si c'est difficile à financer, des transports gratuits ou très bon marché sont indispensables pour l'avenir."
+      },
+      {
+        "id": "T3_04",
+        "theme": "消费",
+        "prompt_fr": "Préférez-vous faire vos achats en ligne ou en magasin ?",
+        "prompt_zh": "你更喜欢网购还是去实体店购物？",
+        "model_b1_fr": "Personnellement, je préfère souvent faire mes achats en ligne, même si les magasins restent utiles. Tout d'abord, acheter sur Internet est très pratique : on peut comparer les prix facilement et recevoir la livraison directement à la maison sans perdre de temps. De plus, il y a souvent plus de choix et des prix plus raisonnables. Cependant, pour certains produits comme les vêtements ou la nourriture fraîche, j'aime aller en magasin pour voir la qualité et soutenir les petits commerces du quartier. En conclusion, les deux options sont complémentaires, mais les achats en ligne me font gagner beaucoup de temps."
+      },
+      {
+        "id": "T3_05",
+        "theme": "生活方式",
+        "prompt_fr": "Vaut-il mieux vivre en ville ou à la campagne ?",
+        "prompt_zh": "住在城市更好还是乡村更好？",
+        "model_b1_fr": "C'est un choix difficile parce que chaque endroit a ses avantages. Pour moi, actuellement, je préfère vivre en ville, comme à Vancouver. Tout d'abord, en ville il y a beaucoup plus d'opportunités de travail, d'écoles, de restaurants et d'activités culturelles. Ensuite, les transports en commun sont pratiques et on trouve tout près de chez soi. Bien sûr, la campagne est beaucoup plus calme, moins chère et plus proche de la nature. Mais on a souvent besoin d'une voiture pour chaque trajet. En conclusion, la ville est idéale quand on est jeune et actif, même si j'aime aller dans la nature le week-end."
+      },
+      {
+        "id": "T3_06",
+        "theme": "科技与职业",
+        "prompt_fr": "L'intelligence artificielle est-elle un danger ou une chance pour le travail ?",
+        "prompt_zh": "人工智能对工作而言是威胁还是机遇？",
+        "model_b1_fr": "Comme je travaille dans la technologie, ce sujet m'intéresse beaucoup. À mon avis, l'intelligence artificielle est surtout un outil formidable, même s'il faut rester prudent. Tout d'abord, elle permet d'automatiser les tâches répétitives et de gagner beaucoup de temps au bureau. Par exemple, elle aide les développeurs à travailler plus vite et à résoudre des problèmes complexes. Cependant, il est vrai que certains emplois simples risquent de disparaître. C'est pourquoi la formation continue devient indispensable pour s'adapter. En conclusion, l'IA est une chance si nous apprenons à l'utiliser comme un assistant."
+      },
+      {
+        "id": "T3_07",
+        "theme": "教育",
+        "prompt_fr": "Les longues études universitaires sont-elles indispensables pour réussir sa vie professionnelle ?",
+        "prompt_zh": "漫长的大学教育是职业成功的必要条件吗？",
+        "model_b1_fr": "Personnellement, je ne pense pas que de longues études soient toujours indispensables pour réussir. Bien sûr, un diplôme universitaire est nécessaire pour certains métiers comme médecin ou avocat, et il donne de bonnes bases théoriques. Cependant, aujourd'hui, l'expérience pratique, les compétences concrètes et la motivation comptent énormément. Par exemple, dans le domaine de l'informatique ou du commerce, beaucoup de personnes réussissent grâce à des formations courtes ou en apprenant en ligne. En conclusion, les études aident au début, mais c'est surtout la capacité d'apprendre toute sa vie qui fait la différence."
+      },
+      {
+        "id": "T3_08",
+        "theme": "旅行",
+        "prompt_fr": "Pensez-vous que voyager nous rend plus ouverts d'esprit ?",
+        "prompt_zh": "你认为旅行能让我们思想更开阔吗？",
+        "model_b1_fr": "Oui, je suis tout à fait d'accord avec cette idée. Tout d'abord, quand on voyage à l'étranger, on rencontre des personnes qui ont d'autres habitudes et d'autres façons de penser. Cela nous aide à comprendre et à respecter les différences culturelles. De plus, voyager nous sort de notre routine quotidienne : on doit s'adapter, parler une autre langue et résoudre de petits problèmes. Bien sûr, voyager coûte parfois cher et certains touristes ne prennent pas le temps de connaître la culture locale. En conclusion, si on voyage avec curiosité, c'est l'une des meilleures façons d'apprendre."
+      },
+      {
+        "id": "T3_09",
+        "theme": "健康",
+        "prompt_fr": "Est-il facile de garder une bonne santé dans la vie moderne ?",
+        "prompt_zh": "在现代生活中保持健康容易吗？",
+        "model_b1_fr": "Je trouve que ce n'est pas toujours facile aujourd'hui, mais c'est possible avec de bonnes habitudes. D'un côté, nous avons beaucoup de stress au travail, nous restons longtemps assis devant un écran et il est tentant de manger de la nourriture rapide. D'un autre côté, nous avons aussi plus d'informations sur la nutrition, des parcs et des clubs de sport partout. Par exemple, marcher trente minutes par jour et cuisiner à la maison font déjà une grande différence. En conclusion, garder la forme demande de la discipline, mais c'est indispensable pour être heureux."
+      },
+      {
+        "id": "T3_10",
+        "theme": "环保",
+        "prompt_fr": "Qui doit agir pour protéger l'environnement : les citoyens ou les gouvernements ?",
+        "prompt_zh": "保护环境应该靠普通公民还是政府？",
+        "model_b1_fr": "À mon avis, la protection de l'environnement est une responsabilité partagée : les citoyens et les gouvernements doivent agir ensemble. Tout d'abord, chacun peut faire des gestes simples chaque jour, comme faire le tri sélectif, éviter de gaspiller l'eau et utiliser les transports en commun. Cependant, les efforts individuels ne suffisent pas. Les gouvernements doivent créer des lois claires, contrôler la pollution des grandes entreprises et investir dans les énergies propres. En conclusion, si chacun fait sa part et que l'État fixe de bonnes règles, nous pouvons vraiment protéger la planète."
+      },
+      {
+        "id": "T3_11",
+        "theme": "语言与移民",
+        "prompt_fr": "Pourquoi est-il important d'apprendre plusieurs langues étrangères aujourd'hui ?",
+        "prompt_zh": "为什么今天学习多门外语很重要？",
+        "model_b1_fr": "Je pense qu'apprendre des langues étrangères est devenu essentiel dans notre monde moderne. Tout d'abord, sur le plan professionnel, parler deux ou trois langues ouvre beaucoup d'opportunités, surtout dans un pays bilingue comme le Canada. Ensuite, une nouvelle langue permet de communiquer directement avec les habitants locaux, de se faire des amis et de mieux s'intégrer dans une nouvelle société. Bien sûr, apprendre une langue demande du temps et de la patience chaque jour. Mais les bénéfices pour la carrière et la vie personnelle sont énormes."
+      },
+      {
+        "id": "T3_12",
+        "theme": "社交与网络",
+        "prompt_fr": "Les réseaux sociaux rapprochent-ils les gens ou les isolent-ils ?",
+        "prompt_zh": "社交媒体是拉近了人们的关系，还是让人更孤立了？",
+        "model_b1_fr": "C'est une question complexe parce que les réseaux sociaux ont deux côtés. D'une part, ils sont très utiles pour garder le contact avec la famille et les amis qui habitent loin, par exemple entre la Chine et le Canada. On peut partager des photos et s'appeler gratuitement. D'autre part, si on passe des heures sur son écran, on sort moins et on parle moins avec les personnes autour de nous. En conclusion, les réseaux sociaux rapprochent les gens si on les utilise avec modération, sans remplacer les vraies rencontres."
+      },
+      {
+        "id": "T3_13",
+        "theme": "职业",
+        "prompt_fr": "Vaut-il mieux changer souvent d'entreprise ou faire toute sa carrière au même endroit ?",
+        "prompt_zh": "经常换公司更好，还是在同一家公司干一辈子更好？",
+        "model_b1_fr": "À mon avis, changer d'entreprise quelques fois pendant sa carrière est généralement plus avantageux. Tout d'abord, cela permet d'apprendre de nouvelles compétences, de découvrir d'autres méthodes de travail et d'élargir son réseau professionnel. De plus, changer de poste aide souvent à obtenir un meilleur salaire. Bien sûr, rester longtemps dans la même entreprise offre plus de sécurité et de stabilité. Cependant, dans le monde actuel qui change vite, il est important de rester flexible. En conclusion, changer de temps en temps est très bon pour progresser."
+      },
+      {
+        "id": "T3_14",
+        "theme": "消费与广告",
+        "prompt_fr": "Pensez-vous que la publicité influence trop nos achats ?",
+        "prompt_zh": "你认为广告对我们的消费影响太大了吗？",
+        "model_b1_fr": "Oui, je trouve que la publicité est partout aujourd'hui et qu'elle influence beaucoup nos décisions. À la télévision, dans la rue et surtout sur les réseaux sociaux, les marques nous poussent à acheter des produits dont nous n'avons pas vraiment besoin. Cela entraîne du gaspillage et fait dépenser trop d'argent. Bien sûr, la publicité est parfois utile pour découvrir un nouveau service ou une promotion intéressante. Cependant, en tant que consommateurs, nous devons réfléchir avant d'acheter et comparer les produits calmement."
+      },
+      {
+        "id": "T3_15",
+        "theme": "教育与线上学习",
+        "prompt_fr": "Les cours en ligne peuvent-ils remplacer les cours en classe avec un professeur ?",
+        "prompt_zh": "线上课程能取代在教室跟老师上课吗？",
+        "model_b1_fr": "Personnellement, je pense que les cours en ligne sont très efficaces, mais ils ne remplacent pas totalement la classe. Tout d'abord, apprendre sur Internet offre une grande liberté : on peut étudier à son rythme, de chez soi, et revoir les vidéos quand on veut. Par exemple, j'utilise moi-même des outils en ligne chaque jour pour apprendre le français. Par contre, en classe, le contact direct avec un professeur et d'autres étudiants motive beaucoup plus et aide à pratiquer l'oral. En conclusion, combiner les cours en ligne et la pratique avec un vrai professeur est la formule idéale."
+      }
+    ]
+  }
+}

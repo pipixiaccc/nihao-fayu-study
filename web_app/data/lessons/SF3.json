@@ -1,0 +1,95 @@
+{
+  "id": "SF3",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 3 · Ça se trouve où ?",
+  "unit_zh": "在哪儿呢？",
+  "code": "Savoir-faire",
+  "title_fr": "Savoir-faire 3",
+  "title_zh": "学以致用",
+  "book_pages": [
+    72,
+    72
+  ],
+  "page_images": [
+    {
+      "book_page": 72,
+      "pdf_page": 80,
+      "label": "P.72"
+    }
+  ],
+  "audio_refs": [
+    "050"
+  ],
+  "pages": [
+    {
+      "book_page": 72,
+      "pdf_page": 80,
+      "label": "P.72 · Savoir-faire 3 学以致用",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Savoir-faire 3",
+          "title_zh": "学以致用",
+          "audio_files": [
+            "050.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Cherche appartement. Vous travaillez à l'agence ABC.",
+              "zh": "找公寓。你在ABC租房中介工作。",
+              "subitems": [
+                "a Écoutez le message et notez les informations données par la femme. (▶ 50) 听电话留言，记下这位女士给出的信息。",
+                "b Lisez les trois annonces et dites quel appartement convient à la femme. 阅读以下三个租房广告。哪一个公寓适合她？",
+                "Annonce 1 : Appt. 3 pièces 75 m² quartier central, grand séjour, 2 ch., sdb, cuis., avec jardin, clair, calme. 650 euros/mois.",
+                "Annonce 2 : Appt. 3 pièces 70 m², près du centre, séjour 2 ch., salle de b., cuis., 2e étage avec asc., imm. récent, parking, 750 euros/",
+                "Annonce 3 : Appt. imm. récent dans centre ville. 3 pièces • séjour • 2 ch. • sdb • cuis. • 4e ét. asc. • parking. 680 euros/mois."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Comment est l'appartement ? Regardez le plan et écrivez un e-mail à un ami pour décrire votre nouvel appartement.",
+              "zh": "公寓怎么样？观察公寓平面图，向你的朋友发邮件介绍你的新公寓。",
+              "subitems": [
+                "33 rue du Four, 3e étage"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Comment y aller ? Vous êtes étudiant à Strasbourg.",
+              "zh": "怎么去那里？你在斯特拉斯堡读大学。",
+              "subitems": [
+                "a Place du Vieux-Marché-aux-Vins, un touriste vous demande où se trouve la rue des Étudiants. Regardez le plan et indiquez-lui le chemin. 在葡萄酒老集市广场上，一位游客问你大学生街在哪里。看地图，给他指路。",
+                "b Au coin de la rue Sainte-Hélène et de la rue du Savon, un autre touriste vous demande où se trouve la place de la Cathédrale. Regardez le plan et indiquez-lui le chemin. 在圣·埃莱娜街和萨翁街的交叉路口，另一名游客问你怎么去大教堂广场。看地图，给他指路。",
+                "Jouez les deux scènes avec votre voisin(e). 和邻座同学一起表演该场景。",
+                "Plan de Strasbourg : Quai de Paris, Rue du Noyer, Nuée Bleue, Rue de la Haute-Montée, Rue des Étudiants, Rue Brûlée, Place du Vieux-Marché-aux-Vins, Rue du Jeu, Rue du Fossé, Rue des Francs-Bourgeois, Place Kléber, Rue Sainte-Hélène, Rue du Savon, Grand-Rue, Rue des Serruriers, Rue du Vieux-Marché-aux-Poissons, Rue du Vieil Hôpital, Rue de Douane, Rue des Hallebardes, Rue des Frères, Place de la Cathédrale"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF3_p072_1.jpg",
+              "caption": "公寓平面图（33 rue du Four, 3e étage）"
+            },
+            {
+              "src": "/assets/crops/SF3_p072_2.jpg",
+              "caption": "斯特拉斯堡市区问路地图"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "050.mp3",
+      "label": "050 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "lesson_id": "L20",
+    "book_page": 109,
+    "pdf_page": 117,
+    "anchor": "Bon appétit",
+    "caption": "法式焗蜗牛美食照片",
+    "box": {"ymin": 212, "xmin": 518, "ymax": 382, "xmax": 928}
+  },
+  {
+    "lesson_id": "SF5",
+    "book_page": 110,
+    "pdf_page": 118,
+    "anchor": "1. Vous avez deux messages.",
+    "caption": "购物清单便签插图（COURSES）",
+    "box": {"ymin": 285, "xmin": 128, "ymax": 448, "xmax": 423}
+  },
+  {
+    "lesson_id": "SF5",
+    "book_page": 110,
+    "pdf_page": 118,
+    "anchor": "2. Habitudes alimentaires",
+    "caption": "早餐饮食习惯示例照片",
+    "box": {"ymin": 650, "xmin": 120, "ymax": 826, "xmax": 472}
+  },
+  {
+    "lesson_id": "SF5",
+    "book_page": 110,
+    "pdf_page": 118,
+    "anchor": "4. Une belle fête !",
+    "caption": "欢乐派对烟花庆祝照片",
+    "box": {"ymin": 722, "xmin": 573, "ymax": 926, "xmax": 932}
+  },
+  {
+    "lesson_id": "L21",
+    "book_page": 112,
+    "pdf_page": 120,
+    "anchor": "Dialogue 3",
+    "caption": "飞机机舱内禁止使用手机对话插图",
+    "box": {"ymin": 146, "xmin": 515, "ymax": 355, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L21",
+    "book_page": 112,
+    "pdf_page": 120,
+    "anchor": "Dialogue 2",
+    "caption": "旅馆前台禁止带狗入住对话插图",
+    "box": {"ymin": 353, "xmin": 536, "ymax": 508, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L21",
+    "book_page": 113,
+    "pdf_page": 121,
+    "anchor": "Dialogue 1",
+    "caption": "餐厅内禁止吸烟对话插图",
+    "box": {"ymin": 149, "xmin": 0, "ymax": 454, "xmax": 422}
+  },
+  {
+    "lesson_id": "L21",
+    "book_page": 114,
+    "pdf_page": 122,
+    "anchor": "4. Qu'est-ce qui est permis ?",
+    "caption": "禁止标识看图说话练习（5张插图）",
+    "box": {"ymin": 425, "xmin": 522, "ymax": 702, "xmax": 912}
+  },
+  {
+    "lesson_id": "L21",
+    "book_page": 115,
+    "pdf_page": 123,
+    "anchor": "6. Au régime",
+    "caption": "胆固醇饮食红绿灯指导卡（CHOLESTÉROL）",
+    "box": {"ymin": 274, "xmin": 44, "ymax": 382, "xmax": 486}
+  },
+  {
+    "lesson_id": "L22",
+    "book_page": 116,
+    "pdf_page": 124,
+    "anchor": "Petites annonces",
+    "caption": "尼斯博物馆酒店招聘启事卡片",
+    "box": {"ymin": 145, "xmin": 66, "ymax": 518, "xmax": 576}
+  },
+  {
+    "lesson_id": "L22",
+    "book_page": 116,
+    "pdf_page": 124,
+    "anchor": "Petites annonces",
+    "caption": "等待面试的求职者照片",
+    "box": {"ymin": 112, "xmin": 583, "ymax": 348, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L22",
+    "book_page": 117,
+    "pdf_page": 125,
+    "anchor": "DÉCOUVREZ",
+    "caption": "等待面试的求职者照片（笔记本电脑与打电话）",
+    "box": {"ymin": 116, "xmin": 0, "ymax": 398, "xmax": 290}
+  }
+]

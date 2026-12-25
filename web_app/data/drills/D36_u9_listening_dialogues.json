@@ -1,0 +1,398 @@
+{
+  "id": "D36_u9_listening_dialogues",
+  "order": 36,
+  "category": "listening",
+  "unit": "Unité 9",
+  "title": "课外全新情景短对话 · TCF 盲听实战（Unité 9）",
+  "subtitle": "男女双人声自然对话 · 脱离课文死记硬背，专攻天气预报、未来打算、房屋改造与生活消费",
+  "description": "10 段全新编排的 Unité 9 男女双人日常情景对话（6 道盲听理解 + 4 道听音关键空填空），涵盖明日城市天气预报与出行准备、对朋友赴约的确定度判断、电话祝贺与暑期工作计划、出行冲突与日程改约、公寓拆墙与分期翻新预算、面包消费习惯与数字对比，交卷后展开完整双人文本。",
+  "lesson_ids": [
+    "L33",
+    "L34",
+    "L35",
+    "L36"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "课外对话盲听 · 天气预报、方位与温度解码 (pleuvra / fera)",
+      "prompt": "Écoutez le dialogue. Quelle information sur la météo du week-end est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q01.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Julien, je pars demain à Strasbourg pour le week-end. Tu as écouté le bulletin météo à la radio ?"
+        ],
+        [
+          "M",
+          "Oui, Claire ! À l'est du pays, il pleuvra toute la journée samedi et il fera quatorze degrés. Prends ton parapluie !"
+        ],
+        [
+          "F",
+          "Oh non ! Et dimanche, est-ce qu'il fera beau ?"
+        ],
+        [
+          "M",
+          "Peut-être ! Mais au sud, à Marseille, le soleil brillera certainement et il fera vingt-quatre degrés."
+        ]
+      ],
+      "transcript": "👩 – Julien, je pars demain à Strasbourg pour le week-end. Tu as écouté le bulletin météo à la radio ?\n👨 – Oui, Claire ! À l'est du pays, il pleuvra toute la journée samedi et il fera quatorze degrés. Prends ton parapluie !\n👩 – Oh non ! Et dimanche, est-ce qu'il fera beau ?\n👨 – Peut-être ! Mais au sud, à Marseille, le soleil brillera certainement et il fera vingt-quatre degrés.",
+      "explanation": "Julien 说法国东部（斯特拉斯堡所在方向）周六全天有雨、气温 14 度，提醒 Claire 带雨伞（il pleuvra toute la journée samedi et il fera quatorze degrés. Prends ton parapluie !）；周日是否晴天只是“也许”（Peut-être）；而南部马赛肯定阳光普照、气温 24 度。",
+      "options": [
+        "Il pleuvra toute la journée samedi à Strasbourg avec 14 degrés, donc Julien conseille un parapluie ; à Marseille, il fera certainement soleil et 24 degrés.",
+        "Il fera très beau et 24 degrés samedi à Strasbourg, mais il pleuvra certainement dimanche.",
+        "Il fera seulement 14 degrés à Marseille ce week-end et il pleuvra toute la journée.",
+        "Claire part en voyage d'affaires à Marseille parce qu'il fera 24 degrés à Strasbourg."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q02",
+      "type": "listening",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "课外对话盲听 · 表达可能性与确定性 (peut-être / certaine / j'en suis sûre)",
+      "prompt": "Écoutez le dialogue. Quelle information sur la présence de Paul et de sa sœur Julie samedi soir est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q02.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Dis-moi, Sophie, tu crois que Paul viendra à notre dîner samedi soir ?"
+        ],
+        [
+          "F",
+          "Je n'en suis pas sûre, Thomas. Il a beaucoup de travail cette semaine, il ne pourra peut-être pas venir."
+        ],
+        [
+          "M",
+          "Ah bon ! Et sa sœur Julie, elle sera là ?"
+        ],
+        [
+          "F",
+          "Oui, Julie m'a téléphoné ce matin : elle viendra certainement, j'en suis certaine !"
+        ]
+      ],
+      "transcript": "👨 – Dis-moi, Sophie, tu crois que Paul viendra à notre dîner samedi soir ?\n👩 – Je n'en suis pas sûre, Thomas. Il a beaucoup de travail cette semaine, il ne pourra peut-être pas venir.\n👨 – Ah bon ! Et sa sœur Julie, elle sera là ?\n👩 – Oui, Julie m'a téléphoné ce matin : elle viendra certainement, j'en suis certaine !",
+      "explanation": "Sophie 对 Paul 能否来并不确定（Je n'en suis pas sûre），因为他这周工作很多、也许来不了；但她非常肯定 Julie 会来（elle viendra certainement, j'en suis certaine !），因为 Julie 今天上午给她打过电话了。",
+      "options": [
+        "Paul viendra certainement au dîner, mais Julie ne pourra pas venir à cause de son travail.",
+        "Il est déjà certain que ni Paul ni Julie ne viendront au dîner samedi soir.",
+        "Sophie n'est pas sûre que Paul puisse venir car il a beaucoup de travail, mais elle est certaine que Julie viendra car elle lui a téléphoné ce matin.",
+        "Sophie ne sera pas chez elle samedi soir, donc elle a annulé le dîner."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q03",
+      "type": "listening",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "课外对话盲听 · 电话祝贺、暑期零工与秋后计划 (c'est + 姓名 / cours de musique)",
+      "prompt": "Écoutez le dialogue. Quelle information sur les projets de Léa pour cet été est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q03.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Allô ?"
+        ],
+        [
+          "F",
+          "Bonjour Marc, c'est Léa ! Félicitations pour ton bac !"
+        ],
+        [
+          "M",
+          "Merci beaucoup, Léa ! Toi aussi, bravo ! Alors, quels sont tes projets pour cet été ?"
+        ],
+        [
+          "F",
+          "Je n'ai pas d'argent, donc je ne prends pas de vacances tout de suite. Lundi, je commence à donner des cours de musique aux enfants, et en septembre j'irai voir ma sœur à Lyon."
+        ]
+      ],
+      "transcript": "👨 – Allô ?\n👩 – Bonjour Marc, c'est Léa ! Félicitations pour ton bac !\n👨 – Merci beaucoup, Léa ! Toi aussi, bravo ! Alors, quels sont tes projets pour cet été ?\n👩 – Je n'ai pas d'argent, donc je ne prends pas de vacances tout de suite. Lundi, je commence à donner des cours de musique aux enfants, et en septembre j'irai voir ma sœur à Lyon.",
+      "explanation": "Léa 说自己没钱所以暂不度假（je ne prends pas de vacances tout de suite），她下周一开始给孩子们上音乐课（donner des cours de musique aux enfants），九月再去里昂看望姐姐/妹妹（en septembre j'irai voir ma sœur à Lyon）。",
+      "options": [
+        "Elle n'a pas réussi son bac et doit réviser chez elle tout l'été.",
+        "Lundi, elle part deux mois en vacances à Lyon chez sa sœur.",
+        "Comme elle n'a pas d'argent, elle ne prend pas de vacances tout de suite : elle donne des cours de musique dès lundi et ira voir sa sœur à Lyon en septembre.",
+        "Elle part en voyage au Maroc lundi et commencera à donner des cours de tennis en septembre."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q04",
+      "type": "listening",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "课外对话盲听 · 出行安排、时间定位与约定再聚 (dans trois jours / en Corse)",
+      "prompt": "Écoutez le dialogue. Pourquoi Julie ne peut-elle pas dîner avec Lucas vendredi soir et quand pourront-ils se voir ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q04.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Julie, on dîne ensemble vendredi soir ?"
+        ],
+        [
+          "F",
+          "Désolée, Lucas, ce n'est pas possible. Je pars en Corse dans trois jours pour deux semaines."
+        ],
+        [
+          "M",
+          "En Corse ? Pourquoi ? Tu pars en vacances ?"
+        ],
+        [
+          "F",
+          "Non, je vais travailler avec mon frère : il ouvre une petite crêperie là-bas. Mais on pourra se voir après, le douze octobre ! Je te rappellerai bientôt."
+        ]
+      ],
+      "transcript": "👨 – Julie, on dîne ensemble vendredi soir ?\n👩 – Désolée, Lucas, ce n'est pas possible. Je pars en Corse dans trois jours pour deux semaines.\n👨 – En Corse ? Pourquoi ? Tu pars en vacances ?\n👩 – Non, je vais travailler avec mon frère : il ouvre une petite crêperie là-bas. Mais on pourra se voir après, le douze octobre ! Je te rappellerai bientôt.",
+      "explanation": "Julie 拒绝周五晚餐是因为三天后（dans trois jours）要去科西嘉岛（en Corse）待两周，不是去度假，而是去和在当地开薄饼店的兄弟一起工作（il ouvre une petite crêperie là-bas）；两人约在回来后的 10 月 12 日（le douze octobre）见面。",
+      "options": [
+        "Elle part en Corse dans trois jours pour travailler deux semaines dans la crêperie de son frère ; ils pourront se voir le 12 octobre.",
+        "Elle part deux semaines en vacances au Maroc avec son frère vendredi ; ils se rappelleront le 12 septembre.",
+        "Elle habite déjà en Corse depuis trois semaines et ne rentrera à Paris que le 10 décembre.",
+        "Elle donne des cours de tennis au club vendredi soir et propose donc de dîner samedi soir."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q05",
+      "type": "listening",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "课外对话盲听 · 公寓改造条件与预算推迟 (si + 现在时 / quand + 将来时)",
+      "prompt": "Écoutez le dialogue. Quelle est l'opinion d'Emma sur les travaux dans cet appartement ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q05.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Alors, Emma, qu'est-ce que tu penses de cet appartement ?"
+        ],
+        [
+          "F",
+          "J'aime bien ! Le salon est très clair. Et si on supprime le mur entre le salon et la salle à manger, ça fera une grande pièce pour mettre tous nos meubles."
+        ],
+        [
+          "M",
+          "C'est une bonne idée ! Et pour la cuisine, on la change tout de suite ?"
+        ],
+        [
+          "F",
+          "Écoute, non, ça fait beaucoup de dépenses ! Quand nous aurons un peu plus d'argent, nous changerons la cuisine."
+        ]
+      ],
+      "transcript": "👨 – Alors, Emma, qu'est-ce que tu penses de cet appartement ?\n👩 – J'aime bien ! Le salon est très clair. Et si on supprime le mur entre le salon et la salle à manger, ça fera une grande pièce pour mettre tous nos meubles.\n👨 – C'est une bonne idée ! Et pour la cuisine, on la change tout de suite ?\n👩 – Écoute, non, ça fait beaucoup de dépenses ! Quand nous aurons un peu plus d'argent, nous changerons la cuisine.",
+      "explanation": "Emma 觉得客厅很亮堂，如果拆掉客厅和餐厅之间的墙（si on supprime le mur...），就能合成一间大房间放所有家具；但对于厨房，她用 Écoute, non 引出反对意见，因为立刻翻新开销太大，要等以后钱多一点时再换（Quand nous aurons un peu plus d'argent, nous changerons la cuisine.）。",
+      "options": [
+        "Elle trouve l'appartement trop sombre et veut supprimer tout de suite le mur entre la cuisine et la salle de bains.",
+        "Elle veut changer toute la cuisine immédiatement, puis acheter de nouveaux meubles.",
+        "Elle propose de supprimer le mur entre le salon et la salle à manger pour mettre leurs meubles, mais veut attendre d'avoir plus d'argent pour changer la cuisine.",
+        "Elle décide de ne pas acheter l'appartement parce qu'on ne peut pas changer la couleur des chambres."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q06",
+      "type": "listening",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "课外对话盲听 · 面包店消费习惯与数字对比 (60 kg vs 25 kg)",
+      "prompt": "Écoutez le dialogue. Quelle information sur la consommation de pain de Chloé et d'Antoine est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q06.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Chloé, tu as lu ce document sur la boulangerie en France ? Tu manges du pain tous les jours ?"
+        ],
+        [
+          "F",
+          "Oui, Antoine ! Dans ma famille, nous achetons deux baguettes tous les matins à la boulangerie : nous mangeons soixante kilos de pain par personne et par an en moyenne."
+        ],
+        [
+          "M",
+          "Soixante kilos ? Moi, j'en mange beaucoup moins : seulement vingt-cinq kilos par an !"
+        ],
+        [
+          "F",
+          "Vraiment ? Mais le goût du pain frais le matin est vraiment fantastique !"
+        ]
+      ],
+      "transcript": "👨 – Chloé, tu as lu ce document sur la boulangerie en France ? Tu manges du pain tous les jours ?\n👩 – Oui, Antoine ! Dans ma famille, nous achetons deux baguettes tous les matins à la boulangerie : nous mangeons soixante kilos de pain par personne et par an en moyenne.\n👨 – Soixante kilos ? Moi, j'en mange beaucoup moins : seulement vingt-cinq kilos par an !\n👩 – Vraiment ? Mais le goût du pain frais le matin est vraiment fantastique !",
+      "explanation": "Chloé 一家每天早上在面包店买两根法棍，每人每年平均吃 60 公斤面包（soixante kilos... en moyenne）；而 Antoine 吃得少得多，每年只吃 25 公斤（vingt-cinq kilos）。",
+      "options": [
+        "La famille de Chloé mange en moyenne 25 kilos de pain par personne et par an, et Antoine en mange 60 kilos.",
+        "Chloé mange du pain tous les jours, sa famille achète deux baguettes chaque matin et consomme 60 kilos par personne et par an ; Antoine n'en mange que 25 kilos par an.",
+        "La famille de Chloé va à la boulangerie seulement une fois par semaine et trouve le pain ordinaire.",
+        "Antoine et Chloé mangent la même quantité de pain, environ 58 kilos par personne et par an."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "课外对话听写 · 听辨不规则动词 venir 的简单将来时 (viendra)",
+      "prompt": "– Tu crois que ton frère pourra aller au théâtre avec nous demain soir ? – Oui, j'en suis sûr : il ___ avec nous après son travail. – Parfait ! On se retrouve devant le théâtre à vingt heures.",
+      "prompt_zh": "听对话，填入男声回答中动词 venir（来）配合 il 的简单将来时变位",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q07.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Tu crois que ton frère pourra aller au théâtre avec nous demain soir ?"
+        ],
+        [
+          "M",
+          "Oui, j'en suis sûr : il viendra avec nous après son travail."
+        ],
+        [
+          "F",
+          "Parfait ! On se retrouve devant le théâtre à vingt heures."
+        ]
+      ],
+      "transcript": "👩 – Tu crois que ton frère pourra aller au théâtre avec nous demain soir ?\n👨 – Oui, j'en suis sûr : il viendra avec nous après son travail.\n👩 – Parfait ! On se retrouve devant le théâtre à vingt heures.",
+      "explanation": "男声回答 “Oui, j'en suis sûr : il viendra avec nous après son travail.”。听到 [il vjɛ̃dʁa]，即 venir 的不规则简单将来时第三人称单数 viendra（词干 viendr- 加 -a）。",
+      "placeholder": "输入听到的动词变位",
+      "acceptable_answers": [
+        "viendra",
+        "Viendra"
+      ],
+      "answer": "viendra"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "课外对话听写 · 听辨第 34 课核心词汇 boulot（词末 t 静音）",
+      "prompt": "– Alors, Camille, tu pars en vacances en juillet ? – Non, pas tout de suite ! J'ai trouvé un bon ___ dans un hôtel à Nice. – Félicitations ! Tu commences à travailler la semaine prochaine ?",
+      "prompt_zh": "听对话，填入女声回答中第 34 课表示“（口语）工作，活儿”的阳性名词（注意词末静音字母 t）",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q08.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Alors, Camille, tu pars en vacances en juillet ?"
+        ],
+        [
+          "F",
+          "Non, pas tout de suite ! J'ai trouvé un bon boulot dans un hôtel à Nice."
+        ],
+        [
+          "M",
+          "Félicitations ! Tu commences à travailler la semaine prochaine ?"
+        ]
+      ],
+      "transcript": "👨 – Alors, Camille, tu pars en vacances en juillet ?\n👩 – Non, pas tout de suite ! J'ai trouvé un bon boulot dans un hôtel à Nice.\n👨 – Félicitations ! Tu commences à travailler la semaine prochaine ?",
+      "explanation": "女声说 “J'ai trouvé un bon boulot dans un hôtel à Nice.” [bulo]。第 34 课高频口语词 boulot（n.m. 工作，活儿）词末的 t 不发音，ou 发圆唇音 [u]，词尾 ot 发 [o]。",
+      "placeholder": "输入听到的法语名词",
+      "acceptable_answers": [
+        "boulot",
+        "Boulot"
+      ],
+      "answer": "boulot"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "课外对话听写 · 听辨第 35 课不规则复数名词 travaux（[tʁavo]）",
+      "prompt": "– Alors, Julien, tu as acheté cette vieille maison près du lac ? – Oui, mais avant d'habiter là-bas, il faudra faire beaucoup de ___ dans les chambres et dans la cuisine. – Je comprends ! Si tu veux changer la peinture, appelle-moi !",
+      "prompt_zh": "听对话，填入男声回答中第 35 课表示“工程/翻修”的复数名词（注意 -aux 拼写）",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q09.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Alors, Julien, tu as acheté cette vieille maison près du lac ?"
+        ],
+        [
+          "M",
+          "Oui, mais avant d'habiter là-bas, il faudra faire beaucoup de travaux dans les chambres et dans la cuisine."
+        ],
+        [
+          "F",
+          "Je comprends ! Si tu veux changer la peinture, appelle-moi !"
+        ]
+      ],
+      "transcript": "👩 – Alors, Julien, tu as acheté cette vieille maison près du lac ?\n👨 – Oui, mais avant d'habiter là-bas, il faudra faire beaucoup de travaux dans les chambres et dans la cuisine.\n👩 – Je comprends ! Si tu veux changer la peinture, appelle-moi !",
+      "explanation": "男声回答 “...il faudra faire beaucoup de travaux dans les chambres et dans la cuisine.” [tʁavo]。travail 的不规则复数形式为 travaux（词尾 -aux 读 [o]，x 不发音），固定短语 faire des travaux 意为“装修，翻修”，在 beaucoup de 后省去冠词写作 beaucoup de travaux。",
+      "placeholder": "输入听到的法语复数名词",
+      "acceptable_answers": [
+        "travaux",
+        "Travaux"
+      ],
+      "answer": "travaux"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "课外对话听写 · 听辨第 36 课双副代词 y en 语序",
+      "prompt": "– Camille, il y a encore du pain frais dans la cuisine ? – Non, désolée ! Je viens de regarder sur la table, et il n'___ a plus. – Pas de problème, je vais acheter deux baguettes à la boulangerie tout de suite.",
+      "prompt_zh": "听对话，填入女声回答中同时替代“dans la cuisine / sur la table”与“de pain”的两个副代词（2 个词，注意语序 y 在前、en 在后）",
+      "audio": {
+        "source": "drill",
+        "file": "D36_Q10.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Camille, il y a encore du pain frais dans la cuisine ?"
+        ],
+        [
+          "F",
+          "Non, désolée ! Je viens de regarder sur la table, et il n'y en a plus."
+        ],
+        [
+          "M",
+          "Pas de problème, je vais acheter deux baguettes à la boulangerie tout de suite."
+        ]
+      ],
+      "transcript": "👨 – Camille, il y a encore du pain frais dans la cuisine ?\n👩 – Non, désolée ! Je viens de regarder sur la table, et il n'y en a plus.\n👨 – Pas de problème, je vais acheter deux baguettes à la boulangerie tout de suite.",
+      "explanation": "女声说 “...et il n'y en a plus.” [il njɑ̃n‿a ply]。y 代替地点，en 代替 de pain；同时使用时永远是 y 在前、en 在后，en 与元音开头的 a 之间强制联诵 [n]，plus 词末 s 不发音读 [ply]。",
+      "placeholder": "输入 2 个法语副代词",
+      "acceptable_answers": [
+        "y en",
+        "Y en"
+      ],
+      "answer": "y en"
+    }
+  ]
+}

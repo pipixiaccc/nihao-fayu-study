@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L24",
+  "lesson_code": "Leçon 24",
+  "title_fr": "Le candidat idéal...",
+  "title_zh": "理想的应聘者",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.124《Comment réussir un entretien ?》与 P.126《Découvrez 1》文体、作者、受众及面试两阶段建议",
+      "prompt": "À propos du guide « Comment réussir un entretien ? », quelle affirmation est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "C'est un manuel d'évaluation écrit par une entreprise privée pour les recruteurs ; il conseille de s'habiller de façon décontractée avant l'entretien et de raconter sa vie privée pendant l'entretien.",
+        "Ce sont des conseils de l'ANPE pour les candidats : avant l'entretien, se renseigner sur l'entreprise, bien dormir, soigner sa présentation et arriver à l'heure ; pendant l'entretien, rester calme et souriant, regarder son interlocuteur dans les yeux, écouter attentivement, répondre par des phrases courtes, ne pas raconter sa vie, parler correctement et poser des questions.",
+        "Ce texte a été rédigé par Pôle emploi en 1973 pour former les directeurs ; bien dormir et soigner sa présentation sont des conseils pour « pendant l'entretien », tandis que sourire concerne « avant l'entretien ».",
+        "C'est un guide de l'ANPE destiné aux personnes qui partent à la retraite ; il conseille aux candidats de ne jamais poser de questions sur le travail, les horaires ou l'entreprise."
+      ],
+      "answer": 1,
+      "explanation": "逐项核对 P.124 课文与 P.126《Découvrez 1》：1）文体、作者与对象：这是 `ANPE`（法国全国就业办事处，Agence nationale pour l'emploi [aʒɑ̃s nasjɔnal puʁ lɑ̃plwa]）为求职者（`les candidats`）编写的面试指南（`des conseils pour réussir un entretien`）；2）**面试前（Avant l'entretien）**4 条：调研企业信息（`Recherchez des informations sur l'entreprise.`）、睡个好觉（`Passez une bonne nuit.`）、注意整体仪表（`Faites attention à votre présentation générale : les vêtements, les cheveux...`）、准时到场（`Arrivez à l'heure.`）；3）**面试中（Pendant l'entretien）**6 条：保持冷静微笑（`Restez calme et souriant(e).`）、注视对方（`Regardez dans les yeux la personne en face de vous.`）、认真倾听并简洁回答（`Écoutez avec attention et répondez avec des phrases courtes.`）、不谈个人生活或问题（`Ne racontez pas votre vie ou vos problèmes.`）、谈吐得体且不用随意词汇（`Parlez correctement : n'utilisez pas de mots familiers.`）、主动提问（`Posez, vous aussi, des questions : sur le travail, les horaires, l'entreprise`）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · P.125 Notes 1–2（rechercher 直接及物用法与 faire attention à 接名词或否定不定式结构）",
+      "prompt": "Quelle règle sur l'emploi de « rechercher » et « faire attention à » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Rechercher » se construit avec « à » (*rechercher à l'origine de l'homme) ; « faire attention à » ne peut jamais être suivi d'un verbe à l'infinitif.",
+        "« Rechercher » est transitif direct ; on dit *Fais attention de Paul et, à la négation, *Je fais toujours attention à ne déranger pas les autres.",
+        "« Rechercher » est transitif direct (« rechercher l'origine de l'homme ») ; « faire attention à » peut être suivi d'un nom (« Fais attention à Paul, c'est un type dangereux. ») ou d'un infinitif négatif (« Je fais toujours attention à ne pas déranger les autres. »).",
+        "« Rechercher » se construit avec « de » (*rechercher de l'origine de l'homme) ; à l'impératif « tu », on écrit *Faits attention à Paul."
+      ],
+      "answer": 2,
+      "explanation": "全面核对 P.125 Notes 1–2：1）**Note 1 `rechercher`** [ʁəʃɛʁʃe]：直接及物动词（v.t.），意为“追查，研究，探索”，后**直接接宾语**，不加 `à` 或 `de`（如 `rechercher l'origine de l'homme`、`rechercher les causes d'un événement historique`；注意 `d'un‿événement` 须联诵 `[n]`，`historique` [istɔʁik] 词首为哑音 `h`）；2）**Note 2 `faire attention à...`** [fɛʁ atɑ̃sjɔ̃ a]：介词固定用 `à`（不可换作 `de`），后可接名词/人（`Fais attention à Paul, c'est un type dangereux.` [dɑ̃ʒʁø]，动词 `faire` 对 `tu` 的命令式为 `Fais` [fɛ]），也可接动词不定式；当不定式为否定时，`ne pas` 必须作为一个整体置于**不定式前面**（`Je fais toujours attention à ne pas déranger les autres.` [a nə pa deʁɑ̃ʒe lez‿otʁ]，绝不可拆成 `*ne déranger pas`）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "knowledge_point": "词汇与词法 · 词汇表名词 œil 的不规则复数拼写及连读联诵（Vocabulaire）",
+      "prompt": "Pendant l'entretien, regardez dans les ___ la personne en face de vous. (œil, au pluriel)",
+      "prompt_zh": "",
+      "placeholder": "例如：cheveux",
+      "acceptable_answers": [
+        "yeux"
+      ],
+      "answer": "yeux",
+      "explanation": "本句源自 P.124 课文原句：`Regardez dans les yeux la personne en face de vous.` [ʁəɡaʁde dɑ̃ lez‿jø la pɛʁsɔn ɑ̃ fas də vu]。P.125 词汇表专门标注：`œil [œj] (pl. yeux [jø]) n.m. 眼睛`。核心要点：1）`œil` 为阳性名词且带连字 `œ`，复数为不规则变化 **`yeux`**（绝不加 `-s`，常规“眼睛”复数也绝不写作 `*œils`）；2）`yeux` 读作 `[jø]`（注意与“游戏” `jeu [ʒø]` 区分）；3）`yeux` 虽以半元音 `[j]` 开头，在复数限定词后仍**必须强制联诵 `[z]`**，读作 `les‿yeux [lez‿jø]`（同理 `des‿yeux [dez‿jø]`）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "注释 · P.125 Note 3（répondre à 间接及物搭配与“avec + 名词”方式状语冠词规则）",
+      "prompt": "Quelle règle sur « répondre » et la construction « avec + nom » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Répondre » se construit avec « à » (« répondre à une question / à une lettre ») ; après « avec », un nom indénombrable n'a pas d'article (« écouter avec attention », « répondre avec patience »), tandis qu'un nom dénombrable a un déterminant (« répondre avec des phrases courtes / ses propres mots »).",
+        "« Répondre » est transitif direct (*répondre une question) ; après « avec », on met un article défini devant un nom indénombrable (*écouter avec l'attention) et aucun article devant un nom dénombrable (*répondre avec phrase courte).",
+        "« Répondre » se construit avec « de » (*répondre d'une question) ; on écrit *répondre avec phrases courtes et *répondre avec propres mots.",
+        "Dans « respirer avec peine », « peine » est un nom dénombrable ; on dit *répondre à ses propres mots et *répondre avec une patience."
+      ],
+      "answer": 0,
+      "explanation": "全面掌握 P.125 Note 3 两大核心考点：1）**`répondre à`** [ʁepɔ̃dʁ a]：表示“回答，答复”时用作间接及物动词（`v.t.ind.`），由介词 **`à`** 引出回答对象（`répondre à une question` [yn kɛstjɔ̃] 回答问题、`répondre à une lettre` [yn lɛtʁ] 回信，绝不可省略 `à` 或误换 `de`）；2）**“avec + 名词”作方式状语的冠词铁律**：① 接**不可数名词**时**不带任何冠词**（`écouter avec attention` [avɛk atɑ̃sjɔ̃] 认真地听、`répondre avec patience` [pasjɑ̃s] 耐心地回答、`respirer avec peine` [pɛn] 艰难地呼吸）；② 接**可数名词**时**必须带有冠词或主有形容词等限定成分**（`répondre avec des phrases courtes` 用简短的语句回答、`répondre avec ses propres mots` [se pʁɔpʁ mo] 用自己的话回答）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法整合 · 命令式（肯定与否定）、tu 命令式词尾规则及否定句冠词降级（ne... pas de）",
+      "prompt": "Dans quelle série toutes les phrases à l'impératif (affirmatif et négatif) sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Recherchez des informations sur l'entreprise. / N'utilisez pas des mots familiers. / Ne racontez pas votre vie ou vos problèmes. / Parles correctement à ton collègue !",
+        "Recherchez des informations sur l'entreprise. / Ne utilisez pas de mots familiers. / Ne fumez pas pendant de l'entretien. / Vend tes vieux vêtements avant le voyage !",
+        "Passez une bonne nuit. / Ne racontez votre vie pas. / N'utilisez pas de mots familiers. / Parle correctement ! / Tu ne fumes pas pendant l'entretien ! (impératif)",
+        "Arrivez à l'heure. / Ne racontez pas votre vie ou vos problèmes. / N'utilisez pas de mots familiers. / Ne fumez pas pendant l'entretien. / Parle correctement ! / Vends tes vieux vêtements !"
+      ],
+      "answer": 3,
+      "explanation": "全面梳理本课落地的命令式与否定句四大铁律：1）**否定句不定冠词降级（`des` → `de`）**：肯定句 `Utilisez des mots...` 变为否定命令式时，`des` 必须降级为介词 **`de`**，即 `N'utilisez pas de mots familiers.` [nytilize pa də mo familje]（绝不可保留 `*des mots familiers`）；2）**否定命令式结构与省音**：`ne ... pas` 分列变位动词前后两侧，遇元音须省音为 `n'`（`N'utilisez pas...`、`Ne racontez pas...`、`Ne fumez pas...`），且命令式**绝不带主语代词**（排除 `*Tu ne fumes pas`），`pas` 也不可退到宾语后；3）**`tu` 命令式词尾核心对比**：以 `-er` 结尾的第一组动词在 `tu` 命令式中**必须去掉词尾 `-s`**（`Parle correctement !` [paʁl]，不可写成 `*Parles`），而 `-re` 动词则**保留词尾 `-s`**（`Vends tes vieux vêtements !` [vɑ̃]，不可丢掉 `-s` 写成 `*Vend`）；4）**介词 `pendant`**：直接接名词短语（`pendant l'entretien`，不加 `de`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法与动词变位 · 动词 faire 的 vous 命令式不规则词形（Faites attention à）",
+      "prompt": "Pour réussir votre entretien, ___ attention à votre présentation générale ! (faire à l'impératif, « vous »)",
+      "prompt_zh": "",
+      "placeholder": "例如：restez",
+      "acceptable_answers": [
+        "faites"
+      ],
+      "answer": "faites",
+      "explanation": "动词 `faire` [fɛʁ]（做）在第二人称复数（`vous`）直陈式现在时及命令式中属于三大特殊 `-tes` 变位之一（与 `vous êtes`、`vous dites` 并列），必须写作 **`faites`** [fɛt]（切勿按常规 `-ez` 类推误写 `*faisez`，也不可写成单数 `*fais` 或第三人称 `*fait`）。发音提醒：`faites‿attention` 必须联诵读出 `[t]` 音，即 `[fɛt‿atɑ̃sjɔ̃]`。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "动词变位 · 本课核心动词 réussir（第二组规则 -ir）与 vendre（第三组 -re）直陈式现在时全变位",
+      "prompt": "Dans quelle série les verbes « réussir » et « vendre » au présent sont-ils tous correctement conjugués ?",
+      "prompt_zh": "",
+      "options": [
+        "Je réussis cet entretien, nous réussons bien et ils réussient toujours. / Je vends des livres, il vendt du matériel informatique, nous vendons des ordinateurs et elles vendent des fleurs.",
+        "Je réussis cet entretien, il réussit ce travail, nous réussissons bien et ils réussissent ensemble. / Je vends des vêtements, il vend du matériel informatique, nous vendons des ordinateurs et elles vendent des fleurs.",
+        "Tu réussis toujours, vous réussitez cet entretien et elles réussissent ensemble. / Tu vends des téléphones, il vends du matériel informatique, vous vendez des voitures et elles vendes des livres.",
+        "Je réussit cet entretien, nous réussissons bien et elles réussit toujours. / Je vend des vêtements, nous vennons des ordinateurs, vous vendez des téléphones et ils vendent des fleurs."
+      ],
+      "answer": 1,
+      "explanation": "精准对比本课两类关键动词现在时变位：1）**第二组规则 `-ir` 动词 `réussir`** [ʁeysiʁ]（变位同 `finir / choisir`）：单数词尾 `-is, -is, -it`（`je réussis, tu réussis, il/elle réussit [ʁeysi]`），复数词干须加双写 **`-ss-`**（`nous réussissons [ʁeysisɔ̃], vous réussissez [ʁeysise], ils/elles réussissent [ʁeysis]`），切勿与第三组 `-ir` 动词混淆而漏写 `-ss-`；2）**第三组 `-dre` 动词 `vendre`** [vɑ̃dʁ]（变位同 `détendre / répondre`）：单数词尾 **`-ds, -ds, -d`**（`je vends, tu vends, il/elle vend [vɑ̃]`，特别注意第三人称单数词尾只有 `d`、不加 `-t`，且词末 `d/ds` 均不发音）；复数保留词干 `d`（`nous vendons [vɑ̃dɔ̃], vous vendez [vɑ̃de], ils/elles vendent [vɑ̃d]`，第三人称复数须清晰发出 `[d]` 音，这是听力区分 `il vend` 与 `ils vendent` 的关键标志）。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "交际与介词整合 · P.126《Communiquez 4–5》及时间/方位/提问介词与冠词缩合",
+      "prompt": "Dans le contexte professionnel, quelle série de phrases est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Avant l'entretien, arrivez à l'heure. / Pendant l'entretien, regardez la personne en face de vous et posez des questions sur le travail, les horaires et l'entreprise. / Est-ce qu'on peut dire tu au directeur ou à la directrice ? / Est-ce qu'il faut arriver exactement à l'heure ?",
+        "Avant de l'entretien, arrivez en l'heure. / Pendant de l'entretien, regardez la personne en face vous et demandez des questions sur le travail, les horaires et l'entreprise. / Est-ce qu'il faut d'arriver exactement à l'heure ?",
+        "Avant l'entretien, arrivez à heure. / Pendant l'entretien, posez des questions à les horaires et à l'entreprise. / Est-ce qu'on peut dire tu à le directeur ou au directrice ? / Est-ce qu'il faut partir exactement en l'heure ?",
+        "Avant l'entretien, arrivez à l'heure. / Pendant l'entretien, posez des questions sur travail. / Il ne faut pas fumer ici. (sens : il n'est pas nécessaire de fumer)"
+      ],
+      "answer": 0,
+      "explanation": "逐条排查本课与第 6 单元核心交际搭配：1）**时间介词 `avant` / `pendant`**：直接接名词短语（`avant l'entretien`、`pendant l'entretien`，不可在名词前多加 `de`）；2）**准时表达**：固定说 `arriver / partir (exactement) à l'heure` [a lœʁ]（不可省略定冠词 `l'`，也不可换作 `*en l'heure`）；3）**`en face de`**：“在……对面”固定带 `de`，后接重读代词 `vous`（`en face de vous` [ɑ̃ fas də vu]）；4）**提问搭配**：表达“提问题”固定用 **`poser des questions`** [poze de kɛstjɔ̃]（绝不可受英语影响误作 `*demander des questions`），问题主题用介词 **`sur`**（`sur le travail, les horaires, l'entreprise`）；5）**称谓与缩合冠词**：`dire tu au directeur ou à la directrice`（`à + le` 须缩合为 `au` [o]，阴性 `directrice` [diʁɛktʁis] 用 `à la`）；6）`il faut` 后直接接动词原形（不加 `de`），且 `Il ne faut pas fumer` 意为“**禁止**吸烟”，并非“不必”。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "动词变位 · 第三组 -dre 动词 répondre 第三人称单数现在时词形（il/elle répond）",
+      "prompt": "Ce candidat ___ correctement à toutes les questions de l'entreprise. (répondre au présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：vend",
+      "acceptable_answers": [
+        "répond"
+      ],
+      "answer": "répond",
+      "explanation": "动词 `répondre` [ʁepɔ̃dʁ] 与 `vendre` 同属以 `-dre` 结尾的第三组规则动词，其直陈式现在时变位为：`je réponds [ʁepɔ̃], tu réponds [ʁepɔ̃], il/elle répond [ʁepɔ̃], nous répondons [ʁepɔ̃dɔ̃], vous répondez [ʁepɔ̃de], ils/elles répondent [ʁepɔ̃d]`。关键拼写铁律：主语 `Ce candidat` 为第三人称单数（`il`），词尾**直接停在 `-d`**，既不保留 `-s`，也**绝对不加 `-t`**（切勿误写 `*réponds`、`*répondt` 或 `*réponde`）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "初识 3 与交际 5 · 小指南标题构式、rester 配合与助动词、Passer une bonne nuit 及语体意识（mots familiers）",
+      "prompt": "Quelle affirmation sur les titres de guides, l'expression « passer une bonne nuit », le verbe « rester » et les mots familiers est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Un titre de guide s'écrit avec « de » (*Comment de réussir une fête ?) ; « rester » se conjugue avec « avoir » au passé composé (*Elle a resté calme et souriant.).",
+        "« Passez une bonne nuit. » sert ici à dire au revoir à la fin de l'entretien ; « Posez, vous aussi, des questions » signifie que seul le recruteur pose des questions ; « type », « ouais » et « ben » appartiennent au registre soutenu.",
+        "Un titre de guide se forme avec l'indicatif (*Comment réussissez un voyage ?) ; « rester » n'utilise jamais « être » ; utiliser « type », « ouais » et « ben » est recommandé lors d'un entretien en France.",
+        "Un titre de guide utilise « Comment + infinitif » (« Comment réussir une fête avec des amis / un voyage à l'étranger ») ; « Passez une bonne nuit. » signifie bien dormir avant l'entretien ; « rester » se conjugue avec « être » et l'adjectif s'accorde (« Elle est restée calme et souriante. ») ; « type », « ouais » et « ben » sont des mots familiers à éviter."
+      ],
+      "answer": 3,
+      "explanation": "全面整合本课实战交际四大细节：1）**指南标题构式（Communiquez 5）**：询问“如何做某事”作标题时直接用 `Comment + 动词不定式`（如 `Comment réussir une fête avec des amis ?` / `Comment réussir un voyage à l'étranger ?` [vwajaʒ a letʁɑ̃ʒe]，不加 `de`）；2）**`Passez une bonne nuit.`** [pase yn bɔn nɥi]：此处用动词 `passer` 表示“（前一晚）睡个好觉、休息好”；3）**`rester`** [ʁɛste]：表示“保持处于某种状态”时后接形容词，形容词须与主语性数一致（`Restez calme et souriant(e).`），且 `rester` 属于第 19 课所学的 **`être` 助动词家族**，复合过去时须作性数配合（`Elle est restée calme et souriante.` [ɛl ɛ ʁɛste kalm e suʁjɑ̃t]，不可用 `*a resté`）；4）**语体分辨（mots familiers）**：`type`（家伙）、`ouais`（嗯/对啊）、`ben`（唉/那个）及口语省略 `ne`（`J'ai pas de travail.`）均为日常通俗语，正式面试须用标准礼貌语体。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · P.125《Vocabulaire》名词阴阳性、特殊复数、形容词变化与核心 IPA 读音",
+      "prompt": "Quelle série d'informations sur le genre, le pluriel, le féminin et la prononciation des mots est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Personne » peut être masculin ou féminin (*un personne) ; « entreprise » est masculin (*un entreprise) ; le pluriel de « cheveu » est *cheveus ; « avec » se prononce *[avɛ].",
+        "« Exactement » se prononce *[ɛksaktəmɑ̃] ; « phrase » se prononce *[fʁas] ; le « t » final d'« avant » et de « pendant » se prononce ; le « ss » de « réussir » se prononce *[z].",
+        "« Personne » [pɛʁsɔn] est toujours féminin ; « entreprise » est féminin mais on dit « mon entreprise » ; le pluriel est « cheveux » [ʃəvø] ; « familier » [familje] devient « familière » [familjɛʁ] au féminin ; « exactement » [ɛɡzaktəmɑ̃], « phrase » [fʁaz] et « avec » [avɛk].",
+        "« Familier » se prononce *[famije] ; « présentation » se prononce *[pʁesɑ̃tasjɔ̃] ; il n'y a pas de liaison dans « peut-être » ; le féminin d'« idéal » s'écrit *idéalle."
+      ],
+      "answer": 2,
+      "explanation": "全面掌握本课 P.125《Vocabulaire》五大高频考点：1）**易错阴阳性与“元音开头阴性词”规则**：`personne`（人）**永远是阴性名词**（无论指男指女均作 `la personne` / `une personne`）；`entreprise`（企业）、`attention` [atɑ̃sjɔ̃]、`phrase` [fʁaz]、`présentation` [pʁezɑ̃tasjɔ̃]、`vie` [vi] 也均为阴性（`entreprise` 以元音开头，搭配“我的”借用阳性主有形容词 **`mon entreprise`** `[mɔ̃n‿ɑ̃tʁəpʁiz]`，但搭配不定冠词仍用 **`une entreprise`**）；2）**特殊复数与形容词变化**：`cheveu` → `cheveux` [ʃəvø]（`-eu` 变复数加 `-x`，`n.m.pl.`）；`familier` [familje]（注意 `-il-` 此处正常发 `[l]`，绝非 `famille [famij]` 的 `[j]`）变阴性 `familière` [familjɛʁ] 改写 `è` 并发出 `[ʁ]`；`idéal(e)` [ideal] 单写 `l` 且阴阳同音；`calme` [kalm] 阴阳同形；3）**词末辅音发音对比**：`avec` [avɛk] 词末 `c` **必须发音**，而 `avant` [avɑ̃]、`pendant` [pɑ̃dɑ̃]、`candidat` [kɑ̃dida]、`souriant` [suʁjɑ̃] 词末 `t` 均**不发音**；4）**`ex-` 与清浊 `s`**：`exactement` [ɛɡzaktəmɑ̃] 中 `ex-` 后接元音发浊音 **`[ɡz]`**；`phrase` [fʁaz]、`présentation` [pʁezɑ̃tasjɔ̃]、`entreprise` [ɑ̃tʁəpʁiz]、`poser` [poze]、`utiliser` [ytilize] 元音间单 `s` 均发浊音 **`[z]`**，而 `réussir` [ʁeysiʁ] 双写 `ss` 发清音 **`[s]`**；5）`peut-être` [pøtɛtʁ] 中 `t` 强制联诵。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "文化一瞥 · P.125 Note 4 与 P.126–127《Aperçu culturel · 法国劳动就业体系》核心制度与数据",
+      "prompt": "À propos du système de l'emploi en France, quelle affirmation est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le 19 décembre 2008, l'ANPE et les Assédic ont fusionné pour créer Pôle emploi ; le CDI n'indique pas de date de fin alors que le CDD en indique une ; le SMIC (au 1er juillet 2012, pour 35 h/semaine) était de 9,40 EUR brut/heure (1 425,67 EUR brut et 1 118,36 EUR net par mois) ; l'impôt sur le revenu est progressif ; l'assurance chômage est obligatoire et financée par les salariés, les employeurs et l'État.",
+        "Après la crise de 1973, l'ANPE et l'INSEE ont fusionné en Assédic ; le CDI est un contrat à durée déterminée et le CDD un contrat à durée indéterminée ; seuls les hauts revenus paient un impôt à taux fixe.",
+        "Au 1er juillet 2012, le SMIC était calculé sur 40 h/semaine et le salaire net (1 425,67 EUR) était supérieur au salaire brut (1 118,36 EUR) ; tout le monde paie le même taux d'impôt fixe.",
+        "Le 19 décembre 2008, Pôle emploi a été divisé en ANPE et Assédic ; l'assurance chômage est facultative et financée uniquement par l'État."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.125 Note 4 与 P.126–127《文化一瞥 · 法国劳动就业体系》五大知识点：1）**历史与机构改革**：二战后至 70 年代中期为充分就业（`le plein emploi`），1973 年石油危机后失业（`le chômage` [ʃomaʒ]）扩散与罢工（`la grève` [ɡʁɛv]）频发；**2008 年 12 月 19 日**起，`ANPE`（全国就业办事处）与 `Assédic`（工商就业协会）合并为 **`Pôle emploi`**；2）**两类劳动合同**：**CDI**（不定期劳动合同，`à durée indéterminée`）通常不标明终止期限，除非雇员自愿辞职或雇主依法辞退，雇佣关系始终有效；**CDD**（定期劳动合同，`à durée déterminée`）一般标明起止时间；3）**工资（`le salaire`）与 SMIC**：行政事业及医务人员工资由政府规定，国企职工由部际委员会协调，私企经劳资集体谈判确定；国家法定最低增长工资 **SMIC**（`salaire minimum interprofessionnel de croissance`）按每周 **35 小时**法定工时计算，INSEE 截至 2012-07-01 数据为时薪毛工资 **9.40 欧元**、月毛工资（`salaire brut` [bʁyt]）**1 425.67 欧元**、月净工资（`salaire net` [nɛt]）**1 118.36 欧元**；4）**个人所得税**：无论工资多少皆须缴纳，采取**高额累进制**（富者多交，贫者少交）；5）**失业保险**：强制性措施，由**个人、雇主和政府三方负担**。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 词汇表原声《court, courte》形容词阴阳性词形与词末辅音读音对比（Lecon 24 Vocabulaire.mp3）",
+      "prompt": "Écoutez l'audio. Quelle paire d'adjectifs (masculin / féminin) et quelle règle de prononciation correspondent à l'enregistrement ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 24 Vocabulaire.mp3",
+        "start": 19.95,
+        "end": 23.1
+      },
+      "transcript": "court, courte",
+      "options": [
+        "long / longue — Le « g » final se prononce au masculin (*[lɔ̃ɡ]), et le féminin s'écrit *longe avec le son [ʒ].",
+        "court / courte — Au masculin, le « t » final est muet ([kuʁ]) ; au féminin, le « -e » fait prononcer le [t] final ([kuʁt]).",
+        "court / courte — Au masculin, on prononce le [t] final (*[kuʁt]), mais au féminin il devient muet (*[kuʁ]).",
+        "court / courte — Le « t » final se prononce au masculin comme au féminin (*[kuʁt])."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “`court, courte`” `[kuʁ, kuʁt]`（短的）。核心词法与拼读规律：1）阳性单数 `court` [kuʁ] 词末辅音字母 `t` **不发音**（切勿误读为 *[kuʁt]）；2）变为阴性 `courte` [kuʁt] 时在词尾加 `-e`，使原先静音的字母 `t` **清晰发出 `[t]` 音**（如课文原句 `des phrases courtes` `[de fʁaz kuʁt]`，其中 `phrase` 为阴性名词，复数加 `-s` 读音不变，仍读 `[kuʁt]`）；3）对比同类高频规则：`candidat [kɑ̃dida] → candidate [kɑ̃didat]`、`souriant [suʁjɑ̃] → souriante [suʁjɑ̃t]` 均遵循“阳性末 `t` 静音、阴性发 `[t]`”。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解与辨音 · 课文原声“面试中”禁忌与得体表达细节解码（Lecon 24.mp3）",
+      "prompt": "Écoutez ces conseils pour un entretien d'embauche. Quelle proposition résume correctement le message et les points de langue ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 24.mp3",
+        "start": 47.5,
+        "end": 56.95
+      },
+      "transcript": "Ne racontez pas votre vie ou vos problèmes. Parlez correctement. N'utilisez pas de mots familiers.",
+      "options": [
+        "Il faut raconter sa vie personnelle et parler de façon familière ; à la forme négative, on garde *des mots familiers et le « t » de « mots » se prononce.",
+        "Il faut bien dormir et soigner sa coiffure ; « Parlez correctement » signifie faire des phrases longues, et « familiers » se prononce *[famijeʁ].",
+        "Il ne faut pas raconter sa vie ni ses problèmes, il faut parler correctement et éviter les mots familiers ; à la négation, « des » devient « de », le « s » d'« utiliser » se prononce [z], et les consonnes finales de « mots » et « familiers » sont muettes.",
+        "Il faut expliquer ses problèmes de famille ; dans « N'utilisez pas », le « s » se prononce [s] (*[nytilise]) et les consonnes finales de « mots » et « familiers » se prononcent."
+      ],
+      "answer": 2,
+      "explanation": "录音原文逐句解码：1）`Ne racontez pas votre vie ou vos problèmes.` [nə ʁakɔ̃te pa vɔtʁ vi u vo pʁɔblɛm]（不要讲述您的个人生活或私人问题）；2）`Parlez correctement.` [paʁle kɔʁɛktəmɑ̃]（谈吐得体/说话规范）；3）`N'utilisez pas de mots familiers.` [nytilize pa də mo familje]（不要使用过于随意的词语）。三大语音与语法要点：① 否定命令式 `n'... pas` 使原宾语中的 `des mots familiers` 降级为 **`de mots familiers`**；② `utiliser` 元音间单 `s` 发浊音 **`[z]`**（`[ytilize]`），与否定词省音 `n'` 连读为 `[nytilize]`；③ `mots` `[mo]` 词末 `ts` 不发音，`familiers` `[familje]` 词末 `rs` 不发音且 `-il-` 发 `[l]`。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.126《Découvrez 3 · Les erreurs》女应聘者面试真实录音错误全解码（082.mp3）",
+      "prompt": "Écoutez l'entretien d'embauche. Que fait réellement l'entreprise et quelles erreurs la candidate commet-elle ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "082.mp3",
+        "start": 10.4,
+        "end": 46.9
+      },
+      "transcript": "– Bien, alors, madame, que savez-vous de notre entreprise ? – Ben je... enfin, vous... vous vendez des téléphones, c'est ça ? – Ah non, pas exactement, non. Nous vendons du matériel informatique. – Ah ouais, ben ouais, ben c'est ça, ouais. – Et pourquoi voulez-vous travailler pour nous ? – J'ai pas de travail. Alors je cherche. – Qu'est-ce que vous avez fait avant ? – Secrétaire. – Et pourquoi avez-vous quitté votre dernier travail ? – C'est mon mari. Il est allé habiter avec une autre femme. Une femme de mon entreprise. Vous imaginez au travail ? Ben alors je suis partie. – Bien. Vous avez des questions, peut-être ? – Ben non. – Eh bien, merci.",
+      "options": [
+        "L'entreprise vend des téléphones ; la candidate était ingénieure informatique, a démissionné pour un meilleur salaire, mais elle parle très poliment et pose trop de questions sur les vacances.",
+        "L'entreprise vend du matériel informatique ; la candidate connaît bien l'entreprise et parle correctement, ses seules erreurs sont d'être arrivée en retard et mal habillée.",
+        "L'entreprise vend des téléphones et du matériel informatique ; ancienne secrétaire, la candidate s'exprime dans un langage très soutenu, refuse poliment de parler de sa vie privée et demande les horaires.",
+        "L'entreprise vend du matériel informatique, mais la candidate pense qu'elle vend des téléphones ; elle utilise des mots familiers (« ouais », « ben ») en supprimant « ne », raconte ses problèmes de couple et répond « Ben non » quand on lui propose de poser des questions."
+      ],
+      "answer": 3,
+      "explanation": "录音逐轮核对 P.126《Découvrez 3》核心考点（对比 P.124 指南，女应聘者共违反了以下可由录音证实的准则）：1）**未在面试前调研企业（违反 Recherchez des informations sur l'entreprise.）**：面试官问 `Que savez-vous de notre entreprise ?`，她迟疑后误猜 `vous vendez des téléphones, c'est ça ?`，被纠正公司实际销售计算机硬件设备（`Nous vendons du matériel informatique.` [dy mateʁjɛl‿ɛ̃fɔʁmatik]）；2）**谈吐随意、使用大量通俗俚词（违反 Parlez correctement : n'utilisez pas de mots familiers.）**：反复出现 `ben`、`Ah ouais, ben ouais, ben c'est ça, ouais.`、`Ben non.`，并在口语中省去否定副词 `ne` 说 `J'ai pas de travail.`；3）**讲述私生活与个人烦恼（违反 Ne racontez pas votre vie ou vos problèmes.）**：被问及为何离开上一份秘书工作（`Secrétaire.`）时，详细讲出丈夫与同企业另一名女性同居的私人变故（`C'est mon mari. Il est allé habiter avec une autre femme. Une femme de mon entreprise... Ben alors je suis partie.`）；4）**未主动提问（违反 Posez, vous aussi, des questions...）**：被问 `Vous avez des questions, peut-être ?` 时直接回绝 `Ben non.`。注意：是否迟到、衣着和睡眠状况无法从纯音频中得知，不可臆测。"
+    }
+  ]
+}

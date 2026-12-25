@@ -1,0 +1,314 @@
+{
+  "id": "D34_u9_grammaire_fill",
+  "order": 34,
+  "category": "grammar",
+  "unit": "Unité 9",
+  "title": "易混语法纯填空营 · 间接疑问 / 否定省略 / changer / si vs quand / y en 与 connaître vs savoir",
+  "subtitle": "直击 Unité 9 高频失分点 · 告别倒装错序、cours du、changer de 加冠词与 en y 颠倒",
+  "description": "专攻 Unité 9（L33–L36）核心语法与注释难点：间接疑问句不倒装、certain/sûr 用副代词 en 替代、天气部分冠词与方位介词、电话表达 c'est 与 COI lui、否定句 de 替代、commencer à vs essayer de、cours de 无冠词、时间表达 dans/en/prochaine、介词 à 表用途（boîte aux lettres）、changer + 定冠词 vs changer de、si 不省音规则、双副代词 y en 语序、中性代词 le、肯定命令式 + en 以及 connaître vs savoir 辨析。",
+  "lesson_ids": [
+    "L33",
+    "L34",
+    "L35",
+    "L36"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "L33 注释 1 · 间接疑问句语序（疑问词后主谓不倒装）",
+      "prompt": "Je veux savoir quel temps ___ demain en Bretagne.",
+      "prompt_zh": "请填入间接疑问句中“天气将会（怎样）”的“主语 + 动词 faire 简单将来时”（2 个词，注意主谓不倒装）",
+      "placeholder": "例如：il ...",
+      "acceptable_answers": [
+        "il fera"
+      ],
+      "answer": "il fera",
+      "speak_text": "Je veux savoir quel temps il fera demain en Bretagne.",
+      "explanation": "根据 Leçon 33 注释 1：直接疑问句提问天气可用倒装 Quel temps fera-t-il demain ? [kɛl tɑ̃ fəʁatil dəmɛ̃]；但放到动词 savoir / demander 后面作宾语构成间接疑问句时，疑问词之后的主语和谓语**不倒装**，也不加 est-ce que，固定写作 quel temps il fera [kɛl tɑ̃ il fəʁa]。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "L33 注释 2 · 副代词 en 替代 être certain / sûr de/que... 补语",
+      "prompt": "– Tu crois que le soleil brillera dimanche ? – Mais oui, j'___ suis certain !",
+      "prompt_zh": "请填入代替上句所说内容（que le soleil brillera dimanche）的法语副代词（1 个词）",
+      "placeholder": "y / en / le",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "speak_text": "– Tu crois que le soleil brillera dimanche ? – Mais oui, j'en suis certain !",
+      "explanation": "根据 Leçon 33 注释 2：形容词 certain(e) / sûr(e) 后无论是接介词 de 引导的短语还是连词 que 引导的从句，在代词化时都统一用副代词 **en** 替代并置于变位动词前，构成 J'en suis certain [ʒɑ̃ sɥi sɛʁtɛ̃] 或 J'en suis sûr [ʒɑ̃ sɥi syʁ]（切勿误用 y 或 le）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "L33 语法 2 · 天气固定表达中的部分冠词 (du vent / du soleil)",
+      "prompt": "Attention : demain après-midi, il fera ___ vent à Brest, mais il y aura aussi un peu de soleil.",
+      "prompt_zh": "请填入天气固定表达“il fera ... vent（要刮风）”中必须使用的部分冠词（1 个词）",
+      "placeholder": "du / de / le",
+      "acceptable_answers": [
+        "du"
+      ],
+      "answer": "du",
+      "speak_text": "Attention : demain après-midi, il fera du vent à Brest, mais il y aura aussi un peu de soleil.",
+      "explanation": "根据 Leçon 33 语法 2：用 faire 描述天气时，接形容词不加冠词（il fait beau / mauvais / chaud / froid）；但接表示自然现象的名词（vent, soleil）且为肯定句时，必须使用部分冠词 **du**，如 il fera du vent [il fəʁa dy vɑ̃]、il fait du soleil [il fɛ dy sɔlɛj]（不可省去冠词或误用定冠词 *le）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "L33 课文与语法 · 方位名词前介词缩合 (au sud / au nord / à l'est)",
+      "prompt": "Demain, vous aurez beaucoup de chance ___ sud de la France : il fera vingt-quatre degrés !",
+      "prompt_zh": "请填入表示“在（法国）南部”所需的介词缩合冠词（1 个词，à + le）",
+      "placeholder": "au / en / à",
+      "acceptable_answers": [
+        "au"
+      ],
+      "answer": "au",
+      "speak_text": "Demain, vous aurez beaucoup de chance au sud de la France : il fera vingt-quatre degrés !",
+      "explanation": "法语四大方位名词（nord, sud, est, ouest）均为阳性单数名词：辅音开头的 nord、sud 前用缩合冠词 **au**（au nord [o nɔʁ]、au sud [o syd]），以及中心地区 au centre [o sɑ̃tʁ]；元音开头的 est、ouest 前用 à l'（à l'est [a lɛst]、à l'ouest [a lwɛst]，注意 est 词末 st 发音，ouest 词末 st 发音）。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "L34 注释 1 · 电话询问通话 (parler à qn → 间接宾语代词 lui)",
+      "prompt": "– Allô, bonjour madame, c'est Lucas. Est-ce que Sophie est là ? Je peux ___ parler ?",
+      "prompt_zh": "请填入代替“à Sophie（跟苏菲说话）”的人称代词（1 个词，注意 parler à qn 的宾语类型）",
+      "placeholder": "la / lui / elle",
+      "acceptable_answers": [
+        "lui"
+      ],
+      "answer": "lui",
+      "speak_text": "– Allô, bonjour madame, c'est Lucas. Est-ce que Sophie est là ? Je peux lui parler ?",
+      "explanation": "根据 Leçon 34 注释 1：① 电话中向对方自报姓名固定用 c'est + 姓名（不用 *je suis）；② 因为动词搭配为 parler à qn（和某人说话），“苏菲”在句中充当间接宾语（COI），人称代词化时必须用间接宾语代词 **lui**，即 Je peux lui parler ? [ʒə pø lɥi paʁle]（绝对不能用直接宾语代词 *la）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "L34 注释 3 · 否定句直接宾语前不定/部分冠词被 de 替代",
+      "prompt": "Marc n'a pas d'argent aujourd'hui, donc il ne prend pas ___ vacances cet été.",
+      "prompt_zh": "请填入否定句直接宾语 vacances 前替代原不定冠词 des 的法语介词（1 个词）",
+      "placeholder": "des / de / les",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Marc n'a pas d'argent aujourd'hui, donc il ne prend pas de vacances cet été.",
+      "explanation": "根据 Leçon 34 注释 3：在 ne ... pas 构成的否定句中，当名词充当谓语动词（avoir / prendre / manger 等）的直接宾语时，肯定句中原有的不定冠词（un, une, des）和部分冠词（du, de la, de l'）必须被介词 **de**（在元音或哑音 h 开头词前省音为 **d'**）替代：prendre des vacances → ne pas prendre de vacances [pʁɑ̃dʁ də vakɑ̃s]、avoir de l'argent → ne pas avoir d'argent。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "L34 注释 4 · commencer à + 不定式（区分 essayer de）",
+      "prompt": "Julie a trouvé un petit boulot pour l'été : elle commence ___ travailler la semaine prochaine.",
+      "prompt_zh": "请填入固定搭配“commencer ... faire qch.（开始做某事）”所需的介词（1 个词，注意抑音符）",
+      "placeholder": "à / de / pour",
+      "acceptable_answers": [
+        "à"
+      ],
+      "answer": "à",
+      "speak_text": "Julie a trouvé un petit boulot pour l'été : elle commence à travailler la semaine prochaine.",
+      "explanation": "根据 Leçon 34 注释 4 与词汇表黄金对比：① **commencer à + 动词不定式**（开始、着手做某事）固定用介词 **à**（必须带抑音符 `，不可写作 *de 或动词 a），如 Je commence à travailler、La nuit commence à tomber；② **essayer de + 动词不定式**（力争做某事）则固定用介词 **de**（不可写作 *à）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "L34 注释 5 · cours de + 无冠词名词（网球课/法语课）",
+      "prompt": "En juillet, mon ami Paul va donner des cours ___ tennis près de la plage.",
+      "prompt_zh": "请填入“cours ... tennis（网球课）”中所需的介词（1 个词，注意后面名词不加冠词）",
+      "placeholder": "du / de / à",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "En juillet, mon ami Paul va donner des cours de tennis près de la plage.",
+      "explanation": "根据 Leçon 34 注释 5：表示“……课”时，“**cours de + 无冠词名词**”后面直接接学科或运动名称，绝对不能加定冠词或部分冠词，即 cours de tennis [kuʁ də tenis]、cours de français、cours de musique（千万不要受 faire du tennis 影响而误写为 *cours du tennis！）。给某人上课则用 donner des cours à + 人（如 aux étudiants）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "L34 学会说 · dans + 未来时间段（……之后）",
+      "prompt": "Mon frère ouvre une petite crêperie à Brest ___ deux mois.",
+      "prompt_zh": "请填入以说话当下为起点表示“两个月后（即将开张）”的法语介词（1 个词，切勿混用 en）",
+      "placeholder": "dans / en / pendant",
+      "acceptable_answers": [
+        "dans"
+      ],
+      "answer": "dans",
+      "speak_text": "Mon frère ouvre une petite crêperie à Brest dans deux mois.",
+      "explanation": "根据 Leçon 34《Savoir dire》与《Entraînez-vous 3》：以说话的当下为起点表示“在……时间之后（将来发生）”，必须用 **dans + 时间段**（如 dans deux mois [dɑ̃ dø mwa]、dans une semaine），切勿误用 *en（en + 月份才用于月份前，如 en septembre；la semaine prochaine 前不加 dans）。此外本句用现在时 ouvre 表示确定计划的将来动作。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "L35 注释 1 · 介词 à 表示用途（boîte aux lettres 缩合）",
+      "prompt": "Va voir la boîte ___ lettres : il y a peut-être une lettre de ta sœur !",
+      "prompt_zh": "请填入第 35 课注释 1“信箱”短语中所需的缩合冠词（1 个词，à + les）",
+      "placeholder": "aux / à / de",
+      "acceptable_answers": [
+        "aux"
+      ],
+      "answer": "aux",
+      "speak_text": "Va voir la boîte aux lettres : il y a peut-être une lettre de ta sœur !",
+      "explanation": "根据 Leçon 35 注释 1：介词 à 可以表示物品或房间的用途，后接无冠词名词或不定式，如 une salle à manger、une machine à laver、un service à thé；在“信箱” une boîte aux lettres [yn bwat o lɛtʁ] 中，复数定冠词 les 与 à 缩合为 **aux**（不可拆写 *à les，也不可漏写复数作 *au）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "L35 注释 3 · changer de + 无限定词名词 vs changer + 定冠词",
+      "prompt": "Christophe n'aime plus ce boulot : il va bientôt changer ___ profession.",
+      "prompt_zh": "请填入第 35 课注释 3“换职业（整体改换）”结构中所需的介词（1 个词，后面不加冠词）",
+      "placeholder": "de / la / de la",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Christophe n'aime plus ce boulot : il va bientôt changer de profession.",
+      "explanation": "根据 Leçon 35 注释 3 黄金对比：① **changer de + 无限定词名词** 表示“整体改换另一个”（换住房 changer d'appartement、换职业 changer de profession、换话题 changer de sujet、改变主意 changer d'idée、换工作 changer de travail），绝对不能在名词前加冠词；② **changer + 定冠词 + 名词** 则表示“更换/翻新部件或设施”（changer la cuisine、changer l'ampoule、changer les meubles、changer les pneus）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "L35 语法 1 · 连词 si 的省音规则（仅 s'il / s'ils，绝不省音 *s'elle）",
+      "prompt": "___ achète cet appartement clair et calme, Sophie installera peut-être une cheminée dans le salon.",
+      "prompt_zh": "请填入引导条件从句的“如果她”（2 个词，注意 si 在 elle 前绝对不能省音！）",
+      "placeholder": "Si ...",
+      "acceptable_answers": [
+        "Si elle",
+        "si elle"
+      ],
+      "answer": "Si elle",
+      "speak_text": "Si elle achète cet appartement clair et calme, Sophie installera peut-être une cheminée dans le salon.",
+      "explanation": "根据 Leçon 35 语法 1 与练习：条件连词 si **仅在**阳性人称代词 il / ils 前面发生省音，写作 s'il / s'ils [sil]；在 **elle、elles、on** 等词前面**绝对禁止省音**，必须完整分开写作 **si elle [si ɛl]**、si on [si ɔ̃]（切勿受 s'il 惯性影响误写作 *s'elle）。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "L36 注释 1 · 同时使用双副代词 y 与 en（y 在前，en 在后）",
+      "prompt": "– Tu as mis du sel dans cette assiette ? – Oui, j'___ ai mis un peu.",
+      "prompt_zh": "请根据第 36 课注释 1“同时使用副代词 en 和 y 时，y 在前，en 在后”规则，填入同时替代 dans cette assiette 和 du sel 的两个副代词（2 个词，以空格分隔）",
+      "placeholder": "例如：en y",
+      "acceptable_answers": [
+        "y en"
+      ],
+      "answer": "y en",
+      "speak_text": "– Tu as mis du sel dans cette assiette ? – Oui, j'y en ai mis un peu.",
+      "explanation": "根据 Leçon 36 注释 1：当句中同时需要副代词 y（代替地点 dans cette assiette）与副代词 en（代替部分冠词宾语 du sel）时，语序**永远是 y 在前、en 在后**，整体置于变位动词或助动词之前，写作 j'y en ai mis [ʒjɑ̃n‿e mi / ʒi ɑ̃n‿e mi]（en 与元音 ai 之间强制联诵 [n]；绝不可颠倒为 *en y，且 en 永不引起过去分词配合）。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "L36 注释 2 · 中性代词 le 指代整句话/事实",
+      "prompt": "La boulangerie est le commerce préféré des Français : vous ___ saviez déjà ?",
+      "prompt_zh": "请填入第 36 课注释 2 中指代前面整句话事实的中性代词（1 个词，注意其无阴阳性变化）",
+      "placeholder": "le / la / en",
+      "acceptable_answers": [
+        "le"
+      ],
+      "answer": "le",
+      "speak_text": "La boulangerie est le commerce préféré des Français : vous le saviez déjà ?",
+      "explanation": "根据 Leçon 36 注释 2：当指代前面或后面**一整句话所表达的事实**时，必须使用**中性代词 le [lə]**（无阴阳性与单复数变化，切勿受前面阴性名词 la boulangerie 影响误作 *la）。同时注意本句中 saviez（未完成过去时）在此相当于 savez，用于表达委婉礼貌的语气。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "L36 标题与命令式 · 肯定命令式 + 副代词 en（带连字符且联诵 [z]）",
+      "prompt": "Ces baguettes sont vraiment très bonnes : ___ tous les jours !",
+      "prompt_zh": "请仿照第 36 课标题“Le pain, mangez-en !”，用动词 manger（吃）的 vous 肯定命令式加上替代“de ces baguettes”的副代词填空（含连字符）",
+      "placeholder": "例如：mangez-...",
+      "acceptable_answers": [
+        "mangez-en",
+        "Mangez-en"
+      ],
+      "answer": "mangez-en",
+      "speak_text": "Ces baguettes sont vraiment très bonnes : mangez-en tous les jours !",
+      "explanation": "根据 Leçon 36 标题《Le pain, mangez-en !》：肯定命令式中，副代词 en 必须置于动词**之后**并用**连字符 -** 连接，且动词词末字母 z 与元音 en 之间发生**强制联诵 [z]**，读作 mangez-en [mɑ̃ʒez‿ɑ̃]！注意对比否定命令式：N'en mangez pas ! [nɑ̃ mɑ̃ʒe pa]（en 回到动词之前，取消连字符）。"
+    },
+    {
+      "id": "Q16",
+      "type": "choice",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "语法辨析 · L33–L34 综合（间接疑问、certain 词位、否定 de、cours de、au Maroc vs en Corse）",
+      "prompt": "Dans quelle option l'interrogation indirecte, la place de « certain », la négation et les prépositions sont-elles toutes correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Je veux savoir quel temps fera-t-il au Maroc. C'est une certaine information, mais je ne prends pas des vacances et je vais suivre un cours du français.",
+        "Je veux savoir quel temps il fera au Maroc. C'est une information certaine : je n'ai pas d'argent, je ne prends pas de vacances, et je vais suivre un cours de français avant de partir en Corse.",
+        "Je veux savoir quel temps est-ce qu'il fera en Maroc. J'en suis sûr de ça, et demain il sera vingt degrés.",
+        "Allô, je suis Justine, je peux la parler ? Je commence de travailler dans l'année prochaine, et j'essaie à trouver un boulot."
+      ],
+      "answer": 1,
+      "speak_text": "Je veux savoir quel temps il fera au Maroc. C'est une information certaine : je n'ai pas d'argent, je ne prends pas de vacances, et je vais suivre un cours de français avant de partir en Corse.",
+      "explanation": "逐一排查 L33–L34 高频语法陷阱：① **间接疑问句**：quel temps il fera（不倒装、不用 est-ce que）；② **地名介词**：Maroc 为阳性用 au Maroc，Corse 为阴性用 en Corse；③ **certain 词位**：表示“可靠的、肯定的”时必须置于名词之后（une information certaine，置于名词前意为“某条消息”）；④ **否定省略**：ne... pas 后直接宾语改用 de / d'（pas d'argent / pas de vacances，非 *des vacances）；⑤ **cours de**：后接无冠词名词（un cours de français，非 *du français）；⑥ **气温表达**：il fera 20 degrés（非 *il sera）；⑦ **电话交际与动词搭配**：c'est Justine + lui parler（非 *je suis / *la parler）、commencer à + 不定式（非 *de）、essayer de + 不定式（非 *à）、l'année prochaine 前不加 dans。"
+    },
+    {
+      "id": "Q17",
+      "type": "choice",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "语法辨析 · L35 综合（si vs quand、changer la vs changer de、à 表用途、否定直宾代词位置）",
+      "prompt": "Dans quelle option les phrases avec « si », « quand », « changer », « à » (usage) et les pronoms à la forme négative sont-elles toutes correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Si on supprimera ce mur, ça fera une salle de manger. Quand on a de l'argent, on changera de la cuisine. Non, je ne changerai pas la.",
+        "Si on supprime le mur, ça fera une salle à manger, et on pourra acheter une machine à laver. Quand on aura un peu d'argent, on changera la cuisine, mais d'abord il faut changer d'appartement ; la salle de bains, je ne la changerai pas.",
+        "S'elle est pressée, prendre un taxi ! Elle a acheté un service pour thé et une boîte à les lettres, et son frère va changer appartement.",
+        "Si on aura du temps, on ira chez mes parents ; quand tu finiras ton travail, je vais changer les pneus de ma voiture demain."
+      ],
+      "answer": 1,
+      "speak_text": "Si on supprime le mur, ça fera une salle à manger, et on pourra acheter une machine à laver. Quand on aura un peu d'argent, on changera la cuisine, mais d'abord il faut changer d'appartement ; la salle de bains, je ne la changerai pas.",
+      "explanation": "全面排查 L35 五大核心规则：① **si vs quand 时态**：si 条件从句用现在时（Si on supprime，绝不用 *supprimera / *aura），且 si 在 elle 前不省音（si elle，非 *s'elle），主句用命令式时用变位形式（prends，非 *prendre）；quand 表未来条件时必须用简单将来时（Quand on aura，不用现在时 *Quand on a）；② **介词 à 表用途**：salle à manger（非 *de manger）、machine à laver、service à thé（非 *pour thé）、boîte aux lettres（非 *à les lettres）；③ **changer 区分**：换装/更新设施加定冠词（changer la cuisine / les pneus），彻底改换另一个加 de 且无冠词（changer d'appartement，非 *de la cuisine 或 *changer appartement）；④ **否定直宾代词位置**：置于变位动词之前受 ne... pas 包夹（je ne la changerai pas，非 *je ne changerai pas la）。"
+    },
+    {
+      "id": "Q18",
+      "type": "choice",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "语法辨析 · L36 综合（y en、en 配数量词、connaître vs savoir、tout le monde 与词性）",
+      "prompt": "Dans quelle option l'ordre « y en », le pronom « en », « connaître / savoir », « tout le monde » et le genre des noms sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Il n'en y aura plus ! Elle y en a mise dans le sac. Tu sais la ville de Lyon ? Tout le monde parleront la même langue dans tous les pièces.",
+        "Le pain, en mangez ! Aujourd'hui, ils en mangent 58 kg de en moyenne. Connais-tu bien ta leçon ? J'aime beaucoup ce page.",
+        "Elle a pris une assiette et du sel : elle y en a mis, et aujourd'hui ils en mangent 58 kg en moyenne. Tu connais la ville de Lyon et tu sais deux langues étrangères ? Tout le monde parlera la même langue, la boulangerie est un beau commerce, et j'ai lu cette page.",
+        "74 % des pains acheté sont des baguettes. La saviez-vous ? Il n'y aura plus des boulangers, et dans toutes les pays il y aura assez à manger."
+      ],
+      "answer": 2,
+      "speak_text": "Elle a pris une assiette et du sel : elle y en a mis, et aujourd'hui ils en mangent 58 kg en moyenne. Tu connais la ville de Lyon et tu sais deux langues étrangères ? Tout le monde parlera la même langue, la boulangerie est un beau commerce, et j'ai lu cette page.",
+      "explanation": "全面排查 L36 七大核心考点：① **y en 语序与不配合**：前文点明地点（une assiette → y）与物品（du sel → en）后，同一小句只保留代词而不再重复原地点短语，且 y 永远在 en 前（elle y en a mis / il n'y en aura plus，非 *en y），en 永不引起过去分词配合（非 *mise）；② **en 作数量词补语**：ils en mangent 58 kg en moyenne（数量词后不再多加 de）；③ **connaître vs savoir**：感性认识/去过某地用 connaître（Tu connais la ville de Lyon ?），理性知识/熟记/精通外语用 savoir（savoir sa leçon / savoir deux langues étrangères）；④ **tout le monde**：恒配第三人称单数动词（tout le monde parlera，非 *parleront）；⑤ **toutes les pièces（阴性）vs tous les pays（阳性）**；⑥ **易错名词词性**：commerce（阳性 un beau commerce）、nombre（阳性），而 **page（阴性 cette page）** 为 -age 结尾阴性特例；⑦ **肯定命令式 + en**：mangez-en !（非 *en mangez !）、中性代词 Le saviez-vous ?（非 *La）、des pains achetés（阳性复数配合）、il n'y aura plus de boulangers（否定用 de）。"
+    }
+  ]
+}

@@ -1,0 +1,990 @@
+{
+  "id": "L23",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 6 · Vivre avec les autres",
+  "unit_zh": "与人相处",
+  "code": "Leçon 23",
+  "title_fr": "Qu'est-ce qu'on lui offre ?",
+  "title_zh": "我们送她什么呢？",
+  "book_pages": [
+    120,
+    123
+  ],
+  "page_images": [
+    {
+      "book_page": 120,
+      "pdf_page": 128,
+      "label": "P.120"
+    },
+    {
+      "book_page": 121,
+      "pdf_page": 129,
+      "label": "P.121"
+    },
+    {
+      "book_page": 122,
+      "pdf_page": 130,
+      "label": "P.122"
+    },
+    {
+      "book_page": 123,
+      "pdf_page": 131,
+      "label": "P.123"
+    }
+  ],
+  "audio_refs": [
+    "080",
+    "081"
+  ],
+  "pages": [
+    {
+      "book_page": 120,
+      "pdf_page": 128,
+      "label": "P.120 · 对话 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "080.mp3",
+          "lines": [
+            {
+              "id": "L23_D1_1",
+              "fr": "– Mais qu'est-ce que vous faites ?",
+              "zh": "– 哎，你们在做什么呢？",
+              "start": 10.77,
+              "end": 12.15
+            },
+            {
+              "id": "L23_D1_2",
+              "fr": "– Eh bien, on cherche une idée de cadeau pour Colette.",
+              "zh": "– 啊，我们正在商量送什么礼物给科莱特。",
+              "start": 12.45,
+              "end": 14.95
+            },
+            {
+              "id": "L23_D1_3",
+              "fr": "– Mais pourquoi ? C'est son anniversaire ?",
+              "zh": "– 为什么？她要过生日了？",
+              "start": 15.21,
+              "end": 17.37
+            },
+            {
+              "id": "L23_D1_4",
+              "fr": "– Mais non ! Elle quitte l'agence cette semaine. Elle part à la retraite.",
+              "zh": "– 不是，本周她就要离开公司了。她要退休了。",
+              "start": 17.47,
+              "end": 21.11
+            },
+            {
+              "id": "L23_D1_5",
+              "fr": "– Ah ! mais oui, c'est vrai !",
+              "zh": "– 哦！就是啊，确实如此！",
+              "start": 21.25,
+              "end": 22.77
+            },
+            {
+              "id": "L23_D1_6",
+              "fr": "– Et alors, on lui offre un cadeau pour son départ.",
+              "zh": "– 所以我们要给她送一个离别礼物。",
+              "start": 23.35,
+              "end": 25.45
+            },
+            {
+              "id": "L23_D1_7",
+              "fr": "– Oui, mais on ne sait pas quoi acheter.",
+              "zh": "– 是的，但是我们不知道买什么好。",
+              "start": 25.63,
+              "end": 27.95
+            },
+            {
+              "id": "L23_D1_8",
+              "fr": "– Tu la connais bien, toi, Colette. Quels sont ses goûts ?",
+              "zh": "– 你呢，你很了解科莱特，她喜欢什么？",
+              "start": 28.15,
+              "end": 31.03
+            },
+            {
+              "id": "L23_D1_9",
+              "fr": "– Qu'est-ce qu'elle aime ? Je ne sais pas, moi... Offrez-lui des fleurs... Ou pourquoi pas un CD de Pavarotti ? Elle l'adore !",
+              "zh": "– 她喜欢什么？我也不知道啊……给她送花……或者，为什么不买张帕瓦罗蒂的CD唱片呢，她特别喜欢他。",
+              "start": 31.53,
+              "end": 40.69
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L23_p120_1.jpg",
+              "caption": "同事欢送即将退休的Colette场景照片"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "mais",
+              "paragraphs": [
+                "■ 用作副词时，意为“当然，确实”，用来加强语气，例如：",
+                "■ 用作连词时，表示转折关系，“可是，但是，然而”。",
+                "■ 此外在某些惊叹句或疑问句里表示惊讶、怀疑、愤慨等，mais只起承上启下的作用，没有实质意义。本课对话中也有很多类似的句子，试着找找吧！"
+              ],
+              "examples": [
+                {
+                  "fr": "Mais oui, c'est vrai!",
+                  "zh": "就是啊，确实如此！",
+                  "mark": ""
+                },
+                {
+                  "fr": "Mais non!",
+                  "zh": "不是的！",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "on cherche une idée de cadeau pour Colette 我们正在商量送什么礼物给科莱特。",
+              "paragraphs": [],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "Elle part à la retraite. 她要退休了。",
+              "paragraphs": [
+                "partir à la retraite = prendre sa retraite，强调“步入退休”这个动作；être à la retraite则表示“处在退休的状态”。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Elle va prendre sa retraite dans un mois.",
+                  "zh": "她一个月以后退休。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle est à la retraite depuis un an.",
+                  "zh": "她退休已有一年。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "title": "Mais on ne sait pas quoi acheter. 但是我们不知道买什么好。",
+              "paragraphs": [
+                "quoi是不定式acheter的直接宾语，位于不定式的前面。类似的句型还有："
+              ],
+              "examples": [
+                {
+                  "fr": "Je ne sais plus quoi dire.",
+                  "zh": "我真不知道说什么好了。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Il ne sait quoi faire de ses dix doigts.",
+                  "zh": "〈俗〉他简直不知道干什么事好。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "title": "Ou pourquoi pas un CD de Pavarotti ? 或者，为什么不买张帕瓦罗蒂的CD唱片呢？",
+              "paragraphs": [
+                "■ pourquoi pas（为什么不，=why not）的后面可以接名词，也可以接不定式，还可以接介词短语、代词等，例如：",
+                "■ Luciano Pavarotti（1935 - 2007），鲁契亚诺·帕瓦罗蒂，意大利男高音歌唱家。"
+              ],
+              "examples": [
+                {
+                  "fr": "Paul ne peut pas faire ça ? Mais pourquoi pas sa sœur ?",
+                  "zh": "保罗不能做这个？为什么不让他姐姐来做？",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle n'aime pas les fleurs? Pourquoi pas lui acheter un livre ?",
+                  "zh": "她不喜欢花？那为什么不给她买本书呢？",
+                  "mark": ""
+                },
+                {
+                  "fr": "Sa maison est loin ? Pourquoi pas chez moi ?",
+                  "zh": "他家远吗？为什么不去我家？",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "6",
+              "title": "un livre d'art sur la photo ou sur la peinture 一本关于摄影艺术或绘画艺术的书",
+              "paragraphs": [
+                "介词sur在此用于表示内容、主题相关，意为“关于，对于”。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "exprimer son opinion sur un projet",
+                  "zh": "对一个方案发表意见",
+                  "mark": ""
+                },
+                {
+                  "fr": "un film sur la vie de Pavarotti",
+                  "zh": "一部关于帕瓦罗蒂生平的电影",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 121,
+      "pdf_page": 129,
+      "label": "P.121 · 对话 / 词汇表 / 初识",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue (suite)",
+          "audio_file": "080.mp3",
+          "lines": [
+            {
+              "id": "L23_D1_10",
+              "fr": "– Ce n'est pas très original !",
+              "zh": "– 这礼物可没什么创意！",
+              "start": 40.83,
+              "end": 42.23
+            },
+            {
+              "id": "L23_D1_11",
+              "fr": "– Bon, alors, vous pouvez lui offrir un livre d'art sur la photo ou sur la peinture.",
+              "zh": "– 好吧，那么，你们可以送给她一本关于摄影艺术或者绘画艺术的书。",
+              "start": 45.23,
+              "end": 50.05
+            },
+            {
+              "id": "L23_D1_12",
+              "fr": "– Ah ! oui, tiens, ça c'est une bonne idée... Ah ! mais non, le directeur lui achète un livre !",
+              "zh": "– 嗯！是啊，这是个好主意……哎呀，不行，经理也送她书！",
+              "start": 50.21,
+              "end": 56.01
+            },
+            {
+              "id": "L23_D1_13",
+              "fr": "– Ah ! Écoutez, bon, je suis désolé mais je n'ai pas d'autre idée...",
+              "zh": "– 唉！好吧，听我说，我很抱歉，但我没有别的主意了……",
+              "start": 56.33,
+              "end": 60.19
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L23_p121_1.jpg",
+              "caption": "挑选礼物场景照片"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 23 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L23_V01",
+              "word": "anniversaire",
+              "speak": "anniversaire",
+              "pos": "n.m.",
+              "zh": "生日",
+              "start": 2.59,
+              "end": 3.71
+            },
+            {
+              "id": "L23_V02",
+              "word": "CD",
+              "speak": "CD",
+              "pos": "n.m.",
+              "zh": "激光唱片；光盘(英文Compact Disc的缩写)",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L23_V03",
+              "word": "choisir",
+              "speak": "choisir",
+              "pos": "v.t.",
+              "zh": "选择",
+              "start": 7.29,
+              "end": 8.31
+            },
+            {
+              "id": "L23_V04",
+              "word": "collègue",
+              "speak": "collègue",
+              "pos": "n.",
+              "zh": "同事",
+              "start": 9.69,
+              "end": 10.53
+            },
+            {
+              "id": "L23_V05",
+              "word": "connaître",
+              "speak": "connaître",
+              "pos": "v.t.",
+              "zh": "了解；认识",
+              "start": 11.67,
+              "end": 12.83
+            },
+            {
+              "id": "L23_V06",
+              "word": "fleur",
+              "speak": "fleur",
+              "pos": "n.f.",
+              "zh": "花",
+              "start": 22.87,
+              "end": 24.51
+            },
+            {
+              "id": "L23_V07",
+              "word": "goût",
+              "speak": "goût",
+              "pos": "n.m.",
+              "zh": "爱好，兴趣；品位",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L23_V08",
+              "word": "idée",
+              "speak": "idée",
+              "pos": "n.f.",
+              "zh": "主意",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L23_V09",
+              "word": "invité(e)",
+              "speak": "invité, invitée",
+              "pos": "n.",
+              "zh": "来宾",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L23_V10",
+              "word": "laisser",
+              "speak": "laisser",
+              "pos": "v.t.",
+              "zh": "放开，使得",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L23_V11",
+              "word": "lieu",
+              "speak": "lieu",
+              "pos": "n.m.",
+              "zh": "地点，地方",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L23_V12",
+              "word": "mauvais(e)",
+              "speak": "mauvais, mauvaise",
+              "pos": "adj.",
+              "zh": "坏的，不好的",
+              "start": 26.09,
+              "end": 28.29
+            },
+            {
+              "id": "L23_V13",
+              "word": "offrir",
+              "speak": "offrir",
+              "pos": "v.t.",
+              "zh": "赠送，提供",
+              "start": 28.43,
+              "end": 30.45
+            },
+            {
+              "id": "L23_V14",
+              "word": "original(e)",
+              "speak": "original, originale",
+              "pos": "adj.",
+              "zh": "独到的，新颖的",
+              "start": 31.81,
+              "end": 32.77
+            },
+            {
+              "id": "L23_V15",
+              "word": "peinture",
+              "speak": "peinture",
+              "pos": "n.f.",
+              "zh": "绘画；油画",
+              "start": 35.59,
+              "end": 36.77
+            },
+            {
+              "id": "L23_V16",
+              "word": "plat",
+              "speak": "plat",
+              "pos": "n.m.",
+              "zh": "菜肴",
+              "start": 38.11,
+              "end": 38.65
+            },
+            {
+              "id": "L23_V17",
+              "word": "pourquoi",
+              "speak": "pourquoi",
+              "pos": "adv.",
+              "zh": "为什么",
+              "start": 39.75,
+              "end": 40.77
+            },
+            {
+              "id": "L23_V18",
+              "word": "quelque chose",
+              "speak": "quelque chose",
+              "pos": "loc.",
+              "zh": "某个东西，某物(=qch.)",
+              "start": 40.53,
+              "end": 43.47
+            },
+            {
+              "id": "L23_V19",
+              "word": "quitter",
+              "speak": "quitter",
+              "pos": "v.t.",
+              "zh": "离开",
+              "start": 43.89,
+              "end": 45.53
+            },
+            {
+              "id": "L23_V20",
+              "word": "quoi",
+              "speak": "quoi",
+              "pos": "pron.interr.",
+              "zh": "什么，什么事，什么东西（无性数变化，只用来指物）",
+              "start": 46.97,
+              "end": 47.63
+            },
+            {
+              "id": "L23_V21",
+              "word": "retraite",
+              "speak": "retraite",
+              "pos": "n.f.",
+              "zh": "退休",
+              "start": 49.17,
+              "end": 50.13
+            },
+            {
+              "id": "L23_V22",
+              "word": "sur",
+              "speak": "sur",
+              "pos": "prép.",
+              "zh": "（表示相关）关于，对于",
+              "start": 51.51,
+              "end": 52.27
+            },
+            {
+              "id": "L23_V23",
+              "word": "tenir",
+              "speak": "tenir",
+              "pos": "v.t.",
+              "zh": "拿着",
+              "start": 53.79,
+              "end": 54.43
+            },
+            {
+              "id": "L23_V24",
+              "word": "vrai",
+              "speak": "vrai",
+              "pos": "adj.",
+              "zh": "真实的，确实的",
+              "start": 56.11,
+              "end": 56.69
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Quel cadeau choisir ?",
+          "title_zh": "选什么礼物呢？",
+          "audio_files": [
+            "080.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez le dialogue. Dites si c'est vrai, faux ou si on ne sait pas.",
+              "zh": "听录音。说出以下陈述是对是错，或是在录音中没有涉及。",
+              "subitems": [
+                "a C'est l'anniversaire de Colette.",
+                "b Ses collègues lui offrent un cadeau.",
+                "c L'homme connaît bien Colette.",
+                "d Les deux femmes n'ont pas d'idée pour le cadeau.",
+                "e Colette aime beaucoup la photo.",
+                "f Ses collègues vont lui acheter un livre."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Que remplacent lui (ligne 8) et la (ligne 10) ? Quelle différence est-ce qu'il y a entre ces deux pronoms ?",
+              "zh": "对话中第8行的lui和第10行的la分别代替了什么？这两个代词的区别是什么？",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 122,
+      "pdf_page": 130,
+      "label": "P.122 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1. Le verbe connaître au présent",
+          "title_zh": "动词 connaître的现在时变位",
+          "audio_files": [
+            "Lecon 23 Conjugaison.mp3"
+          ],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "Le verbe connaître au présent 动词 connaître的现在时变位",
+          "color": "purple",
+          "headers": [],
+          "rows": [
+            [
+              "1re",
+              "je connais",
+              "nous connaissons"
+            ],
+            [
+              "2e",
+              "tu connais",
+              "Vous connaissez"
+            ],
+            [
+              "3e",
+              "il/elle connaît",
+              "ils/elles connaissent"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2. Les pronoms compléments d'objet direct (COD)",
+          "title_zh": "直接宾语人称代词",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 直接宾语人称代词用于代替动词的直接宾语（即不需要介词引导的宾语），既可以指人，也可以指物，并且是具有确指意义的人或物。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "Les pronoms compléments d'objet direct (COD) 直接宾语人称代词",
+          "color": "orange",
+          "headers": [],
+          "rows": [
+            [
+              "me, m'",
+              "我",
+              "nous",
+              "我们"
+            ],
+            [
+              "te, t'",
+              "你",
+              "vous",
+              "你们"
+            ],
+            [
+              "le, la, l'",
+              "他，她，它",
+              "les",
+              "他们，她们，它们"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Place et négation des pronoms COD",
+          "title_zh": "直接宾语人称代词的位置与否定",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 与间接宾语人称代词一样，直接宾语人称代词原则上应位于相关动词的前面。例如：\n– Tu connais Colette et sa sœur ? 你认识科莱特和她姐姐吗？\n– Oui, je les connais. 是的，我认识她们。\n– Vous aimez la musique ? 您喜欢音乐吗？\n– Oui, je l'aime beaucoup. 是的，我很喜欢。",
+            "→ 如果动词使用最近将来时，它的直接宾语人称代词应该放在哪儿？翻到第118页，根据语法❸，试着推理一下吧！",
+            "■ 在否定句中，如果谓语动词包含直接宾语人称代词，那么否定副词ne应提到该代词的前面，例如：\nIl ne nous regarde pas. 他不看我们。\nTu ne m'écoutes pas. 你不听我的。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 23 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Faire des propositions",
+              "heading_zh": "给出提议",
+              "lines": [
+                {
+                  "fr": "– Offrez-lui des fleurs.",
+                  "zh": "",
+                  "start": 7.18,
+                  "end": 9.2
+                },
+                {
+                  "fr": "– Pourquoi pas un CD ?",
+                  "zh": "",
+                  "start": 10.38,
+                  "end": 12.3
+                },
+                {
+                  "fr": "– Vous pouvez offrir un livre d'art.",
+                  "zh": "",
+                  "start": 14.26,
+                  "end": 16.78
+                }
+              ]
+            },
+            {
+              "heading_fr": "Accepter une proposition",
+              "heading_zh": "接受提议",
+              "lines": [
+                {
+                  "fr": "– Oui. C'est une bonne idée.",
+                  "zh": "",
+                  "start": 21.84,
+                  "end": 24.32
+                }
+              ]
+            },
+            {
+              "heading_fr": "Refuser une proposition",
+              "heading_zh": "拒绝提议",
+              "lines": [
+                {
+                  "fr": "– Ah ! mais non.",
+                  "zh": "",
+                  "start": 29.72,
+                  "end": 31.0
+                },
+                {
+                  "fr": "– Ce n'est pas très original.",
+                  "zh": "",
+                  "start": 32.46,
+                  "end": 34.54
+                },
+                {
+                  "fr": "– Non, je ne peux pas.",
+                  "zh": "",
+                  "start": 36.34,
+                  "end": 38.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Réponse à tout — Complétez les phrases avec le, la, l' ou les.",
+              "zh": "百问百答 — 用le, la, l'或les把句子补充完整。",
+              "subitems": [
+                "Exemple : Tu connais le nouveau restaurant, place de Clichy ? → Oui, je le connais.",
+                "1 – Il achète les fleurs pour ce soir ? – Oui, il ... achète.",
+                "2 – Tu fais la cuisine ? – Non, je ne ... fais pas.",
+                "3 – Vous invitez Anne à la fête ? – Oui, je ... invite.",
+                "4 – Tu laisses le blouson dans la voiture ? – Oui, je ... laisse.",
+                "5 – Vous prenez votre agenda avec vous ? – Non, je ne ... prends pas !"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Lui ou leur ? — Répondez aux questions avec lui ou leur.",
+              "zh": "lui 还是 leur？ — 用lui或leur回答问题。",
+              "subitems": [
+                "1 – Elle a écrit à ses parents ? – Non, ...",
+                "2 – Tu offres des fleurs à ta femme ? – Oui, ...",
+                "3 – Vous faites un cadeau à Thomas ? – Non, ...",
+                "4 – Tu téléphones à tes amis pour ce week-end ? – Oui, ...",
+                "5 – Ils parlent au directeur ce matin ? – Non, ..."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Qu'est-ce qu'ils font ? — Trouvez la question.",
+              "zh": "他们在做什么？ — 根据回答找出问题。",
+              "subitems": [
+                "1 Il le prend à 17 h 30.",
+                "2 Oui, bien sûr, elle les invite.",
+                "3 Oui, nous l'achetons tous les jours.",
+                "4 Je lui offre un CD."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "E-mail — Complétez l'e-mail.",
+              "zh": "电子邮件 — 把这封电子邮件补充完整。",
+              "subitems": [
+                "De : hugo_mathieu@hotmail.com",
+                "À : maxime_fabrice@free.fr",
+                "Objet : anniversaire de Valérie et Frédéric",
+                "Salut Fabrice,\nPour l'anniversaire de Valérie, je ... offre le dernier CD de Moby : elle ne ... a pas. Et Frédéric, je ... achète un livre d'art. Et toi, qu'est-ce que tu ... offres à tous les deux ? Pour les gâteaux, pas de problème, Delphine et Pascal ... font. Et la salade, je ... prépare. À samedi !\nMathieu"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 123,
+      "pdf_page": 131,
+      "label": "P.123 · 交际 / 发音 / 对话译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "6. L'anniversaire surprise",
+          "title_zh": "生日惊喜",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous organisez une fête surprise pour l'anniversaire d'un(e) ami(e). Avec votre voisin(e), imaginez la discussion pour l'organisation de la soirée : le lieu de la fête, le(s) cadeau(x), les invités, les plats à préparer, les surprises...",
+            "你为朋友的生日准备了一个惊喜派对。和邻座同学一起想象组织派对时可能会讨论的内容：派对地点、礼物、将要邀请的朋友、需要准备的吃食、惊喜小节目等等。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Le e caduc",
+          "title_zh": "哑音e",
+          "audio_files": [
+            "081.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et prononcez. Quel e est-ce qu'on supprime dans la prononciation ?",
+            "请听录音跟读。找出被弱化的字母e。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Je le connais.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Je ne sais pas.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "On le voit.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Vous le faites.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Nous le savons.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "6",
+              "fr": "Je ne mange pas ça.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "023.mp3",
+      "label": "023 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "080.mp3",
+      "label": "080 · 选什么礼物呢？",
+      "kind": "numbered"
+    },
+    {
+      "file": "081.mp3",
+      "label": "081 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 23 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 23 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 23 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "anniversaire": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 2.59,
+      "end": 3.71,
+      "source": "vocab"
+    },
+    "choisir": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 7.29,
+      "end": 8.31,
+      "source": "vocab"
+    },
+    "collègue": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 9.69,
+      "end": 10.53,
+      "source": "vocab"
+    },
+    "connaître": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 11.67,
+      "end": 12.83,
+      "source": "vocab"
+    },
+    "fleur": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 22.87,
+      "end": 24.51,
+      "source": "vocab"
+    },
+    "mauvaise": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 26.09,
+      "end": 28.29,
+      "source": "vocab"
+    },
+    "mauvais": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 26.09,
+      "end": 28.29,
+      "source": "vocab"
+    },
+    "offrir": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 28.43,
+      "end": 30.45,
+      "source": "vocab"
+    },
+    "originale": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 31.81,
+      "end": 32.77,
+      "source": "vocab"
+    },
+    "original": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 31.81,
+      "end": 32.77,
+      "source": "vocab"
+    },
+    "peinture": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 35.59,
+      "end": 36.77,
+      "source": "vocab"
+    },
+    "plat": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 38.11,
+      "end": 38.65,
+      "source": "vocab"
+    },
+    "pourquoi": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 39.75,
+      "end": 40.77,
+      "source": "vocab"
+    },
+    "quelque chose": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 40.53,
+      "end": 43.47,
+      "source": "vocab"
+    },
+    "quitter": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 43.89,
+      "end": 45.53,
+      "source": "vocab"
+    },
+    "quoi": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 46.97,
+      "end": 47.63,
+      "source": "vocab"
+    },
+    "retraite": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 49.17,
+      "end": 50.13,
+      "source": "vocab"
+    },
+    "sur": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 51.51,
+      "end": 52.27,
+      "source": "vocab"
+    },
+    "tenir": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 53.79,
+      "end": 54.43,
+      "source": "vocab"
+    },
+    "vrai": {
+      "track": "Lecon 23 Vocabulaire.mp3",
+      "start": 56.11,
+      "end": 56.69,
+      "source": "vocab"
+    }
+  }
+}

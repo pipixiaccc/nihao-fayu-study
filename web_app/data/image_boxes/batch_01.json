@@ -1,0 +1,26 @@
+[
+  {
+    "lesson_id": "L0-1",
+    "book_page": 6,
+    "pdf_page": 14,
+    "anchor": "ALPHABET",
+    "caption": "手写体小写字母表（a-z）",
+    "box": {"ymin": 358, "xmin": 55, "ymax": 535, "xmax": 680}
+  },
+  {
+    "lesson_id": "L0-1",
+    "book_page": 8,
+    "pdf_page": 16,
+    "anchor": "Qu'est-ce que c'est",
+    "caption": "看图读单词（10张插图）",
+    "box": {"ymin": 678, "xmin": 105, "ymax": 928, "xmax": 910}
+  },
+  {
+    "lesson_id": "L0-2",
+    "book_page": 12,
+    "pdf_page": 20,
+    "anchor": "Qu'est-ce que c'est",
+    "caption": "看图读单词（10张插图）",
+    "box": {"ymin": 155, "xmin": 104, "ymax": 384, "xmax": 922}
+  }
+]

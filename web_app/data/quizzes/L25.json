@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L25",
+  "lesson_code": "Leçon 25",
+  "title_fr": "Enquête",
+  "title_zh": "街头调查",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.132《Questionnaire》& P.133《Découvrez 1》调查问句、介词搭配与 en / ça 指代对象",
+      "prompt": "À propos du questionnaire sur les loisirs des Français, quelle proposition est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "On demande *Quels sont vos activités préférées ? et on dit *aller à l'Internet ; dans « je n'en fais plus », « en » remplace *faire du sport, et dans « Je déteste ça ! », « ça » désigne uniquement *le cinéma.",
+        "Pour commencer une enquête, on dit : « Je fais une enquête sur les loisirs des Français. Vous pouvez répondre à quelques questions ? » ; on dit « Quelles sont vos activités préférées ? », « aller sur Internet », « dîner chez vous / chez eux / au restaurant », « sortir dans les bars / dans les discothèques » ; « en » remplace « du sport » et « ça » remplace « l'opéra et les musées ».",
+        "On demande *Faites-vous de sport ? et *Avec qui sort-vous ?, et on dit *aller dans Internet et *dîner à le restaurant ; « en » remplace *du cinéma et « ça » remplace *du sport.",
+        "On dit *faire une enquête de les loisirs, *Quels sont vos loisirs préférées ? et on ne peut jamais utiliser « dans » devant « les musées » ou « les bars »."
+      ],
+      "answer": 1,
+      "explanation": "全面核对 P.132《Questionnaire》与 P.133《Découvrez 1》四大细节：1）**调查与回答**：`faire une enquête sur...`（`enquête` [ɑ̃kɛt] 为阴性，主题用介词 **`sur`**，`loisirs` [lwaziʁ] 为阳性复数）；`répondre à quelques questions`（`répondre` 须配介词 `à`）；2）**阴阳性与疑问形容词**：`activité` [aktivite] 为**阴性**名词，复数须配合作 **`Quelles sont vos activités préférées ?`**（不可写作 `*Quels`）；3）**高频场地与媒介介词**：`aller sur Internet` [ɛ̃tɛʁnɛt]（用介词 **`sur`**，不加冠词且 `Internet` 首字母通常大写）、`dîner chez vous / chez eux / au restaurant`（`à + le` 缩合为 `au`）、`aller au cinéma / au théâtre / à l'opéra`，而 `les musées / les bars / les discothèques` 在本课中搭配 **`dans les...`**；4）**`Découvrez 1.4` 原句指代**：`a. J'ai fait du sport, mais aujourd'hui, non... je n'en fais plus.` 中 **`en`** 代替部分冠词结构 **`du sport`**；`b. ...Mais l'opéra et les musées, non... Je déteste ça !` 中 **`ça`** 整体指代前面提到的 **`l'opéra et les musées`**（绝非 `le cinéma`）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · P.132 Notes 1–2（préféré(e) 性数配合、préférer + 不定式与 préférer A à B 名词比较构式）",
+      "prompt": "Quelle règle sur l'adjectif « préféré » et le verbe « préférer » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "L'adjectif « préféré » est invariable (*vos activités préféré, *mon roman préférée) ; pour comparer deux noms, on utilise « que » (*Je préfère le café que le thé.).",
+        "On met « de » avant l'infinitif (*je préfère d'aller à la campagne) ; dans « préférer A à B », on ne fait pas de contraction (*Je préfère le café à le thé.).",
+        "« Préféré » s'accorde avec le nom (« Voici mon roman préféré. / Quelles sont vos activités préférées ? ») ; « préférer » est suivi directement de l'infinitif (« Le week-end, je préfère aller à la campagne. ») ; dans « préférer A à B », A et B sont des noms et « à » se contracte devant « le/les » (« Elle préfère Paul à André. / Je préfère le café au thé. »).",
+        "On écrit *mon roman préférée et *Je préfère à lire un livre ; « Elle préfère Paul à André. » signifie qu'elle aime mieux André que Paul."
+      ],
+      "answer": 2,
+      "explanation": "逐条落实 P.132 Notes 1–2 三大考点：1）**Note 1 `préféré(e)`** [pʁefeʁe]：是动词 `préférer` 的过去分词用作形容词，意为“最受人喜爱的”，必须随被修饰名词作**性数配合**——`roman` [ʁɔmɑ̃] 为阳性单数，写作 `mon roman préféré`；`activité` 为阴性复数，写作 `vos activités préférées`（注意阴阳性读音相同，均读 `[pʁefeʁe]`）；2）**Note 2 构式一 `préférer + 动词不定式`**：直接及物，动词后**直接跟不定式**，绝不加 `de` 或 `à`（`Le week-end, je préfère aller à la campagne.` [a la kɑ̃paɲ]）；3）**Note 2 构式二 `préférer A à B`**：“喜欢 A 甚于 B，宁愿要 A 而不要 B”，教材特别强调 **A 和 B 都是名词（或人名）**，且介词 `à` 遇 `le / les` 必须缩合为 `au / aux`（`Elle préfère Paul à André.`、`Je préfère le café au thé.` [lə kafe o te]）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "knowledge_point": "动词变位 · 动词 préférer 直陈式现在时词干闭开音符交替与第三人称复数拼写（Conjugaison）",
+      "prompt": "Mes amis aiment bien les musées, mais ils ___ le cinéma. (préférer au présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：préférons",
+      "acceptable_answers": [
+        "préfèrent"
+      ],
+      "answer": "préfèrent",
+      "explanation": "结合本课 `Lecon 25 Conjugaison.mp3` 原声，动词 `préférer` [pʁefeʁe] 的直陈式现在时变位为：`je préfère`、`tu préfères`、`il/elle préfère` [pʁefɛʁ]、`nous préférons` [pʁefeʁɔ̃]、`vous préférez` [pʁefeʁe]、`ils/elles préfèrent` [pʁefɛʁ]。核心拼写铁律：第一音节的 `é` 永远保持闭音符；第二音节的 `é` 在**词尾不发音**的 `je / tu / il / elle / ils / elles` 人称中，因词尾不发音而使第二个音节转为重读闭音节，必须随**闭音节开化规则**改写为**开音符 `è`（`[ɛ]`）**，仅在词尾发音的 `nous / vous` 保留 `é`（`[e]`）。主语 `ils` 对应 **`préfèrent`**（词尾 `-ent` 不发音）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "语法 1 与提示 · P.133《La fréquence et la quantité》（副词修饰动词/名词与 un peu de 可数限制）",
+      "prompt": "Dans quelle série l'emploi de « beaucoup », « peu » et « un peu » (avec un verbe ou un nom) est-il entièrement correct ?",
+      "prompt_zh": "",
+      "options": [
+        "Avec un verbe : J'aime beaucoup ce livre. / Je le vois très peu cette année. / Je sors un peu le soir avec mes amis. ; Avec un nom : J'ai beaucoup de livres anglais. / Elle a peu d'amis. / Il y a peu d'eau dans cette bouteille. / Il faut mettre un peu de sucre dans le café. / Allons, un peu de courage !",
+        "Avec un verbe : *J'aime très beaucoup ce livre. / Mon père boit peu. ; Avec un nom : *J'ai beaucoup des livres anglais. / *Elle a un peu d'amis.",
+        "Avec un verbe : *J'aime très ce livre. / *Elle est un peu fatigué. ; Avec un nom : *Elle fait beaucoup du sport. / *Il faut mettre un peu du sucre dans le café. / *Tu as besoin de un peu de patience.",
+        "Avec un verbe : Il aime peu la musique classique. / Attendez un peu. ; Avec un nom : *Il y a peu de l'eau dans cette bouteille. / *J'ai beaucoup de livre anglais. / *Il y a un peu d'élèves dans cette salle."
+      ],
+      "answer": 0,
+      "explanation": "全面掌握 P.133 Grammaire 1 及 Tips 四大铁律：1）**修饰动词（说明频率/程度）**：直接置于动词之后，如 `J'aime beaucoup ce livre.`、`Elle sort beaucoup en ce moment.`、`Mon père boit peu.`、`Je le vois très peu cette année.`、`Je sors un peu le soir avec mes amis.`。注意 **`peu` 可被 `très` 修饰作 `très peu`**，但 **`beaucoup` 绝不能加 `très`（不可说 `*très beaucoup`）**，也不可用 `très` 直接修饰动词；修饰形容词时 `un peu` 可表“有点儿”（`Elle est un peu fatiguée.`，形容词仍需配合主语阴性）；2）**修饰名词（`beaucoup / peu / un peu + de + 名词`）**：无论原名词是阴性、阳性还是复数，数量副词后**只用介词 `de`（遇元音或哑音 `h` 省音为 `d'`）**，**绝不变成 `des / du / de la / de l'`**（排除 `*beaucoup des livres`、`*beaucoup du sport`、`*un peu du sucre`、`*peu de l'eau`），且 `de` 接可数名词时该名词须用复数（`beaucoup de livres anglais`）；3）**P.133 Tips 可数/不可数分界**：`beaucoup de` 和 `peu de` 后**既可接可数名词复数，也可接不可数名词单数**（`beaucoup d'amis / d'argent`、`peu d'élèves / d'eau`）；而 **`un peu de` 后通常只接不可数名词**（`un peu de sucre [sykʁ] / patience [pasjɑ̃s] / courage [kuʁaʒ]`），不可用于可数复数（排除 `*un peu d'amis / *un peu d'élèves`）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 2 · P.134《Le pronom en》（代替“部分冠词 + 名词”与“数量词 + (de) + 名词”的替代规律）",
+      "prompt": "Dans quelle série l'emploi du pronom « en » (article partitif ou quantité) est-il entièrement correct ?",
+      "prompt_zh": "",
+      "options": [
+        "– Vous faites de la natation ? – Non, je ne la fais pas. / – Tu veux du pain ? – Non, je ne le veux pas. / – Est-ce que tu as des frères ? – Oui, je les ai trois.",
+        "– Tu as beaucoup de cours ? – Oui, j'en ai beaucoup de. / – Tu vas acheter combien de robes ? – Je vais en acheter deux de. / – Vous prenez des légumes ? – Oui, je les prends.",
+        "– Vous faites de la natation ? – Non, je n'en fais pas. / « En » ne peut jamais remplacer des personnes, donc on doit dire *Oui, je les ai trois.",
+        "– Vous faites de la natation ? – Non, je n'en fais pas. / – Tu veux du pain ? – Non, je n'en veux pas. / – Vous prenez des légumes ? – Oui, j'en prends. / – Tu as beaucoup de cours ? – Oui, j'en ai beaucoup. / – Est-ce que tu as des frères ? – Oui, j'en ai trois."
+      ],
+      "answer": 3,
+      "explanation": "精确掌握 P.134 Grammaire 2 两大核心用法：1）**代替“部分冠词（`du / de la / de l' / des`）+ 名词”**：`en` [ɑ̃] 替代整个名词短语，后面不留冠词（`Vous faites de la natation ? [natasjɔ̃] – Non, je n'en fais pas. [ʒə nɑ̃ fɛ pa]` / `Tu veux du pain ? – Non, je n'en veux pas.` / `Vous prenez des légumes ? – Oui, j'en prends.` [ʒɑ̃ pʁɑ̃]），切勿误用直接宾语代词 `le / la / les`；2）**遇到“数量词（基数词、数量副词、度量衡单位）+ `(de)` + 名词”**：`en` 只代替 **`(de) + 名词`**，**数量词必须保留在句中**，且绝对**不可在数量词后面多留多余的 `de`**（`Oui, j'en ai beaucoup.`、`Je vais en acheter deux.`，绝不可说 `*j'en ai beaucoup de`）；3）**指代人**：在带数量词的结构中，`en` **也可以用来指代人**（`– Est-ce que tu as des frères ? – Oui, j'en ai trois.` [ʒɑ̃n‿e tʁwa]）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法 2 · P.134 副代词 en 在最近将来时中替代“(de) + 名词”并保留数词",
+      "prompt": "– Tu vas acheter combien de robes ? – Je vais ___ acheter deux. (pronom)",
+      "prompt_zh": "",
+      "placeholder": "例如：les",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "explanation": "本题出自 P.134 Grammaire 2 原句：`– Tu vas acheter combien de robes ? – Je vais en acheter deux.` [ʒə vɛz‿ɑ̃n‿aʃte dø]。解析：1）问句含疑问数量词 `combien de robes`（几条裙子），答句保留了具体数量词 `deux`，故必须用副代词 **`en`** 代替 `(de) robes`（绝不可误用 COD `les`）；2）在**最近将来时（`aller` + 动词不定式）**中，副代词 `en` 在逻辑上作不定式 `acheter` 的宾语，因此必须放在**不定式 `acheter` 前面**（绝不可放到助动词 `vais` 前面写作 `*J'en vais acheter deux.`）。发音提示：`en‿acheter` 强制联诵 `[n]`，读作 `[ɑ̃n‿aʃte]`。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 2 语序与练习 2 · P.134 副代词 en 在陈述句、否定句、复合过去时与肯定命令式中的位置对比",
+      "prompt": "Dans quelle série la place, l'élision et le trait d'union avec le pronom « en » sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "– Il a fait du théâtre ? – Oui, il a en fait. / – Je prends un kilo de farine ? – Oui, en prends un kilo. / – Vous avez du travail ? – Oui, je en ai beaucoup.",
+        "– Il a fait du théâtre ? – Oui, il en a fait. / – Vous avez du travail, en ce moment ? – Oui, j'en ai beaucoup. / – Elle a un peu de temps pour sortir ? – Oui, elle en a un peu. / – Je prends un kilo de farine ? – Oui, prends-en un kilo.",
+        "– Il a fait du théâtre ? – Oui, il en a fait. / – Je prends un kilo de farine ? – Oui, prends en un kilo. / – Elle a un peu de temps pour sortir ? – Oui, elle a en un peu.",
+        "– Vous avez du travail, en ce moment ? – Non, je ne en ai pas. / – Tu lis beaucoup de magazines ? – Oui, j'en-lis beaucoup. / – Je prends un kilo de farine ? – Non, ne prends-en pas."
+      ],
+      "answer": 1,
+      "explanation": "逐一核对 P.134 Grammaire 2、Tips 及练习 2 的四大语序与拼写规则：1）**简单时态陈述句**：`en` 置于相关动词**前**，不加连字符（`Oui, j'en lis beaucoup.`）；遇元音开头 `en` 时，`je` 与 `ne` 必须省音为 `j'en` `[ʒɑ̃]`、`n'en` `[nɑ̃]`（如 `Oui, j'en ai beaucoup.`、`Non, je n'en ai pas.`，绝不可写作 `*je en ai` 或 `*ne en ai`）；2）**复合过去时**：`en` 置于**助动词 `avoir` 前面**（`Oui, il en a fait.` `[il ɑ̃n‿a fɛ]`，绝不可放在助动词和过去分词之间 `*il a en fait`）；3）**肯定与否定命令式对比**：肯定命令式中 `en` 位于动词**后面**并用连字符 `-` 连接（`Oui, prends-en un kilo.` `[pʁɑ̃z‿ɑ̃ œ̃ kilo]`，注意 `prends` 末 `s` 在此强制联诵读出 `[z]`，且须保留数量词 `un kilo`）；而**否定命令式**中 `en` 须回到动词**前面**（`Non, n'en prends pas.`，绝不可写作 `*ne prends-en pas`）；4）**带数量词回答**：`Elle a un peu de temps pour sortir ? – Oui, elle en a un peu.` 必须保留末尾的数量表达 `un peu`。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法 3 · P.134《Le pronom ça》（代词 ça 代替名词与不定式句及与 en 的核心对比）",
+      "prompt": "Quelle explication sur l'emploi du pronom « ça » et sa différence avec « en » est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Ça » vient de « ceci » et remplace seulement un nom masculin singulier ; au pluriel, on écrit *ças (*Les musées ? Je déteste ças !).",
+        "Avec les verbes de goût, « ça » et « en » sont toujours interchangeables (*Dîner au restaurant ? J'en adore ! / *Jouer au foot ? Non, je n'en aime pas beaucoup.).",
+        "« Ça » est la forme abrégée de « cela » et reste invariable ; à l'oral, il remplace un nom (« Le chocolat ? Oui, j'aime ça. / Les musées ? Je déteste ça ! ») ou un groupe infinitif (« Dîner au restaurant ? J'adore ça ! / Aller jouer au foot ? Non, je n'aime pas beaucoup ça. ») ; avec un partitif ou une quantité, on utilise « en » (« Tu fais de la natation ? – Oui, j'en fais un peu. »).",
+        "« Ça » se place toujours devant le verbe conjugué (*Non, je ne ça aime pas beaucoup. / *Donne-ça-moi.) ; à la question « Tu invites tes amis chez toi ? », on répond *Oui, j'en adore !"
+      ],
+      "answer": 2,
+      "explanation": "全面掌握 P.134 Grammaire 3 与 Exercice 4 核心要点：1）**来源与词形**：`ça` [sa] 是指示代词 `cela` [səla] 的缩略词，无任何阴阳性或单复数变化（绝无 `*ças`），口语高频；2）**用法一 · 代替名词**：不仅可代单数名词（`Le chocolat ? Oui, j'aime ça.` / `Donne-moi ça.`），也可整体代指复数概念（如课文 `L'opéra et les musées ? Je déteste ça !`、练习 4 `Tu aimes aller dans les musées ? – Ah ! non, je déteste ça !`）；3）**用法二 · 代替不定式句子**：`Dîner dans un restaurant italien ? J'adore ça !`、`Aller jouer au foot ? Non, je n'aime pas beaucoup ça.`、`Tu invites tes amis chez toi ? – Ah ! oui, j'adore ça...`；4）**句法位置与 `en` 的边界**：与一般宾语名词一样，`ça` 作 `aimer / adorer / détester / donner` 的宾语时**置于动词后面**（`je n'aime pas beaucoup ça`），切勿与前置的 `en` 混淆；`aimer / adorer / détester` 不引导 `de` 结构，故不能用 `en` 代替其直接宾语（绝不可说 `*J'en adore !`）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语法 4 · P.134《La négation ne... plus》结构、语义与发音",
+      "prompt": "J'ai fait du ski, mais maintenant, je n'en fais ___. (négation : arrêt d'une habitude)",
+      "prompt_zh": "",
+      "placeholder": "例如：pas",
+      "acceptable_answers": [
+        "plus"
+      ],
+      "answer": "plus",
+      "explanation": "本题出自 P.134 Grammaire 4 原句：`J'ai fait du ski, mais maintenant, je n'en fais plus.` [ʒə nɑ̃ fɛ ply]。要点：1）`ne... plus` 意为“**不再……**”（强调过去曾做过，现在停止了，区别于一般否定 `ne... pas`“不……”），与 `ne... pas` 一样分别位于变位动词两侧，遇前置代词 `en` 时 `ne` 在 `en` 前并省音为 `n'en`（同理 `Je ne vais plus au restaurant.`、`Je n'ai plus le temps.`）；2）**核心发音提醒**：在否定句 `ne... plus` 结尾停顿时，**`plus` 词末字母 `s` 不发音**，读作 **`[ply]`**（切勿读成肯定表“更多”时的 `[plys]`）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · P.134《Savoir dire》& P.135《Entraînez-vous 4–5 / Communiquez 6》表达喜好、频率强度及固定搭配",
+      "prompt": "Pour exprimer ses goûts, la fréquence et les activités quotidiennes, quelle série d'expressions est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Goûts : J'aime bien le théâtre. / Il adore faire la cuisine. / J'aime beaucoup le cinéma mais je préfère le théâtre. / Je déteste ça. ; Fréquence et intensité : Je sors un peu. / Oui, j'en fais beaucoup. / Pas du tout. ; Expressions : regarder des films à la télé / aller dans les musées / faire la fête / téléphoner à mes amis / la couleur verte / prendre l'avion",
+        "Goûts : *Il adore de faire la cuisine. / *Je préfère aller à le cinéma. ; Intensité : *Pas de tout. ; Expressions : *téléphoner mes amis / *la couleur vert",
+        "Goûts : *J'aime très le théâtre. / *J'adore le poisson et la couleur vert. ; Fréquence : *Je sors un peu de. ; Expressions : *regarder des films dans la télé / *aller au musées",
+        "Goûts : *Je déteste à travailler. / *Tu aimes faire la natation ? ; Intensité : *J'aime beaucoup pas du tout. ; Expressions : *téléphoner de mes amis / *prendre la avion"
+      ],
+      "answer": 0,
+      "explanation": "全面整合 P.134《Savoir dire》与 P.135《Entraînez-vous 4–5 & Communiquez 6》高频地道表达：1）**表达兴趣喜好（Exprimer des goûts et des préférences）**：`J'aime bien le théâtre.`、`Il adore faire la cuisine.`（`adorer` 直接接不定式，不加 `de`）、`J'aime beaucoup le cinéma mais je préfère le théâtre.`、`Je déteste ça.`（`détester` 直接接名词/不定式/`ça`）；2）**表达频率与强度（Exprimer la fréquence / l'intensité）**：`Je sors un peu.`、`Oui, j'en fais beaucoup.`（修饰动词时绝不加 `de`）、`J'aime bien. / J'aime beaucoup. / Un peu. / Pas du tout.`（固定写作 **`Pas du tout`** `[pa dy tu]`“一点也不”，不可作 `*Pas de tout`）；3）**练习 4–5 核心搭配与阴阳性**：`regarder des films à la télé`（看电视里的电影，用 `à la télé`）、`aller dans les musées`（`dans les`）、`faire de la natation`（不可用 `*faire la natation`）、`faire la fête`、`téléphoner à mes amis`（`téléphoner` 为间接及物动词，须加介词 `à`）、`la couleur verte` [la kulœʁ vɛʁt]（`couleur` 为阴性名词，故形容词配合作阴性 `verte`，读出 `[t]`）、`prendre l'avion` [pʁɑ̃dʁ lavjɔ̃]。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · P.132《Vocabulaire》全表词性、阴阳性、重音拼写与核心 IPA 读音",
+      "prompt": "Quelle série d'informations sur le genre, la prononciation et la construction des mots est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Activité » et « discothèque » sont masculins (*un activité, *un discothèque) ; « questionnaire » se prononce *[kɛsjɔnɛʁ] ; le « t » final d'« Internet » est muet (*[ɛ̃tɛʁnɛ]).",
+        "« Théâtre » et « sexe » sont féminins (*la théâtre, *une sexe) ; « aujourd'hui » se prononce *[oʒuʁdui] ; « détester » se prononce *[deteste].",
+        "« Préférée » au féminin se prononce *[pʁefeʁej] et s'écrit *prèférée ; « adorer » se construit avec la préposition « à ».",
+        "Féminins : activité [aktivite], discothèque [diskɔtɛk] ; masculins : Internet [ɛ̃tɛʁnɛt], questionnaire [kɛstjɔnɛʁ], sexe [sɛks], théâtre [teɑtʁ] ; « aujourd'hui » [oʒuʁdɥi] ; verbes transitifs directs : adorer [adɔʁe], détester [detɛste], préférer [pʁefeʁe] ; « préféré(e) » [pʁefeʁe] se prononce pareil au masculin et au féminin."
+      ],
+      "answer": 3,
+      "explanation": "全面梳理 P.132《Vocabulaire》11 个核心词汇的词性、拼写与标准 IPA：1）**名词阴阳性**：`activité` [aktivite]（`n.f.`，`une activité`）、`discothèque` [diskɔtɛk]（`n.f.`，`une discothèque`）为**阴性**；`Internet` [ɛ̃tɛʁnɛt]（`n.m.`）、`questionnaire` [kɛstjɔnɛʁ]（`n.m.`）、`sexe` [sɛks]（`n.m.`）、`théâtre` [teɑtʁ]（`n.m.`，注意开首 `th` 仅发 `[t]`，第 3 个字母 `é` 为闭音符，第 4 个字母 `â` 为长音符）为**阳性**（同属本课高错阳性的还有对话与练习里的 `musée`、`cinéma`、`opéra`、`sport`、`travail`、`loisir`、`week-end`）；2）**易错拼读与 IPA**：① **`questionnaire`**：`qu` 发 `[k]`，且 `-ti-` 在字母 `s` 后面保留本音 **`[tj]`**（`[kɛstjɔnɛʁ]`，切勿按 `natation [natasjɔ̃]` 类推错读成 `*[s]`）；② **`Internet`**：词末辅音 `t` **必须清晰发音**（`[ɛ̃tɛʁnɛt]`）；③ **`aujourd'hui`**：`au` 发 `[o]`，`h` 为哑音不发音，`ui` 发半元音 **`[ɥi]`**（`[oʒuʁdɥi]`）；④ **`détester`**：首音节 `é` 发 `[e]`，第二个 `e` 位于闭音节 `tes` 中发 `[ɛ]`（`[detɛste]`）；⑤ **`préféré(e)`**：两个 `é` 均发闭音 `[e]`，加阴性 `-e` 后仍读 `[pʁefeʁe]`（阴阳性同音）；3）`adorer`、`détester`、`préférer` 均为直接及物动词（`v.t.`）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音 · P.135《Prononcez · Le e entre deux consonnes》（两个辅音间哑音 e 脱落与三辅音律保留规律）",
+      "prompt": "Quelle explication sur la prononciation du « e » muet entre deux consonnes est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « J'adore le théâtre ! », le « e » de « le » tombe (*[ʒadɔʁl teɑtʁ]), et le « p » final de « beaucoup » se prononce (*[bokup]).",
+        "Un « e » muet entre deux consonnes prononcées tombe généralement après une seule consonne, mais se maintient s'il est précédé de deux consonnes prononcées (règle des trois consonnes) : 1) J'aime beaucoup l(e) cinéma [ʒɛm bokul sinema] ; 2) Je n'aime pas l(e) poisson [ʒə nɛm pal pwasɔ̃] ; 3) Il fait un peu d(e) sport le dimanche [il fɛ œ̃ pød spɔʁ lə dimɑ̃ʃ] ; 4) Vous avez beaucoup d(e) travail ? [vuzave bokud tʁavaj] ; 5) J'adore le théâtre ! [ʒadɔʁ lə teɑtʁ].",
+        "Dans « Il fait un peu de sport le dimanche. », le « e » de « de » se prononce obligatoirement (*[œ̃ pø də]), tandis que le « e » de « le » tombe (*[spɔʁl dimɑ̃ʃ]).",
+        "Dans « Vous avez beaucoup de travail ? », il n'y a pas de liaison (*[vu ave]) et le « e » de « de » ne peut pas tomber ; « poisson » se prononce *[pwazɔ̃]."
+      ],
+      "answer": 1,
+      "explanation": "准确掌握 P.135《Prononcez · Le e entre deux consonnes》（086.mp3）核心语音规律：1）**脱落条件**：当非重读音节中的无重音字母 `e`（`e caduc`）处于单个发音辅音后、另一发音辅音前（`V + C + e + C` 环境）时，通常**不发音（脱落）**，如 `beaucoup l(e) cinéma`（`beaucoup` `[boku]` 词末 `p` 不发音，故 `le` 位于 `[u]` 与 `[s]` 之间脱落作 `[bokul sinema]`）、`Je n'aime pas l(e) poisson`（`[ʒə nɛm pal pwasɔ̃]`；另注：句首单音节词 `Je` 在快语流中亦常可选省读作 `[ʒnɛm pal pwasɔ̃]`，`poisson` 双写 `ss` 发清音 `[s]`）、`un peu d(e) sport`（`[œ̃ pød spɔʁ]`）、`beaucoup d(e) travail`（`[bokud tʁavaj]`，`vous‿avez` 强制联诵 `[z]`）；2）**三辅音律保留条件（关键防错！）**：当两个辅音相连后再出现 `e` 时，若省去该 `e` 会形成难以连读的三个辅音丛，因此**必须保留 `[ə]`**：① `sport le dimanche` 中 `sport` `[spɔʁ]` 结尾发出 `[ʁ]`，接 `le` 的 `[l]` 已形成双辅音 `rl`，故 `le` 保留 `[lə]`（`[spɔʁ lə dimɑ̃ʃ]`）；② `J'adore le théâtre !` 中 `adore` 词尾常规哑音 `e` 本身不发音（`[ʒadɔʁ]`），`[ʁ]` 与 `le` 的 `[l]` 相连，若再省去 `le` 的 `e` 就会出现 `rlt` 三辅音丛，故 `le` 必须保留读作 **`[ʒadɔʁ lə teɑtʁ]`**。说明：以上各句中 `aime`、`dimanche`、`adore`、`théâtre` 词末的常规哑音 `e` 均按法语规则不发音。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 动词 préférer 现在时变位与音符听辨（Lecon 25 Conjugaison.mp3）",
+      "prompt": "Écoutez l'audio. Quelle forme du verbe « préférer » au présent entendez-vous ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 25 Conjugaison.mp3",
+        "start": 10.65,
+        "end": 12.45
+      },
+      "transcript": "nous préférons",
+      "options": [
+        "ils préfèrent — La terminaison « -ent » est muette et la deuxième syllabe s'écrit « è » ([il pʁefɛʁ]).",
+        "vous préférez — La terminaison se prononce [e] ([vu pʁefeʁe]) et les deux « é » gardent l'accent aigu.",
+        "nous préférons — La terminaison se prononce [ɔ̃] ([nu pʁefeʁɔ̃]) et les deux « é » du radical gardent l'accent aigu ([e]).",
+        "je préfère — Le « -e » final est muet et la deuxième syllabe s'écrit « è » ([ʒə pʁefɛʁ])."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “`nous préférons`” `[nu pʁefeʁɔ̃]`（我们更喜欢）。本段清晰展现了 `préférer` 在现在时变位中的核心语音与拼写分界：1）主语 `nous` `[nu]` 引出第一人称复数，词尾 `-ons` 清晰发出鼻化元音 **`[ɔ̃]`**；2）正因为 `nous préférons`（以及 `vous préférez` `[vu pʁefeʁe]`）的词尾发音，词干第二个音节仍属于非重读音节，因此**两个 `é` 都保持闭音符 `é`（发闭元音 `[e]`）**；3）对比单数三人称及第三人称复数（`je préfère, tu préfères, il/elle préfère, ils/elles préfèrent` `[pʁefɛʁ]`），因词尾 `-e / -es / -ent` 均不发音，第二个音节必须改写为**开音符 `è`（发开元音 `[ɛ]`）**。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.135《Prononcez · Le e entre deux consonnes》实际语流 e 脱落听辨（086.mp3 · 第 3 句）",
+      "prompt": "Écoutez l'audio. Quelle phrase entendez-vous et comment les « e » muets sont-ils prononcés ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "086.mp3",
+        "start": 20.05,
+        "end": 23.05
+      },
+      "transcript": "Il fait un peu de sport le dimanche.",
+      "options": [
+        "Il fait un peu de sport le dimanche. — Le « e » de « de » tombe ([œ̃ pød spɔʁ]), le « e » final de « dimanche » est muet, mais le « e » de « le » reste prononcé après [ʁ] ([spɔʁ lə dimɑ̃ʃ]).",
+        "Il fait un peu de sport le dimanche. — Le « e » de « de » est fortement accentué ([də]), tandis que le « e » de « le » tombe (*[spɔʁl dimɑ̃ʃ]).",
+        "Il fait beaucoup de sport le dimanche. — Le « p » final de « beaucoup » se prononce et « de » garde [ə] (*[bokup də spɔʁ]).",
+        "Il aime un peu le sport le dimanche. — Les « e » de « aime » et de « le » tombent tous les deux (*[ilɛml spɔʁl dimɑ̃ʃ])."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.135《Prononcez》第 3 句 `Il fait un peu de sport le dimanche.`（他星期天做一点儿运动），实听读作 `[il fɛ œ̃ pød spɔʁ lə dimɑ̃ʃ]`。三大听辨细节：1）**语义与词形**：清晰听到 `fait` `[fɛ]`、`un peu` `[œ̃ pø]`（不是 `beaucoup`）；2）**`de` 的 `e` 脱落**：`peu` 以元音 `[ø]` 收尾，后面的 `de` 夹在 `[ø]` 与 `[s]` 之间，其哑音 `e` 弱化脱落作 `[œ̃ pød spɔʁ]`；3）**`le` 的 `e` 保留**：`sport` 词末字母 `t` 不发音，但字母 `r` 清晰读出 **`[ʁ]`**，接着遇到 `le` 中的 `[l]`，为避免形成三个辅音连缀，`le` 中的 `e` **保留 `[ə]`**（`[spɔʁ lə dimɑ̃ʃ]`），句末 `dimanche` 结尾 `e` 不发音。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.133《Découvrez 1 · Les loisirs des Français》完整街头调查原声信息全解码（085.mp3）",
+      "prompt": "Écoutez l'enquête sur les loisirs. Quelle description correspond exactement aux réponses de l'homme interrogé ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "085.mp3",
+        "start": 15.85,
+        "end": 97.95
+      },
+      "transcript": "– Pardon monsieur, je fais une enquête sur les loisirs des Français. Vous pouvez répondre à quelques questions ? – Oui, bien sûr. – Alors, vous avez quel âge, s'il vous plaît ? – 26 ans. – Vous faites du sport ? – Ben, j'ai fait du sport, mais aujourd'hui, non, je n'en fais plus. – D'accord. Le week-end, est-ce que vous sortez beaucoup, un peu ou pas du tout ? – Ah, je sors beaucoup. – Avec des amis ? En famille ? – Avec mes amis. – Qu'est-ce que vous préférez ? Aller au cinéma, au théâtre, à l'opéra ou dans les musées ? – Eh bien, j'aime beaucoup le cinéma, j'aime bien le théâtre aussi, mais l'opéra et les musées, non, je déteste ça. – D'accord. Le soir après le travail, vous préférez : aller sur Internet, lire un livre, un journal, un magazine ou regarder la télévision ? – Bien, je préfère lire. Oui, lire. Je n'aime pas beaucoup regarder la télé. – Ah, bien. Avec vos amis, où est-ce que vous dînez en général ? À la maison, chez vous, chez eux ou au restaurant ? – Ah ben, chez moi, j'aime bien. J'adore faire la cuisine. – Et après le dîner, vous sortez dans les bars, dans les discothèques ? – Dans les bars, oui. Dans les discothèques, non, je n'aime pas beaucoup danser. – Très bien. Merci beaucoup, monsieur.",
+      "options": [
+        "Il fait encore beaucoup de sport ; il sort peu le week-end, surtout en famille ; il préfère l'opéra et les musées et déteste le cinéma et le théâtre.",
+        "Il fait encore un peu de sport ; le soir après le travail, il préfère aller sur Internet et regarder la télé plutôt que lire ; il dîne souvent au restaurant avec ses amis car il n'aime pas cuisiner.",
+        "Il a 26 ans et ne fait plus de sport ; il sort peu le week-end ; il aime le cinéma, le théâtre et l'opéra ; après le dîner, il sort dans les bars et en discothèque.",
+        "Il a 26 ans et ne fait plus de sport ; le week-end, il sort beaucoup avec ses amis ; il aime le cinéma et le théâtre mais déteste l'opéra et les musées ; le soir, il préfère lire plutôt que regarder la télé ; il aime cuisiner et dîner chez lui avec ses amis, puis aller dans les bars, mais pas en discothèque."
+      ],
+      "answer": 3,
+      "explanation": "录音逐轮核对被访者全部 7 项调查答案（完全对照 P.132 调查表）：1）**年龄**：`26 ans.`（26 岁）；2）**体育运动**：`Ben, j'ai fait du sport, mais aujourd'hui, non, je n'en fais plus.`（以前做过运动，现在不再做了）；3）**周末外出频率与同伴**：`Ah, je sors beaucoup.` / `Avec mes amis.`（经常和朋友一起出去）；4）**四大文艺偏好**：`j'aime beaucoup le cinéma, j'aime bien le théâtre aussi, mais l'opéra et les musées, non, je déteste ça.`（非常喜欢电影、也挺喜欢戏剧，但讨厌歌剧和博物馆）；5）**下班后晚间活动**：`je préfère lire... Je n'aime pas beaucoup regarder la télé.`（更喜欢阅读，不太喜欢看电视）；6）**与朋友晚餐地点**：`chez moi, j'aime bien. J'adore faire la cuisine.`（喜欢在自己家聚餐，热爱做饭）；7）**晚饭后去向**：`Dans les bars, oui. Dans les discothèques, non, je n'aime pas beaucoup danser.`（去酒吧，但不去迪斯科舞厅，因为不太喜欢跳舞）。"
+    }
+  ]
+}

@@ -1,0 +1,1276 @@
+{
+  "id": "L29",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 8 · Tout le monde en parle...",
+  "unit_zh": "大家都在说这事儿",
+  "code": "Leçon 29",
+  "title_fr": "Enfant de la ville",
+  "title_zh": "城里的孩子",
+  "book_pages": [
+    150,
+    153
+  ],
+  "page_images": [
+    {
+      "book_page": 150,
+      "pdf_page": 158,
+      "label": "P.150"
+    },
+    {
+      "book_page": 151,
+      "pdf_page": 159,
+      "label": "P.151"
+    },
+    {
+      "book_page": 152,
+      "pdf_page": 160,
+      "label": "P.152"
+    },
+    {
+      "book_page": 153,
+      "pdf_page": 161,
+      "label": "P.153"
+    }
+  ],
+  "audio_refs": [
+    "094",
+    "095",
+    "096"
+  ],
+  "pages": [
+    {
+      "book_page": 150,
+      "pdf_page": 158,
+      "label": "P.150 · 课文 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Enfant de la ville",
+          "audio_file": null,
+          "lines": [
+            {
+              "id": "L29_D1_1",
+              "fr": "Toutes les semaines, Musik demande à un fan de parler de son artiste préféré. Cette semaine, Thomas, fan de Grand Corps Malade, nous parle de l'enfance de l'artiste. Grand Corps Malade vient de sortir un nouvel album de slam, Enfant de la ville.",
+              "zh": "每个礼拜，《缪斯客》都会邀请一位粉丝来谈谈他（她）最喜欢的歌手。本周“高大病体”的粉丝托马将为我们讲述这位歌手的童年生活。“高大病体”刚刚推出了一张全新的诗喃音乐专辑《城里的孩子》。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_2",
+              "fr": "Thomas, vous aimez Grand Corps Malade ?",
+              "zh": "托马，你喜欢“高大病体”吗？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_3",
+              "fr": "Oui ! J'adore cet artiste et je le connais bien.",
+              "zh": "是的！我非常喜欢这位歌手，也很了解他。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_4",
+              "fr": "Alors, parlez-nous de son enfance.",
+              "zh": "好，那么跟我们谈谈他的童年吧。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_5",
+              "fr": "Il a passé une enfance heureuse, dans les années 1970 et 1980. C'était une belle époque pour lui.",
+              "zh": "上世纪70到80年代，他度过了快乐的童年时光。对他来说，那是一段美好的时光。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_6",
+              "fr": "Où est-ce qu'il habitait ?",
+              "zh": "那时他住在什么地方？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_7",
+              "fr": "Il habitait avec ses parents à Saint-Denis, au nord de Paris.",
+              "zh": "他和父母住在巴黎北边的圣但尼。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_8",
+              "fr": "Cet enfant de la ville, c'était un peu lui, alors ?",
+              "zh": "那么这张专辑《城里的孩子》，有点儿是他过去的自我写照喽？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_9",
+              "fr": "Oui, c'est un peu lui, je pense.",
+              "zh": "是的，我觉得有点儿他的影子。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_10",
+              "fr": "Qu'est-ce qu'il voulait faire comme profession, quand il était petit ?",
+              "zh": "他那时想长大以后干什么呢？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_11",
+              "fr": "Il aimait beaucoup le foot, le tennis et surtout le basket. Alors, il voulait être prof de sport.",
+              "zh": "他非常喜欢足球、网球，特别是篮球。他那时想成为一名体育老师。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_12",
+              "fr": "Quel type d'enfant est-ce qu'il était ?",
+              "zh": "他是一个什么类型的孩子？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_13",
+              "fr": "Il était assez calme... sportif, bien sûr. Tous les jours, il passait des heures avec ses copains. Il écoutait beaucoup de chansons – Brassens, Renaud... – et il écrivait des textes... Il adorait aussi raconter des histoires.",
+              "zh": "比较安静，当然了，热爱运动。他每天都和伙伴们一起玩儿好几个小时。听很多歌儿，有布拉森，雷诺的……他还写写歌词，也非常喜欢讲故事。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_14",
+              "fr": "Aujourd'hui, il s'appelle Grand Corps Malade. Mais, petit, est-ce qu'il avait un petit nom particulier ?",
+              "zh": "现在他叫“高大病体”。他小时候有什么特别的小名吗？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_D1_15",
+              "fr": "Oh ! oui !... Sa mère l'appelait « petit chaton bleu »... Parce qu'il a les yeux bleus.",
+              "zh": "哦，有！他妈妈叫他“小蓝猫”，因为他的眼睛是蓝色的。",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L29_p150_1.jpg",
+              "caption": "跨页阳台男孩风景照片（左半部分）"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Musik demande à un fan de parler de son artiste préféré. 《缪斯客》会邀请一位粉丝来谈论他（她）最喜欢的歌手。",
+              "paragraphs": [
+                "parler这个动词的用法比较多：",
+                "■ 作为不及物动词，表示“说话，讲话，说”或者“交谈”，例如：",
+                "■ 作为间接及物动词，可以由介词de或者à引导宾语。例如：",
+                "请注意：",
+                "→ 对于parler à qn，可以使用间接宾语人称代词代替à qn，例如：",
+                "→ 对于parler de qn，可以使用重读人称代词替代介词de后面的qn，例如：",
+                "→ 对于parler de qch.，可以用副代词en代替de qch.，例如：",
+                "■ 作为直接及物动词，表示“说，讲（某种语言）”，宾语一般不加冠词，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Vous parlez trop fort.",
+                  "zh": "您说话声音太大了。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Il a peur de parler en public.",
+                  "zh": "他很怕当众讲话。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Nous avons longuement parlé.",
+                  "zh": "我们谈了很久。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Demain je vais parler avec ton professeur.",
+                  "zh": "明天我要和你的老师谈谈。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Je ne veux pas parler de ça.",
+                  "zh": "我不想谈这个。",
+                  "mark": ""
+                },
+                {
+                  "fr": "As-tu parlé à son frère hier soir ?",
+                  "zh": "昨晚你和他哥哥说话了吗？",
+                  "mark": ""
+                },
+                {
+                  "fr": "Le professeur veut parler de cet accident aux parents.",
+                  "zh": "老师想和家长们谈谈这次事故。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Sophie est là ? Je veux lui parler.",
+                  "zh": "苏菲在吗？我想和她说话。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Son père, elle parle souvent de lui.",
+                  "zh": "她经常谈起她的父亲。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Son enfance, il n'en parle jamais.",
+                  "zh": "他从来不谈他的童年。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Il sait parler français et espagnol.",
+                  "zh": "他会讲法语和西班牙语。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "le slam 诗喃",
+              "paragraphs": [
+                "诗喃是一种与说唱（rap）极其相似的音乐形式，最早发源于美国，从垮掉派诗人艾伦·金斯堡（Allen Ginsberg，1926-1997）口语化的诗歌表演中发展而来，到上世纪80年代中期逐渐转变为酒吧中一种限时表演的诗歌比赛。按照规定，诗喃每一段的时间只有三分钟，所以有相当一部分表演者为了陈述更多的内容会如同说唱一样繁弦急管般地吐字，但还是有一些传统的诗喃艺术家依旧沿用传统的诗歌朗诵方式，如本课的“高大病体”。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "Grand Corps Malade 高大病体",
+              "paragraphs": [
+                "“高大病体”原名法比恩·马尔索（Fabien Marsaud），1977年出生于巴黎北部的塞纳-圣但尼省。因19岁那年的一次跳水事故，身材高大的他从此与拐杖形影不离，因此自称“高大病体”。作为法国第一位出唱片的诗喃歌手，2006年首张个人专辑《正午二十分》（Midi 20）一经推出便引起巨大反响，次年他又夺得法国维克多音乐奖（Victoires de la musique）的最佳表演新人奖和最佳新人大碟奖。“高大病体”的诗喃没有吵闹的音乐和喧宾夺主的表演，追求的是典雅简洁的背景音乐，与观众近距离、面对面的交流。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 151,
+      "pdf_page": 159,
+      "label": "P.151 · 注释（续）/ 词汇表",
+      "blocks": [
+        {
+          "type": "notes",
+          "title": "Notes 注释（续）",
+          "items": [
+            {
+              "num": "4",
+              "title": "Saint-Denis 圣但尼",
+              "paragraphs": [
+                "即Seine-Saint-Denis，位于巴黎北部的第93省塞纳-圣但尼省。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "5",
+              "title": "qu'est-ce qu'il voulait faire comme profession 他想干什么呢？",
+              "paragraphs": [
+                "“comme + 无冠词名词”可表示“作为，以……身份；当做”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Comme directeur, il est efficace.",
+                  "zh": "作为经理，他很有效率。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Qu'est-ce que vous prenez comme dessert ?",
+                  "zh": "您要什么甜点？",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "6",
+              "title": "Georges Brassens",
+              "paragraphs": [
+                "乔治·布拉森（1921-1981），法国著名词曲作家和歌唱家。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "7",
+              "title": "Renaud Séchan",
+              "paragraphs": [
+                "雷诺·塞尚（1952- ），当今法国知名歌手。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "8",
+              "title": "Mais, petit, est-ce qu'il avait un petit nom particulier ? 他小时候有什么特别的小名么？",
+              "paragraphs": [
+                "petit = quand il était petit"
+              ],
+              "examples": []
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 29 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L29_V01",
+              "word": "album",
+              "speak": "album",
+              "pos": "n.m.",
+              "zh": "影集，集邮册，纪念册；唱片集",
+              "start": 1.94,
+              "end": 3.2
+            },
+            {
+              "id": "L29_V02",
+              "word": "article",
+              "speak": "article",
+              "pos": "n.m.",
+              "zh": "（报刊）文章",
+              "start": 4.88,
+              "end": 5.96
+            },
+            {
+              "id": "L29_V03",
+              "word": "basket",
+              "speak": "basket",
+              "pos": "n.m.",
+              "zh": "篮球；篮球运动（basket-ball的缩写形式）",
+              "start": 6.62,
+              "end": 8.2
+            },
+            {
+              "id": "L29_V04",
+              "word": "chanson",
+              "speak": "chanson",
+              "pos": "n.f.",
+              "zh": "歌曲",
+              "start": 11.18,
+              "end": 12.28
+            },
+            {
+              "id": "L29_V05",
+              "word": "chaton",
+              "speak": "chaton",
+              "pos": "n.m.",
+              "zh": "小猫",
+              "start": 13.68,
+              "end": 14.52
+            },
+            {
+              "id": "L29_V06",
+              "word": "comme",
+              "speak": "comme",
+              "pos": "conj.",
+              "zh": "作为，以……身份；当做；如同；好像",
+              "start": 15.82,
+              "end": 16.4
+            },
+            {
+              "id": "L29_V07",
+              "word": "corps",
+              "speak": "corps",
+              "pos": "n.m.",
+              "zh": "身体",
+              "start": 17.72,
+              "end": 18.52
+            },
+            {
+              "id": "L29_V08",
+              "word": "demander",
+              "speak": "demander",
+              "pos": "v.t.",
+              "zh": "请求，要求",
+              "start": 20.1,
+              "end": 20.94
+            },
+            {
+              "id": "L29_V09",
+              "word": "demander à qn de faire qch.",
+              "speak": "demander à quelqu'un de faire quelque chose",
+              "pos": "",
+              "zh": "要求某人做某事",
+              "start": 21.5,
+              "end": 25.64
+            },
+            {
+              "id": "L29_V10",
+              "word": "enfance",
+              "speak": "enfance",
+              "pos": "n.f.",
+              "zh": "童年",
+              "start": 25.4,
+              "end": 28.2
+            },
+            {
+              "id": "L29_V11",
+              "word": "époque",
+              "speak": "époque",
+              "pos": "n.f.",
+              "zh": "时代；时期",
+              "start": 28.2,
+              "end": 30.52
+            },
+            {
+              "id": "L29_V12",
+              "word": "fan",
+              "speak": "fan",
+              "pos": "n.",
+              "zh": "粉丝，歌迷，影迷",
+              "start": 31.96,
+              "end": 32.4
+            },
+            {
+              "id": "L29_V13",
+              "word": "grand-mère (pl. grands-mères)",
+              "speak": "grand-mère, grands-mères",
+              "pos": "n.f.",
+              "zh": "（外）祖母",
+              "start": 33.9,
+              "end": 34.42
+            },
+            {
+              "id": "L29_V14",
+              "word": "grand-père (pl. grands-pères)",
+              "speak": "grand-père, grands-pères",
+              "pos": "n.m.",
+              "zh": "（外）祖父",
+              "start": 35.42,
+              "end": 35.96
+            },
+            {
+              "id": "L29_V15",
+              "word": "heureux (euse)",
+              "speak": "heureux, heureuse",
+              "pos": "adj.",
+              "zh": "快乐的",
+              "start": 41.09,
+              "end": 42.71
+            },
+            {
+              "id": "L29_V16",
+              "word": "interview",
+              "speak": "interview",
+              "pos": "n.f.",
+              "zh": "采访，访谈",
+              "start": 44.29,
+              "end": 44.71
+            },
+            {
+              "id": "L29_V17",
+              "word": "jouet",
+              "speak": "jouet",
+              "pos": "n.m.",
+              "zh": "玩具",
+              "start": 45.65,
+              "end": 47.17
+            },
+            {
+              "id": "L29_V18",
+              "word": "malade",
+              "speak": "malade",
+              "pos": "adj.",
+              "zh": "生病的",
+              "start": 48.41,
+              "end": 49.51
+            },
+            {
+              "id": "L29_V19",
+              "word": "parents",
+              "speak": "parents",
+              "pos": "n.m.pl.",
+              "zh": "父母",
+              "start": 50.65,
+              "end": 51.35
+            },
+            {
+              "id": "L29_V20",
+              "word": "parler",
+              "speak": "parler",
+              "pos": "v.t.ind.",
+              "zh": "谈，谈论，议论",
+              "start": 52.51,
+              "end": 53.47
+            },
+            {
+              "id": "L29_V21",
+              "word": "parler de qn / qch.",
+              "speak": "parler de quelqu'un, parler de quelque chose",
+              "pos": "",
+              "zh": "谈到某人/某事，议论某人/某事",
+              "start": 53.81,
+              "end": 58.79
+            },
+            {
+              "id": "L29_V22",
+              "word": "parler à qn",
+              "speak": "parler à quelqu'un",
+              "pos": "",
+              "zh": "对某人说话",
+              "start": 58.79,
+              "end": 62.55
+            },
+            {
+              "id": "L29_V23",
+              "word": "parler de ... à qn",
+              "speak": "parler de ... à quelqu'un",
+              "pos": "",
+              "zh": "同某人谈……",
+              "start": 62.31,
+              "end": 63.85
+            },
+            {
+              "id": "L29_V24",
+              "word": "particulier (ère)",
+              "speak": "particulier, particulière",
+              "pos": "adj.",
+              "zh": "特殊的；私人的；独特的",
+              "start": 65.71,
+              "end": 69.79
+            },
+            {
+              "id": "L29_V25",
+              "word": "prof",
+              "speak": "prof",
+              "pos": "n.",
+              "zh": "〈俗〉教师；教授（professeur的缩写形式）",
+              "start": 71.27,
+              "end": 71.69
+            },
+            {
+              "id": "L29_V26",
+              "word": "profession",
+              "speak": "profession",
+              "pos": "n.f.",
+              "zh": "职业",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_V27",
+              "word": "quand",
+              "speak": "quand",
+              "pos": "conj.",
+              "zh": "当……时",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L29_V28",
+              "word": "remercier",
+              "speak": "remercier",
+              "pos": "v.t.",
+              "zh": "感谢",
+              "start": 75.35,
+              "end": 76.21
+            },
+            {
+              "id": "L29_V29",
+              "word": "slam",
+              "speak": "slam",
+              "pos": "n.m.",
+              "zh": "诗喃（音乐）",
+              "start": 75.97,
+              "end": 78.35
+            },
+            {
+              "id": "L29_V30",
+              "word": "sortir",
+              "speak": "sortir",
+              "pos": "v.t.",
+              "zh": "出版，发表（复合过去时中助动词为avoir）",
+              "start": 79.11,
+              "end": 80.83
+            },
+            {
+              "id": "L29_V31",
+              "word": "sportif(tive)",
+              "speak": "sportif, sportive",
+              "pos": "adj.",
+              "zh": "从事体育运动的，爱好体育运动的",
+              "start": 82.01,
+              "end": 83.09
+            },
+            {
+              "id": "L29_V32",
+              "word": "texte",
+              "speak": "texte",
+              "pos": "n.m.",
+              "zh": "歌词（与音乐相对）；文本",
+              "start": 84.67,
+              "end": 86.77
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/crops/L29_p151_1.jpg",
+          "caption": "跨页阳台男孩照片与 Grand Corps Malade 专辑封面（Enfant de la ville）"
+        }
+      ]
+    },
+    {
+      "book_page": 152,
+      "pdf_page": 160,
+      "label": "P.152 · 初识 / 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. L'interview",
+          "title_zh": "访谈",
+          "audio_files": [
+            "094.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Lisez le titre de l'article et l'introduction. Puis répondez aux questions.",
+              "zh": "读文章标题和导语，然后回答问题。",
+              "subitems": [
+                "a Qui est Grand Corps Malade ?",
+                "b Pourquoi est-ce que Musik interviewe Thomas ?",
+                "c De quoi Thomas parle-t-il dans l'interview ?"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez l'interview et dites si c'est vrai, faux ou si on ne sait pas.",
+              "zh": "听访谈，说出以下陈述是否准确，还是在访谈中没有涉及。",
+              "subitems": [
+                "Quand Grand Corps Malade était petit...",
+                "a il voulait être footballeur professionnel.",
+                "b il n'avait pas de copains.",
+                "c il adorait les chansons de Brassens.",
+                "d il lisait beaucoup.",
+                "e il habitait en ville.",
+                "f il avait un petit chat."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1. L'imparfait",
+          "title_zh": "未完成过去时",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 未完成过去时表示在过去某个起止点不明确的时间段内延续的动作或者持续的状态。",
+            "■ 未完成过去时的构成：直陈式现在时复数第一人称的变位形式去掉词尾-ons之后，按照je, tu, il/elle, nous, vous, ils/elles的人称次序分别加上-ais, -ais, -ait, -ions, -iez, -aient。例如："
+          ],
+          "items": [],
+          "tips": [
+            "* 复数第三人称变位形式的发音同单数第三人称的变位形式。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "未完成过去时规则变位示例",
+          "color": "red",
+          "headers": [
+            "第一组动词 parler",
+            "第二组动词 finir",
+            "第三组动词 prendre"
+          ],
+          "rows": [
+            [
+              "nous parl-ons",
+              "nous finiss-ons",
+              "nous pren-ons"
+            ],
+            [
+              "je parlais",
+              "je finissais",
+              "je prenais"
+            ],
+            [
+              "tu parlais",
+              "tu finissais",
+              "tu prenais"
+            ],
+            [
+              "il/elle parlait",
+              "il/elle finissait",
+              "il/elle prenait"
+            ],
+            [
+              "nous parlions",
+              "nous finissions",
+              "nous prenions"
+            ],
+            [
+              "vous parliez",
+              "vous finissiez",
+              "vous preniez"
+            ],
+            [
+              "ils/elles parlaient",
+              "ils/elles finissaient",
+              "ils/elles prenaient"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "être",
+          "color": "purple",
+          "headers": [
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "j'étais",
+              "nous étions"
+            ],
+            [
+              "tu étais",
+              "vous étiez"
+            ],
+            [
+              "il/elle était",
+              "ils/elles étaient"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "avoir",
+          "color": "purple",
+          "headers": [
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "j'avais",
+              "nous avions"
+            ],
+            [
+              "tu avais",
+              "vous aviez"
+            ],
+            [
+              "il/elle avait",
+              "ils/elles avaient"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "注意下列动词未完成过去时某些人称的特殊形式",
+          "color": "purple",
+          "headers": [
+            "动词",
+            "je",
+            "nous"
+          ],
+          "rows": [
+            [
+              "commencer",
+              "je commençais",
+              "nous commencions"
+            ],
+            [
+              "manger",
+              "je mangeais",
+              "nous mangions"
+            ],
+            [
+              "étudier",
+              "j'étudiais",
+              "nous étudiions"
+            ],
+            [
+              "voir",
+              "je voyais",
+              "nous voyions"
+            ],
+            [
+              "envoyer",
+              "j'envoyais",
+              "nous envoyions"
+            ],
+            [
+              "faire",
+              "je faisais [fəzɛ]",
+              "nous faisions [fəzjɔ̃]"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2. Le passé récent",
+          "title_zh": "最近过去时",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 构成：venir de + 动词不定式",
+            "■ 表示刚刚发生且已经完成的动作，例如："
+          ],
+          "items": [
+            {
+              "num": "",
+              "fr": "Je viens de rentrer en Chine.",
+              "zh": "我刚刚回到中国。",
+              "subitems": []
+            },
+            {
+              "num": "",
+              "fr": "Elle vient de finir son travail.",
+              "zh": "她刚刚完成工作。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 29 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Rapporter un événement récent",
+              "heading_zh": "讲述一件最近发生的事件",
+              "lines": [
+                {
+                  "fr": "Il vient de sortir un nouvel album.",
+                  "zh": "",
+                  "start": 7.13,
+                  "end": 10.35
+                }
+              ]
+            },
+            {
+              "heading_fr": "Rapporter des états passés",
+              "heading_zh": "讲述过去的状态",
+              "lines": [
+                {
+                  "fr": "Il était assez calme et sportif.",
+                  "zh": "",
+                  "start": 15.53,
+                  "end": 18.93
+                }
+              ]
+            },
+            {
+              "heading_fr": "Rapporter des habitudes passées",
+              "heading_zh": "讲述过去的习惯",
+              "lines": [
+                {
+                  "fr": "Tous les jours, il passait des heures avec ses copains.",
+                  "zh": "",
+                  "start": 24.03,
+                  "end": 27.89
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Qu'est-ce qu'ils viennent de faire ? Utilisez venir de + infinitif.",
+              "zh": "他们刚刚做了什么？使用“venir de + 不定式”。",
+              "subitems": [
+                "Exemple : Les enfants ! Faites attention ! Je viens de faire le ménage.",
+                "1 Ah ! M. Duval n'est plus là, madame ; il...",
+                "2 Tu sais, on change d'appartement ; on...",
+                "3 Allô ! Lucie, je suis à la gare ; mon train...",
+                "4 Ne donne pas de Coca aux enfants ! Ils...",
+                "5 – Et vous, qu'est-ce que vous venez de faire ? – Nous..."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 153,
+      "pdf_page": 161,
+      "label": "P.153 · 练习（续）/ 交际 / 发音",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Souvenirs d'enfance — Conjuguez les verbes à l'imparfait.",
+              "zh": "童年回忆 — 把动词变为未完成过去时形式。",
+              "subitems": [
+                "Quand j'... (être) petit, nous ... (habiter) au Japon avec mes parents. J'... (aller) dans une école française, à Tokyo. Mon père ... (travailler) à l'Institut de langues, il ... (être) professeur de français. Tous les étés, avec ma sœur, nous ... (aller) chez mon grand-père et ma grand-mère en France. Ils ... (avoir) une maison à la campagne, à côté de Dijon. Avec ma sœur, nous ... (aimer) beaucoup cette maison."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Pourquoi ? — Associez les questions et les réponses.",
+              "zh": "为什么？ — 找出与问题相对应的回答。",
+              "subitems": [
+                "1 Pourquoi est-ce que tu veux habiter en Italie ?",
+                "2 Pourquoi est-ce que vous ne voulez pas aller au restaurant avec eux ?",
+                "3 Pourquoi est-ce qu'ils veulent se reposer ?",
+                "4 Pourquoi est-ce que tu ne veux plus aller à l'école en bus ?",
+                "5 Pourquoi est-ce qu'elle veut être actrice ?",
+                "a Parce que je viens d'avoir un vélo à Noël.",
+                "b Parce qu'on vient de manger.",
+                "c Parce que son frère vient d'entrer dans une école de théâtre.",
+                "d Parce que je viens de rencontrer un garçon là-bas.",
+                "e Parce qu'ils viennent de faire douze heures d'avion."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Communiquez",
+          "title_zh": "交际",
+          "audio_files": [
+            "095.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Micro-trottoir — Écoutez et répondez aux questions.",
+              "zh": "街头采访 — 听录音回答问题。",
+              "subitems": [
+                "Qu'est-ce que les personnes voulaient faire quand elles étaient petites ? Pourquoi ?"
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "À vous ! — Avec votre voisin(e), répondez aux questions suivantes.",
+              "zh": "到你了！ — 和邻座同学一起回答下列问题。",
+              "subitems": [
+                "Qu'est-ce que vous vouliez faire plus tard, quand vous étiez petit(e) ? Quel type d'enfant est-ce que vous étiez ? Où est-ce que vous habitiez ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Opposer consonnes sourdes et sonores",
+          "title_zh": "清浊辅音发音区别",
+          "audio_files": [
+            "096.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et répétez. 听录音并重复。"
+          ],
+          "items": [],
+          "tips": [
+            "DVD-Rom : ▶ AUDIO piste 46 | ▶ ACTIVITÉS 44 et 45"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "029.mp3",
+      "label": "029 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "094.mp3",
+      "label": "094 · 访谈",
+      "kind": "numbered"
+    },
+    {
+      "file": "095.mp3",
+      "label": "095 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "096.mp3",
+      "label": "096 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 29 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 29 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "album": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 1.94,
+      "end": 3.2,
+      "source": "vocab"
+    },
+    "article": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 4.88,
+      "end": 5.96,
+      "source": "vocab"
+    },
+    "basket": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 6.62,
+      "end": 8.2,
+      "source": "vocab"
+    },
+    "chanson": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 11.18,
+      "end": 12.28,
+      "source": "vocab"
+    },
+    "chaton": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 13.68,
+      "end": 14.52,
+      "source": "vocab"
+    },
+    "comme": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 15.82,
+      "end": 16.4,
+      "source": "vocab"
+    },
+    "corps": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 17.72,
+      "end": 18.52,
+      "source": "vocab"
+    },
+    "demander": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 20.1,
+      "end": 20.94,
+      "source": "vocab"
+    },
+    "demander à qn de faire qch.": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 21.5,
+      "end": 25.64,
+      "source": "vocab"
+    },
+    "enfance": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 25.4,
+      "end": 28.2,
+      "source": "vocab"
+    },
+    "époque": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 28.2,
+      "end": 30.52,
+      "source": "vocab"
+    },
+    "fan": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 31.96,
+      "end": 32.4,
+      "source": "vocab"
+    },
+    "grands-mères": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 33.9,
+      "end": 34.42,
+      "source": "vocab"
+    },
+    "grand-mère": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 33.9,
+      "end": 34.42,
+      "source": "vocab"
+    },
+    "grand-père": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 35.42,
+      "end": 35.96,
+      "source": "vocab"
+    },
+    "grands-pères": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 35.42,
+      "end": 35.96,
+      "source": "vocab"
+    },
+    "heureuse": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 41.09,
+      "end": 42.71,
+      "source": "vocab"
+    },
+    "heureux": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 41.09,
+      "end": 42.71,
+      "source": "vocab"
+    },
+    "interview": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 44.29,
+      "end": 44.71,
+      "source": "vocab"
+    },
+    "jouet": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 45.65,
+      "end": 47.17,
+      "source": "vocab"
+    },
+    "malade": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 48.41,
+      "end": 49.51,
+      "source": "vocab"
+    },
+    "parents": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 50.65,
+      "end": 51.35,
+      "source": "vocab"
+    },
+    "parler": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 52.51,
+      "end": 53.47,
+      "source": "vocab"
+    },
+    "parler de quelque chose": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 53.81,
+      "end": 58.79,
+      "source": "vocab"
+    },
+    "parler de qn / qch.": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 53.81,
+      "end": 58.79,
+      "source": "vocab"
+    },
+    "parler de quelqu'un": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 53.81,
+      "end": 58.79,
+      "source": "vocab"
+    },
+    "parler à qn": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 58.79,
+      "end": 62.55,
+      "source": "vocab"
+    },
+    "parler à quelqu'un": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 58.79,
+      "end": 62.55,
+      "source": "vocab"
+    },
+    "parler de ... à qn": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 62.31,
+      "end": 63.85,
+      "source": "vocab"
+    },
+    "parler de ... à quelqu'un": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 62.31,
+      "end": 63.85,
+      "source": "vocab"
+    },
+    "particulière": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 65.71,
+      "end": 69.79,
+      "source": "vocab"
+    },
+    "particulier": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 65.71,
+      "end": 69.79,
+      "source": "vocab"
+    },
+    "prof": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 71.27,
+      "end": 71.69,
+      "source": "vocab"
+    },
+    "remercier": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 75.35,
+      "end": 76.21,
+      "source": "vocab"
+    },
+    "slam": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 75.97,
+      "end": 78.35,
+      "source": "vocab"
+    },
+    "sortir": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 79.11,
+      "end": 80.83,
+      "source": "vocab"
+    },
+    "sportive": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 82.01,
+      "end": 83.09,
+      "source": "vocab"
+    },
+    "sportiftive": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 82.01,
+      "end": 83.09,
+      "source": "vocab"
+    },
+    "sportif": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 82.01,
+      "end": 83.09,
+      "source": "vocab"
+    },
+    "texte": {
+      "track": "Lecon 29 Vocabulaire.mp3",
+      "start": 84.67,
+      "end": 86.77,
+      "source": "vocab"
+    }
+  }
+}

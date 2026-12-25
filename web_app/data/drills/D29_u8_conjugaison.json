@@ -1,0 +1,342 @@
+{
+  "id": "D29_u8_conjugaison",
+  "order": 29,
+  "category": "grammar",
+  "unit": "Unité 8",
+  "title": "动词变位闪击营 · 未完成过去时 / 最近过去时 / suivre & pleuvoir / 本质性代动词",
+  "subtitle": "专治未完成过去时特殊词干、复合过去时 vs 未完成过去时、以及 se souvenir / naître / sortir",
+  "description": "打乱人称与时态，在 Unité 8 童年回忆、新闻事件、初恋故事与雪铁龙 2CV 历史短句中高频盲填 être / avoir / finir / commencer / manger / étudier / voir / faire 的未完成过去时，venir de 最近过去时，suivre / pleuvoir，以及 se souvenir / naître / 及物 sortir 的复合过去时与配合。",
+  "lesson_ids": [
+    "L29",
+    "L30",
+    "L31",
+    "L32"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "未完成过去时 · être 唯一不规则词干 (j')",
+      "prompt": "Quand j'___ petit, j'aimais beaucoup écouter des chansons françaises.",
+      "prompt_zh": "请用第 29 课动词 être（是）配合主语 j' 的未完成过去时填空（注意唯一特殊词干 ét-）",
+      "placeholder": "输入 être 的 je 未完成过去时",
+      "acceptable_answers": [
+        "étais"
+      ],
+      "answer": "étais",
+      "speak_text": "Quand j'étais petit, j'aimais beaucoup écouter des chansons françaises.",
+      "explanation": "être 是法语中【唯一】不按直陈式现在时 nous 词干构成未完成过去时的动词（切勿受 nous sommes 影响误写）！它固定使用词干 ét-：j'étais [ʒetɛ], tu étais, il/elle était, nous étions, vous étiez, ils/elles étaient。语音提醒：quand 后接辅音 j' 时不联诵，读作 [kɑ̃ ʒetɛ]（仅在元音或哑音 h 前才联诵读清音 [t]，如 quand il [kɑ̃t‿il]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "未完成过去时 · avoir (nous) 与强制联诵",
+      "prompt": "À cette époque, nous ___ un petit chaton bleu à la maison.",
+      "prompt_zh": "请用动词 avoir（有）配合主语 nous 的未完成过去时填空",
+      "placeholder": "输入 avoir 的 nous 未完成过去时",
+      "acceptable_answers": [
+        "avions"
+      ],
+      "answer": "avions",
+      "speak_text": "À cette époque, nous avions un petit chaton bleu à la maison.",
+      "explanation": "avoir 的未完成过去时按现在时 nous avons 去掉 -ons 得词干 av-，配合 nous 加 -ions 写作 avions。必考联诵：nous avions 必须联诵读作 [nuzavjɔ̃]（区别于现在时 nous avons [nuzavɔ̃] 中间没有半元音 [j]）。全人称：j'avais, tu avais, il/elle avait, nous avions, vous aviez, ils/elles avaient。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "未完成过去时 · 第二组动词 finir (ils/elles，保留 -iss-)",
+      "prompt": "À cette époque, mes sœurs ___ toujours leur dîner vite pour écouter la radio.",
+      "prompt_zh": "请用第 29 课第二组示例动词 finir（完成，吃完）配合复数主语 mes sœurs（elles）的未完成过去时填空（注意中缀 -iss-）",
+      "placeholder": "输入 finir 的 ils/elles 未完成过去时",
+      "acceptable_answers": [
+        "finissaient"
+      ],
+      "answer": "finissaient",
+      "speak_text": "À cette époque, mes sœurs finissaient toujours leur dîner vite pour écouter la radio.",
+      "explanation": "第二组规则动词 finir 现在时复数第一人称为 nous finiss-ons，因此未完成过去时全人称均保留词干 finiss-：je finissais, tu finissais, il/elle finissait, nous finissions, vous finissiez, ils/elles finissaient [finisɛ]（词尾 -aient 读 [ɛ]，与单数 finissait 发音完全相同）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "未完成过去时拼写规则 · commencer (-cer 动词遇 a 变 ç)",
+      "prompt": "À six ans, je ___ déjà à écrire de petits textes pour mes amis.",
+      "prompt_zh": "请用第 29 课特殊表格动词 commencer（开始）配合主语 je 的未完成过去时填空（注意软音符 ç）",
+      "placeholder": "输入 commencer 的 je 未完成过去时",
+      "acceptable_answers": [
+        "commençais"
+      ],
+      "answer": "commençais",
+      "speak_text": "À six ans, je commençais déjà à écrire de petits textes pour mes amis.",
+      "explanation": "以 -cer 结尾的第一组动词（如 commencer）在未完成过去时词尾以字母 a 开头的人称（je, tu, il/elle, ils/elles）中，为保持词干读 [s] 音，必须把 c 改写为软音符 ç：je commençais [ʒə kɔmɑ̃sɛ], tu commençais, il commençait, ils commençaient（而 nous commencions / vous commenciez 词尾以 i 开头，直接写 c 即可）。另注意 six ans 联诵读作 [siz‿ɑ̃]。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "未完成过去时拼写规则 · manger (-ger 动词遇 a 加 e)",
+      "prompt": "Quand il était petit, mon frère ___ beaucoup de croissants chez ma grand-mère.",
+      "prompt_zh": "请用第 29 课特殊表格动词 manger（吃）配合主语 mon frère（il）的未完成过去时填空（注意保留字母 e）",
+      "placeholder": "输入 manger 的 il/elle 未完成过去时",
+      "acceptable_answers": [
+        "mangeait"
+      ],
+      "answer": "mangeait",
+      "speak_text": "Quand il était petit, mon frère mangeait beaucoup de croissants chez ma grand-mère.",
+      "explanation": "以 -ger 结尾的动词（如 manger, voyager）在未完成过去时词尾以 a 开头的人称（je, tu, il/elle, ils/elles）中，为保持词干读 [ʒ] 音（避免读成 *[g]），必须在 g 与 a 之间保留不发音的字母 e：mon frère mangeait [mɑ̃ʒɛ]（而 nous mangions / vous mangiez 词尾以 i 开头，直接写作 mangions / mangiez，不再加 e）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "未完成过去时拼写规则 · étudier (-ier 动词 nous 双写 i)",
+      "prompt": "Dans les années 1990, nous ___ le français ensemble à Paris.",
+      "prompt_zh": "请用第 29 课特殊表格动词 étudier（学习）配合主语 nous 的未完成过去时填空（注意双写字母 i）",
+      "placeholder": "输入 étudier 的 nous 未完成过去时",
+      "acceptable_answers": [
+        "étudiions"
+      ],
+      "answer": "étudiions",
+      "speak_text": "Dans les années 1990, nous étudiions le français ensemble à Paris.",
+      "explanation": "以 -ier 结尾的动词（如 étudier, remercier）现在时复数第一人称词干本身以 i 结尾（nous étudi-ons → 词干 étudi-）。因此在未完成过去时 nous / vous 加上 -ions / -iez 时，会出现连续两个 i：nous étudiions [nuzetydijɔ̃]、vous étudiiez [vuzetydije]（切勿漏写第二个 i 混同于现在时 nous étudions！）。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "未完成过去时拼写规则 · voir (-oyer 动词 nous 保留 y 并加 i)",
+      "prompt": "Quand nous habitions à Lyon, nous ___ nos grands-parents tous les dimanches.",
+      "prompt_zh": "请用第 29 课特殊表格动词 voir（看见/看望）配合主语 nous 的未完成过去时填空（注意 y 后加 i）",
+      "placeholder": "输入 voir 的 nous 未完成过去时",
+      "acceptable_answers": [
+        "voyions"
+      ],
+      "answer": "voyions",
+      "speak_text": "Quand nous habitions à Lyon, nous voyions nos grands-parents tous les dimanches.",
+      "explanation": "voir、envoyer 等在 nous 现在时中词干带 y 的动词（nous voy-ons / nous envoy-ons），在未完成过去时 nous / vous 中必须在 y 之后直接接词尾 -ions / -iez，写作 nous voyions [nu vwaj(j)ɔ̃]、vous voyiez（切勿省略 i 写成现在时 *nous voyons！）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "未完成过去时特殊发音 · faire (vous，ai 读 [ə])",
+      "prompt": "Qu'est-ce que vous ___ quand vous étiez étudiant à Bordeaux ?",
+      "prompt_zh": "请用第 29 课特殊表格动词 faire（做）配合主语 vous 的未完成过去时填空（注意词干拼写与特殊读音）",
+      "placeholder": "输入 faire 的 vous 未完成过去时",
+      "acceptable_answers": [
+        "faisiez"
+      ],
+      "answer": "faisiez",
+      "speak_text": "Qu'est-ce que vous faisiez quand vous étiez étudiant à Bordeaux ?",
+      "explanation": "faire 在现在时 nous faisons 中词干为 fais-，未完成过去时写作 je faisais [ʒə fəzɛ]、nous faisions [nu fəzjɔ̃]、vous faisiez [vu fəzje]。第 29 课特别标音提示：词干中的字母组合 ai 在此处不读 [ɛ]，而读央元音 [ə]（类似 nous faisons [nu fəzɔ̃]）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "最近过去时 · venir de + infinitif (ils/elles 现在时)",
+      "prompt": "Mes parents ___ d'arriver à la gare, nous allons les chercher !",
+      "prompt_zh": "请用第 29 课最近过去时助动词 venir（与 de 搭配表“刚刚”）配合复数主语 mes parents（ils）的现在时填空（注意双写 n）",
+      "placeholder": "输入 venir 的 ils/elles 现在时",
+      "acceptable_answers": [
+        "viennent"
+      ],
+      "answer": "viennent",
+      "speak_text": "Mes parents viennent d'arriver à la gare, nous allons les chercher !",
+      "explanation": "最近过去时结构为“venir（直陈式现在时）+ de + 动词不定式”，表示刚刚发生并完成的动作。venir 配合第三人称复数 ils / elles 必须双写字母 n，写作 viennent [vjɛn]（注意单数 il vient [vjɛ̃] 发鼻化元音，复数 ils viennent [vjɛn] 发开元音 [ɛ] 加辅音 [n]）。另注意 de 在元音开头的 arriver 前省音为 d'。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "过去背景中的最近过去时 · venir de (imparfait，刚刚……过)",
+      "prompt": "Quand l'accident s'est passé, la route était glissante parce qu'il ___ de pleuvoir.",
+      "prompt_zh": "请用第 30 课注释 5 的“未完成过去时 venir + de + 不定式”结构填空，表示“（当时）刚刚下过雨”",
+      "placeholder": "输入 venir 的 il 未完成过去时",
+      "acceptable_answers": [
+        "venait"
+      ],
+      "answer": "venait",
+      "speak_text": "Quand l'accident s'est passé, la route était glissante parce qu'il venait de pleuvoir.",
+      "explanation": "根据 Leçon 30 注释 5：用未完成过去时的 venir de + 动词不定式（il venait de pleuvoir [il vənɛ də pløvwaʁ]），表示在过去某一参考时刻之前“刚刚发生的事情”。tenir / venir 的现在时 nous 为 nous venons，去掉 -ons 得词干 ven-，故 il venait（切勿误拼作 *viennait）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "无人称动词 · pleuvoir (il pleut)",
+      "prompt": "Prends ton parapluie avant de sortir : regarde, il ___ beaucoup aujourd'hui !",
+      "prompt_zh": "请用第 30 课变位原声无人称动词 pleuvoir（下雨）配合中性主语 il 的直陈式现在时填空",
+      "placeholder": "输入 pleuvoir 的 il 现在时",
+      "acceptable_answers": [
+        "pleut"
+      ],
+      "answer": "pleut",
+      "speak_text": "Prends ton parapluie avant de sortir : regarde, il pleut beaucoup aujourd'hui !",
+      "explanation": "pleuvoir [pløvwaʁ] 是无人称动词（verbe impersonnel），只能以中性主语 il 搭配第三人称单数使用：现在时为 il pleut [il plø]（词尾 -t 不发音；未完成过去时 il pleuvait [il pløvɛ]，复合过去时 il a plu [il a ply]）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "不规则动词变位 · suivre (ils/elles 现在时)",
+      "prompt": "Sur l'autoroute, deux voitures ___ maintenant le gros camion blanc.",
+      "prompt_zh": "请用第 30 课变位原声动词 suivre（跟随）配合复数主语 deux voitures（elles）的直陈式现在时填空",
+      "placeholder": "输入 suivre 的 ils/elles 现在时",
+      "acceptable_answers": [
+        "suivent"
+      ],
+      "answer": "suivent",
+      "speak_text": "Sur l'autoroute, deux voitures suivent maintenant le gros camion blanc.",
+      "explanation": "Leçon 30 变位原声核心动词 suivre [sɥivʁ]（跟随）全人称现在时为：je suis [sɥi], tu suis [sɥi], il/elle suit [sɥi], nous suivons [sɥivɔ̃], vous suivez [sɥive], ils/elles suivent [sɥiv]。超级易混提醒：suivre 的 je/tu 变位 je suis 与 être 的 je suis 拼写和读音完全相同，必须结合上下文判断！单数 il suit 收尾在元音 [i]，复数 ils suivent 清晰读出词尾 [v]。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "叙事背景未完成过去时 · écrire (j')",
+      "prompt": "Quand tu as téléphoné hier soir, j'___ un article pour le journal de l'école.",
+      "prompt_zh": "请用动词 écrire（写）的未完成过去时填空，描述电话响起时“正在持续进行的背景动作”",
+      "placeholder": "输入 écrire 的 je 未完成过去时",
+      "acceptable_answers": [
+        "écrivais"
+      ],
+      "answer": "écrivais",
+      "speak_text": "Quand tu as téléphoné hier soir, j'écrivais un article pour le journal de l'école.",
+      "explanation": "根据 Leçon 30 语法 2：在过去叙事中，电话响（tu as téléphoné）是打断性的一次性事件，用复合过去时；而当时正在持续进行中的动作“我当时正在写文章”，必须用未完成过去时。écrire 现在时 nous 为 nous écrivons，去掉 -ons 得词干 écriv-，故写作 j'écrivais [ʒekʁivɛ]（与 L29 课文 il écrivait des textes 同源）。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "叙事主线复合过去时 · arriver (être 助动词)",
+      "prompt": "Madame Besson traversait le pont à vélo quand l'accident ___ sur l'autoroute.",
+      "prompt_zh": "请用第 30 课动词 arriver（发生）配合主语 l'accident 的复合过去时填空（2 个词，注意助动词选择）",
+      "placeholder": "输入助动词与过去分词（2 个词）",
+      "acceptable_answers": [
+        "est arrivé"
+      ],
+      "answer": "est arrivé",
+      "speak_text": "Madame Besson traversait le pont à vélo quand l'accident est arrivé sur l'autoroute.",
+      "explanation": "与背景动作 traversait le pont（未完成过去时）相对，突然发生并打断背景的事件“事故发生了”必须用复合过去时。arriver 是趋向/发生类不及物动词，复合过去时固定用 être 作助动词，配合阳性单数主语 l'accident 写作 est arrivé（朗读时可联诵作 [ɛt‿aʁive] 或不联诵作 [ɛ aʁive]）。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "本质性代词式动词 · se souvenir (ils/elles 现在时，双写 n)",
+      "prompt": "Mes parents ___ encore très bien de leur première rencontre à Marseille.",
+      "prompt_zh": "请用第 31 课本质性代词式动词 se souvenir（记得）配合复数主语 mes parents 的直陈式现在时完整形式填空（含自反代词，注意双写 n）",
+      "placeholder": "例如：se ...",
+      "acceptable_answers": [
+        "se souviennent"
+      ],
+      "answer": "se souviennent",
+      "speak_text": "Mes parents se souviennent encore très bien de leur première rencontre à Marseille.",
+      "explanation": "se souvenir [sə suvniʁ] 变位同 venir：je me souviens, tu te souviens, il/elle se souvient, nous nous souvenons, vous vous souvenez, ils/elles se souviennent [sə suvjɛn]。注意第三人称复数必须双写字母 n 并加 -ent，读作 [suvjɛn]（与单数鼻化音 [suvjɛ̃] 明确区分）。"
+    },
+    {
+      "id": "Q16",
+      "type": "fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "本质性代词式动词复合过去时配合 · se souvenir (elle)",
+      "prompt": "Hier soir, devant cette vieille photo, Claire s'est ___ de son enfance heureuse.",
+      "prompt_zh": "请填入第 31 课本质性代词式动词 se souvenir（回忆起）的过去分词（注意主语为女性 Claire）",
+      "placeholder": "输入带配合的过去分词",
+      "acceptable_answers": [
+        "souvenue"
+      ],
+      "answer": "souvenue",
+      "speak_text": "Hier soir, devant cette vieille photo, Claire s'est souvenue de son enfance heureuse.",
+      "explanation": "根据 Leçon 31 注释 2：se souvenir 是本质性代词式动词（les verbes essentiellement pronominaux），这类动词的自反代词不具备宾语功能，在复合过去时中过去分词【一律】与主语进行性、数配合！主语 Claire 为阴性单数，故 venir → venu 后须加 -e，写作 souvenue [suvny]（不可受 de 影响而不配合）。"
+    },
+    {
+      "id": "Q17",
+      "type": "fill",
+      "lesson_id": "L32",
+      "lesson_code": "Leçon 32",
+      "knowledge_point": "趋向性动词复合过去时 · naître (est née，阴性配合)",
+      "prompt": "La tour Eiffel ___ le 31 mars 1889 à Paris.",
+      "prompt_zh": "请用动词 naître（诞生）配合阴性单数主语 La tour Eiffel 的复合过去时填空（2 个词，注意助动词与阴性配合）",
+      "placeholder": "输入助动词与过去分词（2 个词）",
+      "acceptable_answers": [
+        "est née"
+      ],
+      "answer": "est née",
+      "speak_text": "La tour Eiffel est née le 31 mars 1889 à Paris.",
+      "explanation": "动词 naître（出生，诞生）的过去分词是不规则的 né，且以 être 为助动词。因为 la tour Eiffel（埃菲尔铁塔，L32）是阴性单数名词（la tour），所以过去分词必须加阴性词尾 -e，写作 est née [ɛ ne]（与 L32 课文 la première 2CV est née 完全一致）。"
+    },
+    {
+      "id": "Q18",
+      "type": "fill",
+      "lesson_id": "L32",
+      "lesson_code": "Leçon 32",
+      "knowledge_point": "及物动词 sortir 的复合过去时 · 助动词为 avoir",
+      "prompt": "L'année dernière, cet artiste français ___ un nouvel album de slam.",
+      "prompt_zh": "请用第 29/32 课及物动词 sortir（推出，发行）配合主语 cet artiste 的复合过去时填空（2 个词，注意助动词选择）",
+      "placeholder": "输入助动词与过去分词（2 个词）",
+      "acceptable_answers": [
+        "a sorti"
+      ],
+      "answer": "a sorti",
+      "speak_text": "L'année dernière, cet artiste français a sorti un nouvel album de slam.",
+      "explanation": "Leçon 29 词汇表重要考点！不及物动词 sortir（出去/出来）在复合过去时中用 être 作助动词（如 elle est sortie）；但当 sortir 用作及物动词（后接直接宾语，意为“出版，发行，推出”，如 sortir un nouvel album / sortir une nouvelle voiture）时，复合过去时必须用 **avoir** 作助动词，写作 a sorti [a sɔʁti]！"
+    },
+    {
+      "id": "Q19",
+      "type": "choice",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "易混辨析 · 未完成过去时拼读规则与 suivre / être / pleuvoir 变位综合",
+      "prompt": "Quelle phrase conjugue correctement l'imparfait ainsi que les verbes « suivre » et « pleuvoir » ?",
+      "prompt_zh": "",
+      "options": [
+        "Quand j'étais petit, je commençais mes cours à 8 heures, nous étudiions le français, vous faisiez du sport, et aujourd'hui il pleut et deux voitures suivent le bus.",
+        "Quand je sommais petit, je commencais mes cours à 8 heures, nous étudions le français avant, vous faisez du sport, et deux voitures suit le bus.",
+        "Quand j'étais petit, je mangeais des fruits, nous voyons souvent nos grands-parents avant, ils finaient toujours tôt, et il pleuvait aujourd'hui.",
+        "Quand nous étions petits, nous mangions vite, vous commençiez à lire, ils étaient calmes, et trois camions suivaient déjà maintenant."
+      ],
+      "answer": 0,
+      "speak_text": "Quand j'étais petit, je commençais mes cours à 8 heures, nous étudiions le français, vous faisiez du sport, et aujourd'hui il pleut et deux voitures suivent le bus.",
+      "explanation": "逐一排查四大易错陷阱：① **être 未完成过去时**：唯一用词干 ét-（j'étais，绝非 *je sommais）；② **特殊词干交替**：commencer 遇 a 变 ç（je commençais，非 *commencais；而 vous commenciez 遇 i 不写 ç，非 *commençiez），manger 遇 a 加 e（je mangeais，nous mangions），étudier 遇 nous/vous 双写 i（nous étudiions，非现在时 *étudions），voir 遇 nous/vous 写 yi（nous voyions，非现在时 *voyons），faire 用词干 fais-（vous faisiez [fəzje]，非 *faisez）；③ **suivre 复数**：deux voitures（elles）变位为 suivent [sɥiv]（非单数 *suit）；④ **时态一致性**：aujourd'hui / maintenant 搭配现在时 il pleut（不可用未完成过去时）。"
+    },
+    {
+      "id": "Q20",
+      "type": "choice",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "易混辨析 · 复合过去时 vs 未完成过去时、se souvenir / se rencontrer 与 sortir / naître 综合",
+      "prompt": "Dans quelle option l'emploi de l'imparfait et du passé composé (y compris les verbes pronominaux, « naître » et « sortir ») est-il entièrement correct ?",
+      "prompt_zh": "",
+      "options": [
+        "Elle traversait le pont quand l'accident arrivait. Hier, Claire s'est souvenu de son amie, et son groupe est sorti un album.",
+        "Elle a traversé le pont quand l'accident est arrivé. En 2010, Claire et Léa se sont rencontré, et la tour Eiffel a né en 1889.",
+        "Elle traversait le pont quand l'accident est arrivé. Hier, Claire s'est souvenue de son enfance, Claire et Léa se sont rencontrées en 2010, et cet artiste a sorti un album.",
+        "La route a été glissante parce qu'il a venu de pleuvoir. Ensuite, la petite voiture s'est appelé TPV et elle est née en 1939."
+      ],
+      "answer": 2,
+      "speak_text": "Elle traversait le pont quand l'accident est arrivé. Hier, Claire s'est souvenue de son enfance, Claire et Léa se sont rencontrées en 2010, et cet artiste a sorti un album.",
+      "explanation": "全面检验 Unité 8 叙事核心铁律：① **背景 vs 突发事件**：正在进行的背景用未完成过去时（Elle traversait le pont / La route était glissante parce qu'il venait de pleuvoir），突然发生的事件用复合过去时（quand l'accident est arrivé）；② **代词式动词配合**：本质性代词式动词 se souvenir 与相互代词式动词 se rencontrer 在复合过去时中均用 être 并与主语配合（Claire s'est souvenue / Claire et Léa se sont rencontrées / elle s'est appelée）；③ **naître vs 及物 sortir**：naître 用 être 并配合（la voiture est née，非 *a né）；而及物动词 sortir（推出专辑）用 **avoir** 作助动词（cet artiste a sorti un album，非 *est sorti un album）。"
+    }
+  ]
+}

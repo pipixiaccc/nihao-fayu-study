@@ -1,0 +1,256 @@
+{
+  "id": "EV3",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 9 · On verra bien !",
+  "unit_zh": "走着瞧吧！",
+  "code": "Évaluation 3",
+  "title_fr": "DELF A1",
+  "title_zh": "仿真模拟 3",
+  "book_pages": [
+    185,
+    186
+  ],
+  "page_images": [
+    {
+      "book_page": 185,
+      "pdf_page": 193,
+      "label": "P.185"
+    },
+    {
+      "book_page": 186,
+      "pdf_page": 194,
+      "label": "P.186"
+    }
+  ],
+  "audio_refs": [
+    "116"
+  ],
+  "pages": [
+    {
+      "book_page": 185,
+      "pdf_page": 193,
+      "label": "P.185 · 听力理解 / 口语表达",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "COMPRÉHENSION DE L'ORAL — OBJECTIF : Comprendre des goûts et des préférences",
+          "title_zh": "听力理解 — 目标：理解喜好和品味",
+          "audio_files": [
+            "116.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez deux fois le document et répondez aux questions. 听两遍录音，回答问题。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "La première personne aime peindre.",
+              "zh": "",
+              "subitems": [
+                "a Vrai.",
+                "b Faux.",
+                "c On ne sait pas."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Qu'est-ce qu'elle déteste ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "La deuxième personne est sportive.",
+              "zh": "",
+              "subitems": [
+                "a Vrai.",
+                "b Faux.",
+                "c On ne sait pas."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Elle aime la lecture.",
+              "zh": "",
+              "subitems": [
+                "a Vrai.",
+                "b Faux.",
+                "c On ne sait pas."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Qu'est-ce qu'elle déteste ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "6",
+              "fr": "Quel sport aime la troisième personne ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "7",
+              "fr": "La troisième personne déteste la pluie.",
+              "zh": "",
+              "subitems": [
+                "a Vrai.",
+                "b Faux.",
+                "c On ne sait pas."
+              ]
+            },
+            {
+              "num": "8",
+              "fr": "Elle déteste Paris.",
+              "zh": "",
+              "subitems": [
+                "a Vrai.",
+                "b Faux.",
+                "c On ne sait pas."
+              ]
+            },
+            {
+              "num": "9",
+              "fr": "La quatrième personne adore jouer au tennis.",
+              "zh": "",
+              "subitems": [
+                "a Vrai.",
+                "b Faux.",
+                "c On ne sait pas."
+              ]
+            },
+            {
+              "num": "10",
+              "fr": "Qu'est-ce qu'elle déteste ?",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/EV3_p185_1.jpg",
+              "caption": "Utopia俱乐部活动手册插图"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "PRODUCTION ORALE",
+          "title_zh": "口语表达",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "OBJECTIF 1",
+              "fr": "Évoquer des projets — Présentez vos projets d'avenir à votre voisin(e).",
+              "zh": "目标 1：介绍计划 — 向邻座同学介绍你关于未来的计划。",
+              "subitems": []
+            },
+            {
+              "num": "OBJECTIF 2",
+              "fr": "Exprimer une opinion et contester — Vous êtes en vacances à la campagne, au club Utopia. Vous demandez à la réception des informations sur les activités proposées. Mais il y a toujours un problème : elles ne sont plus proposées, elles coûtent cher, etc. Jouez la scène avec votre voisin(e).",
+              "zh": "目标 2：表达观点和提出反对意见 — 你在乡下的乌托邦俱乐部度假。你向前台询问活动信息。但总是不顺利，要么某些活动已经被取消了，要么价格很高，诸多问题。和邻座同学一起表演该场景。",
+              "subitems": [
+                "utopia : Le programme d'activités（活动手册配图：乒乓球、网球、帆船、骑行、游泳、排球、登山/户外、戏剧/演出）"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 186,
+      "pdf_page": 194,
+      "label": "P.186 · 阅读理解 / 书面表达",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "COMPRÉHENSION DES ÉCRITS — OBJECTIF : Comprendre un message simple",
+          "title_zh": "阅读理解 — 目标：理解简单的信息",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous venez de recevoir ce message. Répondez aux questions. 你刚刚收到了一张卡片。回答下面的问题。",
+            "Salut Jade,\nLe 15 janvier, je vais avoir 18 ans. Pour fêter ça, je fais une fête à partir de 20 heures, samedi soir, dans notre nouvelle maison. Est-ce que tu peux venir ? Et est-ce que tu peux apporter un gâteau ?\nVoici ma nouvelle adresse : 3, rue Aristote 49000 Angers\nÀ samedi !\nVanessa"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Ce message est :",
+              "zh": "",
+              "subitems": [
+                "a un e-mail.",
+                "b une carte d'invitation.",
+                "c une carte d'anniversaire."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Vanessa a eu 18 ans samedi dernier.",
+              "zh": "",
+              "subitems": [
+                "a Vrai.",
+                "b Faux.",
+                "c On ne sait pas."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Où va se passer la fête ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Regardez les trois images. Qu'est-ce que Jade doit apporter (携带) ?",
+              "zh": "",
+              "subitems": [
+                "a [礼物图标]",
+                "b [生日蛋糕图标]",
+                "c [橙汁图标]"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/EV3_p186_1.jpg",
+              "caption": "Vanessa的18岁生日邀请手写卡片"
+            },
+            {
+              "src": "/assets/crops/EV3_p186_2.jpg",
+              "caption": "看图选择插图（a 礼物、b 生日蛋糕、c 果汁）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "PRODUCTION ÉCRITE — OBJECTIF : Raconter des événements passés",
+          "title_zh": "书面表达 — 目标：讲述过去的事件",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous venez de changer de maison ou d'appartement et vous avez fait des travaux. 你刚刚换了房子，进行了一些改造装修工程。",
+            "Vous écrivez un e-mail à un(e) ami(e) pour lui parler de votre nouveau logement et pour lui raconter comment se sont passés les travaux. Vous l'invitez à venir vous voir. (40 à 50 mots) 给一个朋友写邮件，跟他聊聊你的新住所，讲讲工程的情况并请他来你家坐坐。（40到50个单词）"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "116.mp3",
+      "label": "116 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

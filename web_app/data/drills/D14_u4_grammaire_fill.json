@@ -1,0 +1,312 @@
+{
+  "id": "D14_u4_grammaire_fill",
+  "order": 14,
+  "category": "grammar",
+  "unit": "Unité 4",
+  "title": "易混语法纯填空营 · 钟点表达 / est-ce que / jouer à vs de / 时间定位",
+  "subtitle": "直击 Unité 4 高频失分点 · 告别时钟介词、乐器运动缩合与时间句型混淆",
+  "description": "专攻钟点表达（il est / moins le quart / et demie / du matin）、日期（le premier）、est-ce que 省音与语序、感叹形容词 quel(le)、时间定位（du... au... / toutes les semaines / jusqu'à）、jouer à vs de 与 faire de、以及 peu vs un peu。",
+  "lesson_ids": [
+    "L13",
+    "L14",
+    "L15",
+    "L16"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "语法 · 钟点提问无人称主语 (Quelle heure est-il ?)",
+      "prompt": "– Quelle heure est-___ ? – Il est dix heures et quart.",
+      "prompt_zh": "请填入询问“几点了？”无人称倒装句中的形式主语",
+      "placeholder": "il / elle / ce",
+      "acceptable_answers": [
+        "il"
+      ],
+      "answer": "il",
+      "speak_text": "– Quelle heure est-il ? – Il est dix heures et quart.",
+      "explanation": "法语表述与询问钟点必须使用无人称主语 il（即使 heure 是阴性名词，也绝不能用 *elle 或 *c'est）：Quelle heure est-il ? [kɛl œʁ ɛtil]（est 与 il 之间强制联诵 [t]），回答用 Il est ...。注意 dix heures 联诵读作 [dizœʁ]。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "语法 · 口语钟点表达 (moins le quart vs et quart)",
+      "prompt": "Le train arrive à quatre heures moins ___ quart.",
+      "prompt_zh": "请填入法语口语钟点“三点四十五（四点差一刻）”中 quart 前不可省略的定冠词",
+      "placeholder": "填入 1 个定冠词",
+      "acceptable_answers": [
+        "le"
+      ],
+      "answer": "le",
+      "speak_text": "Le train arrive à quatre heures moins le quart.",
+      "explanation": "Leçon 13 超高频对比陷阱！“……点一刻”说 et quart（不带冠词，如 dix heures et quart）；但“差一刻”必须带阳性定冠词 le，固定写作 moins le quart [mwɛ̃ lə kaʁ]（quart 词末 t 不发音；quatre heures 辅音连音读作 [katʁœʁ]）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "语法 · 口语钟点半点配合 (et demie)",
+      "prompt": "Il est six heures et ___ de l'après-midi.",
+      "prompt_zh": "请填入表示“半（点）”配合阴性名词 heures 的正确形式（注意词尾拼写）",
+      "placeholder": "demi / demie / demies",
+      "acceptable_answers": [
+        "demie"
+      ],
+      "answer": "demie",
+      "speak_text": "Il est six heures et demie de l'après-midi.",
+      "explanation": "heure（小时）是阴性名词（une heure），因此放在 heure(s) et 之后的 demi 必须按阴性单数配合加 -e（不加 -s！），写作 et demie [e dəmi]：Il est six heures et demie [sizœʁ e dəmi]（six heures 联诵 [z]）。注意：连词 et 后绝不联诵。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "语法 · 12 小时制时段修饰 (du matin / du soir)",
+      "prompt": "En général, il part à sept heures ___ matin.",
+      "prompt_zh": "请填入在 12 小时制钟点后限定“上午/早上”所需的缩合冠词（1 个词）",
+      "placeholder": "le / du / au / de",
+      "acceptable_answers": [
+        "du"
+      ],
+      "answer": "du",
+      "speak_text": "En général, il part à sept heures du matin.",
+      "explanation": "用 12 小时制口语时间明确说明早/中/晚时段时，必须用介词 de + 定冠词（即 du matin [dy matɛ̃]、de l'après-midi、du soir），绝不能直接套用习惯状语 *le matin 跟在 7 heures 后面！sept heures 中 sept 词尾 t 发音并连音读作 [sɛtœʁ]。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "注释 · 日期表达每月一号 (le premier)",
+      "prompt": "Nous sommes le ___ janvier.",
+      "prompt_zh": "请根据 Leçon 13 注释 3 日期表达规则，填入每月“1 号”的法语序数词全称（非阿拉伯数字）",
+      "placeholder": "输入法语单词（非 1 / 1er）",
+      "acceptable_answers": [
+        "premier"
+      ],
+      "answer": "premier",
+      "speak_text": "Nous sommes le premier janvier.",
+      "explanation": "根据 Leçon 13 Note 3：法语说几号一般用“le + 基数词”（如 le 15），唯独每月 1 号必须使用序数词 premier（可简写为 1er），读作 le premier janvier [lə pʁəmje ʒɑ̃vje]（切勿说 *le un janvier），且月份与日期之间不加 de。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "注释 · 车厢/舱位介词 (en deuxième classe)",
+      "prompt": "Je voudrais un aller simple Paris-Lyon ___ deuxième classe, s'il vous plaît.",
+      "prompt_zh": "请根据 Leçon 13 注释 5，填入“（坐）二等座”所需的介词（1 个词）",
+      "placeholder": "à / de / en / dans",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "speak_text": "Je voudrais un aller simple Paris-Lyon en deuxième classe, s'il vous plaît.",
+      "explanation": "根据 Leçon 13 Note 5：表达乘坐火车、轮船或飞机的坐席/舱位等级时，多用介词 en（不加冠词），写作 en première classe / en deuxième classe [ɑ̃ døzjɛm klas]。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "注释 · 感叹形容词 quel(le) 性数配合",
+      "prompt": "C'est toi, Julie ? Mais ___ bonne surprise !",
+      "prompt_zh": "请填入感叹形容词 quel 配合阴性单数名词 surprise 的正确形式（句中不大写）",
+      "placeholder": "quel / quelle / quels / quelles",
+      "acceptable_answers": [
+        "quelle"
+      ],
+      "answer": "quelle",
+      "speak_text": "C'est toi, Julie ? Mais quelle bonne surprise !",
+      "explanation": "根据 Leçon 14 Note 1：感叹形容词 quel 必须与后面的中心名词保持性数一致，且中间不加不定冠词 un / une。surprise 为阴性单数名词（la surprise），故填 quelle [kɛl]（双写 l 加 e）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "语法 · est-ce que 省音 (est-ce qu'elle)",
+      "prompt": "Julie habite à Vendôme, mais où est-ce ___ travaille ?",
+      "prompt_zh": "请填入疑问结构 est-ce que 中的 que 在指代 Julie 的主语代词 elle 前发生省音后的完整拼写（含撇号）",
+      "placeholder": "例如：qu'il / qu'elle",
+      "acceptable_answers": [
+        "qu'elle"
+      ],
+      "answer": "qu'elle",
+      "speak_text": "Julie habite à Vendôme, mais où est-ce qu'elle travaille ?",
+      "explanation": "根据 Leçon 14 语法 2：疑问结构 est-ce que 在以元音或哑音 h 开头的主语前必须省音为 est-ce qu'。此处指代女性 Julie 用 elle，省音连写为 qu'elle，整句后半段读作 où est-ce qu'elle travaille [u ɛs kɛl tʁavaj]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "学会说 · 时间起止表达 (du ... au ...)",
+      "prompt": "Paul va au bureau ___ mardi au vendredi.",
+      "prompt_zh": "请填入“从周二到周五”中“从（周二）”所需的缩合冠词（星期名词均为阳性，1 个词）",
+      "placeholder": "de / du / au / le",
+      "acceptable_answers": [
+        "du"
+      ],
+      "answer": "du",
+      "speak_text": "Paul va au bureau du mardi au vendredi.",
+      "explanation": "星期名词（le lundi, le mardi...）全部为阳性单数名词，表示每周固定“从周几到周几”使用缩合结构“de + le ... à + le ...” → du mardi au vendredi [dy maʁdi o vɑ̃dʁədi]。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "注释与词汇 · 泛指形容词 tous / toutes 阴阳性配合",
+      "prompt": "Lucas joue au tennis ___ les semaines avec son frère.",
+      "prompt_zh": "请填入泛指形容词 tous 配合阴性复数名词 les semaines 的正确形式（注意阴阳性与句中大小写）",
+      "placeholder": "tous / toutes / tout / toute",
+      "acceptable_answers": [
+        "toutes"
+      ],
+      "answer": "toutes",
+      "speak_text": "Lucas joue au tennis toutes les semaines avec son frère.",
+      "explanation": "semaine（星期，周）是阴性名词（la semaine），因此表示“每周/每个星期”须用阴性复数 toutes [tut]（清晰发出 [t] 音）：toutes les semaines [tut le səmɛn]；对比阳性复数 tous les jours / tous les matins [tu le matɛ̃]（tous 词末 s 不发音）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "课文与词汇 · 时间终点介词 (jusqu'à)",
+      "prompt": "Le dimanche, Lucas dort ___ midi.",
+      "prompt_zh": "请填入表示“直到（中午）”的介词短语（含省音撇号与重音符 à）",
+      "placeholder": "例如：jusqu'...",
+      "acceptable_answers": [
+        "jusqu'à"
+      ],
+      "answer": "jusqu'à",
+      "speak_text": "Le dimanche, Lucas dort jusqu'à midi.",
+      "explanation": "表示动作或状态持续的时间终点“一直到……（某时间点）”用 jusque + à，两词相连必须省音为 jusqu'à [ʒyska]（别漏掉 à 上的抑音符 `）：dort jusqu'à midi（一直睡到中午）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "语法 · jouer + à 缩合冠词接体育运动 (jouer au foot)",
+      "prompt": "Le samedi après-midi, les enfants jouent ___ foot dans le jardin.",
+      "prompt_zh": "请填入动词 jouer 后搭配球类运动 le foot 所需的缩合冠词（1 个词）",
+      "placeholder": "au / du / à / le",
+      "acceptable_answers": [
+        "au"
+      ],
+      "answer": "au",
+      "speak_text": "Le samedi après-midi, les enfants jouent au foot dans le jardin.",
+      "explanation": "根据 Leçon 15 语法 3：动词 jouer 表示进行球类、棋牌类等对抗性运动时，必须用介词 à 引导并与定冠词缩合：à + le foot → au foot [o fut]（同理：jouer au tennis、jouer aux échecs、jouer aux cartes）。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "语法 · jouer + de 缩合冠词接乐器 (jouer du piano)",
+      "prompt": "Le soir, mon frère joue ___ piano avec ses amis.",
+      "prompt_zh": "请填入动词 jouer 后搭配乐器名词 le piano 所需的缩合冠词（1 个词）",
+      "placeholder": "au / du / de / le",
+      "acceptable_answers": [
+        "du"
+      ],
+      "answer": "du",
+      "speak_text": "Le soir, mon frère joue du piano avec ses amis.",
+      "explanation": "根据 Leçon 15 语法 3 核心区分：jouer 表示“演奏乐器”时绝不能用介词 à，而必须用介词 de 引导并与定冠词缩合！piano 为阳性单数名词（le piano），de + le 缩合为 du，写作 joue du piano [ʒu dy pjano]（对比阴性乐器：jouer de la guitare）。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "语法 · faire + de 接体育运动 (faire de la natation)",
+      "prompt": "Le mardi matin, Claire fait ___ natation à la piscine.",
+      "prompt_zh": "请填入动词 faire 后搭配阴性运动名词 natation（游泳）所需的部分冠词（2 个词）",
+      "placeholder": "填入 2 个词（部分冠词）",
+      "acceptable_answers": [
+        "de la"
+      ],
+      "answer": "de la",
+      "speak_text": "Le mardi matin, Claire fait de la natation à la piscine.",
+      "explanation": "根据 Leçon 15 语法 3 提示：用 faire 表示“从事某项运动”时使用部分冠词结构（du / de la / de l'），如 faire du vélo / du ski / de l'athlétisme；此处 natation [natasjɔ̃] 为阴性名词，故填 de la。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "词汇与配合 · 不规则形容词 nouveau → nouvelle",
+      "prompt": "Le lundi matin, une ___ semaine de travail commence.",
+      "prompt_zh": "请写出形容词 nouveau（新的）配合阴性单数名词 semaine 的正确形式",
+      "placeholder": "输入 nouveau 的阴性单数形式",
+      "acceptable_answers": [
+        "nouvelle"
+      ],
+      "answer": "nouvelle",
+      "speak_text": "Le lundi matin, une nouvelle semaine de travail commence.",
+      "explanation": "形容词 nouveau [nuvo]（新的）变阴性是不规则变化，写作 nouvelle [nuvɛl]（双写 l 加 e），常放在名词前修饰阴性单数名词：une nouvelle semaine（新的一周）。"
+    },
+    {
+      "id": "Q16",
+      "type": "choice",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "语法辨析 · 钟点与日期表达（et quart vs moins le quart / et demie / premier / du matin）",
+      "prompt": "Dans quelle série toutes les expressions de l'heure et de la date sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Il est dix heures et le quart. / Il est quatre heures moins quart. / Nous sommes le un mai.",
+        "Il est midi et quart. / Il est six heures moins le quart. / Il est huit heures et demie du matin. / Nous sommes le premier janvier.",
+        "C'est neuf heures et demi. / Il est onze heures moins quart du matin. / Nous sommes en premier mai.",
+        "Il est midi heure. / Il est trois heures et quart le soir. / Nous sommes le 15 de mai."
+      ],
+      "answer": 1,
+      "speak_text": "Il est midi et quart. Il est six heures moins le quart. Il est huit heures et demie du matin. Nous sommes le premier janvier.",
+      "explanation": "① 表时间固定用 Il est...（非 *C'est...），“十二点整”只说 midi / minuit（不加 heure）；② et quart 不带 le，moins le quart 必须带 le；③ heure 为阴性，故用 et demie；④ 钟点后表早晚时段用 du matin / de l'après-midi / du soir；⑤ 日期每月 1 号须用 le premier（非 *le un 或 *en premier），其余用 le + 数字且不加 de。"
+    },
+    {
+      "id": "Q17",
+      "type": "choice",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "语法辨析 · est-ce que 疑问句语序与时间定位表达",
+      "prompt": "Dans quelle série les questions et les expressions de temps sont-elles toutes correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Est-ce que pars-tu samedi ? / Qu'est-ce que il fait ? / Il travaille du lundi à mercredi.",
+        "Où est-ce que tu travailles ? / Qu'est-ce qu'il fait le lundi matin ? / Elle travaille trois jours par semaine et rentre vers 21 heures.",
+        "Est-ce que où tu travailles ? / Que est-ce que tu fais ? / Il va au bureau tous les jours par semaine.",
+        "Quand pars est-ce que tu ? / Il travaille deux jours la semaine et il est en vacance."
+      ],
+      "answer": 1,
+      "speak_text": "Où est-ce que tu travailles ? Qu'est-ce qu'il fait le lundi matin ? Elle travaille trois jours par semaine et rentre vers 21 heures.",
+      "explanation": "① 特殊疑问词须置于 est-ce que 前（Où est-ce que...），且 est-ce que 后必须保持“主语 + 谓语”陈述句语序，不可叠加倒装；② est-ce que 遇元音开头必须省音为 est-ce qu'（Qu'est-ce qu'il...），句首“什么”加 est-ce que 时只能写作 Qu'est-ce que；③ 频率表达用“par + 不带冠词时间单位”（trois jours par semaine），起止用 du ... au ...，“度假中”固定为复数 en vacances。"
+    },
+    {
+      "id": "Q18",
+      "type": "choice",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "语法辨析 · peu vs un peu、faire sa toilette vs les toilettes 与运动/乐器介词",
+      "prompt": "Choisissez l'option où les phrases sont grammaticalement correctes et fidèles au sens indiqué.",
+      "prompt_zh": "",
+      "options": [
+        "Elle aime peu le cinéma. (= légèrement) / Je joue du foot le dimanche.",
+        "Elle aime un peu la musique classique. (= légèrement) / Le matin, elle fait sa toilette, puis elle joue au tennis et elle joue de la guitare.",
+        "Elle aime un peu l'opéra. (= pas beaucoup) / Je fais la natation et je joue à la guitare.",
+        "Elle fait les toilettes tous les matins. (= elle se lave) / Elle rentre à chez elle vers 20 heures."
+      ],
+      "answer": 1,
+      "speak_text": "Elle aime un peu la musique classique. Le matin, elle fait sa toilette, puis elle joue au tennis et elle joue de la guitare.",
+      "explanation": "① Leçon 16 Note 3：un peu 表示“有点儿”（肯定倾向），而 peu 表示“少、不太”（否定倾向，如 Elle aime peu... = 她不太喜欢……）；② Leçon 16 Note 1：faire sa toilette（单数）意为“洗漱”，而复数 les toilettes 指“洗手间”；③ jouer au + 运动（au tennis / au foot），jouer de + 乐器（de la guitare），faire de + 运动（de la natation）；④ chez 后直接接重读代词（rentrer chez elle），绝不加介词 à。"
+    }
+  ]
+}

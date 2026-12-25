@@ -1,0 +1,398 @@
+{
+  "id": "D20_u5_listening_dialogues",
+  "order": 20,
+  "category": "listening",
+  "unit": "Unité 5",
+  "title": "课外全新情景短对话 · TCF 盲听实战（Unité 5）",
+  "subtitle": "男女双人声自然对话 · 脱离课文死记硬背，专攻购物备餐、昨日行程与旅行节日",
+  "description": "10 段全新编排的 Unité 5 男女双人日常情景对话（6 道盲听理解 + 4 道听音关键空填空），涵盖超市采购清单、饮食习惯、昨日购物与餐厅回忆、巴塞罗那行程时长（pour / dans）以及节日庆祝方式，交卷后展开完整双人文本。",
+  "lesson_ids": [
+    "L17",
+    "L18",
+    "L19",
+    "L20"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "课外对话盲听 · 购物清单、否定取舍与重量单位 (une livre)",
+      "prompt": "Écoutez le dialogue. Que doit acheter Thomas au supermarché pour le dîner ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q01.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Thomas, tu vas au supermarché ? Pour le dîner, il faut du poisson et de la salade."
+        ],
+        [
+          "M",
+          "D'accord. On prend aussi de la viande et du fromage ?"
+        ],
+        [
+          "F",
+          "Non, pas de viande ce soir ! Prends une livre de fromage, deux litres d'eau minérale et une bouteille de vin blanc."
+        ],
+        [
+          "M",
+          "Très bien, j'achète tout ça maintenant."
+        ]
+      ],
+      "transcript": "👩 – Thomas, tu vas au supermarché ? Pour le dîner, il faut du poisson et de la salade.\n👨 – D'accord. On prend aussi de la viande et du fromage ?\n👩 – Non, pas de viande ce soir ! Prends une livre de fromage, deux litres d'eau minérale et une bouteille de vin blanc.\n👨 – Très bien, j'achète tout ça maintenant.",
+      "explanation": "女声开头要求买鱼和凉拌生菜（du poisson et de la salade），随后明确否定肉类（Non, pas de viande ce soir !），并补充购买一磅/半公斤奶酪（une livre de fromage = 500 grammes）、两升矿泉水（deux litres d'eau minérale）和一瓶白葡萄酒（une bouteille de vin blanc）。",
+      "options": [
+        "Du poisson, de la viande, un kilo de fromage et deux bouteilles d'eau minérale.",
+        "Du poisson, de la salade, 500 g de fromage, deux litres d'eau minérale et une bouteille de vin blanc.",
+        "De la viande, de la salade, 500 g de fromage et deux bouteilles de vin blanc.",
+        "Du poisson, de la farine, deux kilos de fromage et un litre d'eau minérale."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q02",
+      "type": "listening",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "课外对话盲听 · 早餐习惯、否定饮品与可丽饼采购数量",
+      "prompt": "Écoutez le dialogue. Quelle information sur le petit déjeuner de Claire et la fête de samedi soir est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q02.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Claire, qu'est-ce que tu prends en général au petit déjeuner ?"
+        ],
+        [
+          "F",
+          "Je prends du pain avec du beurre et de la confiture, et je bois du thé. Je ne bois pas de café."
+        ],
+        [
+          "M",
+          "Et pour la fête de samedi soir, on fait des crêpes ?"
+        ],
+        [
+          "F",
+          "Oui ! Il faut un kilo de farine, six œufs et deux bouteilles de cidre."
+        ]
+      ],
+      "transcript": "👨 – Claire, qu'est-ce que tu prends en général au petit déjeuner ?\n👩 – Je prends du pain avec du beurre et de la confiture, et je bois du thé. Je ne bois pas de café.\n👨 – Et pour la fête de samedi soir, on fait des crêpes ?\n👩 – Oui ! Il faut un kilo de farine, six œufs et deux bouteilles de cidre.",
+      "explanation": "Claire 说早餐吃面包配黄油和果酱并喝茶（je bois du thé），明确表示不喝咖啡（Je ne bois pas de café.）；周六晚做可丽饼需要 1 公斤面粉（un kilo de farine）、6 个鸡蛋（six œufs [siz‿ø]）和两瓶苹果酒（deux bouteilles de cidre）。",
+      "options": [
+        "Elle boit du café et mange du pain avec du fromage ; pour les crêpes, il faut 6 œufs et 2 litres de lait.",
+        "Elle mange du pain avec du beurre et de la confiture et boit du thé (pas de café) ; pour les crêpes, il faut 1 kg de farine, 6 œufs et 2 bouteilles de cidre.",
+        "Elle mange des céréales et des fruits avec du thé ; samedi soir, elle va au restaurant manger du poisson et des pommes de terre.",
+        "Elle mange du pain avec de la confiture et boit du lait chaud ; pour les crêpes, il faut 500 g de farine et 1 bouteille de cidre."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q03",
+      "type": "listening",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "课外对话盲听 · 昨日购物数量、服饰与晚餐细节",
+      "prompt": "Écoutez le dialogue. Qu'a fait Julie hier après-midi et hier soir ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q03.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Salut Julie ! Qu'est-ce que tu as fait hier après-midi ?"
+        ],
+        [
+          "F",
+          "J'ai fait trois magasins avec ma sœur. J'ai acheté un beau manteau gris et de belles chaussures."
+        ],
+        [
+          "M",
+          "Et le soir, vous avez dîné à la maison ?"
+        ],
+        [
+          "F",
+          "Non, nous avons mangé dans un petit restaurant près du parc : j'ai pris du poisson, mais nous n'avons pas pris de dessert."
+        ]
+      ],
+      "transcript": "👨 – Salut Julie ! Qu'est-ce que tu as fait hier après-midi ?\n👩 – J'ai fait trois magasins avec ma sœur. J'ai acheté un beau manteau gris et de belles chaussures.\n👨 – Et le soir, vous avez dîné à la maison ?\n👩 – Non, nous avons mangé dans un petit restaurant près du parc : j'ai pris du poisson, mais nous n'avons pas pris de dessert.",
+      "explanation": "Julie 昨天下午和妹妹/姐姐去了三家商店（J'ai fait trois magasins avec ma sœur.），买了灰色大衣和漂亮鞋子（un beau manteau gris et de belles chaussures）；晚上没有在家吃（Non），而是在公园旁的一家小餐馆吃的鱼，且没有点甜点（nous n'avons pas pris de dessert）。",
+      "options": [
+        "Elle a fait sept magasins seule, a acheté un manteau et un pull, puis a dîné chez elle.",
+        "Elle a fait trois magasins avec sa sœur, a acheté un manteau gris et des chaussures, puis a mangé du poisson sans dessert dans un petit restaurant près du parc.",
+        "Elle a fait trois magasins avec une amie, a acheté des chaussures de ski, puis a mangé une pizza et un dessert au restaurant près du parc.",
+        "Elle a travaillé chez elle toute la journée, puis a mangé un dessert dans un restaurant italien avec sa sœur."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q04",
+      "type": "listening",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "课外对话盲听 · 昨晚活动时间线与回家钟点 (22 heures et demie)",
+      "prompt": "Écoutez le dialogue. Quel a été le programme de Lucas hier soir ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q04.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Lucas, où es-tu allé hier soir entre 19 heures et 22 heures ?"
+        ],
+        [
+          "M",
+          "À 19 heures, j'ai téléphoné à mes parents, puis je suis allé au cinéma avec mon voisin Paul."
+        ],
+        [
+          "F",
+          "Et après le film ?"
+        ],
+        [
+          "M",
+          "Nous avons bu un café dans un petit bar à côté de la gare, et je suis rentré à 22 heures et demie."
+        ]
+      ],
+      "transcript": "👩 – Lucas, où es-tu allé hier soir entre 19 heures et 22 heures ?\n👨 – À 19 heures, j'ai téléphoné à mes parents, puis je suis allé au cinéma avec mon voisin Paul.\n👩 – Et après le film ?\n👨 – Nous avons bu un café dans un petit bar à côté de la gare, et je suis rentré à 22 heures et demie.",
+      "explanation": "Lucas 昨晚的活动按先后顺序为：① 19 点给父母打电话（j'ai téléphoné à mes parents）；② 然后和邻居 Paul 去电影院（je suis allé au cinéma avec mon voisin Paul）；③ 看完电影在火车站旁的小酒吧喝咖啡（dans un petit bar à côté de la gare）；④ 22 点半回家（à 22 heures et demie）。",
+      "options": [
+        "Il est allé au cinéma avec ses parents, a bu un café seul près de la gare et est rentré à 22 h.",
+        "À 19 h, il a téléphoné à ses parents, puis est allé au cinéma avec son voisin Paul, a bu un café dans un bar à côté de la gare et est rentré à 22 h 30.",
+        "À 19 h, il a dîné chez son voisin Paul, a téléphoné à ses parents à 20 h et est allé au cinéma à 22 h 30.",
+        "Il a dîné dans un petit bar à côté de la gare, est allé au cinéma avec Paul et est rentré à 22 h 15."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q05",
+      "type": "listening",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "课外对话盲听 · 旅行归期、停留时长与 dans / pour 区分",
+      "prompt": "Écoutez le dialogue. Quelle information sur les voyages de Sophie à Barcelone est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q05.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Sophie, tu es rentrée quand de Barcelone ?"
+        ],
+        [
+          "F",
+          "Je suis rentrée mardi dernier. Je suis restée quatre jours là-bas avec deux copines."
+        ],
+        [
+          "M",
+          "Et tu y retournes bientôt ?"
+        ],
+        [
+          "F",
+          "Oui, mon mari et moi, nous partons à Barcelone dans deux semaines pour cinq jours."
+        ]
+      ],
+      "transcript": "👨 – Sophie, tu es rentrée quand de Barcelone ?\n👩 – Je suis rentrée mardi dernier. Je suis restée quatre jours là-bas avec deux copines.\n👨 – Et tu y retournes bientôt ?\n👩 – Oui, mon mari et moi, nous partons à Barcelone dans deux semaines pour cinq jours.",
+      "explanation": "注意区分两趟行程与两个时间介词：上次之行她上周二回来（mardi dernier），与两名女性朋友在那里待了四天（quatre jours）；下一趟之行她和丈夫两周后（dans deux semaines，将来起点）出发，计划待五天（pour cinq jours，预期停留时长）。",
+      "options": [
+        "Elle est rentrée mardi dernier après cinq jours avec son mari, et elle y retourne seule mardi prochain pour quatre jours.",
+        "Elle est rentrée mardi dernier après quatre jours avec deux copines, et elle y retourne avec son mari dans deux semaines pour cinq jours.",
+        "Elle est partie hier à Barcelone avec deux amies pour deux semaines et rentre dans cinq jours.",
+        "Elle est restée deux semaines à Barcelone la dernière fois, et elle repart dans une semaine avec son mari pour quatre jours."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q06",
+      "type": "listening",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "课外对话盲听 · 节日活动与数量状语 à six",
+      "prompt": "Écoutez le dialogue. Qu'a fait Marc pour le 14 juillet et pour Noël l'année dernière ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q06.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Marc, qu'est-ce que tu as fait pour le 14 juillet l'année dernière ?"
+        ],
+        [
+          "M",
+          "Avec mes copains, nous sommes venus à six à Paris. Nous avons vu le feu d'artifice près de l'Arc de triomphe."
+        ],
+        [
+          "F",
+          "Et pour Noël dernier ?"
+        ],
+        [
+          "M",
+          "Pour Noël, je suis resté chez mes parents à Bordeaux. Nous avons fait un grand repas et ma mère a acheté de beaux gâteaux."
+        ]
+      ],
+      "transcript": "👩 – Marc, qu'est-ce que tu as fait pour le 14 juillet l'année dernière ?\n👨 – Avec mes copains, nous sommes venus à six à Paris. Nous avons vu le feu d'artifice près de l'Arc de triomphe.\n👩 – Et pour Noël dernier ?\n👨 – Pour Noël, je suis resté chez mes parents à Bordeaux. Nous avons fait un grand repas et ma mère a acheté de beaux gâteaux.",
+      "explanation": "去年 7 月 14 日国庆节，Marc 和朋友们一共六人（nous sommes venus à six [a sis]）来巴黎，在凯旋门附近看了焰火（le feu d'artifice près de l'Arc de triomphe）；去年圣诞节，他留在波尔多的父母家一起做了一顿丰盛的聚餐（un grand repas），母亲还买了漂亮的蛋糕（de beaux gâteaux）。",
+      "options": [
+        "Pour le 14 juillet, il est venu à six à Paris avec ses copains pour voir le feu d'artifice près de l'Arc de triomphe ; pour Noël, il est resté chez ses parents à Bordeaux pour un grand repas avec de beaux gâteaux.",
+        "Pour le 14 juillet, il est allé à Vienne avec sa femme voir le feu d'artifice ; pour Noël, il est resté seul à Paris.",
+        "Pour le 14 juillet, il a écouté un concert sur les Champs-Élysées avec ses copains ; pour Noël, il est allé dans une pâtisserie à Bordeaux.",
+        "Pour le 14 juillet, il est allé à Bordeaux avec six amis voir le feu d'artifice ; pour Noël, il a invité des amis à Paris pour faire des crêpes."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "课外对话听写 · 听辨动词 boire 变位 (nous buvons)",
+      "prompt": "– Pour la Chandeleur, vous achetez du vin ou du cidre ? – Avec les crêpes, nous ___ toujours du cidre, et pour les enfants nous achetons du jus d'orange. – C'est parfait, j'achète deux bouteilles de cidre.",
+      "prompt_zh": "听对话，填入女声回答中动词 boire（喝）配合 nous 的现在时变位",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q07.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Pour la Chandeleur, vous achetez du vin ou du cidre ?"
+        ],
+        [
+          "F",
+          "Avec les crêpes, nous buvons toujours du cidre, et pour les enfants nous achetons du jus d'orange."
+        ],
+        [
+          "M",
+          "C'est parfait, j'achète deux bouteilles de cidre."
+        ]
+      ],
+      "transcript": "👨 – Pour la Chandeleur, vous achetez du vin ou du cidre ?\n👩 – Avec les crêpes, nous buvons toujours du cidre, et pour les enfants nous achetons du jus d'orange.\n👨 – C'est parfait, j'achète deux bouteilles de cidre.",
+      "explanation": "女声回答 “Avec les crêpes, nous buvons toujours du cidre...” [nu byvɔ̃]。注意 boire 配合 nous 时词干变为 buv-，拼作 buvons。",
+      "placeholder": "输入听到的动词变位",
+      "acceptable_answers": [
+        "buvons"
+      ],
+      "answer": "buvons"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "课外对话听写 · 听辨不规则过去分词 (pris)",
+      "prompt": "– Alors, ce restaurant italien près de chez toi, il est bien ? – Oui, très bien ! La cuisine est excellente. J'ai ___ une pizza, et ma sœur a mangé des pâtes. – Et vous avez pris un dessert ? – Non, nous n'avons pas pris de dessert.",
+      "prompt_zh": "听对话，填入男声第二句中动词 prendre 的过去分词（注意词末不发音的字母 s）",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q08.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Alors, ce restaurant italien près de chez toi, il est bien ?"
+        ],
+        [
+          "M",
+          "Oui, très bien ! La cuisine est excellente. J'ai pris une pizza, et ma sœur a mangé des pâtes."
+        ],
+        [
+          "F",
+          "Et vous avez pris un dessert ?"
+        ],
+        [
+          "M",
+          "Non, nous n'avons pas pris de dessert."
+        ]
+      ],
+      "transcript": "👩 – Alors, ce restaurant italien près de chez toi, il est bien ?\n👨 – Oui, très bien ! La cuisine est excellente. J'ai pris une pizza, et ma sœur a mangé des pâtes.\n👩 – Et vous avez pris un dessert ?\n👨 – Non, nous n'avons pas pris de dessert.",
+      "explanation": "男声说 “J'ai pris une pizza” [ʒe pʁi yn pidza]（我点了一份比萨）。动词 prendre 的过去分词为 pris（词末 s 不发音，遇后面元音 une 时通常不联诵）。",
+      "placeholder": "输入听到的过去分词",
+      "acceptable_answers": [
+        "pris"
+      ],
+      "answer": "pris"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "课外对话听写 · 听辨将来起点时间介词 (dans)",
+      "prompt": "– Allô Claire, tu es encore à Bordeaux chez tes parents ? – Oui, je suis arrivée jeudi dernier. Je reste là une semaine et je rentre à Paris ___ trois jours. – Bon week-end en famille alors ! À jeudi !",
+      "prompt_zh": "听对话，填入女声表示“三天后（返回巴黎）”的介词（区分 dans 与 pour）",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q09.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Allô Claire, tu es encore à Bordeaux chez tes parents ?"
+        ],
+        [
+          "F",
+          "Oui, je suis arrivée jeudi dernier. Je reste là une semaine et je rentre à Paris dans trois jours."
+        ],
+        [
+          "M",
+          "Bon week-end en famille alors ! À jeudi !"
+        ]
+      ],
+      "transcript": "👨 – Allô Claire, tu es encore à Bordeaux chez tes parents ?\n👩 – Oui, je suis arrivée jeudi dernier. Je reste là une semaine et je rentre à Paris dans trois jours.\n👨 – Bon week-end en famille alors ! À jeudi !",
+      "explanation": "Claire 回答 “je rentre à Paris dans trois jours” [dɑ̃ tʁwa ʒuʁ]（我三天后回巴黎）。表示以说话此刻为起点的“……之后”，必须使用介词 dans。",
+      "placeholder": "输入听到的法语介词",
+      "acceptable_answers": [
+        "dans"
+      ],
+      "answer": "dans"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "课外对话听写 · 听辨形容词元音前形式 (au nouvel an)",
+      "prompt": "– Qu'est-ce que vous faites en général au ___ an ? – Nous invitons des amis à la maison. On fait un grand dîner à huit heures et on écoute de la musique. – C'est sympa ! Moi, je pars chez mes parents à Lyon.",
+      "prompt_zh": "听对话，填入女声问句中形容词 nouveau 配合阳性元音开头名词 an 的特殊形式",
+      "audio": {
+        "source": "drill",
+        "file": "D20_Q10.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Qu'est-ce que vous faites en général au nouvel an ?"
+        ],
+        [
+          "M",
+          "Nous invitons des amis à la maison. On fait un grand dîner à huit heures et on écoute de la musique."
+        ],
+        [
+          "F",
+          "C'est sympa ! Moi, je pars chez mes parents à Lyon."
+        ]
+      ],
+      "transcript": "👩 – Qu'est-ce que vous faites en général au nouvel an ?\n👨 – Nous invitons des amis à la maison. On fait un grand dîner à huit heures et on écoute de la musique.\n👩 – C'est sympa ! Moi, je pars chez mes parents à Lyon.",
+      "explanation": "女声问 “Qu'est-ce que vous faites en général au nouvel an ?” [o nuvɛl‿ɑ̃]。由于 an 为元音开头的阳性单数名词，形容词 nouveau 必须改用 nouvel，与 an 连音读作 [nuvɛl‿ɑ̃]。",
+      "placeholder": "输入听到的法语形容词",
+      "acceptable_answers": [
+        "nouvel"
+      ],
+      "answer": "nouvel"
+    }
+  ]
+}

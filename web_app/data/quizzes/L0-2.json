@@ -1,0 +1,205 @@
+{
+  "lesson_id": "L0-2",
+  "lesson_code": "Leçon 0-2",
+  "title_fr": "Phonétique 0-2",
+  "title_zh": "语音 0-2",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "语音知识 · 清浊辅音对立与法语重音位置",
+      "prompt": "Quelle affirmation sur les consonnes sourdes/sonores et l'accent tonique en français est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Une consonne sourde et sa consonne sonore correspondante ont un point d'articulation totalement différent, et l'accent tonique tombe sur la première syllabe du mot.",
+        "Il existe 6 paires de consonnes sourdes/sonores ([p-b], [t-d], [k-g], [f-v], [s-z], [ʃ-ʒ]) qui diffèrent uniquement par la vibration des cordes vocales ; l'accent tonique tombe en général sur la dernière syllabe du mot ou du groupe rythmique.",
+        "Les paires [l-r] et [m-n] sont des paires de consonnes sourdes/sonores, et les consonnes sourdes font fortement vibrer les cordes vocales.",
+        "Le français n'a pas d'accent tonique : toutes les syllabes d'un mot sont prononcées avec exactement la même intensité."
+      ],
+      "answer": 1,
+      "explanation": "本课 P.10 语音知识核心要点：1）法语共有 6 对清浊辅音：[p-b]、[t-d]、[k-g]、[f-v]、[s-z]、[ʃ-ʒ]。每对辅音的发音部位与口型完全相同，区别仅在于发清辅音时声带不振动，发浊辅音时声带必须振动（[l]、[r]、[m]、[n] 不属于这 6 对清浊对立）；2）法语重音一般落在单词或节奏组的最后一个音节上（如 gâteau [gaˈto]、une petite pomme [yn pətit ˈpɔm]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "语音知识 · 词末辅音字母发音规律（c, f, l, r）",
+      "prompt": "Dans quelle série toutes les consonnes finales écrites se prononcent-elles ?",
+      "prompt_zh": "",
+      "options": [
+        "canot / petit / dos / nœud",
+        "tôt / goût / fameux / chocolat",
+        "choc / veuf / cheval / fleur",
+        "pleut / maux / nos / bœufs"
+      ],
+      "answer": 2,
+      "explanation": "法语词末可发音的辅音字母主要是 c, f, l, r（可借助英文 careful 助记）。C 组四词均以这 4 个字母结尾且词末辅音全部发音：choc [ʃɔk]、veuf [vœf]、cheval [ʃəval]、fleur [flœʁ]（注：本课教材 P.11 将小舌音简记为 [r]，现代标准 IPA 记作 [ʁ]；多音节词尾 -er 如 oser [oze] 读 [e]，r 不发音）。其余三组词末辅音均不发音：A 组 canot [kano]、petit [pəti]、dos [do]、nœud [nø]；B 组 tôt [to]、goût [gu]、fameux [famø]、chocolat [ʃɔkɔla]；D 组 pleut [plø]、maux [mo]、nos [no]、复数 bœufs [bø]（注意对比：单数 œuf [œf] / bœuf [bœf] 词末 f 发音，而复数 bœufs 词末 f 与 s 均不发音）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 闭口 [o] 与开口 [ɔ] 的拼写区分",
+      "prompt": "Dans quelle série toutes les graphies indiquées entre parenthèses se prononcent-elles [o] (o fermé) ?",
+      "prompt_zh": "",
+      "options": [
+        "animaux (au) / stylo (o final) / rose (o devant [z]) / hôtel (ô)",
+        "comme (o) / normaux (o initial) / minimum (um final) / pomme (o)",
+        "seau (eau) / canot (o final) / roche (o) / tôt (ô)",
+        "oser (o initial) / faux (au) / chocolat (deuxième o) / gâteau (eau)"
+      ],
+      "answer": 0,
+      "explanation": "A 组涵盖本课 P.10 闭口 [o] 的全部 4 条规则：1）字母组合 au, eau 读 [o]（animaux [animo]、seau [so]、faux [fo]、chaude [ʃod]、gâteau [gato]）；2）字母 o 在词末开音节中读 [o]（stylo [stilo]、canot [kano] 词末 t 不发音）；3）字母 o 在 [z] 音前读 [o]（rose [ʁoz]、oser [oze]）；4）字母 ô 读 [o]（tôt [to]、hôtel [otɛl]）。其余三组中的开口 [ɔ] 规则：B 组一般字母 o 读 [ɔ]（comme [kɔm]、normaux [nɔʁmo] 首音节 o、pomme [pɔm]），词末 um 有时读 [ɔm]（minimum [minimɔm]）；C 组 roche [ʁɔʃ] 中的 o 处于闭音节读 [ɔ]；D 组 chocolat [ʃɔkɔla] 中两个 o 均读 [ɔ]（提示：P.12 词汇 taureau 受后面 [ʁ] 影响，首音节 au 常开化读作 [tɔʁo]，词末 eau 仍读 [o]）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 央元音 [ə] 与 [e] / [ɛ] / [a] 辨析",
+      "prompt": "Dans quelle série toutes les lettres « e » indiquées entre parenthèses se prononcent-elles [ə] ?",
+      "prompt_zh": "",
+      "options": [
+        "le (e final) / les (es final) / petit (premier e) / semaine (premier e)",
+        "mercredi (premier e) / sel (e en syllabe fermée) / recette (premier e) / de (e final)",
+        "femme (premier e) / effet (premier e) / fenêtre (premier e) / ne (e final)",
+        "le (e final monosyllabique) / petit (e en syllabe ouverte initiale) / semaine (e en syllabe ouverte initiale) / mercredi (deuxième e)"
+      ],
+      "answer": 3,
+      "explanation": "D 组完整覆盖本课 P.10 央元音 [ə] 的全部 3 条规则：1）e 在单音节词末读 [ə]（le [lə]、ne [nə]、de [də]）；2）e 在词首开音节中读 [ə]（petit [pəti]、semaine [səmɛn]、recette [ʁəsɛt]、fenêtre [fənɛtʁ]）；3）e 在“辅辅 e 辅元”组合中读 [ə]（mercredi [mɛʁkʁədi] 中的第二个 e）。其余三组易混错误：A 组单音节词末 es 读闭口 [e]（les [le]）；B 组 mercredi 第一个 e 与 sel [sɛl] 处于闭音节中，读开口 [ɛ]；C 组 femme [fam] 中 mm 前的 e 读 [a]，effet [efɛ] 中词首接 -ff 的 e 读闭口 [e]。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 闭口 [ø] 与开口 [œ]（含 eu / œu / œ 及 ue 规则）",
+      "prompt": "Quelle affirmation sur la prononciation des voyelles [ø] (fermée) et [œ] (ouverte) est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« œu » se prononce [ø] fermé dans « nœud » comme dans « sœur ».",
+        "« fameux », « fameuse » et « Europe » contiennent un [ø] fermé ; « seul », « sœur », « accueil » et « orgueil » contiennent un [œ] ouvert.",
+        "« eu » se prononce [œ] ouvert dans « creuser » (devant [z]) comme dans « fleur » (devant [ʁ]).",
+        "Dans « accueil » et « orgueil », « ue » se prononce [ø] fermé, et « c » et « g » se prononcent respectivement [s] et [ʒ]."
+      ],
+      "answer": 1,
+      "explanation": "B 项完全正确。本课 P.10 规则对比：1）闭口 [ø] 出现在词末开音节 eu/œu（pleut [plø]、fameux [famø]、nœud [nø]）、[z] 音前 eu（fameuse [famøz]、creuser [kʁøze]）以及词首开音节 eu（Europe [øʁɔp]；课本亦列有 euro）；2）开口 [œ] 一般出现在 eu/œu/œ 组合中（seul [sœl]、sœur [sœʁ]、fleur [flœʁ]、œil [œj]），以及字母 c 或 g 后的字母组合 ue 中（accueil [akœj]、orgueil [ɔʁgœj]）。记忆技巧：c/g 后若直接写 e 会变音为 [s]/[ʒ]，因此拼写倒置为 ue 以保留 [k]/[g] 音并发出 [œ]（œil、accueil、orgueil 词尾 -il 所发的半元音 [j] 将在 Leçon 0-3 专题学习）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "拼读规则 · 长音符 ô 与词末不发音辅音",
+      "prompt": "___  (adverbe prononcé [to], contraire de « tard », 3 lettres, avec « ô »)",
+      "prompt_zh": "",
+      "placeholder": "例如：dos",
+      "acceptable_answers": [
+        "tôt",
+        "Tôt"
+      ],
+      "answer": "tôt",
+      "explanation": "本课 P.10 例词 tôt [to]（早）：字母 ô（带长音符）读作闭口元音 [o]（同 hôtel [otɛl]），词末辅音字母 t 不在 c, f, l, r 之列，因此不发音。对照本课 P.11 语音表词对 tôt – dos（[to] – [do]），两词元音完全相同，仅词首清辅音 [t] 与浊辅音 [d] 对立。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 辅音字母 g、gu 与 j 的发音规律（[g] vs [ʒ]）",
+      "prompt": "Quelle affirmation sur la prononciation de « g », « gu » et « j » ([g] ou [ʒ]) est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« g » se prononce [ʒ] dans « âge », « gèle », « argile » et « gymnase », et « j » se prononce [g] dans « jour », « jeune » et « déjà ».",
+        "« g » se prononce [g] dans « goût » et « énigmatique », mais « gu » dans « digue » se prononce [ʒ] devant la lettre « e ».",
+        "On prononce [g] dans « égal », « goût », « légume », « glisser », « guerre » et « digue » ; on prononce [ʒ] pour « g » devant e, i, y (girafe) et pour « j » (jour, déjà).",
+        "Dans « guerre », « gu » se prononce [gy] (*[gyɛʁ]), et dans « légume », « g » se prononce [ʒ]."
+      ],
+      "answer": 2,
+      "explanation": "C 项完全正确，涵盖了本课 P.10 [g] 与 [ʒ] 的全部拼读规则：1）读 [g] 的 3 种情况：g 在 a, o, u 前（égal [egal]、goût [gu]、légume [legym]）、g 在辅音前（glisser [glise]、énigmatique [enigmatik]）、gu 在 e, i, y 前（guerre [gɛʁ]、digue [dig]，注意 u 仅起隔音作用、本身不发音，不可读成 *[gyɛʁ]）；2）读 [ʒ] 的 2 种情况：g 在 e, i, y 前（âge [aʒ]、gèle [ʒɛl]、argile [aʁʒil]、gymnase [ʒimnaz]、girafe [ʒiʁaf]）以及字母 j（jour [ʒuʁ]、jeune [ʒœn]、déjà [deʒa]）。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 辅音 [z]、[ɲ]、[b] 与 P.12 综合词汇发音",
+      "prompt": "Quelle analyse de la prononciation des consonnes dans ces mots est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « rose » [ʁoz] et « isoler » [izɔle], le « s » entre deux voyelles se prononce [z] ; dans « ligne » [liɲ] et « signal » [siɲal], « gn » se prononce [ɲ].",
+        "Le « s » simple de « rose » et le double « ss » de « passe » suivent la même règle et se prononcent tous les deux [z].",
+        "Dans « abbé », on prononce deux [b] distincts ; dans « ligne », « gn » se prononce [g] suivi de [n].",
+        "Dans « une coccinelle », « cc » se prononce comme un seul [k] ; dans « une girafe », le « g » se prononce [g]."
+      ],
+      "answer": 0,
+      "explanation": "A 项完全正确：1）单个字母 s 夹在两个元音之间读 [z]（rose [ʁoz]、isoler [izɔle]；字母 z 本身也读 [z]，如 zèle [zɛl]；此外注意 P.11 表中 des heures [dezœʁ] 发生联诵时 s 也读 [z]），而双写 ss 仍读清辅音 [s]（passe [pas]）；2）字母组合 gn 整体发硬腭鼻音 [ɲ]（ligne [liɲ]、signal [siɲal]）；3）双写相同辅音 bb 只发一个单辅音 [b]（abbé [abe]）；4）P.12 词汇 une coccinelle 读作 [yn kɔksinɛl]（cc 在 i 前拆分为前 c 读 [k]、后 c 读 [s]），une girafe 读作 [yn ʒiʁaf]（g 在 i 前读 [ʒ]）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语音练习 · 开口元音 [œ] 与词末发音辅音 r",
+      "prompt": "– C'est une petite ___.  ([sɛtyn pətit flœʁ], 5 lettres)",
+      "prompt_zh": "",
+      "placeholder": "例如：pomme",
+      "acceptable_answers": [
+        "fleur",
+        "Fleur"
+      ],
+      "answer": "fleur",
+      "explanation": "本课 P.12 核心词汇 une fleur [yn flœʁ]（一朵花）：字母组合 eu 后接发音辅音 r 构成闭音节，读作开口圆唇元音 [œ]；词末辅音字母 r 属于词末可发音辅音（c, f, l, r），必须清晰读出 [ʁ] 音。同时复盘：petite [pətit] 中词首开音节 e 读央元音 [ə]，词末 e 不发音但使前面的 t 清晰读出 [t]。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 清辅音 [s] 与浊辅音 [z] 最小对立辨析",
+      "prompt": "Écoutez l'audio et choisissez le mot que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "004.mp3",
+        "start": 297.1,
+        "end": 298.7
+      },
+      "transcript": "zèle",
+      "options": [
+        "sel",
+        "zèle",
+        "seau",
+        "zoo"
+      ],
+      "answer": 1,
+      "explanation": "录音读作 zèle [zɛl]（本课 P.10–11 例词）。四个选项构成两组清浊辅音最小对立：1）zèle [zɛl] 与 sel [sɛl] 韵母均为 [ɛl]，仅词首浊辅音 [z]（声带振动）与清辅音 [s]（声带不振动）对立；2）zoo [zo] 与 seau [so] 韵母均为闭口 [o]，同样是浊辅音 [z] 与清辅音 [s] 对立。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 元音 [œ] 与 [ø] / [ɔ] 及词末辅音 l / r 辨析",
+      "prompt": "Écoutez l'audio et choisissez le mot que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "003.mp3",
+        "start": 71.0,
+        "end": 72.7
+      },
+      "transcript": "seul",
+      "options": [
+        "ceux",
+        "sœur",
+        "sotte",
+        "seul"
+      ],
+      "answer": 3,
+      "explanation": "录音读作 seul [sœl]（本课 P.10 例词）。四个选项核心区别在于：1）seul [sœl] 中 eu 后接发音辅音 l 构成闭音节，读开口 [œ]，词末 l 发音；2）ceux [sø] 中 eu 位于词末开音节，读闭口 [ø] 且无词末辅音；3）sœur [sœʁ] 同为开口 [œ]，但词末发音辅音是小舌音 r [ʁ]；4）sotte [sɔt] 中字母 o 读开口 [ɔ]，双写 tt 发 [t] 音。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.12 日常短句听辨",
+      "prompt": "Écoutez l'audio et choisissez la phrase que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "004.mp3",
+        "start": 400.6,
+        "end": 407.4
+      },
+      "transcript": "J'aime le gâteau au chocolat.",
+      "options": [
+        "C'est une petite pomme.",
+        "C'est une petite fleur.",
+        "J'aime le gâteau au chocolat.",
+        "Qui vole un œuf, vole un bœuf."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “J'aime le gâteau au chocolat.”（我喜欢（吃）巧克力蛋糕。），读作 [ʒɛm lə gato o ʃɔkɔla]。核心拼读复盘：1）le [lə] 中单音节词末 e 读央元音 [ə]；2）gâteau [gato] 中 g 在 a 前读 [g]，eau 读闭口 [o]；3）au [o] 读闭口 [o]；4）chocolat [ʃɔkɔla] 中 ch 读 [ʃ]，两个 o 均读开口 [ɔ]，词末 t 不发音。"
+    }
+  ]
+}

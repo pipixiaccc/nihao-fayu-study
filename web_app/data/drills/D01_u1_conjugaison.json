@@ -1,0 +1,340 @@
+{
+  "id": "D01_u1_conjugaison",
+  "order": 1,
+  "category": "grammar",
+  "unit": "Unité 1",
+  "title": "动词变位闪击营 · 四大金刚 (être / avoir / aller / s'appeler)",
+  "subtitle": "专治人称变位记不住 · 90% 主动拼写盲填 + 标准发音联诵",
+  "description": "打乱六大人称，在真实 Unité 1 短句中高频盲填 aller、avoir、être 与 s'appeler，提交后可一键听标准联诵发音。",
+  "lesson_ids": [
+    "L01",
+    "L03"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · aller (je)",
+      "prompt": "Je ___ à l'école avec mon ami Paul.",
+      "prompt_zh": "请用动词 aller（去）配合主语 je 的直陈式现在时填空",
+      "placeholder": "输入 aller 的 je 变位",
+      "acceptable_answers": [
+        "vais"
+      ],
+      "answer": "vais",
+      "speak_text": "Je vais à l'école avec mon ami Paul.",
+      "explanation": "aller（去）配合第一人称单数 je 变位为 vais：Je vais [ʒə vɛ]（注意词尾 s 不发音）。全人称速记：je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · aller (tu)",
+      "prompt": "Salut Céline ! Tu ___ bien ?",
+      "prompt_zh": "请用动词 aller 配合主语 tu 的现在时填空",
+      "placeholder": "输入 aller 的 tu 变位",
+      "acceptable_answers": [
+        "vas"
+      ],
+      "answer": "vas",
+      "speak_text": "Salut Céline ! Tu vas bien ?",
+      "explanation": "aller 配合 tu 变位为 vas：Tu vas bien ? [ty va bjɛ̃]（你好吗？）。注意 tu 的词尾带不发音的 -s，区别于第三人称单数 il/elle va。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · aller (il/elle)",
+      "prompt": "Mon frère ___ au Japon en juin.",
+      "prompt_zh": "请用动词 aller 配合主语 mon frère（第三人称单数）填空",
+      "placeholder": "输入 aller 的 il/elle 变位",
+      "acceptable_answers": [
+        "va"
+      ],
+      "answer": "va",
+      "speak_text": "Mon frère va au Japon en juin.",
+      "explanation": "第三人称单数（il / elle / ça / 单数名词）搭配 aller 变位为 va [va]（不加 s）。日常问候 Ça va ? 用的就是这个变位。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · aller (nous)",
+      "prompt": "Nous ___ à Paris avec ma famille.",
+      "prompt_zh": "请用动词 aller 配合主语 nous 的现在时填空",
+      "placeholder": "输入 aller 的 nous 变位",
+      "acceptable_answers": [
+        "allons"
+      ],
+      "answer": "allons",
+      "speak_text": "Nous allons à Paris avec ma famille.",
+      "explanation": "aller 配合 nous 回到词根 all- 加 -ons，写作 allons。必考联诵：nous allons 必须联诵读作 [nuzalɔ̃]！"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · aller (vous)",
+      "prompt": "Bonjour, madame. Comment ___ -vous ?",
+      "prompt_zh": "请用动词 aller 配合主语 vous 的现在时填空（注意只需填动词）",
+      "placeholder": "输入 aller 的 vous 变位",
+      "acceptable_answers": [
+        "allez"
+      ],
+      "answer": "allez",
+      "speak_text": "Bonjour, madame. Comment allez-vous ?",
+      "explanation": "aller 配合 vous 变位为 allez [ale]；在倒装问候 Comment allez-vous ? 中，comment 尾音 t 与 allez 联诵，读作 [kɔmɑ̃talevu]。正序 vous allez 联诵读作 [vuzale]。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · aller (ils/elles)",
+      "prompt": "Mes amis ___ à Montréal demain.",
+      "prompt_zh": "请用动词 aller 配合复数主语 mes amis（ils）填空",
+      "placeholder": "输入 aller 的 ils/elles 变位",
+      "acceptable_answers": [
+        "vont"
+      ],
+      "answer": "vont",
+      "speak_text": "Mes amis vont à Montréal demain.",
+      "explanation": "aller 第三人称复数 ils / elles 变位为 vont [vɔ̃]（v- 开头！千万别和 avoir 的 ils ont [ilzɔ̃] 或 être 的 ils sont [ilsɔ̃] 混淆）。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · avoir (je/j')",
+      "prompt": "J'___ vingt-cinq ans et deux sœurs.",
+      "prompt_zh": "请用动词 avoir（有）配合主语 j' 的现在时填空",
+      "placeholder": "输入 avoir 的 j' 变位",
+      "acceptable_answers": [
+        "ai"
+      ],
+      "answer": "ai",
+      "speak_text": "J'ai vingt-cinq ans et deux sœurs.",
+      "explanation": "avoir 配合 je 变位为 ai，遇元音省音写作 j'ai [ʒe]。注意：法语说年龄必须用 avoir（j'ai ... ans），绝不能用 être！"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · avoir (tu)",
+      "prompt": "Tu ___ quel âge, Lucas ?",
+      "prompt_zh": "请用动词 avoir 配合主语 tu 的现在时填空",
+      "placeholder": "输入 avoir 的 tu 变位",
+      "acceptable_answers": [
+        "as"
+      ],
+      "answer": "as",
+      "speak_text": "Tu as quel âge, Lucas ?",
+      "explanation": "avoir 配合 tu 变位为 as [a]（带不发音的 -s）。对比记忆：tu as（你有）vs tu vas（你去），仅差一个字母 v！"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · avoir (il/elle)",
+      "prompt": "Ma voisine ___ un fils et une fille.",
+      "prompt_zh": "请用动词 avoir 配合主语 ma voisine（elle）填空",
+      "placeholder": "输入 avoir 的 il/elle 变位",
+      "acceptable_answers": [
+        "a"
+      ],
+      "answer": "a",
+      "speak_text": "Ma voisine a un fils et une fille.",
+      "explanation": "avoir 第三人称单数 il / elle 变位为 a [a]（无重音符号！带重音的 à 是介词“在/去”，千万别混）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · avoir (nous)",
+      "prompt": "Nous ___ une amie japonaise à Lyon.",
+      "prompt_zh": "请用动词 avoir 配合主语 nous 的现在时填空",
+      "placeholder": "输入 avoir 的 nous 变位",
+      "acceptable_answers": [
+        "avons"
+      ],
+      "answer": "avons",
+      "speak_text": "Nous avons une amie japonaise à Lyon.",
+      "explanation": "avoir 配合 nous 变位为 avons。必考联诵：nous avons 必须联诵读作 [nuzavɔ̃]（对比 nous allons [nuzalɔ̃]，注意区分 v 和 l 的发音！）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · avoir (vous)",
+      "prompt": "Vous ___ des enfants, madame Lebon ?",
+      "prompt_zh": "请用动词 avoir 配合主语 vous 的现在时填空",
+      "placeholder": "输入 avoir 的 vous 变位",
+      "acceptable_answers": [
+        "avez"
+      ],
+      "answer": "avez",
+      "speak_text": "Vous avez des enfants, madame Lebon ?",
+      "explanation": "avoir 配合 vous 变位为 avez。必考联诵：vous avez 必须联诵读作 [vuzave]（对比 vous allez [vuzale]）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "动词变位 · avoir (ils/elles)",
+      "prompt": "Aldo et Nicole ___ une belle histoire.",
+      "prompt_zh": "请用动词 avoir 配合复数主语 Aldo et Nicole（ils）填空",
+      "placeholder": "输入 avoir 的 ils/elles 变位",
+      "acceptable_answers": [
+        "ont"
+      ],
+      "answer": "ont",
+      "speak_text": "Aldo et Nicole ont une belle histoire.",
+      "explanation": "avoir 第三人称复数 ils / elles 变位为 ont [ɔ̃]。听力超高频易混三兄弟：ils ont [ilzɔ̃]（他们有，浊音 /z/ 联诵）vs ils sont [ilsɔ̃]（他们是，清音 /s/）vs ils vont [ilvɔ̃]（他们去，/v/）。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "动词变位 · être (nous)",
+      "prompt": "Nous ___ étudiants à Paris.",
+      "prompt_zh": "请用动词 être（是）配合主语 nous 的现在时填空",
+      "placeholder": "输入 être 的 nous 变位",
+      "acceptable_answers": [
+        "sommes"
+      ],
+      "answer": "sommes",
+      "speak_text": "Nous sommes étudiants à Paris.",
+      "explanation": "être 配合 nous 变位为 sommes [sɔm]（双写 m，词尾 -es 不发音）。全人称：je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "动词变位 · être (vous)",
+      "prompt": "Excusez-moi, vous ___ le directeur ?",
+      "prompt_zh": "请用动词 être 配合主语 vous 的现在时填空（注意长音符）",
+      "placeholder": "输入 être 的 vous 变位",
+      "acceptable_answers": [
+        "êtes"
+      ],
+      "answer": "êtes",
+      "speak_text": "Excusez-moi, vous êtes le directeur ?",
+      "explanation": "être 配合 vous 变位为 êtes（ê 上方必须有长音符 ^）。必考联诵：vous êtes [vuzɛt]。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "动词变位 · être (ils/elles)",
+      "prompt": "Alice et Nicole ___ françaises.",
+      "prompt_zh": "请用动词 être 配合复数主语 Alice et Nicole（elles）填空",
+      "placeholder": "输入 être 的 ils/elles 变位",
+      "acceptable_answers": [
+        "sont"
+      ],
+      "answer": "sont",
+      "speak_text": "Alice et Nicole sont françaises.",
+      "explanation": "être 第三人称复数 ils / elles 变位为 sont [sɔ̃]。注意与 avoir 的 ont [ɔ̃] 严格区分。"
+    },
+    {
+      "id": "Q16",
+      "type": "fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "动词变位 · s'appeler (je)",
+      "prompt": "Bonjour ! Je ___ Sophie Martin.",
+      "prompt_zh": "请用代动词 s'appeler（名叫）配合主语 je 的完整形式填空（含自反代词）",
+      "placeholder": "例如：m'...",
+      "acceptable_answers": [
+        "m'appelle"
+      ],
+      "answer": "m'appelle",
+      "speak_text": "Bonjour ! Je m'appelle Sophie Martin.",
+      "explanation": "代动词 s'appeler 配合 je 需先加自反代词 me（遇元音省音为 m'），动词部分双写 l 写作 appelle → m'appelle [mapɛl]。"
+    },
+    {
+      "id": "Q17",
+      "type": "fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "动词变位 · s'appeler (vous)",
+      "prompt": "Bonjour, monsieur. Vous vous ___ comment ?",
+      "prompt_zh": "请填入动词 s'appeler 配合 vous 的动词变位部分（注意单/双 l）",
+      "placeholder": "只需填动词部分",
+      "acceptable_answers": [
+        "appelez"
+      ],
+      "answer": "appelez",
+      "speak_text": "Bonjour, monsieur. Vous vous appelez comment ?",
+      "explanation": "s'appeler 的单双 l 铁律：nous appelons / vous appelez 只有【单个 l】！其余四个人称（je m'appelle, tu t'appelles, il s'appelle, ils s'appellent）全部双写 l。发音：vous vous appelez [vu vuzaple]。"
+    },
+    {
+      "id": "Q18",
+      "type": "fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "动词变位 · s'appeler (ils/elles)",
+      "prompt": "Voici mes deux fils : ils s'___ Lucas et Léo.",
+      "prompt_zh": "请填入动词 s'appeler 配合 ils 的动词变位部分（注意双 l 与词尾）",
+      "placeholder": "只需填 s' 后的动词部分",
+      "acceptable_answers": [
+        "appellent"
+      ],
+      "answer": "appellent",
+      "speak_text": "Voici mes deux fils : ils s'appellent Lucas et Léo.",
+      "explanation": "第三人称复数 ils / elles 搭配 s'appeler 双写 l 并加不发音词尾 -ent → s'appellent [sapɛl]（注意：il s'appelle 与 ils s'appellent 整句发音完全相同，均为 [il sapɛl]，因 s' 为辅音开头不联诵，听力中需依靠上下文如 mes deux fils、Lucas et Léo 判断单复数）。"
+    },
+    {
+      "id": "Q19",
+      "type": "choice",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "易混辨析 · avoir vs être（年龄与身份）",
+      "prompt": "Quelle phrase exprime correctement l'âge (30 ans) et la nationalité (française) ?",
+      "prompt_zh": "",
+      "options": [
+        "Je suis trente ans et j'ai français.",
+        "J'ai trente ans et je suis français.",
+        "Je vais trente ans et je suis français.",
+        "J'ai trente ans et j'ai français."
+      ],
+      "answer": 1,
+      "speak_text": "J'ai trente ans et je suis français.",
+      "explanation": "法语铁律：说年龄必须用 avoir（J'ai trente ans [ʒe tʁɑ̃tɑ̃]），绝对不能照搬英语 I am 30 用 être；说国籍/职业身份才用 être（je suis français [ʒə sɥi fʁɑ̃sɛ]）。"
+    },
+    {
+      "id": "Q20",
+      "type": "choice",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "易混辨析 · ils ont / ils sont / ils vont",
+      "prompt": "Dans quelle série les verbes « avoir », « être » et « aller » à la 3e personne du pluriel sont-ils tous bien employés ?",
+      "prompt_zh": "",
+      "options": [
+        "Ils vont italiens. / Ils sont un mari. / Ils ont à Paris.",
+        "Ils ont deux filles. / Ils sont professeurs. / Ils vont à l'école.",
+        "Ils sont deux filles. / Ils ont professeurs. / Ils vont à l'école.",
+        "Ils ont deux filles. / Ils vont professeurs. / Ils sont à l'école."
+      ],
+      "answer": 1,
+      "speak_text": "Ils ont deux filles. Ils sont professeurs. Ils vont à l'école.",
+      "explanation": "三者复数速辨：Ils ont [ilzɔ̃] = 他们有（拥有）；Ils sont [ilsɔ̃] = 他们是（身份/职业/国籍）；Ils vont [ilvɔ̃] = 他们去（去向）。"
+    }
+  ]
+}

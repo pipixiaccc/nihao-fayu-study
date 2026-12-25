@@ -1,0 +1,230 @@
+{
+  "id": "D04_u1_listening_dialogues",
+  "order": 4,
+  "category": "listening",
+  "unit": "Unité 1",
+  "title": "课外全新情景短对话 · TCF 盲听实战",
+  "subtitle": "男女双人声自然对话 · 脱离课文死记硬背，专治第一遍听不懂",
+  "description": "10 段全新编排的 Unité 1 男女双人日常情景对话（6 道盲听理解 + 4 道听音关键空填空），支持 0.75× / 1.0× / 1.15× 变速，交卷后展开完整双人文本。",
+  "lesson_ids": [
+    "L01",
+    "L02",
+    "L03",
+    "L04"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "课外对话盲听 · 称谓、姓名与国籍",
+      "prompt": "Écoutez le dialogue. Quelle information sur les deux personnes est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q01.mp3"
+      },
+      "transcript": "👨 – Bonjour, madame. Vous vous appelez comment ?\n👩 – Bonjour ! Je m'appelle Clara Rossi. Je suis italienne.\n👨 – Enchanté, madame Rossi. Moi, c'est Julien, je suis canadien.",
+      "explanation": "女声说 “Je m'appelle Clara Rossi. Je suis italienne.”（[italjɛn]，意大利人）；男声说 “Moi, c'est Julien, je suis canadien.”（[kanadjɛ̃]，加拿大人）。",
+      "options": [
+        "Clara est canadienne et Julien est italien.",
+        "Clara est italienne et Julien est canadien.",
+        "Ils sont tous les deux français.",
+        "Clara s'appelle Julien et elle vient d'Italie."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q02",
+      "type": "listening",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "课外对话盲听 · 职业与居住地",
+      "prompt": "Écoutez le dialogue. Quelle est la profession de la femme de Marc ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q02.mp3"
+      },
+      "transcript": "👩 – Qui est-ce, sur la photo ?\n👨 – C'est mon frère Marc. Il est professeur à Lyon.\n👩 – Et sa femme, elle est professeur aussi ?\n👨 – Non, elle est boulangère.",
+      "explanation": "女声问 “Et sa femme, elle est professeur aussi ?”，男声回答 “Non, elle est boulangère.”（[bulɑ̃ʒɛʁ]，女面包师）。",
+      "options": [
+        "Professeur",
+        "Étudiante",
+        "Boulangère",
+        "Directrice"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q03",
+      "type": "listening",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外对话盲听 · 家庭成员与数量 (avoir)",
+      "prompt": "Écoutez le dialogue. Combien de frères et sœurs Sophie a-t-elle ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q03.mp3"
+      },
+      "transcript": "👨 – Salut Sophie ! Tu vas bien ?\n👩 – Oui, très bien ! Et toi ?\n👨 – Ça va bien. Dis-moi, tu as des frères et sœurs ?\n👩 – Oui, j'ai deux frères et une sœur.",
+      "explanation": "女声回答 “Oui, j'ai deux frères et une sœur.”（[dø fʁɛʁ e yn sœʁ]，两个兄弟和一个姐妹）。",
+      "options": [
+        "Un frère et deux sœurs.",
+        "Deux frères et une sœur.",
+        "Deux frères et pas de sœur.",
+        "Trois sœurs."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q04",
+      "type": "listening",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外对话盲听 · 正式 vs 熟悉场合与去向 (aller)",
+      "prompt": "Écoutez le dialogue. Où va madame Lebon aujourd'hui et avec qui ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q04.mp3"
+      },
+      "transcript": "👩 – Bonjour, monsieur Martin ! Comment allez-vous ?\n👨 – Très bien, merci, madame Lebon. Et vous ?\n👩 – Très bien. Aujourd'hui, nous allons à Paris avec mon mari.",
+      "explanation": "女声说 “nous allons à Paris avec mon mari.”（[nuzalɔ̃ a paʁi avɛk mɔ̃ maʁi]，和我的丈夫去巴黎）。注意两人互相称呼 monsieur / madame 并使用 vous，属于正式礼貌寒暄。",
+      "options": [
+        "À Lyon avec son fils.",
+        "À Paris avec son mari.",
+        "À Montréal avec monsieur Martin.",
+        "Seule à Paris."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q05",
+      "type": "listening",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "课外对话盲听 · 国家与城市介词",
+      "prompt": "Écoutez le dialogue. Où habite la sœur de Kenji ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q05.mp3"
+      },
+      "transcript": "👨 – Tu habites en France, Kenji ?\n👩 – Non, moi, j'habite au Japon, à Tokyo. Mais ma sœur habite au Canada, à Montréal.",
+      "explanation": "注意干扰信息：说话人自己住在日本东京（j'habite au Japon, à Tokyo），但题目问的是 ma sœur → “Mais ma sœur habite au Canada, à Montréal.”（加拿大蒙特利尔）。",
+      "options": [
+        "À Paris, en France.",
+        "À Tokyo, au Japon.",
+        "À Montréal, au Canada.",
+        "À New York, aux États-Unis."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q06",
+      "type": "listening",
+      "lesson_id": "L04",
+      "lesson_code": "Leçon 4",
+      "knowledge_point": "课外对话盲听 · 询问年龄与性格描述",
+      "prompt": "Écoutez le dialogue. Quel âge a Thomas, le voisin ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q06.mp3"
+      },
+      "transcript": "👩 – Voici mon voisin, Thomas. Il est très sympa !\n👨 – Il a quel âge ?\n👩 – Il a vingt-huit ans. Il est étudiant.",
+      "explanation": "女声回答 “Il a vingt-huit ans.”（[vɛ̃tɥitɑ̃]，28 岁，注意 vingt 的 t 在 huit 前发音）。",
+      "options": [
+        "18 ans",
+        "26 ans",
+        "28 ans",
+        "38 ans"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外对话听写 · 听出关键动词 (allez)",
+      "prompt": "– Bonjour, madame. Vous ___ où ? – Je vais à l'école de mon fils.",
+      "prompt_zh": "听对话，填入第一句中您听到的动词变位",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q07.mp3"
+      },
+      "transcript": "👨 – Bonjour, madame. Vous allez où ?\n👩 – Bonjour ! Je vais à l'école de mon fils.",
+      "explanation": "男声问 “Vous allez où ?” [vuzale u]（您去哪里？），aller 配合 vous 写作 allez。",
+      "placeholder": "输入听到的动词",
+      "acceptable_answers": [
+        "allez"
+      ],
+      "answer": "allez"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外对话听写 · 听出关键动词 (avons)",
+      "prompt": "– Vous avez des amis à Montréal ? – Oui, nous ___ trois amis canadiens à Montréal.",
+      "prompt_zh": "听对话，填入第二句中听到的动词变位",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q08.mp3"
+      },
+      "transcript": "👩 – Vous avez des amis à Montréal ?\n👨 – Oui, nous avons trois amis canadiens à Montréal.",
+      "explanation": "男声回答 “Oui, nous avons trois amis canadiens à Montréal.”，听到联诵 [nuzavɔ̃] → avons（avoir 的 nous 变位）。",
+      "placeholder": "输入听到的动词",
+      "acceptable_answers": [
+        "avons"
+      ],
+      "answer": "avons"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "课外对话听写 · 听出关键称谓 (mari)",
+      "prompt": "– Bonjour, Alice ! Qui est-ce ? – Bonjour ! C'est Paul, mon ___.",
+      "prompt_zh": "听对话，填入女声介绍 Paul 身份的法语名词",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q09.mp3"
+      },
+      "transcript": "👨 – Bonjour, Alice ! Qui est-ce ?\n👩 – Bonjour ! C'est Paul, mon mari.",
+      "explanation": "女声说 “C'est Paul, mon mari.”（[mɔ̃ maʁi]，我的丈夫）。",
+      "placeholder": "输入听到的名词",
+      "acceptable_answers": [
+        "mari"
+      ],
+      "answer": "mari"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外对话听写 · 听出关键动词 (vont)",
+      "prompt": "– Où vont Lucas et Emma ? – Ils ___ en Italie avec leur famille.",
+      "prompt_zh": "听对话，填入答句中听到的动词变位",
+      "audio": {
+        "source": "drill",
+        "file": "D04_Q10.mp3"
+      },
+      "transcript": "👩 – Où vont Lucas et Emma ?\n👨 – Ils vont en Italie avec leur famille.",
+      "explanation": "男声回答 “Ils vont en Italie avec leur famille.”，听到 [ilvɔ̃ ɑ̃nitali] → vont（aller 的 ils 变位）。",
+      "placeholder": "输入听到的动词",
+      "acceptable_answers": [
+        "vont"
+      ],
+      "answer": "vont"
+    }
+  ]
+}

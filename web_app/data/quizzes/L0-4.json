@@ -1,0 +1,204 @@
+{
+  "lesson_id": "L0-4",
+  "lesson_code": "Leçon 0-4",
+  "title_fr": "Phonétique 0-4",
+  "title_zh": "语音 0-4",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "语音知识 · 辅音群的定义、时长与音节划分",
+      "prompt": "Quelle affirmation sur les groupes consonantiques (ex. [pl], [bʁ], [dʁ]) en français est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Pour prononcer un groupe consonantique, on insère un léger [ə] entre les deux consonnes (ex. place *[pəlas]), ce qui donne la durée de deux consonnes.",
+        "Un groupe consonantique ne se sépare pas, ne reçoit pas de [ə] intermédiaire et a la durée d'une seule consonne ; en début ou milieu de mot il se lie à la voyelle suivante (place [plas]), et en fin de mot il forme une syllabe (apprendre [a-prɑ̃:dr]).",
+        "En milieu de mot, un groupe consonantique doit être coupé en deux ; en fin de mot, il s'unit à la voyelle précédente pour former une syllabe fermée.",
+        "Le français compte 14 groupes consonantiques courants dont [vl], et tout groupe consonantique en fin de mot (comme -dr dans apprendre) est muet."
+      ],
+      "answer": 1,
+      "explanation": "B 项完全符合 P.16 语音知识规范：1）辅音群由两个或多个辅音连缀构成，绝不能分开，中间不可插入 [ə] 音，且整体仅占一个辅音时长；2）音节划分规则：在词首或词中时与后面元音合为一个音节（如 place [plas] 1 个音节），在词末时自成一个音节（如 apprendre 分为 [a] + [pʁɑ̃] + [dʁ] 3 个音节）；3）法语最常见的辅音群共 13 个：[pl], [bl], [kl], [gl], [fl], [pr], [br], [tr], [dr], [kr], [gr], [fr], [vr]（注：本课教材 P.16–18 将小舌音简记为 [r]、以 : 标注长音，现代标准 IPA 将小舌音记作 [ʁ]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "语音知识 · 联诵（liaison）与连音（enchaînement）辨析",
+      "prompt": "Quelle affirmation distingue correctement la liaison et l'enchaînement en français ?",
+      "prompt_zh": "",
+      "options": [
+        "« un étudiant » est un enchaînement car le « n » de « un » se prononce toujours [n] ; « une étudiante » est une liaison car le « n » de « une » est normalement muet.",
+        "En français, dès qu'un mot finit par une consonne écrite et que le suivant commence par une voyelle ou un « h », la liaison est toujours obligatoire.",
+        "La liaison fait prononcer une consonne finale normalement muette devant une voyelle (un étudiant [œ̃netydjɑ̃]) ; l'enchaînement relie naturellement une consonne finale déjà prononcée à la voyelle suivante (une étudiante [ynetydjɑ̃t]).",
+        "La liaison est facultative entre un article et un nom (un étudiant, un arbre), mais elle est obligatoire devant un nom à h aspiré (ex. *héros)."
+      ],
+      "answer": 2,
+      "explanation": "C 项完全正确：1）联诵（liaison）指前词词末原本不发音的辅音字母（如 un [œ̃] 末尾不单发的 n，或 grands 末尾不发的 s）遇到后面以元音或哑音 h 开头的词时发音并与之合成一个音节，例如 un étudiant [œ̃netydjɑ̃]、de grands arbres [də gʁɑ̃zaʁbʁ]；冠词与其所限定名词之间必须联诵，而有些情况可联可不联，有些情况禁止联诵（如第 0-3 课学习的虚音 h 词 *héros 前禁止联诵：les *héros [le eʁo]）；2）连音（enchaînement）指前词词末原本就发音的辅音音素（如 une [yn] 中的 [n]）与后续元音在语流中自然连读，例如 une étudiante [ynetydjɑ̃t]、une agrafeuse [ynagʁaføz]。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 字母 x 的四种发音规律（[ks] / [gz] / [s] / 不发音）",
+      "prompt": "Dans quelle série la lettre « x » correspond-elle dans l'ordre aux prononciations [ks] / [gz] / [s] / muette ?",
+      "prompt_zh": "",
+      "options": [
+        "extrême ([ks]) / hexagone ([gz]) / six isolé ([s]) / mieux (muet)",
+        "exercice ([ks]) / Xavier ([gz]) / dix isolé ([s]) / lynx (muet)",
+        "extrême ([gz]) / exister ([gz]) / six isolé ([ks]) / paix (muet)",
+        "texte ([ks]) / xénon ([gz]) / mieux ([s]) / vieux (muet)"
+      ],
+      "answer": 0,
+      "explanation": "A 项完全符合 P.16–17 字母 x 的 4 条规则：1）一般情况下读 [ks]，包含 ex- 后接辅音的词（extrême [ɛkstʁɛm]、texte [tɛkst]、expression [ɛkspʁɛsjɔ̃]）以及词末保留读音的 lynx [lɛ̃ks]、普通词首 xénon [ksenɔ̃]；2）词首后接字母 a（Xavier [gzavje]、xanthine [gzɑ̃tin]）或词首组合 ex- 后接元音（含哑音 h 后的 ex- 或否定前缀 in- 后的 ex-）时读 [gz]（exercice [ɛgzɛʁsis]、examen [ɛgzamɛ̃]、exister [ɛgziste]、hexagone [ɛgzagɔn]、inexacte [inɛgzakt]）；3）少数情况读 [s]（six [sis]、dix [dis]）；4）词末多数情况下不发音（mieux [mjø]、paix [pɛ]、vieux [vjø]、bateaux [bato]、animaux [animo]）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "语音练习 · P.16–17 辅音群词汇拼读与音标辨析",
+      "prompt": "Quelle analyse phonétique de ces mots est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« un bras » se prononce [œ̃ bʁas] (le s final se prononce) ; « une règle » se prononce [yn ʁegl] (è fermé [e]).",
+        "Dans « pleut » [plœ] et « pleure » [pløʁ], « eu » se prononce respectivement [œ] et [ø] ; « œuvre » se prononce [øvʁ].",
+        "« plainte » se prononce [plɑ̃t], « plante » se prononce [plɛ̃t], et dans « plonge » [plɔ̃g] le « g » se prononce [g].",
+        "« une agrafeuse » se prononce [ynagʁaføz] (enchaînement [n], s intervocalique [z], eu fermé [ø] devant [z]) ; « un blouson » se prononce [œ̃ bluzɔ̃] (groupe [bl], s intervocalique [z], on [ɔ̃])."
+      ],
+      "answer": 3,
+      "explanation": "D 项完全正确，综合运用了连音、辅音群与元音规则：une agrafeuse [ynagʁaføz]、un blouson [œ̃ bluzɔ̃]。其余三项错误纠正：A 项 un bras 词末 s 不发音应读 [œ̃ bʁa]，une règle 中 è 读开口 [ɛ]、词末 [gl] 自成音节应读 [yn ʁɛgl]；B 项 pleut [plø]（eu 在词末开音节读闭口 [ø]）、pleure [plœʁ]（eu 在 r 前读开口 [œ]）、œuvre [œvʁ]（œ 读开口 [œ] 且词末辅音群 [vʁ] 发音）；C 项 plainte [plɛ̃t]（ain 读 [ɛ̃]）、plante [plɑ̃t]（an 读 [ɑ̃]）、plonge [plɔ̃ʒ]（g 在 e 前读 [ʒ]）。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "knowledge_point": "语音练习 · P.17 看图词汇拼写与词末辅音群 [gl]",
+      "prompt": "– C'est une ___.  ([sɛtyn ʁɛgl], objet scolaire pour mesurer, 5 lettres, avec « è »)",
+      "prompt_zh": "",
+      "placeholder": "例如：table",
+      "acceptable_answers": [
+        "règle"
+      ],
+      "answer": "règle",
+      "explanation": "本课 P.17 看图写音标词汇 une règle [yn ʁɛgl]（一把尺子）：字母 è 带开音符（accent grave）读作开口 [ɛ]，词末的 gl 构成辅音群 [gl] 且因后接不发音的词末 e 而清晰发音并自成一个音节。注意区分常见易混重音方向：règle 使用向左下的开音符 è（读 [ɛ]）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "数字规则 · 1–19 拼读规律与不发音字母（sept / dix-huit / dix-neuf 等）",
+      "prompt": "Quelle affirmation sur la prononciation des nombres de 1 à 19 est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« sept » se prononce [sɛpt] (p et t prononcés) ; « huit » se prononce [hɥit] (h aspiré soufflé).",
+        "« dix » isolé se prononce [dis] (x = [s]), mais dans « dix-huit » [dizɥit] et « dix-neuf » [diznœf], « x » se prononce [z] ; dans « sept » [sɛt], le « p » est muet.",
+        "Dans « deux », le « x » final se prononce [ks] ([døks]) ; dans « cinq », le « q » se prononce [k], et dans « quatorze », « qu » se prononce [kw].",
+        "« six » isolé se prononce [ziz] ; dans « dix-sept », « x » se prononce [ks] et le « p » de « sept » se prononce."
+      ],
+      "answer": 1,
+      "explanation": "B 项完全符合 P.18 音标表：1）dix 单独读 [dis]（x 读 [s]），但在 dix-huit [dizɥit] 和 dix-neuf [diznœf] 中 x 改读浊辅音 [z]（注意 17 dix-sept 读 [disɛt]）；2）7 sept 读作 [sɛt]（字母 p 不发音，词末 t 发音）。其余常见错误提醒：deux [dø] 词末 x 不发音；huit [ɥit] 词首为虚音 h（*huit，自身不发音；单独用时不省音、不联诵，如 le huit [lə ɥit]、les huit [le ɥit]，仅在 dix-huit [dizɥit] / vingt-huit [vɛ̃tɥit] 等固定复合数词中联诵），u 在 i 前读半元音 [ɥ]；cinq [sɛ̃k] 词末 q 发 [k]；quatorze [katɔʁz] 与 quinze [kɛ̃:z] 中的 qu 均读 [k]（u 不发音）；six 单独读 [sis]。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "数字规则 · 20–99 拼写（et vs 连字符）、vingt 读音与 quatre-vingts 变化",
+      "prompt": "Dans quelle série l'orthographe et la prononciation de tous les nombres de 20 à 99 sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "21 : vingt-un (sans « et ») / 71 : soixante-onze (sans « et ») / 81 : quatre-vingts et un / 91 : quatre-vingt et onze",
+        "60 : soixante (x = [ks]) / 80 : quatre-vingt (sans s) / 81 : quatre-vingt-un ([katʁvɛ̃tœ̃], liaison avec t)",
+        "20 : vingt ([vɛ̃], t muet) / 22 : vingt-deux ([vɛ̃tdø], t prononcé) / 71 : soixante et onze (avec « et ») / 80 : quatre-vingts (avec s final)",
+        "31 : trente-un (sans « et ») / 72 : soixante-douze / 81 : quatre-vingts-un (avec s) / 99 : quatre-vingts-dix-neuf (avec s)"
+      ],
+      "answer": 2,
+      "explanation": "C 项完全正确，涵盖 P.18（20–99）四大高频考点：1）20 vingt [vɛ̃] 中 g、t 均不发音，但 21–29 中的 vingt 末尾 t 要发音（如 vingt et un [vɛ̃teœ̃]、vingt-deux [vɛ̃tdø]）；2）21、31、41、51、61、71 用连词 et 连接（如 trente et un、soixante et onze [swasɑ̃teɔ̃:z]），但 81 与 91 不用 et 而用连字符（quatre-vingt-un、quatre-vingt-onze）；3）80 quatre-vingts [katʁvɛ̃] 末尾带复数 s（g、t、s 均不发音），而 81–99 中 vingt 后面接其他数字时须去掉 s，且 t 不发音也不联诵（quatre-vingt-un [katʁvɛ̃œ̃]、quatre-vingt-onze [katʁvɛ̃ɔ̃:z]）；4）60 soixante [swasɑ̃t] 中 x 读 [s]。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "数字规则 · 100 及以上大数拼读与搭配（cent / mille / million / milliard）",
+      "prompt": "Quelle affirmation sur les grands nombres (100 et plus) en français est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "1 000 (mille) se prononce *[mij] ; dans 10 000 (dix mille), le « x » se prononce [s] (*[dismil]).",
+        "Dans 100 (cent) isolé, le « t » final se prononce [sɑ̃t] ; dans 1 000 000 000 (un milliard), le « d » final se prononce [œ̃miljaʁd].",
+        "10 000 000 s'écrit « dix milles » (avec un s) ; 100 000 000 s'écrit « cent million » (sans s et sans « de » devant un nom).",
+        "1 000 (mille) se prononce [mil] (ll = [l]) ; 10 000 (dix mille) se prononce [dimil] (x muet devant consonne) ; « un million » et « un milliard » sont suivis de « de » devant un nom."
+      ],
+      "answer": 3,
+      "explanation": "D 项完全正确，精准对应 P.18 大数表全部要点：1）100 cent [sɑ̃] 词末 t 不发音；2）1 000 mille [mil] 中 ll 读 [l]（千万不要按 ill 读成 *[mij]），且 mille 永远不变形、不加 s；3）10 000 dix mille [dimil] 与 10 000 000 dix millions [dimiljɔ̃] 中，dix 位于辅音 m 开头的 mille / millions 前时词末 x 不发音（只读 [di]）；4）1 000 000 un million (de) [œ̃miljɔ̃] 与 1 000 000 000 un milliard (de) [œ̃miljaʁ]（词末 d 不发音）作名词性大数单位，复数须加 s（如 dix millions、cent millions）且后接具体名词时须搭配 de（元音或哑音 h 前省作 d'）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "数字拼写 · 复合数字 quatre-vingts 的书写与不发音字母",
+      "prompt": "Écrivez le nombre en lettres : 80 → ___  ([katʁvɛ̃])",
+      "prompt_zh": "",
+      "placeholder": "例如：vingt-deux",
+      "acceptable_answers": [
+        "quatre-vingts",
+        "Quatre-vingts"
+      ],
+      "answer": "quatre-vingts",
+      "explanation": "法语采用二十进制构造 80（4 × 20），拼作 quatre-vingts [katʁvɛ̃]。核心拼写与读音提醒：1）qu 读 [k]，quatre 词末的 tr 为辅音群，词末 e 不发音；2）单独表示 80 时 vingt 末尾必须加复数 -s（g、t、s 三个辅音字母在词末均不发音）；3）若 80 后继续接其他数字（如 81–99），则去掉 s（如 81 quatre-vingt-un [katʁvɛ̃œ̃]、99 quatre-vingt-dix-neuf [katʁvɛ̃diznœf]）。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 字母 x 发音 [gz] 与 [ks] 辨析",
+      "prompt": "Écoutez l'audio et choisissez le mot que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "007.mp3",
+        "start": 20.5,
+        "end": 22.85
+      },
+      "transcript": "exercice",
+      "options": [
+        "expression",
+        "exercice",
+        "examen",
+        "texte"
+      ],
+      "answer": 1,
+      "explanation": "录音读作 exercice [ɛgzɛʁsis]（本课 P.16 例词）。四个 P.16 核心例词对比：1）exercice [ɛgzɛʁsis] 中词首组合 ex- 后接元音 e，因此 x 读浊音 [gz]，词末 -ce 读 [s]；2）examen [ɛgzamɛ̃] 同样是 ex- 后接元音读 [gz]，但后续音节为 [amɛ̃]；3）expression [ɛkspʁɛsjɔ̃] 中 ex- 后接辅音 p（而非元音），因此 x 读清音 [ks]；4）texte [tɛkst] 中字母 x 也读 [ks]，并带词末辅音群 [kst]。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 辅音群（[bl] / [pl] / [bʁ]）与鼻腔元音（[ɑ̃] / [ɔ̃]）辨析",
+      "prompt": "Écoutez l'audio et choisissez le mot que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "008.mp3",
+        "start": 45.88,
+        "end": 47.8
+      },
+      "transcript": "blanche",
+      "options": [
+        "plante",
+        "branche",
+        "blanche",
+        "blonde"
+      ],
+      "answer": 2,
+      "explanation": "录音读作 blanche [blɑ̃ʃ]（本课 P.16 辅音群拼读表例词）。四个本课表格词汇形成三组精准对立：1）blanche [blɑ̃ʃ] 以浊辅音群 [bl] 开头，an 读鼻腔元音 [ɑ̃]，ch 读 [ʃ]；2）plante [plɑ̃t] 虽同含鼻腔元音 [ɑ̃]，但词首为清辅音群 [pl] 且词尾为 [t]；3）branche [bʁɑ̃ʃ] 与 blanche 韵母完全相同（[ɑ̃ʃ]），仅词首是带小舌音的辅音群 [bʁ]；4）blonde [blɔ̃d] 虽同以 [bl] 开头，但 on 读圆唇鼻腔元音 [ɔ̃]、词尾为 [d]。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.17 日常短句听辨、联诵与辅音群",
+      "prompt": "Écoutez l'audio et choisissez la phrase que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "008.mp3",
+        "start": 422.15,
+        "end": 427.0
+      },
+      "transcript": "Ce sont de grands arbres.",
+      "options": [
+        "Ce sont de grands arbres.",
+        "Il y a trois crabes ici.",
+        "Il y a quatre grues là-bas.",
+        "S'il vous plaît, madame."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 “Ce sont de grands arbres.”（这是些高大的树。），读作 [sə sɔ̃ də gʁɑ̃zaʁbʁ]。核心语音复盘：1）grands arbres 之间发生强制联诵，grands 末尾原本不发音的 s 与元音开头的 arbres 连读成浊辅音 [z]（读作 [gʁɑ̃zaʁbʁ]）；2）句中同时包含词首辅音群 [gʁ]（grands）和词末自成音节的辅音群 [bʁ]（arbres）；3）ce [sə] 中单音节词末 e 读央元音 [ə]，sont [sɔ̃] 与 grands [gʁɑ̃] 末尾的 t、d 均不发音。"
+    }
+  ]
+}

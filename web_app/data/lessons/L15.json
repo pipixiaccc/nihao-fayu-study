@@ -1,0 +1,1048 @@
+{
+  "id": "L15",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 4 · Au rythme du temps",
+  "unit_zh": "跟随时间的节奏",
+  "code": "Leçon 15",
+  "title_fr": "Le dimanche matin",
+  "title_zh": "周日的上午",
+  "book_pages": [
+    84,
+    87
+  ],
+  "page_images": [
+    {
+      "book_page": 84,
+      "pdf_page": 92,
+      "label": "P.84"
+    },
+    {
+      "book_page": 85,
+      "pdf_page": 93,
+      "label": "P.85"
+    },
+    {
+      "book_page": 86,
+      "pdf_page": 94,
+      "label": "P.86"
+    },
+    {
+      "book_page": 87,
+      "pdf_page": 95,
+      "label": "P.87"
+    }
+  ],
+  "audio_refs": [
+    "061",
+    "062"
+  ],
+  "pages": [
+    {
+      "book_page": 84,
+      "pdf_page": 92,
+      "label": "P.84 · 课文 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "En général, qu'est-ce que vous faites le dimanche matin ?",
+          "audio_file": "061.mp3",
+          "lines": [
+            {
+              "id": "L15_D1_1",
+              "fr": "En général, qu'est-ce que vous faites le dimanche matin ?",
+              "zh": "您周日上午一般做什么？",
+              "start": 10.09,
+              "end": 12.93
+            },
+            {
+              "id": "L15_D1_2",
+              "fr": "1 Le dimanche matin ? Je fais d'abord un footing. Ensuite, je joue au foot ou au tennis avec des amis. Et l'après-midi, je me repose.",
+              "zh": "1 周日上午？我先去跑步，然后和朋友们一起踢足球或者打网球。下午我休息。",
+              "start": 14.53,
+              "end": 25.41
+            },
+            {
+              "id": "L15_D1_3",
+              "fr": "2 Moi, je fais les courses. Et ma femme prépare les enfants et elle joue avec eux. Ou alors on part pour la journée. Et on va souvent à la campagne.",
+              "zh": "2 我嘛，我去买东西。我妻子帮孩子们穿衣洗漱，陪他们玩儿。或者我们外出一整天。我们经常到乡下去。",
+              "start": 27.78,
+              "end": 37.42
+            },
+            {
+              "id": "L15_D1_4",
+              "fr": "3 Le dimanche matin, je fais le ménage ; après, je me lave et je m'habille. Ensuite, j'écoute de la musique, je lis ou j'écris à des amis.",
+              "zh": "3 周日上午我打扫房间；之后洗漱穿衣。然后听听音乐，读书或是给朋友们写信。",
+              "start": 39.6,
+              "end": 50.22
+            },
+            {
+              "id": "L15_D1_5",
+              "fr": "4 Moi, tous les samedis soir, je vais en boîte et je rentre vers 5 ou 6 heures du matin. Alors, moi, le dimanche, je dors ! Et je me lève à midi.",
+              "zh": "4 我呢，每周六晚上都去夜总会，周日早上五六点才回来。所以，周日（的上午）睡觉！中午才起床。",
+              "start": 52.66,
+              "end": 63.88
+            },
+            {
+              "id": "L15_D1_6",
+              "fr": "5 Ah ! Ma femme et moi, nous prenons le petit déjeuner vers 9 heures. Après, on va au marché. À midi, nous déjeunons avec nos enfants, chez eux ou chez nous.",
+              "zh": "5 啊，我和妻子早上九点左右吃早饭。然后我们去市场买东西。中午我们和孩子们一起吃午饭，有时在我们自己家里吃，有时去他们家。",
+              "start": 66.22,
+              "end": 79.24
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L15_p084_1.jpg",
+              "caption": "周日上午活动插图（a–e 五格漫画）"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "le dimanche matin （每个）周日的上午",
+              "paragraphs": [
+                "像第14课的le lundi, le mercredi 一样，dimanche matin表示“周日上午”，而加了定冠词le之后，le dimanche matin则表示“每个周日的上午”。类似的用法还有le matin（每天上午），l'après-midi（每天下午）等。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "ma femme prépare les enfants 我妻子帮孩子们穿衣洗漱。",
+              "paragraphs": [
+                "préparer qn原意是“使某人准备好”，这里指的是帮孩子们起床整理好。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "j'écris à des amis 我给朋友们写信。",
+              "paragraphs": [
+                "écrire是及物动词，如écrire une lettre（写信），écrire une carte postale（写明信片）；如果表述通信的对象，用介词à来引导。",
+                "有时，écrire独立使用即表示“写信”。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "tous les samedis soir, je vais en boîte 每周六晚上我都去夜总会。",
+              "paragraphs": [
+                "tous les samedis soir = le samedi soir，tous用于强调“所有的”（参见第26课语法❸）。",
+                "boîte = boîte de nuit，指“夜总会，夜店”"
+              ],
+              "examples": []
+            },
+            {
+              "num": "5",
+              "title": "Ma femme et moi, nous prenons le petit déjeuner vers 9 heure. 我和我妻子早上九点左右吃早饭。",
+              "paragraphs": [
+                "ma femme et moi是主语nous的同位语，用以突出“吃早饭”的主体。",
+                "表示“吃某一餐”多用动词prendre，如prendre son déjeuner（吃午饭，son根据主语变换人称形式），prendre son dîner（吃晚饭）。",
+                "déjeuner 和 dîner 还可以直接用作动词，如："
+              ],
+              "examples": [
+                {
+                  "fr": "Je déjeune à midi.",
+                  "zh": "我12点吃午饭。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Ce soir, je dîne avec M. Dupont.",
+                  "zh": "今晚，我和杜邦先生共进晚餐。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 85,
+      "pdf_page": 93,
+      "label": "P.85 · 词汇表 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 15 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L15_V01",
+              "word": "athlétisme",
+              "speak": "athlétisme",
+              "pos": "n.m.",
+              "zh": "田径运动",
+              "start": 2.07,
+              "end": 4.23
+            },
+            {
+              "id": "L15_V02",
+              "word": "boîte",
+              "speak": "boîte",
+              "pos": "n.f.",
+              "zh": "盒子；夜总会",
+              "start": 5.57,
+              "end": 6.21
+            },
+            {
+              "id": "L15_V03",
+              "word": "campagne",
+              "speak": "campagne",
+              "pos": "n.f.",
+              "zh": "乡村",
+              "start": 6.97,
+              "end": 8.35
+            },
+            {
+              "id": "L15_V04",
+              "word": "course",
+              "speak": "course",
+              "pos": "n.f.",
+              "zh": "跑，奔跑；〈引〉购物（多用复数）",
+              "start": 9.73,
+              "end": 10.25
+            },
+            {
+              "id": "L15_V05",
+              "word": "faire des / les courses",
+              "speak": "faire des courses, faire les courses",
+              "pos": "",
+              "zh": "购物",
+              "start": 11.89,
+              "end": 14.75
+            },
+            {
+              "id": "L15_V06",
+              "word": "d'abord",
+              "speak": "d'abord",
+              "pos": "loc.adv.",
+              "zh": "首先",
+              "start": 15.51,
+              "end": 17.07
+            },
+            {
+              "id": "L15_V07",
+              "word": "déjeuner",
+              "speak": "déjeuner",
+              "pos": "n.m.",
+              "zh": "午饭",
+              "start": 18.67,
+              "end": 19.49
+            },
+            {
+              "id": "L15_V08",
+              "word": "déjeuner",
+              "speak": "déjeuner",
+              "pos": "v.i.",
+              "zh": "吃午饭",
+              "start": 21.09,
+              "end": 21.61
+            },
+            {
+              "id": "L15_V09",
+              "word": "dormir",
+              "speak": "dormir",
+              "pos": "v.i.",
+              "zh": "睡觉",
+              "start": 23.13,
+              "end": 23.73
+            },
+            {
+              "id": "L15_V10",
+              "word": "écouter",
+              "speak": "écouter",
+              "pos": "v.t.",
+              "zh": "听",
+              "start": 25.47,
+              "end": 26.13
+            },
+            {
+              "id": "L15_V11",
+              "word": "écrire",
+              "speak": "écrire",
+              "pos": "v.t.",
+              "zh": "写",
+              "start": 27.37,
+              "end": 28.27
+            },
+            {
+              "id": "L15_V12",
+              "word": "enfant",
+              "speak": "enfant",
+              "pos": "n.m.",
+              "zh": "孩子",
+              "start": 29.01,
+              "end": 30.59
+            },
+            {
+              "id": "L15_V13",
+              "word": "foot",
+              "speak": "foot",
+              "pos": "n.m.",
+              "zh": "〈俗〉足球（运动）（football的缩写形式）",
+              "start": 31.39,
+              "end": 32.55
+            },
+            {
+              "id": "L15_V14",
+              "word": "footing",
+              "speak": "footing",
+              "pos": "n.m.",
+              "zh": "慢跑",
+              "start": 35.11,
+              "end": 36.09
+            },
+            {
+              "id": "L15_V15",
+              "word": "général(e), pl.m. généraux",
+              "speak": "général, générale, généraux",
+              "pos": "adj.",
+              "zh": "一般的，普遍的",
+              "start": 36.91,
+              "end": 38.57
+            },
+            {
+              "id": "L15_V16",
+              "word": "en général",
+              "speak": "en général",
+              "pos": "loc.adv.",
+              "zh": "一般而言；通常",
+              "start": 41.55,
+              "end": 44.01
+            },
+            {
+              "id": "L15_V17",
+              "word": "gymnastique",
+              "speak": "gymnastique",
+              "pos": "n.f.",
+              "zh": "体操",
+              "start": 44.73,
+              "end": 46.77
+            },
+            {
+              "id": "L15_V18",
+              "word": "habiller(s')",
+              "speak": "s'habiller",
+              "pos": "v.pr.",
+              "zh": "穿衣服",
+              "start": 52.69,
+              "end": 52.99
+            },
+            {
+              "id": "L15_V19",
+              "word": "jouer",
+              "speak": "jouer",
+              "pos": "v.i.",
+              "zh": "玩；演奏",
+              "start": 69.65,
+              "end": 70.51
+            },
+            {
+              "id": "L15_V20",
+              "word": "laver(se)",
+              "speak": "se laver",
+              "pos": "v.pr.",
+              "zh": "洗漱",
+              "start": 76.47,
+              "end": 76.87
+            },
+            {
+              "id": "L15_V21",
+              "word": "lever(se)",
+              "speak": "se lever",
+              "pos": "v.pr.",
+              "zh": "起床；起身，站起",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V22",
+              "word": "lire",
+              "speak": "lire",
+              "pos": "v.t.",
+              "zh": "读",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V23",
+              "word": "marché",
+              "speak": "marché",
+              "pos": "n.m.",
+              "zh": "市场；集市",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V24",
+              "word": "ménage",
+              "speak": "ménage",
+              "pos": "n.m.",
+              "zh": "家务",
+              "start": 81.01,
+              "end": 82.31
+            },
+            {
+              "id": "L15_V25",
+              "word": "faire le ménage",
+              "speak": "faire le ménage",
+              "pos": "",
+              "zh": "做清洁，打扫屋子",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V26",
+              "word": "natation",
+              "speak": "natation",
+              "pos": "n.f.",
+              "zh": "游泳",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V27",
+              "word": "petit(-)déjeuner",
+              "speak": "petit déjeuner",
+              "pos": "n.m.",
+              "zh": "早餐",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V28",
+              "word": "prendre",
+              "speak": "prendre",
+              "pos": "v.t.",
+              "zh": "吃，喝，服用",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V29",
+              "word": "préparer",
+              "speak": "préparer",
+              "pos": "v.t.",
+              "zh": "（~ qn）使……做好准备；（~ qch.）准备……",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V30",
+              "word": "reposer(se)",
+              "speak": "se reposer",
+              "pos": "v.pr.",
+              "zh": "休息",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V31",
+              "word": "ski",
+              "speak": "ski",
+              "pos": "n.m.",
+              "zh": "滑雪",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V32",
+              "word": "témoignage",
+              "speak": "témoignage",
+              "pos": "n.m.",
+              "zh": "见证，证词",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L15_V33",
+              "word": "tennis",
+              "speak": "tennis",
+              "pos": "n.m.",
+              "zh": "网球（运动）",
+              "start": 83.73,
+              "end": 84.23
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [
+            "061.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Qui est-ce ? Écoutez puis lisez les témoignages. Associez-les aux dessins a à e ci-contre.",
+              "zh": "这是谁？ 听录音，读每个被调查者的回答。找出与他们的回答相对应的图（上页a 到e）。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Qui fait quoi ? Repérez dans quel(s) témoignage(s) l'activité est mentionnée.",
+              "zh": "谁做什么？ 哪个被调查者提到了下列的活动？",
+              "subitems": [
+                "Exemple : Ils font des courses. → Témoignages 2 et 5.",
+                "1 Il écoute de la musique.",
+                "2 Elle fait un footing le matin.",
+                "3 Elle se repose l'après-midi.",
+                "4 Elle se lève à midi.",
+                "5 Ils vont souvent à la campagne.",
+                "6 Ils déjeunent avec leurs enfants.",
+                "7 Il écrit à ses amis.",
+                "8 Elle rentre chez elle vers cinq ou six heures du matin."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [],
+          "paragraphs": [
+            "❶ Les verbes lire et écrire au présent 动词lire与动词écrire的现在时变位"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "lire",
+          "color": "purple",
+          "headers": [
+            "lire",
+            "",
+            ""
+          ],
+          "rows": [
+            [
+              "1re",
+              "je lis",
+              "nous lisons"
+            ],
+            [
+              "2e",
+              "tu lis",
+              "Vous lisez"
+            ],
+            [
+              "3e",
+              "il/elle lit",
+              "ils/elles lisent"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "écrire",
+          "color": "orange",
+          "headers": [
+            "écrire",
+            "",
+            ""
+          ],
+          "rows": [
+            [
+              "1re",
+              "J'écris",
+              "nous écrivons"
+            ],
+            [
+              "2e",
+              "tu écris",
+              "vous écrivez"
+            ],
+            [
+              "3e",
+              "il/elle écrit",
+              "ils/elles écrivent"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Le verbe pronominal (1)",
+          "title_zh": "❷ 代词式动词（1）",
+          "audio_files": [],
+          "paragraphs": [
+            "请观察下列句子：",
+            "L'après-midi, je me repose.",
+            "Le dimanche matin, je fais le ménage ; après, je me lave et je m'habille.",
+            "Le dimanche, je me lève à midi."
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 86,
+      "pdf_page": 94,
+      "label": "P.86 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Le verbe pronominal (1) (suite)",
+          "title_zh": "代词式动词（1）（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "你发现了吗？",
+            "上面每个句子的谓语动词前面都有一个代词me，me在语法上叫做自反代词，像这样和自反代词连在一起使用的动词就是代词式动词。",
+            "自反代词有六个，与主语保持性、数一致："
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "se lever",
+          "color": "purple",
+          "headers": [
+            "se lever",
+            "",
+            ""
+          ],
+          "rows": [
+            [
+              "1re",
+              "je me lève",
+              "nous nous levons"
+            ],
+            [
+              "2e",
+              "tu te lèves",
+              "vous vous levez"
+            ],
+            [
+              "3e",
+              "il/elle se lève",
+              "ils/elles se lèvent"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "Le verbe pronominal (1) & Le verbe jouer",
+          "title_zh": "代词式动词分类及动词 jouer",
+          "audio_files": [],
+          "paragraphs": [
+            "自反代词和后面的动词之间存在一定的逻辑关系，这也是代词式动词按意义分类的标准。本课主要介绍最常用的两类代词式动词：",
+            "■ 表达自反意义的代词式动词：\n主语发出的动作直接施于主语本身，即施于自反代词；自反代词为动词的直接宾语或间接宾语。如：\nIl se lave. 他洗澡。（se是laver的直接宾语。）\nIl se lave les mains. 他洗手。（les mains是laver的直接宾语，se是间接宾语，相当于à lui，“给他自己”。）",
+            "■ 表达相互意义的代词式动词：\n主语必须为表示复数意义的名词或代词。主语发出的动作在主语主体之间相互产生影响，自反代词为动词的直接宾语或间接宾语。如：\nIls se regardent. 他们看着对方。（se是 regarder 的直接宾语。）\nIls se serrent la main et se disent bonjour. 他们相互握手问好。（la main和bonjour分别是serrer和dire的直接宾语，两个se都是间接宾语。）",
+            "➔ 代词式动词第二部分的讲解见第27课语法。",
+            "❸ Le verbe jouer 动词jouer",
+            "■ 动词jouer可以表示从事或进行某项体育运动，通常是球类或棋牌类等对抗性运动，多用介词à引导运动项目。例如：\njouer au football 踢足球\njouer au tennis 打网球\njouer au basket-ball 打篮球\njouer aux échecs 下国际象棋\njouer aux cartes 玩扑克",
+            "■ jouer还可以用来表示“演奏某种乐器”，这时需要用介词de来引导表示乐器的名词，例如：\njouer du piano 弹钢琴\njouer du violon 拉小提琴",
+            "请注意：jouer后面无论是接介词à还是接介词de，它们都要与介词宾语名词所带的定冠词进行缩合。"
+          ],
+          "items": [],
+          "tips": [
+            "动词faire也可以用来表示“从事某项运动”，但是其范围更广泛，做宾语的名词要使用部分冠词。例如：\n– Qu'est-ce que vous faites comme sports ? 你们都进行哪些体育运动？\n– Nous faisons du vélo, de la natation et du ski. 我们骑自行车、游泳，还滑雪。\n➔ 部分冠词见第17课语法❶。"
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 15 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "S'informer sur une activité en cours",
+              "heading_zh": "询问正在进行的活动",
+              "lines": [
+                {
+                  "fr": "– Qu'est-ce que vous faites (maintenant) ?",
+                  "zh": "",
+                  "start": 8.66,
+                  "end": 10.75
+                },
+                {
+                  "fr": "– Je lis.",
+                  "zh": "",
+                  "start": 11.41,
+                  "end": 13.43
+                }
+              ]
+            },
+            {
+              "heading_fr": "S'informer sur une activité habituelle",
+              "heading_zh": "询问习惯性活动",
+              "lines": [
+                {
+                  "fr": "– Qu'est-ce que vous faites le dimanche ?",
+                  "zh": "",
+                  "start": 19.35,
+                  "end": 21.99
+                },
+                {
+                  "fr": "– Je fais du sport.",
+                  "zh": "",
+                  "start": 23.49,
+                  "end": 25.17
+                }
+              ]
+            },
+            {
+              "heading_fr": "Dire quel sport on fait",
+              "heading_zh": "说出所从事的运动",
+              "lines": [
+                {
+                  "fr": "– Quel sport est-ce que tu fais ?",
+                  "zh": "",
+                  "start": 29.99,
+                  "end": 32.11
+                },
+                {
+                  "fr": "– Je joue au tennis et je fais de la natation.",
+                  "zh": "",
+                  "start": 33.69,
+                  "end": 36.87
+                },
+                {
+                  "fr": "– Qu'est-ce que vous faites comme sport ?",
+                  "zh": "",
+                  "start": 36.65,
+                  "end": 40.47
+                },
+                {
+                  "fr": "– Nous faisons du vélo.",
+                  "zh": "",
+                  "start": 42.11,
+                  "end": 43.97
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Qu'est-ce qu'ils font ? Complétez avec des formes des verbes faire, lire et écrire.",
+              "zh": "他们在做什么？ 用动词faire, lire 和écrire 的不同形式把句子补充完整。",
+              "subitems": [
+                "1 – Qu'est-ce que tu ... ?\n  – Je ... le journal et après j'... à des amis.",
+                "2 – Quand est-ce que vous ... les courses ?\n  – Le samedi matin, en général.",
+                "3 – Vous ... souvent le journal ?\n  – Tous les jours.",
+                "4 – Qu'est-ce que vous ... ?\n  – Une lettre. C'est pour Charlotte.",
+                "5 – Qu'est-ce que vous ... le dimanche matin ?\n  – Nous ... le journal."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 87,
+      "pdf_page": 95,
+      "label": "P.87 · 练习 / 交际 / 发音",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous (suite)",
+          "title_zh": "练习（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Et toi ? Et elle ? Transformez ces phrases en utilisant tu, puis elle.",
+              "zh": "那你呢？那她呢？ 先用tu然后用elle做主语改写下面这段话。",
+              "subitems": [
+                "Le dimanche matin, je me lève à 10 heures, je fais le ménage et après je me lave. L'après-midi, je me repose, puis je fais du tennis."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Ils font quel sport ? Associez les dessins et les mots et dites ce que fait le personnage.",
+              "zh": "他们做什么运动？ 找出与下列词语相对应的图，然后说说图中的人物在做什么。",
+              "subitems": [
+                "Exemple : le tennis → Il fait du tennis.",
+                "1 le ski",
+                "2 la moto",
+                "3 l'athlétisme",
+                "4 la natation",
+                "5 le vélo",
+                "6 la gymnastique",
+                "图 a–f：跑步（a）、游泳（b）、体操（c）、骑自行车（d）、滑雪（e）、骑摩托车（f）"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L15_p087_1.jpg",
+              "caption": "运动项目简笔画（a–f 6张配对插图）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "6",
+              "fr": "Et vous ? Discutez avec votre voisin(e).",
+              "zh": "那你呢？ 和邻座同学讨论以下话题：",
+              "subitems": [
+                "1 Qu'est-ce que vous faites comme sport ?",
+                "2 Qu'est-ce que vous faites le dimanche matin ? Et le dimanche après-midi ?",
+                "3 Que fait-on, en général, le week-end dans votre pays ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ · Le [r]: final, entre deux voyelles ou initial",
+          "title_zh": "发音 · 位于词尾、两个元音间及词首的小舌音[r]。",
+          "audio_files": [
+            "062.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et répétez. 听录音并复述。"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "015.mp3",
+      "label": "015 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "061.mp3",
+      "label": "061 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "062.mp3",
+      "label": "062 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 15 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 15 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 15 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "athlétisme": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 2.07,
+      "end": 4.23,
+      "source": "vocab"
+    },
+    "boîte": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 5.57,
+      "end": 6.21,
+      "source": "vocab"
+    },
+    "campagne": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 6.97,
+      "end": 8.35,
+      "source": "vocab"
+    },
+    "course": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 9.73,
+      "end": 10.25,
+      "source": "vocab"
+    },
+    "faire des courses": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 11.89,
+      "end": 14.75,
+      "source": "vocab"
+    },
+    "faire les courses": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 11.89,
+      "end": 14.75,
+      "source": "vocab"
+    },
+    "faire des / les courses": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 11.89,
+      "end": 14.75,
+      "source": "vocab"
+    },
+    "d'abord": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 15.51,
+      "end": 17.07,
+      "source": "vocab"
+    },
+    "déjeuner": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 21.09,
+      "end": 21.61,
+      "source": "vocab"
+    },
+    "dormir": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 23.13,
+      "end": 23.73,
+      "source": "vocab"
+    },
+    "écouter": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 25.47,
+      "end": 26.13,
+      "source": "vocab"
+    },
+    "écrire": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 27.37,
+      "end": 28.27,
+      "source": "vocab"
+    },
+    "enfant": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 29.01,
+      "end": 30.59,
+      "source": "vocab"
+    },
+    "foot": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 31.39,
+      "end": 32.55,
+      "source": "vocab"
+    },
+    "footing": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 35.11,
+      "end": 36.09,
+      "source": "vocab"
+    },
+    "général, pl.m. généraux": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 36.91,
+      "end": 38.57,
+      "source": "vocab"
+    },
+    "général": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 36.91,
+      "end": 38.57,
+      "source": "vocab"
+    },
+    "générale": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 36.91,
+      "end": 38.57,
+      "source": "vocab"
+    },
+    "généraux": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 36.91,
+      "end": 38.57,
+      "source": "vocab"
+    },
+    "en général": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 41.55,
+      "end": 44.01,
+      "source": "vocab"
+    },
+    "gymnastique": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 44.73,
+      "end": 46.77,
+      "source": "vocab"
+    },
+    "s'habiller": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 52.69,
+      "end": 52.99,
+      "source": "vocab"
+    },
+    "habiller": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 52.69,
+      "end": 52.99,
+      "source": "vocab"
+    },
+    "jouer": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 69.65,
+      "end": 70.51,
+      "source": "vocab"
+    },
+    "se laver": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 76.47,
+      "end": 76.87,
+      "source": "vocab"
+    },
+    "laver": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 76.47,
+      "end": 76.87,
+      "source": "vocab"
+    },
+    "laverse": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 76.47,
+      "end": 76.87,
+      "source": "vocab"
+    },
+    "ménage": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 81.01,
+      "end": 82.31,
+      "source": "vocab"
+    },
+    "tennis": {
+      "track": "Lecon 15 Vocabulaire.mp3",
+      "start": 83.73,
+      "end": 84.23,
+      "source": "vocab"
+    }
+  }
+}

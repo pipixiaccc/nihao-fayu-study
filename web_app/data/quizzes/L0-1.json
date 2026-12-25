@@ -1,0 +1,204 @@
+{
+  "lesson_id": "L0-1",
+  "lesson_code": "Leçon 0-1",
+  "title_fr": "Alphabet & Notions",
+  "title_zh": "字母表与语音入门",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "字母表 · 易混字母名称读音",
+      "prompt": "Dans l'alphabet français, quelle série associe correctement chaque lettre à sa prononciation ?",
+      "prompt_zh": "",
+      "options": [
+        "G [ʒi] / J [ʒe] / Q [ky]",
+        "G [ʒe] / J [ʒi] / Q [ky]",
+        "E [e] / W [dublve] / Y [igrɛk]",
+        "U [u] / X [iks] / Z [zɛd]"
+      ],
+      "answer": 1,
+      "explanation": "对照本课 P.6 字母表：G 读作 [ʒe]、J 读作 [ʒi]（切忌受英语影响将 G/J 对调），Q 读作 [ky]（撮口圆唇元音 [y]）。其余易错字母：E 的名称音标是 [ə]（而非 [e]），U 读作 [y]（而非 [u]），W 读作 [dublve]，X 读作 [iks]，Y 读作 [igrɛk]，R 读作 [ɛ:r]，Z 读作 [zɛd]（注：本课教材 P.6–7 将法语小舌音简记为 [r]，现代标准 IPA 记作 [ʁ]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "语音知识 · 音素构成与开闭音节",
+      "prompt": "Quelle affirmation sur les phonèmes et les syllabes en français est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le français compte 35 phonèmes (15 voyelles, 17 consonnes, 3 semi-voyelles) et une syllabe qui se termine par une consonne est appelée syllabe ouverte.",
+        "Une consonne seule peut former une syllabe : par exemple, le mot « ma » compte deux syllabes.",
+        "Une voyelle forme une syllabe ; une syllabe terminée par une voyelle est ouverte (ex. [ma]) et une syllabe terminée par une consonne est fermée (ex. [mal]).",
+        "Pour savoir si une syllabe est ouverte ou fermée, on regarde seulement la dernière lettre écrite, sans tenir compte de la prononciation."
+      ],
+      "answer": 2,
+      "explanation": "本课 P.6 语音知识核心规则：1）法语共 35 个音素（15 个元音、17 个辅音、3 个半元音）；2）一个元音音素构成一个音节（如 ma [ma] 为 1 个音节，été [ete] 为 2 个音节）；3）开闭音节按实际读音末尾的音素划分，而非拼写字母——以元音结尾的音节叫开音节（如 [ma]、les [le]），以辅音结尾的音节叫闭音节（如 [mal]、pipe [pip]）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 字母 e 在不同位置发 [a] / [ɛ] / [e]",
+      "prompt": "Dans quel mot la lettre « e » de la première syllabe se prononce-t-elle [a] ?",
+      "prompt_zh": "",
+      "options": [
+        "femme",
+        "sel",
+        "merci",
+        "effet"
+      ],
+      "answer": 0,
+      "explanation": "根据本课 P.7 元音拼读规则：1）字母 e 在字母组合 mm 前读作 [a]，因此 femme（女人/妻子）读作 [fam]（词末 e 不发音，切忌读成 *[fɛm]）；2）sel [sɛl] 与 merci [mɛʁsi] 中的字母 e 处于闭音节中，读作开口音 [ɛ]；3）effet [efɛ] 中字母 e 在词首且后接 -ff，读作闭口音 [e]。（音标说明：后续解析中使用的现代标准 IPA [ʁ] 对应本课教材 P.6–7 简记符号 [r]。）"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 闭口 [e] 与开口 [ɛ] 规则辨析",
+      "prompt": "Dans quelle série toutes les graphies indiquées entre parenthèses se prononcent-elles [e] (e fermé) ?",
+      "prompt_zh": "",
+      "options": [
+        "quai (ai final) / j'irai (ai final) / répéter (er final) / des (es monosyllabique)",
+        "mai (ai final) / ticket (et final) / Noël (ë) / sel (e en syllabe fermée)",
+        "baguette (e devant tt) / peine (ei) / Orsay (ay) / fête (ê)",
+        "allez (ez final) / mer (er monosyllabique) / maître (aî) / jersey (ey)"
+      ],
+      "answer": 0,
+      "explanation": "A 组指定部分全部按 P.7 规则读作闭口 [e]：1）ai 在少数词词末或动词第一人称变位词尾读 [e]（quai [ke]，部分现代词典亦见 [kɛ]；j'irai [ʒiʁe]）；2）er 在两音节及以上词末读 [e]（répéter [ʁepete]）；3）es 在单音节词末读 [e]（des [de]）；此外 é（été）与词末 -ez（chez [ʃe]、allez [ale]）也读 [e]。其余三组所含开口 [ɛ] 规则：B 组普通词末 ai（mai [mɛ]）、词末 et（ticket [tikɛ]）、ë（Noël [nɔɛl]）、闭音节 e（sel [sɛl]）；C 组非词首 e 在双辅音前（baguette [bagɛt]）、ei（peine [pɛn]）、ay（Orsay [ɔʁsɛ]）、ê（fête [fɛt]）；D 组单音节闭音节词 mer [mɛʁ] 的 -er 读 [ɛ]、aî（maître [mɛtʁ]）、ey（jersey [ʒɛʁzɛ]）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 元音 [i]、[y]、[u] 与特殊字母组合",
+      "prompt": "Dans quelle série la prononciation indiquée pour chaque mot est-elle entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« y » dans « lycée » se prononce [y] / « oû » dans « coût » se prononce [u]",
+        "« y » dans « système » se prononce [i] / « aoû » dans « août » se prononce [u]",
+        "« û » dans « sûr » se prononce [u] / « ï » dans « maïs » se prononce [ɛ]",
+        "« y » dans « style » se prononce [y] / « u » dans « lune » se prononce [u]"
+      ],
+      "answer": 1,
+      "explanation": "对照本课 P.7–8 规则：1）字母 i, î, ï, y 均读 [i]，故 lycée [lise]、système [sistɛm]、style [stil] 中的 y 均读 [i]，maïs [mais] 中的 ï 读 [i]；2）字母 u, û 读撮口圆唇元音 [y]，故 sûr [syʁ]、lune [lyn] 中的 u/û 读 [y]；3）字母组合 ou, où, oû, aoû 均读 [u]，故 coût [ku] 与 août [u]（八月，字母 a 和末尾 t 不发音）均读 [u]。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "拼读规则 · 软音符 ç 的拼写与发音",
+      "prompt": "___  (pronom démonstratif prononcé [sa], 2 lettres, avec « ç »)",
+      "prompt_zh": "",
+      "placeholder": "例如：la",
+      "acceptable_answers": [
+        "ça",
+        "Ça"
+      ],
+      "answer": "ça",
+      "explanation": "字母 c 在元音 a, o, u 前通常读作 [k]（如 cassette, cou, cube），若要在 a, o, u 前改发 [s] 音，必须写作带软音符的 ç（cédille），如本课 P.7 例词 ça [sa] 与 leçon [ləsɔ̃]（注：leçon 中的鼻腔元音 [ɔ̃] 将在后续语音课 Leçon 0-3 中专题学习）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "拼读规则 · 辅音 c、qu、s/ss、ch、ph、ti 与 x 规律",
+      "prompt": "Quelle règle de prononciation des consonnes en français est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« c » devant e, i, y (ici [isi]), « s » non intervocalique ou « ss » (site [sit], passe [pas]) et « x » dans quelques mots (six [sis]) se prononcent [s].",
+        "« c » devant une consonne ou en fin de mot se prononce [k] (acte [akt], sac [sak]), et « ch » se prononce toujours [ʃ] sans exception.",
+        "« qu » devant e, i, y se prononce [k], et la lettre « u » qui suit se prononce aussi (quel [kyɛl], qui [kyi]).",
+        "« ph » se prononce [f] (phare [faʁ], pharmacie [faʁmasi]), et dans « ti » suivi d'une autre voyelle, le « t » se prononce toujours [t] (partiel [paʁtjɛl])."
+      ],
+      "answer": 0,
+      "explanation": "A 项完全符合 P.7 [s] 音规则。其余三项错误：B 项中 ch 通常读 [ʃ]（如 fiche [fiʃ]、chute [ʃyt]、schéma [ʃema]），但在少数词中读 [k]（如 technique [tɛknik]、archéologie [aʁkeɔlɔʒi]）；C 项中 qu 在 e, i, y 前读 [k] 且 u 不发音（quel [kɛl]、qui [ki]、casque [kask]）；D 项中 ti 遇到另一个元音字母时 t 读 [s]（partiel [paʁsjɛl]、initiative [inisjativ]）。此外记住：c 在 a, o, u 前也读 [k]（cassette, cou, cube），k（kaki）与词末 q（coq）均读 [k]，双写辅音字母（pp, tt, ff, ss, ll, mm, nn, rr）只发一个单辅音。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语音练习 · P.8 常见法语缩写词（sigles）读音与词义",
+      "prompt": "Dans quelle série la prononciation lettre par lettre de tous les sigles français est-elle correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "HLM [aʃ ɛl ɛm] / JO [ʒi o] / RER [ɛʁ ə ɛʁ]",
+        "HLM [aʃ ɛl ɛm] / JO [ʒe o] / TVA [te ve a]",
+        "ONU [o ɛn u] / OMC [o ɛm se] / AFP [a ɛf pe]",
+        "RER [ɛʁ e ɛʁ] / RFI [ɛʁ ɛf i] / OGM [o ʒe ɛm]"
+      ],
+      "answer": 0,
+      "explanation": "法语缩写词（sigles）按 P.6 字母表逐个字母拼读：A 项全部正确，H [aʃ] - L [ɛl] - M [ɛm]（低租金住房）、J [ʒi] - O [o]（奥运会）、R [ɛʁ] - E [ə] - R [ɛʁ]（巴黎大区快速铁路网，教材记作 [ɛ:r ə ɛ:r]）。其余三项易错点：B 项 JO 首字母 J 读 [ʒi] 而非 G [ʒe]；C 项 ONU 末字母 U 读 [y] 而非 [u]，正确为 [o ɛn y]；D 项 RER 中间字母 E 读 [ə] 而非 [e]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语音练习 · P.8–9 核心词汇与句型拼写",
+      "prompt": "– C'est une ___ USB.  ([sɛtyn kle yɛsbe], 3 lettres, avec « é »)",
+      "prompt_zh": "",
+      "placeholder": "例如：fée",
+      "acceptable_answers": [
+        "clé"
+      ],
+      "answer": "clé",
+      "explanation": "本课 P.8–9 核心名词 une clé [yn kle]（一把钥匙，与 USB 连用表示“USB 闪存盘”）中，字母 c 在辅音 l 前读 [k]，词末字母 é 带闭音符（accent aigu）读闭口元音 [e]。整句 “C'est une clé USB.” 读作 [sɛtyn kle yɛsbe]，末尾缩写 USB 按字母表逐个拼读为 U [y] - S [ɛs] - B [be]。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 圆唇元音 [y] 与其他元音辨析",
+      "prompt": "Écoutez l'audio et choisissez le mot que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "002.mp3",
+        "start": 146.5,
+        "end": 148.05
+      },
+      "transcript": "lune",
+      "options": [
+        "lune",
+        "louche",
+        "laine",
+        "Lille"
+      ],
+      "answer": 0,
+      "explanation": "录音读作 lune [lyn]。四个选项均出自 P.8 拼读练习表 [l] 行：1）lune [lyn] 中的字母 u 发撮口圆唇元音 [y]；2）louche [luʃ] 中的 ou 发圆唇后元音 [u]、ch 发 [ʃ]；3）laine [lɛn] 中的 ai 发 [ɛ]；4）Lille [lil] 中的 i 发 [i]。这四个词末尾的 -e 均不发音，仅使前面的辅音发音构成闭音节。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 元音组合与分音符（¨）辨析",
+      "prompt": "Écoutez l'audio et choisissez le mot que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "001.mp3",
+        "start": 156.1,
+        "end": 157.9
+      },
+      "transcript": "maïs",
+      "options": [
+        "mai",
+        "maïs",
+        "mes",
+        "mer"
+      ],
+      "answer": 1,
+      "explanation": "录音读作 maïs [mais]。字母 ï 上方的分音符（tréma，¨）表示 a 与 i 不合并为字母组合 ai [ɛ]，而是分开各自发音，形成两个音节 [ma-is]（其中词末 s 发音读作 [s]）。其余三项本课词汇读音分别为：mai [mɛ]（ai 读 [ɛ]，单音节）、mes [me]（单音节词末 es 读 [e]）、mer [mɛʁ]（单音节闭音节 er 读 [ɛʁ]，教材简记作 [mɛr]）。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.9 日常短句与交际表达",
+      "prompt": "Écoutez l'audio et choisissez la phrase que vous entendez.",
+      "prompt_zh": "",
+      "audio": {
+        "file": "002.mp3",
+        "start": 247.2,
+        "end": 252.2
+      },
+      "transcript": "Merci, madame.",
+      "options": [
+        "C'est la Tour Eiffel.",
+        "Merci, madame.",
+        "C'est une clé.",
+        "La nuit, tous les chats sont gris."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “Merci, madame.”（夫人，谢谢您。），读作 [mɛʁsi madam]（现代 IPA 记作 [ʁ]，本课教材简记为 [r]）。重点拼读复盘：merci [mɛʁsi] 中字母 e 在闭音节中读 [ɛ]、字母 c 在 i 前读 [s]；madame [madam] 中两个 a 均读 [a]、词末字母 e 不发音。"
+    }
+  ]
+}

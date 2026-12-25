@@ -1,0 +1,568 @@
+{
+  "id": "L36",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 9 · On verra bien !",
+  "unit_zh": "走着瞧吧！",
+  "code": "Leçon 36",
+  "title_fr": "Le pain, mangez-en !",
+  "title_zh": "面包，吃吧！",
+  "book_pages": [
+    180,
+    183
+  ],
+  "page_images": [
+    {
+      "book_page": 180,
+      "pdf_page": 188,
+      "label": "P.180"
+    },
+    {
+      "book_page": 181,
+      "pdf_page": 189,
+      "label": "P.181"
+    },
+    {
+      "book_page": 182,
+      "pdf_page": 190,
+      "label": "P.182"
+    },
+    {
+      "book_page": 183,
+      "pdf_page": 191,
+      "label": "P.183"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 180,
+      "pdf_page": 188,
+      "label": "P.180 · 课文海报 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Document 1 · 海报标语",
+          "audio_file": "Lecon 36.mp3",
+          "lines": [
+            {
+              "id": "L36_D0_1",
+              "fr": "Si vous ne mangez pas de pain, un jour, (il n'y en aura plus.)",
+              "zh": "如果你不吃面包的话，总有一天（就没得吃了）。",
+              "start": 25.19,
+              "end": 30.69
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L36_p180_1.jpg",
+              "caption": "各类法式面包实景摄影与标语卡片"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Si vous ne mangez pas de pain, un jour, il n'y en aura plus. 如果你不吃面包的话，总有一天就没得吃了。",
+              "paragraphs": [
+                "■ en=de pain。",
+                "■ 同时使用副代词en和y时，y在前，en在后。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Elle a mis du sel dans une assiette. → Elle y en a mis.",
+                  "zh": "她在盘子里撒了一点盐。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Le saviez-vous ? 你知道吗？",
+              "paragraphs": [
+                "■ 该句句首的le为中性代词，代替后面一整句话所表达的事实：La boulangerie est le commerce préféré des Français.（面包店是法国人最喜欢的商店。）",
+                "■ le saviez-vous = le savez-vous，这里的未完成过去时（saviez）失去其时态的功能，只是用于表达一种委婉的语气。"
+              ],
+              "examples": [
+                {
+                  "fr": "Il est malade, tu le sais?",
+                  "zh": "他病了，你知道吗？",
+                  "mark": "又如"
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "Aujourd'hui, ils en mangent 58 kg en moyenne. 今天，法国人平均（每人每年）吃58公斤（面包）。",
+              "paragraphs": [
+                "en mangent 58 kg中en代替的是de pain，它其实是数量词58kg的补语。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 181,
+      "pdf_page": 189,
+      "label": "P.181 · 课文 / 词汇表 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Document 1 · Le pain...",
+          "audio_file": "Lecon 36.mp3",
+          "lines": [
+            {
+              "id": "L36_D1_1",
+              "fr": "Le pain...",
+              "zh": "面包……",
+              "start": 4.08,
+              "end": 4.8
+            },
+            {
+              "id": "L36_D1_2",
+              "fr": "En 1900, les Français mangeaient 328 kg de pain par personne et par an. Aujourd'hui, ils en mangent 58 kg en moyenne. Et demain ?",
+              "zh": "在1900年，法国人每人每年吃328公斤面包，今天，平均只有58公斤。明天呢？",
+              "start": 7.8,
+              "end": 23.04
+            },
+            {
+              "id": "L36_D1_3",
+              "fr": "Si vous ne mangez pas de pain, un jour, peut-être, il n'y aura plus de boulangers et vos enfants ne connaîtront pas le goût fantastique de la baguette.",
+              "zh": "如果你不吃面包的话，也许有一天，面包师就不存在了，你的孩子们也将无从知晓长棍面包奇妙的味道了。",
+              "start": 25.19,
+              "end": 36.37
+            },
+            {
+              "id": "L36_D1_4",
+              "fr": "Si vous ne mangez pas de pain, un jour, il n'y en aura plus.",
+              "zh": "如果你不吃面包的话，总有一天就没得吃了。",
+              "start": null,
+              "end": null
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "num": "2",
+          "title": "Document 2 · Le saviez-vous ?",
+          "audio_file": "Lecon 36.mp3",
+          "lines": [
+            {
+              "id": "L36_D2_1",
+              "fr": "Le saviez-vous ?",
+              "zh": "你知道么？",
+              "start": 38.6,
+              "end": 39.7
+            },
+            {
+              "id": "L36_D2_2",
+              "fr": "La boulangerie est le commerce préféré des Français.",
+              "zh": "面包店是法国人最喜欢的商店。",
+              "start": 41.4,
+              "end": 44.66
+            },
+            {
+              "id": "L36_D2_3",
+              "fr": "• 74 % des pains achetés sont des baguettes !",
+              "zh": "■ 法国人买的面包中有74%是长棍面包！",
+              "start": 46.12,
+              "end": 50.9
+            },
+            {
+              "id": "L36_D2_4",
+              "fr": "• 83 % des Français mangent du pain tous les jours.",
+              "zh": "■ 83%的法国人每天都吃面包。",
+              "start": 51.98,
+              "end": 56.34
+            },
+            {
+              "id": "L36_D2_5",
+              "fr": "• 34 000 C'est le nombre de boulangeries en France, aujourd'hui.",
+              "zh": "■ 34 000家，这是现在法国面包店的数量。",
+              "start": 58.34,
+              "end": 63.36
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 36 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L36_V01",
+              "word": "boulangerie",
+              "speak": "boulangerie",
+              "pos": "n.f.",
+              "zh": "面包店",
+              "start": 1.88,
+              "end": 3.1
+            },
+            {
+              "id": "L36_V02",
+              "word": "commerce",
+              "speak": "commerce",
+              "pos": "n.m.",
+              "zh": "买卖，交易；商业，贸易；商店，店铺",
+              "start": 4.0,
+              "end": 5.06
+            },
+            {
+              "id": "L36_V03",
+              "word": "document",
+              "speak": "document",
+              "pos": "n.m.",
+              "zh": "材料，文件",
+              "start": 6.7,
+              "end": 7.44
+            },
+            {
+              "id": "L36_V04",
+              "word": "fantastique",
+              "speak": "fantastique",
+              "pos": "adj.",
+              "zh": "神奇；幻想的；奇特的",
+              "start": 8.72,
+              "end": 9.74
+            },
+            {
+              "id": "L36_V05",
+              "word": "goût",
+              "speak": "goût",
+              "pos": "n.m.",
+              "zh": "味道",
+              "start": 10.5,
+              "end": 11.8
+            },
+            {
+              "id": "L36_V06",
+              "word": "même",
+              "speak": "même",
+              "pos": "adj.",
+              "zh": "同样的",
+              "start": 12.96,
+              "end": 13.64
+            },
+            {
+              "id": "L36_V07",
+              "word": "moyenne",
+              "speak": "moyenne",
+              "pos": "n.f.",
+              "zh": "中等；平均数，平均值",
+              "start": 15.0,
+              "end": 15.82
+            },
+            {
+              "id": "L36_V08",
+              "word": "en moyenne",
+              "speak": "en moyenne",
+              "pos": "",
+              "zh": "平均",
+              "start": 17.18,
+              "end": 18.02
+            },
+            {
+              "id": "L36_V09",
+              "word": "nombre",
+              "speak": "nombre",
+              "pos": "n.m.",
+              "zh": "数；数目，数量",
+              "start": 18.92,
+              "end": 19.82
+            },
+            {
+              "id": "L36_V10",
+              "word": "page",
+              "speak": "page",
+              "pos": "n.f.",
+              "zh": "页",
+              "start": 21.14,
+              "end": 21.9
+            },
+            {
+              "id": "L36_V11",
+              "word": "probable",
+              "speak": "probable",
+              "pos": "adj.",
+              "zh": "很有可能的",
+              "start": 23.1,
+              "end": 24.0
+            },
+            {
+              "id": "L36_V12",
+              "word": "publicité",
+              "speak": "publicité",
+              "pos": "n.f.",
+              "zh": "广告",
+              "start": 25.42,
+              "end": 26.26
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释（续）",
+          "items": [
+            {
+              "num": "4",
+              "title": "vos enfants ne connaîtront pas le goût fantastique de la baguette 你的孩子们也将无从知晓长棍面包奇妙的味道了。",
+              "paragraphs": [
+                "connaître和savoir都有“知道，知晓，了解，明白”的意思，但二者之间存在差别。",
+                "■ connaître多指以感性的方式获得认识：知道某物的存在、某人的姓名，记得其模样、状态，或是根据经验或道听途说而知晓。例如：",
+                "■ savoir (qch.) 多指以理性的方式获得知识：对某事“熟知，熟记，记得，了解透彻”。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Tu connais la ville de Lyon ?",
+                  "zh": "你了解里昂这座城市吗？（含有“你去过里昂吗？”之意）",
+                  "mark": "connaître"
+                },
+                {
+                  "fr": "Connais-tu le goût de ce fruit tropical ?",
+                  "zh": "你知道这种热带水果的味道吗？（含有“你尝过这种水果吗？”之意）",
+                  "mark": "connaître"
+                },
+                {
+                  "fr": "savoir sa leçon",
+                  "zh": "熟记所学课程",
+                  "mark": "savoir"
+                },
+                {
+                  "fr": "savoir deux langues étrangères",
+                  "zh": "精通两门外语（connaître deux langues étrangères 仅表示“会两门外语”，但掌握程度有限。）",
+                  "mark": "savoir"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 182,
+      "pdf_page": 190,
+      "label": "P.182 · 初识 / 交际 / 文化一瞥",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Qu'est-ce qui se passera si... ?",
+              "zh": "如果……，会怎么样？",
+              "subitems": [
+                "1 Regardez le document ①. 观察材料①。\nC'est : a une petite annonce.  b un article.  c une publicité.",
+                "2 Lisez le document ① et répondez aux questions. 读材料①，回答问题。\na Quel est le message principal de ce document ?\nb Quelle différence y a-t-il entre 1900 et aujourd'hui ?\nc Si nous ne mangeons plus de pain, quelles seront les conséquences ?",
+                "3 Lisez le document ② puis cachez-le. Dites à quoi correspondent les nombres suivants. 读材料②，然后不看它说出以下数字分别对应什么信息。\na 74   b 83   c 34 000"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Et quoi encore ?",
+              "zh": "还有什么？",
+              "subitems": [
+                "Imaginez d'autres conséquences possibles. 想象可能产生的后果。",
+                "→ Si vous ne mangez pas de pain, il n'y en aura plus / vos enfants ne connaîtront pas le goût de la baguette..."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Demain, ce sera comment ?",
+              "zh": "明天，会怎样？",
+              "subitems": [
+                "Lisez les phrases ci-dessous et complétez la liste par écrit. 读下面的句首部分并续写。",
+                "Un jour peut-être...\ntout le monde parlera la même langue,\nil y aura une télé dans toutes les pièces de la maison,\non n'ira plus au cinéma,\nil n'y aura plus d'écoles,\ndans tous les pays du monde, il y aura assez à manger..."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Qu'en pensez-vous ?",
+              "zh": "你怎么看这件事？",
+              "subitems": [
+                "Lisez les phrases de l'activité 3 et, avec votre voisin(e), dites si c'est peu probable, probable ou certain. 和邻座同学一起读第三题中的句子。在你们看来，这些事儿是不太可能的，还是很有可能的，或是肯定会发生的。",
+                "Exemple : Je crois que tout le monde parlera la même langue, un jour. Tu verras.\n→ Eh bien, moi, je suis sûr(e) que non. Ça n'arrivera pas..."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL",
+          "title_zh": "文化一瞥 · 法国的地理与行政划分",
+          "audio_files": [],
+          "paragraphs": [
+            "法国位于欧洲大陆西部，本土面积为543 965平方公里，是西欧最大的国家，与之接壤的国家有比利时（la Belgique）、卢森堡（le Luxembourg）、瑞士（la Suisse）、德国（l'Allemagne）、意大利（l'Italie）、西班牙（l'Espagne）、安道尔（l'Andorre）和摩纳哥（le Monaco）。",
+            "法国的国土呈对称的六边形（l'hexagone），濒临北海（la mer du Nord）、英吉利海峡（也称“芒什海峡” la Manche）、大西洋（l'océan Atlantique）及地中海（la Méditerranée）；高高耸立的阿尔卑斯山脉（les Alpes）和比利牛斯山脉（les Pyrénées）分别是法国与意大利和瑞士、法国与西班牙的天然地理分界线。",
+            "法国的大部分领土处于平原和丘陵之上，平原占总面积的三分之二。地势东南高西北低，向大西洋敞开。东部有孚日山脉（les Vosges）、汝拉山脉（le Jura）和阿尔卑斯山脉，中南部为中央高原（le Massif central），西南边境有比利牛斯山脉，中央高原和比利牛斯山之间的西南地区为阿基坦盆地（le Bassin aquitain），北部是巴黎盆地（le Bassin parisien），西北部为阿莫里坎丘陵（le Massif armoricain）。",
+            "法国的主要河流有卢瓦尔河（la Loire）、塞纳河（la"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 183,
+      "pdf_page": 191,
+      "label": "P.183 · 文化一瞥（续）/ 课文参考译文 / 视频",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL (suite)",
+          "title_zh": "文化一瞥 · 法国的地理与行政划分（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "Seine）、罗纳河（le Rhône）、加龙河（la Garonne）等。位于法意边境的勃朗峰（le mont Blanc）海拔4 810.90米（2007年9月15日数据），是欧洲海拔最高的山峰。地中海上的科西嘉岛（la Corse）是法国最大的岛屿。",
+            "法国按行政级别划分为大区（région）、省（département）、区（arrondissement）、县（canton）和市镇（commune）。法国本土有二十二个大区，九十六个省，首都巴黎（Paris）是第75省，也是法兰西岛大区（la région Île-de-France）的首府（le chef-lieu）；里昂（Lyon）是罗讷-阿尔卑斯大区（la région Rhône-Alpes）的首府，也是第69省罗讷省（le département du Rhône）的省会（la préfecture）；马赛（Marseille）是普罗旺斯-阿尔卑斯-蓝色海岸大区（la région Provence-Alpes-Côte d'Azur）的首府，也是第13省罗讷河口省（le département des Bouches-du-Rhône）的省会。此外，科西嘉岛（la Corse）属于特别行政区（la collectivité territoriale de Corse）。法国有五个海外大区*：瓜德罗普（la Guadeloupe）、法属圭亚那（la Guyane）、马提尼克（la Martinique）、留尼汪（la Réunion）、马约特（Mayotte），除此之外，还有其他地位各异的海外行政区域。",
+            "法国的邮政编码都是五位数，前两位是省份代码，后三位是区域编号，代表城市、地区或邮政分局，例如：里昂1区的邮编是69001，而巴黎19区的邮编是75019。"
+          ],
+          "items": [],
+          "tips": [
+            "* 瓜德罗普、法属圭亚那、马提尼克、留尼汪被称为départements et régions d'outre-mer（即DROM），马约特被称为département d'outre-mer（即DOM），但它们在行政级别上均属大区一级。"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L36_p183_1.jpg",
+              "caption": "法国行政区划与大区徽章地图"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "VIDÉO · Reportage > Les petits boulots",
+          "title_zh": "视频 · 打零工",
+          "audio_files": [],
+          "paragraphs": [
+            "VIDÉO · Reportage > Les petits boulots 打零工"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L36_p183_2.jpg",
+              "caption": "视频报导：打零工（3张场景照片）"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "036.mp3",
+      "label": "036 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 36 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    },
+    {
+      "file": "Lecon 36.mp3",
+      "label": "本课课文原声",
+      "kind": "课文"
+    }
+  ],
+  "word_audio_map": {
+    "boulangerie": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 1.88,
+      "end": 3.1,
+      "source": "vocab"
+    },
+    "commerce": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 4.0,
+      "end": 5.06,
+      "source": "vocab"
+    },
+    "document": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 6.7,
+      "end": 7.44,
+      "source": "vocab"
+    },
+    "fantastique": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 8.72,
+      "end": 9.74,
+      "source": "vocab"
+    },
+    "goût": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 10.5,
+      "end": 11.8,
+      "source": "vocab"
+    },
+    "même": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 12.96,
+      "end": 13.64,
+      "source": "vocab"
+    },
+    "moyenne": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 15.0,
+      "end": 15.82,
+      "source": "vocab"
+    },
+    "en moyenne": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 17.18,
+      "end": 18.02,
+      "source": "vocab"
+    },
+    "nombre": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 18.92,
+      "end": 19.82,
+      "source": "vocab"
+    },
+    "page": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 21.14,
+      "end": 21.9,
+      "source": "vocab"
+    },
+    "probable": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 23.1,
+      "end": 24.0,
+      "source": "vocab"
+    },
+    "publicité": {
+      "track": "Lecon 36 Vocabulaire.mp3",
+      "start": 25.42,
+      "end": 26.26,
+      "source": "vocab"
+    }
+  }
+}

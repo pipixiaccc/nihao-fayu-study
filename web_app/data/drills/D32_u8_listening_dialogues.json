@@ -1,0 +1,398 @@
+{
+  "id": "D32_u8_listening_dialogues",
+  "order": 32,
+  "category": "listening",
+  "unit": "Unité 8",
+  "title": "课外全新情景短对话 · TCF 盲听实战（Unité 8）",
+  "subtitle": "男女双人声自然对话 · 脱离课文死记硬背，专攻童年访谈、事故报道、恋情时间线与文化标志",
+  "description": "10 段全新编排的 Unité 8 男女双人日常情景对话（6 道盲听理解 + 4 道听音关键空填空），涵盖童年居住地与职业梦想、刚发行专辑的歌手新闻、高速雨后事故迟到原因、咖啡馆目击偷车经过、初恋与结婚生子时间线推理、埃菲尔铁塔与 2CV 法国象征对比，交卷后展开完整双人文本。",
+  "lesson_ids": [
+    "L29",
+    "L30",
+    "L31",
+    "L32"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "课外对话盲听 · 童年生活回忆、职业理想与最近过去时 (venir de)",
+      "prompt": "Écoutez le dialogue. Quelle information sur l'enfance et la vie actuelle de Julien est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q01.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Julien, quand tu étais petit, tu habitais à Paris avec tes parents ?"
+        ],
+        [
+          "M",
+          "Non, j'habitais près de Lyon, chez mes grands-parents. J'aimais beaucoup le tennis et le foot."
+        ],
+        [
+          "F",
+          "Et qu'est-ce que tu voulais faire comme profession ?"
+        ],
+        [
+          "M",
+          "À dix ans, je voulais être professeur de sport ! Mais finalement, je suis devenu écrivain et je viens de sortir un petit livre sur mon enfance."
+        ]
+      ],
+      "transcript": "👩 – Julien, quand tu étais petit, tu habitais à Paris avec tes parents ?\n👨 – Non, j'habitais près de Lyon, chez mes grands-parents. J'aimais beaucoup le tennis et le foot.\n👩 – Et qu'est-ce que tu voulais faire comme profession ?\n👨 – À dix ans, je voulais être professeur de sport ! Mais finalement, je suis devenu écrivain et je viens de sortir un petit livre sur mon enfance.",
+      "explanation": "Julien 明确否认童年和父母住在巴黎，而是住在里昂附近的祖父母家（près de Lyon, chez mes grands-parents）；他小时候想当体育老师（professeur de sport），但最终成了作家（je suis devenu écrivain），并且刚推出一本关于自己童年的小书（je viens de sortir un petit livre sur mon enfance）。",
+      "options": [
+        "Petit, il habitait à Paris avec ses parents et rêvait de devenir écrivain.",
+        "Petit, il habitait près de Lyon chez ses grands-parents et voulait être professeur de sport ; il est devenu écrivain et vient de sortir un livre sur son enfance.",
+        "Petit, il préférait le basket et il prépare en ce moment son premier livre sur le sport.",
+        "Il est devenu professeur de sport et vient tout juste de rentrer à Lyon hier."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q02",
+      "type": "listening",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "课外对话盲听 · 最近过去时与歌手过去经历 (vient de sortir / écrivait)",
+      "prompt": "Écoutez le dialogue. Quelle information sur le jeune musicien Marc Moreau est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q02.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Claire, tu as écouté la nouvelle chanson de Marc Moreau ? Tout le monde en parle aujourd'hui !"
+        ],
+        [
+          "F",
+          "Oui, il vient de sortir un premier album ! J'adore vraiment ses textes !"
+        ],
+        [
+          "M",
+          "Tu connais un peu son histoire ? Qu'est-ce qu'il faisait avant ?"
+        ],
+        [
+          "F",
+          "À quinze ans, il habitait à Marseille, il écoutait beaucoup Brassens et il écrivait déjà des chansons le soir."
+        ]
+      ],
+      "transcript": "👨 – Claire, tu as écouté la nouvelle chanson de Marc Moreau ? Tout le monde en parle aujourd'hui !\n👩 – Oui, il vient de sortir un premier album ! J'adore vraiment ses textes !\n👨 – Tu connais un peu son histoire ? Qu'est-ce qu'il faisait avant ?\n👩 – À quinze ans, il habitait à Marseille, il écoutait beaucoup Brassens et il écrivait déjà des chansons le soir.",
+      "explanation": "Claire 回答 Marc Moreau 刚刚发行了第一张专辑（il vient de sortir un premier album !），他十五岁时住在马赛，常听布拉森的歌并在晚上写歌（il écrivait déjà des chansons le soir）。",
+      "options": [
+        "Il vient de sortir son premier album ; à quinze ans, il habitait à Marseille, écoutait Brassens et écrivait déjà des chansons.",
+        "Il va sortir son premier album la semaine prochaine et il étudie actuellement la musique à Marseille.",
+        "Claire trouve ses textes ordinaires et presque personne ne parle de lui.",
+        "À quinze ans, il habitait à Paris et jouait au basket tous les matins avec ses amis."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q03",
+      "type": "listening",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "课外对话盲听 · 事故报道、背景原因与复合/未完成过去时区分",
+      "prompt": "Écoutez le dialogue. Pourquoi Sophie est-elle en retard ce matin et que s'est-il passé sur l'autoroute ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q03.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Bonjour, Sophie ! Il est déjà dix heures, qu'est-ce qui s'est passé sur la route ?"
+        ],
+        [
+          "F",
+          "Désolée ! Il y a eu un accident sur l'autoroute près de Marseille."
+        ],
+        [
+          "M",
+          "Oh là là ! C'est terrible ! Il y a des blessés ?"
+        ],
+        [
+          "F",
+          "Non, il n'y a pas eu de blessés. Mais il venait de pleuvoir, la route était très glissante, et une voiture a heurté un bus."
+        ]
+      ],
+      "transcript": "👨 – Bonjour, Sophie ! Il est déjà dix heures, qu'est-ce qui s'est passé sur la route ?\n👩 – Désolée ! Il y a eu un accident sur l'autoroute près de Marseille.\n👨 – Oh là là ! C'est terrible ! Il y a des blessés ?\n👩 – Non, il n'y a pas eu de blessés. Mais il venait de pleuvoir, la route était très glissante, et une voiture a heurté un bus.",
+      "explanation": "Sophie 说马赛附近的高速公路上发生了事故：刚刚下过雨（il venait de pleuvoir），路面很滑（la route était très glissante），一辆小轿车撞上了一辆公交车（une voiture a heurté un bus），但没有人员受伤（il n'y a pas eu de blessés）。",
+      "options": [
+        "Un camion s'est renversé sur l'autoroute près de Marseille et il y a eu onze blessés.",
+        "Il venait de pleuvoir et la route était glissante ; une voiture a heurté un bus près de Marseille, mais il n'y a pas eu de blessés.",
+        "Elle a oublié de mettre son réveil hier soir et elle s'est trompée de train pour Marseille.",
+        "Il y avait des travaux sur l'autoroute et elle est tombée à vélo en traversant un pont."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q04",
+      "type": "listening",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "课外对话盲听 · 目击事件经过与人物外貌描写 (j'ai vu + inf. / portait)",
+      "prompt": "Écoutez le dialogue. Qu'est-ce que Lucas vient de voir à la terrasse d'un café ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q04.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Lucas, qu'est-ce qui t'est arrivé ? Tu es vraiment terrifié !"
+        ],
+        [
+          "M",
+          "J'étais à la terrasse d'un café avec mon ami Paul, et j'ai vu un homme prendre le vélo de Paul !"
+        ],
+        [
+          "F",
+          "Vraiment ? Tu as vu l'homme ? Il était comment ?"
+        ],
+        [
+          "M",
+          "Oui, il était grand, il portait un blouson bleu et des lunettes noires. Il est parti très vite !"
+        ]
+      ],
+      "transcript": "👩 – Lucas, qu'est-ce qui t'est arrivé ? Tu es vraiment terrifié !\n👨 – J'étais à la terrasse d'un café avec mon ami Paul, et j'ai vu un homme prendre le vélo de Paul !\n👩 – Vraiment ? Tu as vu l'homme ? Il était comment ?\n👨 – Oui, il était grand, il portait un blouson bleu et des lunettes noires. Il est parti très vite !",
+      "explanation": "Lucas 和朋友 Paul 在咖啡馆露台时，目睹一名高个子男子拿走了 Paul 的自行车（j'ai vu un homme prendre le vélo de Paul），该男子穿着蓝夹克、戴着黑眼镜（portait un blouson bleu et des lunettes noires）并迅速逃离。",
+      "options": [
+        "Quelqu'un a volé son propre blouson bleu et ses lunettes noires au café.",
+        "Un petit homme avec des lunettes noires a renversé Paul à moto.",
+        "Avec son ami Paul à la terrasse d'un café, il a vu un grand homme en blouson bleu avec des lunettes noires prendre le vélo de Paul.",
+        "Il n'a pas bien vu l'homme ni ses vêtements, seulement un taxi qui roulait très vite."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q05",
+      "type": "listening",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "课外对话盲听 · 恋爱经历与时间定位推理 (de... à... / plus tard)",
+      "prompt": "Écoutez le dialogue. Quelle chronologie correspond à l'histoire de Paul et Julie ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q05.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Paul, tu te souviens encore de ta première rencontre avec Julie ?"
+        ],
+        [
+          "M",
+          "Bien sûr ! Nous nous sommes rencontrés en juillet 2014 à Bordeaux. Elle a étudié là-bas de 2012 à 2015."
+        ],
+        [
+          "F",
+          "Et quand est-ce que vous vous êtes mariés ?"
+        ],
+        [
+          "M",
+          "Nous nous sommes mariés en 2016, et notre fils est né deux ans plus tard."
+        ]
+      ],
+      "transcript": "👩 – Paul, tu te souviens encore de ta première rencontre avec Julie ?\n👨 – Bien sûr ! Nous nous sommes rencontrés en juillet 2014 à Bordeaux. Elle a étudié là-bas de 2012 à 2015.\n👩 – Et quand est-ce que vous vous êtes mariés ?\n👨 – Nous nous sommes mariés en 2016, et notre fils est né deux ans plus tard.",
+      "explanation": "时间线逐条核对：两人在 2014 年 7 月于波尔多相遇（Julie 于 2012–2015 年在当地学习）；2016 年结婚（nous nous sommes mariés en 2016）；两年后（deux ans plus tard，即 2018 年）儿子出生（notre fils est né）。",
+      "options": [
+        "Ils se sont rencontrés à Bordeaux en 2012, se sont mariés en 2014 et leur fils est né en 2016.",
+        "Ils se sont rencontrés à Bordeaux en juillet 2014, se sont mariés en 2016 et leur fils est né deux ans plus tard, en 2018.",
+        "Julie est allée étudier à Bordeaux en 2014 et ils se sont mariés à la fin de ses études en 2015.",
+        "Ils se sont rencontrés et mariés en 2014, et leur fils est né en 2016."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q06",
+      "type": "listening",
+      "lesson_id": "L32",
+      "lesson_code": "Leçon 32",
+      "knowledge_point": "课外对话盲听 · 法国象征标志 (la tour Eiffel 与 la 2CV)",
+      "prompt": "Écoutez le dialogue. Quelle information sur la tour Eiffel et la 2CV est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q06.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Léa, pour ton article sur les symboles de la France, tu as choisi la tour Eiffel ?"
+        ],
+        [
+          "F",
+          "Oui ! Elle est née le 31 mars 1889 et, plus tard, on a utilisé la tour pour la radio et la télévision."
+        ],
+        [
+          "M",
+          "C'est une excellente idée. Moi, j'adore la 2CV : Citroën a présenté cette petite voiture en octobre 1948, et on a fabriqué la deux-chevaux jusqu'en 1990 !"
+        ],
+        [
+          "F",
+          "Oui, elle est toujours très célèbre en France, en Finlande et en Hollande !"
+        ]
+      ],
+      "transcript": "👨 – Léa, pour ton article sur les symboles de la France, tu as choisi la tour Eiffel ?\n👩 – Oui ! Elle est née le 31 mars 1889 et, plus tard, on a utilisé la tour pour la radio et la télévision.\n👨 – C'est une excellente idée. Moi, j'adore la 2CV : Citroën a présenté cette petite voiture en octobre 1948, et on a fabriqué la deux-chevaux jusqu'en 1990 !\n👩 – Oui, elle est toujours très célèbre en France, en Finlande et en Hollande !",
+      "explanation": "对话信息：Léa 的文章选了埃菲尔铁塔（建于 1889 年 3 月 31 日，后来也用于广播和电视）；男士喜欢 2CV（1948 年 10 月正式向法国人展示，并一直生产到 1990 年），它在法国、芬兰和荷兰至今依然很著名。",
+      "options": [
+        "La tour Eiffel a été construite en 1948 et utilisée pour la radio et la télévision à partir de 1990.",
+        "La 2CV a été présentée pour la première fois en 1990 et servait avant cela uniquement de taxi.",
+        "Selon Léa, seuls le champagne et les croissants sont de vrais symboles de la France.",
+        "La tour Eiffel est née le 31 mars 1889 et a servi pour la radio et la télévision ; la 2CV a été présentée en octobre 1948 et fabriquée jusqu'en 1990."
+      ],
+      "answer": 3
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "课外对话听写 · 听辨未完成过去时动词 (voulais)",
+      "prompt": "– Claire, quand tu étais petite, qu'est-ce que tu voulais faire comme profession ? – À huit ans, je ___ être actrice parce que j'adorais le cinéma ! – Et aujourd'hui, tu travailles vraiment au théâtre et au cinéma !",
+      "prompt_zh": "听对话，填入 Claire 回答中动词 vouloir（想）配合 je 的未完成过去时变位",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q07.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Claire, quand tu étais petite, qu'est-ce que tu voulais faire comme profession ?"
+        ],
+        [
+          "F",
+          "À huit ans, je voulais être actrice parce que j'adorais le cinéma !"
+        ],
+        [
+          "M",
+          "Et aujourd'hui, tu travailles vraiment au théâtre et au cinéma !"
+        ]
+      ],
+      "transcript": "👨 – Claire, quand tu étais petite, qu'est-ce que tu voulais faire comme profession ?\n👩 – À huit ans, je voulais être actrice parce que j'adorais le cinéma !\n👨 – Et aujourd'hui, tu travailles vraiment au théâtre et au cinéma !",
+      "explanation": "女声说 “À huit ans, je voulais être actrice...” [ʒə vulɛ]。vouloir 现在时 nous 为 nous voulons，去掉 -ons 得词干 voul-，配合主语 je 加 -ais，写作 voulais。",
+      "placeholder": "输入听到的动词变位",
+      "acceptable_answers": [
+        "voulais",
+        "Voulais"
+      ],
+      "answer": "voulais"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "课外对话听写 · 听辨第 30 课核心形容词阴性尾音 [t] (glissante)",
+      "prompt": "– Marc, pourquoi est-ce que la voiture n'a pas pu s'arrêter devant le camion ? – Parce qu'il venait de pleuvoir, et la route était très ___. – Oh là là ! C'était vraiment terrible !",
+      "prompt_zh": "听对话，填入男声回答中表示“滑的”形容词阴性形式（注意双写 s 与词尾 [t] 音）",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q08.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Marc, pourquoi est-ce que la voiture n'a pas pu s'arrêter devant le camion ?"
+        ],
+        [
+          "M",
+          "Parce qu'il venait de pleuvoir, et la route était très glissante."
+        ],
+        [
+          "F",
+          "Oh là là ! C'était vraiment terrible !"
+        ]
+      ],
+      "transcript": "👩 – Marc, pourquoi est-ce que la voiture n'a pas pu s'arrêter devant le camion ?\n👨 – Parce qu'il venait de pleuvoir, et la route était très glissante.\n👩 – Oh là là ! C'était vraiment terrible !",
+      "explanation": "男声回答 “...et la route était très glissante.” [glisɑ̃t]。形容词 glissant 配合阴性主语 la route 加 -e 写作 glissante，词尾清晰读出 [t] 音（注意中间双写 ss 才发清音 [s]）。",
+      "placeholder": "输入听到的法语形容词",
+      "acceptable_answers": [
+        "glissante",
+        "Glissante"
+      ],
+      "answer": "glissante"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "课外对话听写 · 听辨第 31 课重点阴性形容词尾音 [z] (amoureuse)",
+      "prompt": "– Tu te souviens encore de Mathieu, ton voisin de classe à l'école ? – Ah oui ! J'ai été très ___ de lui de 1998 à 2000. – Deux ans ! Et après, il a quitté l'école ?",
+      "prompt_zh": "听对话，填入女声回答中表示“爱恋的、迷恋的”阴性形容词（注意词尾浊音 [z]）",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q09.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Tu te souviens encore de Mathieu, ton voisin de classe à l'école ?"
+        ],
+        [
+          "F",
+          "Ah oui ! J'ai été très amoureuse de lui de 1998 à 2000."
+        ],
+        [
+          "M",
+          "Deux ans ! Et après, il a quitté l'école ?"
+        ]
+      ],
+      "transcript": "👨 – Tu te souviens encore de Mathieu, ton voisin de classe à l'école ?\n👩 – Ah oui ! J'ai été très amoureuse de lui de 1998 à 2000.\n👨 – Deux ans ! Et après, il a quitté l'école ?",
+      "explanation": "女声说 “J'ai été très amoureuse de lui...” [tʁɛz‿amuʁøz]。因说话人为女性且主语 je 指女性，形容词 amoureux 须变为阴性形式 amoureuse（词尾发浊音 [z]）；记住固定搭配 être amoureux/amoureuse de qn。",
+      "placeholder": "输入听到的法语形容词",
+      "acceptable_answers": [
+        "amoureuse",
+        "Amoureuse"
+      ],
+      "answer": "amoureuse"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L32",
+      "lesson_code": "Leçon 32",
+      "knowledge_point": "课外对话听写 · 听辨第 32 课核心形容词 célèbre（先 é 后 è）",
+      "prompt": "– Thomas, pourquoi est-ce que tout le monde connaît la 2CV, la « deudeuche » ? – Parce que cette petite voiture est très ___ dans beaucoup de pays ! – Oui, c'est vraiment un beau symbole de la France.",
+      "prompt_zh": "听对话，填入男声回答中表示“著名的、有名的”法语形容词（注意两个重音符号）",
+      "audio": {
+        "source": "drill",
+        "file": "D32_Q10.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Thomas, pourquoi est-ce que tout le monde connaît la 2CV, la « deudeuche » ?"
+        ],
+        [
+          "M",
+          "Parce que cette petite voiture est très célèbre dans beaucoup de pays !"
+        ],
+        [
+          "F",
+          "Oui, c'est vraiment un beau symbole de la France."
+        ]
+      ],
+      "transcript": "👩 – Thomas, pourquoi est-ce que tout le monde connaît la 2CV, la « deudeuche » ?\n👨 – Parce que cette petite voiture est très célèbre dans beaucoup de pays !\n👩 – Oui, c'est vraiment un beau symbole de la France.",
+      "explanation": "男声回答 “Parce que cette petite voiture est très célèbre dans beaucoup de pays !” [selɛbʁ]。拼写关键：第一个 e 是闭音符 é（读 [e]），第二个 e 是开音符 è（读 [ɛ]），且本身以 -e 结尾，阴阳性同形，拼作 célèbre。",
+      "placeholder": "输入听到的法语形容词",
+      "acceptable_answers": [
+        "célèbre",
+        "Célèbre"
+      ],
+      "answer": "célèbre"
+    }
+  ]
+}

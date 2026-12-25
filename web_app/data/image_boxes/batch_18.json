@@ -1,0 +1,67 @@
+[
+  {
+    "lesson_id": "L30",
+    "book_page": 154,
+    "pdf_page": 162,
+    "anchor": "Fait divers",
+    "caption": "社会杂闻对话插画（南方电台记者采访目击高速公路卡车侧翻事故的骑车女士）",
+    "box": {
+      "ymin": 88,
+      "xmin": 515,
+      "ymax": 382,
+      "xmax": 998
+    }
+  },
+  {
+    "lesson_id": "L30",
+    "book_page": 155,
+    "pdf_page": 163,
+    "anchor": "Qu'est-ce qui s'est passé ?",
+    "caption": "高速公路车流与拥堵实景照片",
+    "box": {
+      "ymin": 35,
+      "xmin": 0,
+      "ymax": 448,
+      "xmax": 452
+    }
+  },
+  {
+    "lesson_id": "L30",
+    "book_page": 157,
+    "pdf_page": 165,
+    "anchor": "6. Pas tous d'accord !",
+    "caption": "看图听证词练习插画（男子钻入蓝色轿车，旁立一名手持电话的女子）",
+    "box": {
+      "ymin": 248,
+      "xmin": 42,
+      "ymax": 568,
+      "xmax": 472
+    }
+  },
+  {
+    "lesson_id": "L31",
+    "book_page": 158,
+    "pdf_page": 166,
+    "anchor": "Ma première histoire d'amour",
+    "caption": "树干旁微笑张望的男孩照片",
+    "box": {
+      "ymin": 0,
+      "xmin": 670,
+      "ymax": 408,
+      "xmax": 1000
+    }
+  },
+  {
+    "lesson_id": "L31",
+    "book_page": 159,
+    "pdf_page": 167,
+    "anchor": "J'avais huit ans",
+    "caption": "树干旁仰望微笑的女孩照片",
+    "box": {
+      "ymin": 0,
+      "xmin": 0,
+      "ymax": 388,
+      "xmax": 565
+    }
+  }
+]

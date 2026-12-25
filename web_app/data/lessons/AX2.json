@@ -1,0 +1,1515 @@
+{
+  "id": "AX2",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Annexes",
+  "unit_zh": "附录",
+  "code": "Transcriptions",
+  "title_fr": "Transcriptions",
+  "title_zh": "听力文本",
+  "book_pages": [
+    192,
+    198
+  ],
+  "page_images": [
+    {
+      "book_page": 192,
+      "pdf_page": 200,
+      "label": "P.192"
+    },
+    {
+      "book_page": 193,
+      "pdf_page": 201,
+      "label": "P.193"
+    },
+    {
+      "book_page": 194,
+      "pdf_page": 202,
+      "label": "P.194"
+    },
+    {
+      "book_page": 195,
+      "pdf_page": 203,
+      "label": "P.195"
+    },
+    {
+      "book_page": 196,
+      "pdf_page": 204,
+      "label": "P.196"
+    },
+    {
+      "book_page": 197,
+      "pdf_page": 205,
+      "label": "P.197"
+    },
+    {
+      "book_page": 198,
+      "pdf_page": 206,
+      "label": "P.198"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 192,
+      "pdf_page": 200,
+      "label": "P.192 · Transcriptions 听力文本 (Unité 1 – Unité 2)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "UNITÉ 1 · Leçon 1 — Entraînez-vous p. 23",
+          "title_zh": "第1单元 · 第1课",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 Il est italien.",
+                "2 Elle s'appelle Justine.",
+                "3 Je suis français.",
+                "4 Il s'appelle Jacques.",
+                "5 Tu es française."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 1 — Prononcez p. 23",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "1 Vous êtes français.",
+            "2 Il s'appelle Paul ?",
+            "3 Elle est française.",
+            "4 C'est Lucie ?",
+            "5 Alberto est italien ?"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Leçon 2 — Entraînez-vous pp. 26-27",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 Il est professeur d'italien.",
+                "2 Lou est chinoise.",
+                "3 Elle est belge.",
+                "4 C'est l'assistante de M. Devaux.",
+                "5 Paul est mon assistant."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 – Elle est française ? / – Non, elle est belge.",
+                "2 – Vous êtes directeur commercial ? / – Non, je suis dentiste.",
+                "3 – La directrice, c'est vous ? / – Mais non, je suis photographe."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 2 — Communiquez p. 27",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 – Monsieur Lamy, s'il vous plaît ? / – Monsieur Lamy, bureau 5, c'est le poste 15.",
+                "2 – Madame Beaufort, s'il vous plaît ? / – C'est le bureau 8, poste 18.",
+                "3 – Mademoiselle Da Silva ? / – Bureau 3, poste 13.",
+                "4 – Monsieur Bui ? / – Oui, bureau 2, poste 12.",
+                "5 – Madame Dubois, s'il vous plaît ? / – Bureau 1, poste 11."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Leçon 3 — Entraînez-vous p. 30",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 vingt et un, vingt-deux, vingt-trois, vingt-quatre, vingt-cinq, vingt-six, vingt-sept, vingt-huit, vingt-neuf, trente, trente et un, trente-deux, quarante, cinquante, soixante, soixante et un, soixante-deux",
+                "2 12 – 21 – 27 – 32 – 43 – 55 – 61 – 68"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 3 — Communiquez p. 31",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Bonsoir, madame.",
+                "– Bonsoir, monsieur. Vous avez ma clé, s'il vous plaît ?",
+                "– Oui, quel est votre numéro de chambre ?",
+                "– Chambre 23.",
+                "– Bien, voilà votre clé, madame.",
+                "– Merci. Ah ! s'il vous plaît, quel est le numéro de téléphone de l'hôtel ?",
+                "– C'est le 01 46 57 38 21.",
+                "– Pardon ?",
+                "– 01 46 57 38 21.",
+                "– Merci. Bonne nuit.",
+                "– Bonne nuit, madame."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 3 — Prononcez p. 31",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "1 Anne // a un ami.",
+            "2 Monsieur Dany // va bien.",
+            "3 L'amie de Mathilde // s'appelle Chloé.",
+            "4 Madame Lebon // a un garçon.",
+            "5 Roberto // parle français."
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Savoir-faire p. 36",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Bonjour et bienvenue à Bingo-Bingo ! Elle s'appelle Éva. Elle est canadienne et elle habite à Bordeaux avec son mari, Hugo. Éva a vingt-neuf ans, elle est professeur de danse. Elle aime la musique, la danse classique, la littérature et le cinéma japonais. Romain a vingt-deux ans. Il est étudiant à Paris. Il parle anglais, italien et français. Romain aime beaucoup le football, la photo et le rap. Éva, Romain, c'est à vous !",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "UNITÉ 2 · Leçon 5 — Communiquez p. 41",
+          "title_zh": "第2单元 · 第5课",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Dialogue 1",
+              "zh": "",
+              "subitems": [
+                "– Bonjour. Vous êtes deux personnes ?",
+                "– Non, nous sommes trois.",
+                "– Trois personnes… Trois personnes. La table à gauche, à côté du fauteuil ?",
+                "– Très bien, merci !"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 2",
+              "zh": "",
+              "subitems": [
+                "– Bonsoir, je suis monsieur Malet.",
+                "– Monsieur Malet… Vous êtes six ?",
+                "– Oui, oui, nous sommes six.",
+                "– Table 4. C'est à droite de la porte."
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 3",
+              "zh": "",
+              "subitems": [
+                "– Bonjour, vous êtes… ?",
+                "– Quatre personnes.",
+                "– Table 7. Sous le miroir.",
+                "– À gauche ?",
+                "– Oui, à gauche."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 193,
+      "pdf_page": 201,
+      "label": "P.193 · Transcriptions 听力文本 (Unité 2 – Unité 3)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 5 — Prononcez p. 41",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a Les livres sont sur les tables.",
+                "b Il y a des fleurs.",
+                "c Il y a une chaise devant la table.",
+                "d L'affiche est sur le mur.",
+                "e Il y a des chaises contre les murs."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "Leçon 6 — Découvrez p. 43",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1 2",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a Il est grand, brun. Il porte un pull-over bleu… blanc. Il a un manteau noir et des chaussures de sport.",
+                "b Il est petit, blond. Il n'a pas de lunettes et il porte un blouson noir. Il a un tee-shirt rouge.",
+                "c C'est un homme, petit, brun. Il porte une chemise rouge et un jean. Ses chaussures sont noires aussi."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Leçon 7 — Entraînez-vous p. 48",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "70 – 71 – 72 – 80 – 81 – 82 – 90 – 91 – 92 – 100 – 200 – 1000",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 7 — Communiquez p. 49",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 La table et les quatre chaises sont à 1 380 €.",
+                "2 Alors, le sac noir coûte 79 € et le rouge 87 €.",
+                "3 Le téléphone ici, à gauche ? Il est à 260 €. Ah ! non, pardon, 276 €."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "UNITÉ 3 · Leçon 9 — Découvrez p. 57",
+          "title_zh": "第3单元 · 第9课",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Loca-loisirs, Alain Dauger. Bonjour.",
+                "– Oui, bonjour, je suis Richard Soisson.",
+                "– Ah ! bonjour, monsieur Soisson. Comment allez-vous ?",
+                "– Bien, merci. J'ai votre e-mail devant moi et j'ai deux questions pour l'appartement au coin de la rue Victor-Hugo et de la rue Michelet.",
+                "– L'appartement près de notre agence, c'est ça ?",
+                "– Oui, oui, c'est ça, à côté de chez vous. Est-ce qu'il y a une fenêtre dans la salle de bains ?",
+                "– Non.",
+                "– Bon… et où sont les placards ?",
+                "– Ils sont dans la chambre et au bout du couloir."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 9 — Prononcez p. 59",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a si – su / c vie – vu / e loup – lu",
+                "b lit – lu / d sous – su / f vous – vu"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a dé – deux / c V – veux / e beau – bleu",
+                "b blé – bleu / d dos – deux / f veau – veux"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a sel – seul / c belle – bœuf / e note – neuf",
+                "b nef – neuf / d sol – seul / f bof – bœuf"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 10 — Communiquez p. 63",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Dialogue 1",
+              "zh": "",
+              "subitems": [
+                "– Excusez-moi, pour aller à la gare, s'il vous plaît ?",
+                "– Oh là ! la gare ! Mais, c'est loin. Vous êtes à pied ?",
+                "– Oui.",
+                "– Eh bien, prenez un taxi. Ou le bus… La ligne 10 passe devant la gare.",
+                "– La ligne 10. Bon, d'accord. Merci, madame."
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 2",
+              "zh": "",
+              "subitems": [
+                "– Pardon, madame, je cherche la poste, s'il vous plaît.",
+                "– Oh ! ce n'est pas loin. Vous prenez la première à gauche, vous allez tout droit et c'est au bout de la rue, sur la place.",
+                "– J'y vais à pied ?",
+                "– Oui, bien sûr."
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 3",
+              "zh": "",
+              "subitems": [
+                "– Salut, Tristan, tu vas où ?",
+                "– Au lycée.",
+                "– Ah ! moi aussi. Tu y vas comment, toi ? À vélo ?",
+                "– Non, non, en métro.",
+                "– Ah bon ? Tu ne prends pas le bus ? C'est direct !",
+                "– Oh ! non, c'est long en bus.",
+                "– Bon, d'accord. Prenons le métro."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 11 — Communiquez p. 66",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Alors, voilà, nous avons deux hôtels sur l'île. L'hôtel Pacifique, à l'ouest, et l'hôtel Continental, au sud.",
+                "– Et ils sont au bord de la mer ?",
+                "– L'hôtel Pacifique, oui, pas le Continental. Mais à l'hôtel Continental, vous avez une piscine.",
+                "– Ah ! une piscine ! Et les chambres, elles sont comment ?",
+                "– Dans les deux hôtels, vous avez des chambres avec salle de bains, l'air conditionné et le téléphone. Et puis, à l'hôtel Pacifique, il y a aussi une terrasse et la télévision.",
+                "– Eh bien alors, Delphine, le Pacifique ou le Continental… ?",
+                "– Prenez le Pacifique, il est au bord de la mer et c'est un hôtel très sympa !"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "Leçon 12 — Découvrez p. 69",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 Bon, alors, vous prenez à droite la rue Paradis jusqu'à la Canebière et vous tournez à gauche. Vous allez jusqu'au Vieux-Port et vous prenez à droite le quai du Port jusqu'au bout. Il est à l'entrée du port.",
+                "2 Ah ! c'est un peu loin. Vous n'avez pas de voiture… Eh bien, prenez à droite et suivez la rue Paradis jusqu'au bout. Tournez à gauche dans la Canebière, puis prenez la rue de la République à droite. Ensuite, voyons, une, deux, trois… prenez la quatrième rue à droite. Il est juste en face de vous."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Leçon 12 — Savoir-faire p. 72",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a – Agence ABC, bonjour. Laissez votre message après le bip. Merci.",
+                "– Bonjour, je cherche un appartement à louer. Euh… trois pièces avec cuisine et salle de bains… dans le centre ou près du centre… au troisième ou quatrième étage avec ascenseur. Et pour le prix, entre 600 et 700 € par mois. Voilà. Je m'appelle"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 194,
+      "pdf_page": 202,
+      "label": "P.194 · Transcriptions 听力文本 (Évaluation 1 – Unité 5)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Leçon 12 — Savoir-faire p. 72 (suite)",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "Estelle Leclerc. Mon numéro de téléphone est le 06 67 98 21 45."
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "Évaluation 1 — Compréhension de l'oral p. 73",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "1 Vous avez ce pantalon en taille 42, s'il vous plaît ?",
+            "2 Pour aller (à la) gare de Lyon ? Prenez la première à gauche. Ensuite, c'est tout droit, en face de vous.",
+            "3 Ton téléphone ? Il est dans le salon, sur la table à côté du fauteuil.",
+            "4 Bonjour, madame, je suis monsieur Darc. Antoine Darc.",
+            "5 Oui. Votre hôtel se trouve à côté de la plage et vous avez une chambre face à la mer."
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "UNITÉ 4 · Leçon 13 — Communiquez p. 79",
+          "title_zh": "第4单元 · 第13课",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 Le TGV 8 765 à destination de Lyon, départ 9 h 25, partira voie 3.",
+                "2 Le TGV 7 017 à destination de Dijon, départ 10 h 04, partira voie 7.",
+                "3 Le TGV 6 326 à destination de Nice, départ 17 h 42, partira voie 9."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 13 — Prononcez p. 79",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "A.",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 Elle a deux sacs. Il est deux heures.",
+                "2 Ils sont six. Il y a six tables. Il est six heures.",
+                "3 Ils sont huit. Il y a huit photos. Ils ont huit enfants.",
+                "4 Voilà neuf pendules. Il a neuf ans.",
+                "5 Ils sont dix. Voilà dix objets. Voilà dix sacs."
+              ]
+            },
+            {
+              "num": "B.",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 Il a une chaise. Il est chez ses amis.",
+                "2 Elle prend deux sacs. Elle prend deux objets.",
+                "3 Ils ont des billets. Ils sont chez eux.",
+                "4 Vous avez une leçon. Vous savez la leçon.",
+                "5 Il y a six hommes. Il y a six semaines."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 14 — Communiquez p. 82",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Dialogue 1",
+              "zh": "",
+              "subitems": [
+                "– Cabinet du docteur Renoir, bonjour.",
+                "– Oui, bonjour, madame. Je voudrais un rendez-vous mercredi… Mercredi matin, c'est possible ?",
+                "– Non, désolée, tout est complet le matin.",
+                "– Et dans l'après-midi ?",
+                "– Alors, il a rendez-vous à 14 h 30 et à 16 h 15. Donc, 15 h 30, c'est possible pour vous ?",
+                "– Oui, d'accord."
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 2",
+              "zh": "",
+              "subitems": [
+                "– Créa'tif coiffure, bonjour.",
+                "– Bonjour, je voudrais un rendez-vous avec Dominique, s'il vous plaît.",
+                "– Oui, quel jour ?",
+                "– Samedi, c'est possible ?",
+                "– Oui… À 10 h 45 ou bien 11 h 30 ?",
+                "– À onze heures moins le quart, parfait.",
+                "– C'est bon."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 14 — Prononcez p. 83",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a fait – faim",
+                "b bon – beau",
+                "c cubaine – cubain",
+                "d pain – paix",
+                "e son – sonne",
+                "f rang – rat",
+                "g bonne – bon"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a argentin – argentine",
+                "b musicienne – musicien",
+                "c américain – américaine",
+                "d informaticien – informaticienne"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 15 — Prononcez p. 87",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "1 par – para – radio",
+            "2 mer – mairie – riz",
+            "3 heure – heureux – revient",
+            "4 soir – soirée – réponse",
+            "5 dort – doré – réveiller",
+            "6 Pierre – Pierrot – roman",
+            "7 bar – barreau – rose",
+            "8 vert – verrue – rue"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Leçon 15 — Savoir-faire p. 92",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "a",
+              "zh": "",
+              "subitems": [
+                "Bienvenue au cinéma CGR. Voici les films, les salles et les horaires du mercredi 12 mars :",
+                "Julia, d'Érick Zonca. Film à 13 h 45, 16 h 30, 19 h 45 et 22 h 00. Salle 1.",
+                "L'heure d'été, d'Olivier Assayas. Film à 13 h 45, 16 h 30, 19 h 45 et 22 h 00. Salle 2.",
+                "John Rambo de Sylvester Stallone. Film à 20 h 00 et 22 h 30. Salle 3.",
+                "La Maison jaune, d'Amor Hakkar. Film à 16 h 30. Salle 3.",
+                "Paris, de Cédric Klapisch. Film à 14 h 30 et 20 h 30. Salle 4.",
+                "Taken, de Pierre Morel. Film à 16 h 30 et 22 h 30. Salle 4.",
+                "Tous les films de l'après-midi sont à 5,10 €. Le soir, les billets sont à 7 €. Pour les étudiants, le tarif est de 5,10 €."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "UNITÉ 5 · Leçon 17 — Communiquez p. 97",
+          "title_zh": "第5单元 · 第17课",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Qu'est-ce qu'on mange à midi, Antoine ?",
+                "– Je ne sais pas, moi. De la viande ?",
+                "– Ah ! non, pas de viande.",
+                "– Ah ! du poisson alors…",
+                "– Oui, d'accord. Et avec ça ?",
+                "– Ah ! des pommes de terre…",
+                "– Bon, alors, j'achète du poisson et des pommes de terre ?",
+                "– Oui. Mais prends aussi du fromage."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 195,
+      "pdf_page": 203,
+      "label": "P.195 · Transcriptions 听力文本 (Unité 5 – Unité 6)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 17 — Communiquez p. 97 (suite)",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "– C'est tout ?",
+            "– Non, il faut aussi une bouteille d'eau minérale.",
+            "– Bon, alors, j'y vais."
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 17 — Prononcez p. 97",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a Le beurre est encore cher.",
+                "b Le vendeur est à la porte.",
+                "c L'acteur fait du sport.",
+                "d Est-ce que le chauffeur téléphone ?",
+                "e Elles veulent faire du sport."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a Sa sœur ne veut pas.",
+                "b Il peut leur montrer.",
+                "c On déjeune jeudi prochain.",
+                "d Ils veulent des jeux.",
+                "e Elle a peur du feu."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 18 — Communiquez p. 100",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "6",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Alors, qu'est-ce que vous avez fait hier entre 20 heures et 23 heures ?",
+                "– Alors… Vers 20 heures, j'ai téléphoné à ma mère et, après, j'ai dîné chez ma voisine. C'est une amie.",
+                "– Comment est-ce qu'elle s'appelle ?",
+                "– Anne. Anne Barreau.",
+                "– Et ensuite ?",
+                "– Ensuite, eh bien, nous avons pris un verre au Café de la gare, un café à côté de la maison.",
+                "– Au Café de la gare ?",
+                "– Oui, oui, pourquoi ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 19 — Communiquez p. 105",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Allô ! Léa ? C'est Mathilde.",
+                "– Mathilde ! Alors, tu es rentrée de Barcelone ?",
+                "– Oui, là, je suis à Paris.",
+                "– Tu es restée combien de temps là-bas ?",
+                "– Cinq jours.",
+                "– Tu es rentrée quand ?",
+                "– Mardi dernier.",
+                "– Alors, Barcelone, c'est comment ?",
+                "– Magnifique ! Étienne et moi, on y retourne le mois prochain.",
+                "– Ah bon ? Et pour combien de temps, cette fois ?",
+                "– Pour deux semaines."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Savoir-faire p. 110",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Bonjour. Vous avez deux messages.",
+              "zh": "",
+              "subitems": [
+                "– Chéri, c'est moi. Il n'y a pas de pain pour le dîner, ce soir. Alors, prends du pain chez le boulanger, s'il te plaît. À ce soir.",
+                "– Chéri, c'est encore moi. Prends aussi de la salade, des œufs, du beurre et du fromage. Ta mère dîne à la maison ce soir. Ah ! et de l'eau ! Achète aussi deux bouteilles d'eau."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "UNITÉ 6 · Leçon 22 — Découvrez p. 117",
+          "title_zh": "第6单元 · 第22课",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1 2",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Alors, vous avez quel âge, s'il vous plaît ?",
+                "– Je vais avoir 22 ans dans un mois.",
+                "– Très bien. Et vous avez déjà travaillé dans un hôtel ?",
+                "– Oui, j'ai travaillé un an à la réception d'un hôtel, à Berlin.",
+                "– Oh ! vous savez parler allemand, alors ?",
+                "– Oui, oui, je parle allemand et anglais, et je vais apprendre l'espagnol.",
+                "– Très bien. Dites-moi, est-ce que vous faites du sport ?",
+                "– Du sport ? Oui, je fais du tennis et de la natation. C'est important ?",
+                "– Écoutez, non, non… Non, ce n'est pas très important… Mais il faut parfois travailler le samedi et le dimanche. Vous pouvez travailler le week-end ?",
+                "– Ah ! oui, oui, pas de problème."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 22 — Communiquez p. 118",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Allô ! bonjour. Je téléphone pour l'annonce.",
+                "– Vous êtes étudiant ?",
+                "– Oui, je suis étudiant à la fac de langues à Bordeaux.",
+                "– Ah ! très bien.",
+                "– Je voudrais savoir… les cours, c'est pour un enfant de quel âge ?",
+                "– Douze ans. C'est ma fille. Elle a fait un an d'anglais à l'école mais elle ne peut pas dire un mot.",
+                "– Et vous voulez combien d'heures de cours par semaine ?",
+                "– Je ne sais pas. Deux ou trois heures. Vous pouvez donner les cours le soir après 18 heures ?",
+                "– Alors, le mardi et le jeudi, ce n'est pas possible. Mais les autres jours, pas de problème."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "Leçon 24 — Découvrez p. 126",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Bien, alors, madame, que savez-vous de notre entreprise ?",
+                "– Je… Vous vendez des téléphones. C'est ça ?",
+                "– Ah ! non, pas exactement. Nous vendons du matériel informatique.",
+                "– Ah ! ouais, ouais… C'est ça, ouais…",
+                "– Et pourquoi voulez-vous travailler pour nous ?",
+                "– J'ai pas de travail… Alors, je cherche…",
+                "– Qu'est-ce que vous avez fait avant ?",
+                "– Secrétaire.",
+                "– Et pourquoi avez-vous quitté votre dernier travail ?",
+                "– C'est mon mari. Il est allé habiter avec une autre femme… une femme de mon entreprise. Vous imaginez, au travail ! Alors, je suis partie.",
+                "– Bien, vous avez des questions peut-être ?",
+                "– Non…",
+                "– Eh bien, merci."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 196,
+      "pdf_page": 204,
+      "label": "P.196 · Transcriptions 听力文本 (Évaluation 2 – Unité 7)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "Évaluation 2 — Compréhension de l'oral p. 129",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "Objectif 1",
+              "fr": "Le matin, en général, je me lève vers cinq heures, très tôt, parce que je commence à écrire de très bonne heure. Deux heures après, je prends un petit déjeuner, vers sept heures. Je prends deux bols de café et, ensuite, je continue à écrire jusqu'à onze heures. Et avant le déjeuner, entre onze heures et midi, je lis les journaux. Après le déjeuner, en général, je vais me promener ou je fais un petit peu de sport, je joue au tennis. Et, en fin d'après-midi, vers quatre heures, je recommence à écrire jusqu'à sept ou huit heures. Après dîner, je continue à écrire jusqu'à minuit environ ; donc, je dors environ cinq heures par nuit.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "Objectif 2",
+              "fr": "Dialogue 1",
+              "zh": "",
+              "subitems": [
+                "– Bonjour, je voudrais réserver une table pour quatre personnes, ce soir. C'est possible ?",
+                "– Pas de problème. À quelle heure, s'il vous plaît ?",
+                "– 21 h 00.",
+                "– 21 h 00. À quel nom ?"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 2",
+              "zh": "",
+              "subitems": [
+                "– Pardon, madame. À quelle heure part le prochain train pour Bruxelles, s'il vous plaît ?",
+                "– Le prochain train pour Bruxelles… À 9 h 18. Vous voulez un billet ?"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 3",
+              "zh": "",
+              "subitems": [
+                "– Bonjour. Je suis madame Moine. J'ai rendez-vous avec le docteur Vieira à 16 h 30.",
+                "– Madame Moine… Ah oui, 16 h 30. Un moment, s'il vous plaît."
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 4",
+              "zh": "",
+              "subitems": [
+                "– Pardon, madame. Est-ce que le film Eldorado a commencé, s'il vous plaît ?",
+                "– Non, il commence à 20 heures. C'est bon.",
+                "– D'accord. Alors, deux billets, s'il vous plaît."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "UNITÉ 7 · Leçon 25 — Découvrez p. 133",
+          "title_zh": "第7单元 · 第25课",
+          "audio_files": [],
+          "paragraphs": [
+            "– Pardon, monsieur, je fais une enquête sur les loisirs des Français. Vous pouvez répondre à quelques questions ?",
+            "– Oui, bien sûr.",
+            "– Alors… Vous avez quel âge, s'il vous plaît ?",
+            "– 26 ans.",
+            "– Vous faites du sport ?",
+            "– J'ai fait du sport, mais aujourd'hui, non… je n'en fais plus.",
+            "– D'accord. Le week-end, est-ce que vous sortez beaucoup, un peu ou pas du tout ?",
+            "– Ah ! je sors beaucoup !",
+            "– Avec des amis ? En famille ?",
+            "– Avec mes amis.",
+            "– Qu'est-ce que vous préférez : aller au cinéma, au théâtre, à l'opéra ou dans les musées ?",
+            "– J'aime beaucoup le cinéma… J'aime bien le théâtre aussi… Mais l'opéra et les musées, non… Je déteste ça !",
+            "– D'accord. Le soir, après le travail, vous préférez aller sur Internet, lire un livre, un journal, un magazine ou regarder la télévision ?",
+            "– Je préfère lire… oui, lire. Je n'aime pas beaucoup regarder la télé.",
+            "– Ah ! bien. Avec vos amis, où est-ce que vous dînez, en général ? À la maison, chez vous, chez eux ou au restaurant ?",
+            "– Ah ! chez moi, j'aime bien ! J'adore faire la cuisine.",
+            "– Et après le dîner, vous sortez dans les bars, dans les discothèques ?",
+            "– Dans les bars, oui… Dans les discothèques, non. Je n'aime pas beaucoup danser.",
+            "– Très bien. Merci beaucoup, monsieur."
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 26 — Prononcez p. 139",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "1 Vous êtes pour ou contre ?",
+            "2 Vous aimez les petites ou les grosses voitures ?",
+            "3 Vous préférez la bleue ou la rouge ?",
+            "4 Elle est grande mais pas très belle.",
+            "5 Vous préférez la ville ou la campagne ?"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 27 — Communiquez p. 143",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 Oui, je suis allée deux semaines en Bretagne. Qu'est-ce que c'est bien !",
+                "2 Hier, nous avons visité le musée d'Art moderne. Oui… Ce n'est pas très intéressant !",
+                "3 J'ai passé tout le week-end à La Rochelle. C'est vraiment beau !",
+                "4 Oui, eh bien, l'île Madame, ça n'a pas beaucoup d'intérêt !",
+                "5 Je suis partie à la campagne, cette année. Je me suis ennuyée !",
+                "6 La plage, le soleil, tout ça… J'adore ! C'est super !"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Leçon 27 — Savoir-faire p. 148",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Allô ! oui.",
+                "– Bonjour, madame. Je me présente. Je m'appelle Thomas Caron et je travaille pour l'institut VBA. Nous faisons en ce moment une enquête sur les Français et les vacances pour le magazine Télé 7. Vous pouvez répondre à quelques questions, s'il vous plaît ?",
+                "– Euh… oui, bien sûr.",
+                "– Quel âge avez-vous, s'il vous plaît ?",
+                "– 34 ans.",
+                "– D'accord. En général, passez-vous vos vacances en France ou à l'étranger ?",
+                "– En France.",
+                "– Hum, hum. Où passez-vous vos vacances ? À la mer, à la montagne, à la campagne ou en ville ?",
+                "– Euh… à la mer… ou à la montagne. La campagne, non, on n'aime pas ça.",
+                "– Partez-vous seule ? En couple ? Avec des amis ? En famille ?"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 197,
+      "pdf_page": 205,
+      "label": "P.197 · Transcriptions 听力文本 (Unité 7 – Unité 9)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Leçon 27 — Savoir-faire p. 148 (suite)",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1 (suite)",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Avec mon mari.",
+                "– D'accord. Comment voyagez-vous ? En train, en avion, en voiture ?",
+                "– En voiture. Le train et l'avion, c'est trop cher.",
+                "– Bien. Quand est-ce que vous partez en vacances, en général ?",
+                "– En août. Toujours en août.",
+                "– D'accord. Où habitez-vous pendant les vacances ?",
+                "– À la mer, nous dormons chez ma sœur. Elle a une grande maison. À la montagne, on loue un appartement.",
+                "– Très bien. Je vous remercie, madame. Au revoir et bonne journée.",
+                "– Merci. Vous aussi."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Bonjour, vous êtes bien chez Alfredo et Martha. Nous ne sommes pas là pour le moment mais laissez-nous un message. Merci.",
+                "– Bonjour Martha, bonjour Alfredo. C'est Marc. Euh… Stéphanie et moi, nous voulons passer deux semaines de vacances dans votre pays, cette année. Est-ce que vous pouvez nous donner des conseils ? Euh… Je ne sais pas, moi. Quel mois choisir, par exemple ? Quoi visiter ? Quels vêtements prendre ?… Vous pouvez nous téléphoner ? Merci d'avance."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "UNITÉ 8 · Leçon 29 — Communiquez p. 153",
+          "title_zh": "第8单元 · 第29课",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Qu'est-ce que vous vouliez faire quand vous aviez sept ou huit ans ?",
+                "– Quand j'avais sept ou huit ans ? Ben moi, je voulais être boulanger… comme mon père.",
+                "– Moi, quand j'étais petit, je voulais être professeur d'espagnol parce que, dans ma classe, il y avait une Espagnole… Qu'est-ce qu'elle était belle !",
+                "– Eh bien, moi, je voulais travailler dans une gare… parce que j'aimais beaucoup les trains.",
+                "– Actrice. Parce que j'allais au cinéma avec mon père et… j'aimais bien ça."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 29 — Prononcez p. 153",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "1 Ils étaient là tous les dix.",
+            "2 Il portait beaucoup son petit blouson.",
+            "3 Elle pensait bien partir en bus.",
+            "4 Il y avait un gros camion à côté du garage.",
+            "5 Ils attendaient tous les deux devant la porte."
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 30 — Communiquez p. 157",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "6",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 La femme venait d'entrer chez le boulanger, en face. Et l'homme, il était à côté de sa voiture. Il est monté dans la voiture et il est parti.",
+                "2 Quand c'est arrivé, j'étais à ma fenêtre. La femme venait de sortir de sa voiture. Alors, un homme a pris les clés de la femme. Il est monté dans la voiture et il est parti.",
+                "3 Il y avait deux hommes, un grand et un petit. La femme venait de sortir de la voiture. Le grand a pris les clés de la femme et ils sont partis."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 30 — Prononcez p. 157",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "A.",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 C'est faux. Ça ne vaut rien.",
+                "2 C'est à faire. C'est à voir.",
+                "3 Ils sont neufs. Elles sont neuves.",
+                "4 C'est un sportif. C'est une sportive."
+              ]
+            },
+            {
+              "num": "B.",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 Il a fait une chute.",
+                "2 Elle a acheté une jupe.",
+                "3 J(e) peux jouer ?",
+                "4 Je t'attends chez moi.",
+                "5 Je ne l'achète pas cher."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 31 — Communiquez p. 160",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Bonjour, mademoiselle, vous pouvez vous présenter, s'il vous plaît ?",
+                "– Oui, bonjour, je m'appelle Juliette Henry. Je suis née en 1980… le 16 janvier. J'ai fait du théâtre à Bordeaux de 1996 à 1998. Et puis… à partir de 98, j'ai pris des cours de théâtre, rue Blanche, à Paris…",
+                "– Combien d'années ?",
+                "– Deux ans. Jusqu'en 2000… Et, un an plus tard, j'ai joué dans Astérix et Obélix, au cinéma. Voilà."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Leçon 31 — Savoir-faire p. 166",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– France Bleue Côte d'Azur, il est 19 heures.",
+                "– Bonsoir. Nous sommes aujourd'hui en direct du festival de Cannes avec notre journaliste Anita Dutourd. Anita, que s'est-il passé à Cannes cet après-midi ?",
+                "– L'actrice Catherine Deneuve et la chanteuse Björk sont arrivées vers 18 heures ici, au Palais des festivals, pour présenter leur film Dancer in the dark. Catherine Deneuve portait une très belle robe noire Yves Saint Laurent et Björk une robe rose très originale. Elles étaient vraiment magnifiques toutes les deux. Elles sont restées un long moment devant les photographes et sont ensuite entrées dans le Palais des festivals. Et il y a eu aussi un petit accident quand la voiture de Jean Reno est arrivée. Un photographe traversait la route et la voiture l'a un peu heurté. Mais tout va bien. Le photographe n'est pas blessé. Jean Reno est sorti de la voiture et a fait une photo avec lui."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "UNITÉ 9 · Leçon 33 — Communiquez p. 170",
+          "title_zh": "第9单元 · 第33课",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "1 – Tu crois qu'elle m'écrira ? / – Je n'en suis pas sûr.",
+                "2 – Ce soir ? Je vais au théâtre. / – Ah bon ! Tu verras peut-être Pierre alors… Il y va aussi.",
+                "3 – Ah ! ne t'inquiète pas ! Je suis certaine qu'il te"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 198,
+      "pdf_page": 206,
+      "label": "P.198 · Transcriptions 听力文本 (Unité 9 – Évaluation 3)",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 33 — Communiquez p. 170 (suite)",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5 (suite)",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "3 (suite) téléphonera.",
+                "4 – Ah oui ! Moi, je crois qu'ils viendront.",
+                "5 – En mai ! Vous serez en vacances, non ? / – Non, je ne crois pas.",
+                "6 – Tu crois que j'aurai ce travail ? / – Oui, certainement."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 34 — Communiquez p. 174",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "– Ah ! dis-moi, Philippe… On dîne ensemble la semaine prochaine ?",
+                "– Désolé, mais ce n'est pas possible : je pars à Paris dans une semaine.",
+                "– Et tu y restes longtemps ?",
+                "– Oh ! je vais rester là-bas quatre ou cinq jours.",
+                "– Bon… après alors ?",
+                "– Non, après, je serai en vacances. Je pars dix jours en Autriche.",
+                "– Mais tu es toujours parti ! Quand est-ce qu'on peut se voir ?",
+                "– Eh bien, dans un mois ? Dans un mois… le mardi 15… le mardi 15 septembre ? Ça va ?",
+                "– Le 15 ? Pas de problème ! Tu es sûr que tu pourras ?",
+                "– Mais oui, je te dis. Je serai là."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Leçon 34 — Prononcez p. 175",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a célèbre / d membre / g brun",
+                "b prendre / e prix / h pratique",
+                "c nombre / f préférer"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "",
+              "zh": "",
+              "subitems": [
+                "a vrai / d livre / g vraiment",
+                "b France / e frais / h fragile",
+                "c ouvrir / f fromage"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "Leçon 35 — Communiquez p. 178",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Dialogue 1",
+              "zh": "",
+              "subitems": [
+                "– Tu veux aller au cinéma ce soir ?",
+                "– Ah ! j'ai du travail à terminer. On ira demain, si tu veux.",
+                "– Non, demain, j'ai rendez-vous avec une amie. Et je ne sais pas du tout à quelle heure je rentrerai.",
+                "– Bon, alors, on ira samedi, s'il n'y a pas trop de monde…"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 2",
+              "zh": "",
+              "subitems": [
+                "– Est-ce que vous partez en vacances cet été ?",
+                "– Non, ce n'est pas sûr. Christophe va peut-être changer de travail.",
+                "– Ah bon ? Et alors ?",
+                "– Eh bien, s'il change de travail, il n'aura pas de vacances tout de suite…"
+              ]
+            },
+            {
+              "num": "",
+              "fr": "Dialogue 3",
+              "zh": "",
+              "subitems": [
+                "– Alors, vous pourrez venir à notre petite fête ?",
+                "– Avec plaisir, si mon mari va bien.",
+                "– Ah bon ? Ça ne va pas ? Mais qu'est-ce qu'il a ?",
+                "– Il est malade. Il doit rester au lit."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ÉVALUATION",
+          "title_fr": "Évaluation 3 — Compréhension de l'oral p. 185",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "– Bonjour, qu'est-ce que vous aimez faire dans la vie et qu'est-ce que vous n'aimez pas faire, en général ?",
+            "– Dans la vie ? J'aime bien faire des travaux dans ma maison. La peinture des murs, par exemple. Mais, ensuite, je déteste faire le ménage !",
+            "– Moi, j'aime beaucoup voyager à l'étranger. Quand je suis chez moi, j'aime faire la cuisine, lire, écouter de la musique. Mais je n'aime pas faire la vaisselle, le ménage en général. Ça non, je n'aime pas !",
+            "– Ce que j'aime faire dans la vie ? J'aime aller à la mer, rester au soleil, faire du vélo. J'aime beaucoup lire dans mon lit aussi. Ce que je n'aime pas ? Je n'aime pas faire les courses à Paris le samedi après-midi et je déteste le dimanche.",
+            "– Bonne question. Avant, j'aimais bien faire du tennis. Maintenant, non, je préfère la natation. Ce que je n'aime pas ? Ah ! oui, je déteste faire les courses."
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [],
+  "word_audio_map": {}
+}

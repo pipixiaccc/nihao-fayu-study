@@ -1,0 +1,899 @@
+{
+  "id": "L12",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 3 · Ça se trouve où ?",
+  "unit_zh": "在哪儿呢？",
+  "code": "Leçon 12",
+  "title_fr": "Marseille",
+  "title_zh": "马赛",
+  "book_pages": [
+    68,
+    71
+  ],
+  "page_images": [
+    {
+      "book_page": 68,
+      "pdf_page": 76,
+      "label": "P.68"
+    },
+    {
+      "book_page": 69,
+      "pdf_page": 77,
+      "label": "P.69"
+    },
+    {
+      "book_page": 70,
+      "pdf_page": 78,
+      "label": "P.70"
+    },
+    {
+      "book_page": 71,
+      "pdf_page": 79,
+      "label": "P.71"
+    }
+  ],
+  "audio_refs": [
+    "049"
+  ],
+  "pages": [
+    {
+      "book_page": 68,
+      "pdf_page": 76,
+      "label": "P.68 · 马赛旅游指南",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "Marseille",
+          "title_zh": "马赛",
+          "audio_files": [],
+          "paragraphs": [
+            "La ville de Zidane !",
+            "OFFICE DE TOURISME : 4, La Canebière, 13001 Marseille | tél : + 33 (0)4 91 13 89 00 | fax : + 33 (0)4 91 13 89 20 | www.marseille-tourisme.com"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Pour aller à Marseille",
+              "zh": "怎么去马赛",
+              "subitems": [
+                "En avion : Aéroport Marseille Provence | www.marseille.aeroport.fr | +33 (0)4 42 14 14 14（乘飞机：马赛普罗旺斯机场）",
+                "En voiture : Paris (790 kilomètres) | Genève (430 kilomètres) | Nice (250 kilomètres)（自驾：巴黎出发790公里，日内瓦出发430公里，尼斯出发250公里）",
+                "En train : Gare Marseille Saint-Charles | www.voyages-sncf.com | 200 trains par jour | À 3 heures de Paris par le TGV Méditerranée（乘火车：马赛圣-查理火车站，每天200车次，乘地中海高速火车3小时到巴黎）",
+                "En bateau : Port de Marseille • 200 destinations | +33 (0)4 91 39 53 21（乘船：马赛港·200条航线）"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "À visiter — DANS LA VILLE",
+              "zh": "值得一游 — 城区游",
+              "subitems": [
+                "Le Vieux-Port（旧港）",
+                "L'Hôtel de ville（马赛市政厅）",
+                "Le vieux quartier du Panier（帕涅老街区）",
+                "Notre-Dame-de-la-Garde（圣母加德院大教堂）",
+                "Le palais du Pharo（法罗宫）",
+                "La Cité radieuse de Le Corbusier（勒·柯布西耶设计的“阳光城”社区）"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "À visiter — LES MUSÉES",
+              "zh": "值得一游 — 博物馆",
+              "subitems": [
+                "Musée d'histoire de Marseille : Square Belsunce, Centre Bourse | 04 91 90 42 22 | Entrée : gratuite.（马赛历史博物馆）",
+                "Musée Cantini (peinture, sculpture) : 19, rue Grignan | 04 91 54 77 75 | Entrée : 2,50 €.（堪蒂尼博物馆（绘画、雕塑））",
+                "Musée d'art contemporain (MAC) : 69, avenue d'Haïfa | 04 91 25 01 07 | Entrée : 3 €. Étudiants : 1,50 €.（当代艺术博物馆）",
+                "Musée d'archéologie méditerranéenne : Centre de la Vieille-Charité, 2, rue de la Charité | 04 91 14 58 58 | Entrée : 3 €. Étudiants : gratuit.（地中海地区考古博物馆）",
+                "Renseignements : www.mairie-marseille.fr（更多资讯：www.mairie-marseille.fr）"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Autour de Marseille — Visites en bateau",
+              "zh": "马赛周边 — 乘船游览",
+              "subitems": [
+                "Le château d'If et les îles du Frioul : la prison du comte de Monte-Cristo（伊夫堡和弗里沃群岛：囚禁基督山伯爵的监狱所在地）",
+                "Les calanques : par la mer, entre Marseille et Cassis（小海湾：海上游览，在马赛和卡西斯之间）"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Plan de Marseille (repères)",
+              "zh": "马赛地图地标",
+              "subitems": [
+                "Cathédrale de la Major, Fort Saint-Jean, Château, Basilique Saint-Victor, Vieux-Port, Hôtel de Ville, Musée d'histoire, Musée d'archéologie, Musée de la Marine, Musée Cantini",
+                "Rues & quais : Rue de l'Évêché, Avenue Vaudoyer, Montée des Accoules, Rue Caisserie, Grand'Rue, Rue Colbert, Rue de la République, Cours Belsunce, Boulevard Dugommier, Quai du Port, Quai de Rive Neuve, La Canebière, Rue Paradis, Rue Saint-Ferréol, Rue de Rome, Rue Sainte, Rue Breteuil, Boulevard de la Corderie, Cours Pierre Puget"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L12_p068_1.jpg",
+              "caption": "马赛夜景照片（守护圣母教堂与旧港）"
+            },
+            {
+              "src": "/assets/crops/L12_p068_2.jpg",
+              "caption": "齐达内照片与标语（La ville de Zidane !）"
+            },
+            {
+              "src": "/assets/crops/L12_p068_3.jpg",
+              "caption": "马赛市区地图（旧港与主要景点）"
+            },
+            {
+              "src": "/assets/crops/L12_p068_4.jpg",
+              "caption": "伊夫堡照片（马赛周边海上游览）"
+            },
+            {
+              "src": "/assets/crops/L12_p068_5.jpg",
+              "caption": "马赛小海湾风景照"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 69,
+      "pdf_page": 77,
+      "label": "P.69 · 注释 / 初识 / 词汇表",
+      "blocks": [
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "autour de Marseille  马赛周边",
+              "paragraphs": [
+                "介词短语autour de意为“在……四周，在……周围”。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "La Terre tourne autour du Soleil.",
+                  "zh": "地球绕着太阳转。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle met un foulard autour de son cou.",
+                  "zh": "她在脖子上围了一条围巾。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Office de tourisme  旅游咨询中心",
+              "paragraphs": [
+                "法国的各个城市都有自己的Office de tourisme（旅游咨询中心），以小写的i为标志，常常设在机场内或火车站附近。在法国旅游，可以充分利用它提供的各种资源，如免费的地图，包括餐馆介绍、展览和演出活动信息等在内的各种小册子。此外，它还可以帮助游客代订机票和预订宾馆。",
+                "注意：Office de tourisme不以盈利为目的，区别于Agence de voyages / Agence touristique（旅行社）。"
+              ],
+              "examples": []
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [
+            "049.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Marseille, c'est où ?  Dites où se trouve Marseille.",
+              "zh": "马赛在哪里？  说明马赛的地理位置。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Vrai ou faux ?  Lisez le document et dites si c'est vrai ou faux.",
+              "zh": "是真是假？  阅读材，判断下列说法是否准确。",
+              "subitems": [
+                "1 Marseille est à quatre cent trente kilomètres de Paris.",
+                "2 C'est une ville au bord de la mer.",
+                "3 Il n'y a pas de visite de l'Hôtel de ville.",
+                "4 L'entrée du musée Cantini est de 2,50 € pour un étudiant.",
+                "5 On va au château d'If en bateau.",
+                "6 Il y a des avions entre Paris et Marseille, mais pas de train."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Où vont-ils ?  Vous êtes devant le musée Cantini. Regardez le plan de Marseille (p.68) et écoutez. Dites où vont les deux personnes.",
+              "zh": "他们要去哪儿？  你在康蒂尼博物馆门口。观察马赛地图（见第68页），听录音，说出录音中两位问路者要去什么地方。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L12_p069_1.jpg",
+              "caption": "法国旅游咨询中心（Office de tourisme）标志"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 12 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L12_V01",
+              "word": "aéroport",
+              "speak": "aéroport",
+              "pos": "n.m.",
+              "zh": "飞机场",
+              "start": 2.01,
+              "end": 3.21
+            },
+            {
+              "id": "L12_V02",
+              "word": "aquarium",
+              "speak": "aquarium",
+              "pos": "n.m.",
+              "zh": "水族馆",
+              "start": 4.51,
+              "end": 5.19
+            },
+            {
+              "id": "L12_V03",
+              "word": "archéologie",
+              "speak": "archéologie",
+              "pos": "n.f.",
+              "zh": "考古学",
+              "start": 6.55,
+              "end": 7.69
+            },
+            {
+              "id": "L12_V04",
+              "word": "art",
+              "speak": "art",
+              "pos": "n.m.",
+              "zh": "艺术；美术",
+              "start": 9.15,
+              "end": 9.63
+            },
+            {
+              "id": "L12_V05",
+              "word": "avion",
+              "speak": "avion",
+              "pos": "n.m.",
+              "zh": "飞机",
+              "start": 11.07,
+              "end": 11.65
+            },
+            {
+              "id": "L12_V06",
+              "word": "autour de",
+              "speak": "autour de",
+              "pos": "loc.prép.",
+              "zh": "在……四周，在……周围",
+              "start": 13.07,
+              "end": 13.85
+            },
+            {
+              "id": "L12_V07",
+              "word": "bateau",
+              "speak": "bateau",
+              "pos": "n.m.",
+              "zh": "船",
+              "start": 14.85,
+              "end": 15.95
+            },
+            {
+              "id": "L12_V08",
+              "word": "billet",
+              "speak": "billet",
+              "pos": "n.m.",
+              "zh": "票",
+              "start": 17.19,
+              "end": 17.81
+            },
+            {
+              "id": "L12_V09",
+              "word": "bise",
+              "speak": "bise",
+              "pos": "n.f.",
+              "zh": "吻",
+              "start": 17.57,
+              "end": 19.87
+            },
+            {
+              "id": "L12_V10",
+              "word": "carte",
+              "speak": "carte",
+              "pos": "n.f.",
+              "zh": "卡片；明信片",
+              "start": 20.17,
+              "end": 21.83
+            },
+            {
+              "id": "L12_V11",
+              "word": "centre",
+              "speak": "centre",
+              "pos": "n.m.",
+              "zh": "中心；中部",
+              "start": 23.59,
+              "end": 24.09
+            },
+            {
+              "id": "L12_V12",
+              "word": "château",
+              "speak": "château",
+              "pos": "n.m.",
+              "zh": "城堡",
+              "start": 25.61,
+              "end": 26.33
+            },
+            {
+              "id": "L12_V13",
+              "word": "contemporain(e)",
+              "speak": "contemporain, contemporaine",
+              "pos": "adj.",
+              "zh": "当代的，同时代的",
+              "start": 27.59,
+              "end": 29.95
+            },
+            {
+              "id": "L12_V14",
+              "word": "destination",
+              "speak": "destination",
+              "pos": "n.f.",
+              "zh": "目的地",
+              "start": 31.25,
+              "end": 31.99
+            },
+            {
+              "id": "L12_V15",
+              "word": "gratuit(e)",
+              "speak": "gratuit, gratuite",
+              "pos": "adj.",
+              "zh": "免费的",
+              "start": 33.43,
+              "end": 35.45
+            },
+            {
+              "id": "L12_V16",
+              "word": "hôtel",
+              "speak": "hôtel",
+              "pos": "n.m.",
+              "zh": "宾馆，大饭店；(行政机关)办公大楼，官邸，大厦",
+              "start": 36.21,
+              "end": 37.75
+            },
+            {
+              "id": "L12_V17",
+              "word": "hôtel de ville",
+              "speak": "hôtel de ville",
+              "pos": "",
+              "zh": "市政府大楼",
+              "start": 38.03,
+              "end": 40.13
+            },
+            {
+              "id": "L12_V18",
+              "word": "intéressant(e)",
+              "speak": "intéressant, intéressante",
+              "pos": "adj.",
+              "zh": "有趣的，有意义的",
+              "start": 43.47,
+              "end": 45.87
+            },
+            {
+              "id": "L12_V19",
+              "word": "kilomètre",
+              "speak": "kilomètre",
+              "pos": "n.m.",
+              "zh": "千米",
+              "start": 46.73,
+              "end": 48.21
+            },
+            {
+              "id": "L12_V20",
+              "word": "Marseille",
+              "speak": "Marseille",
+              "pos": "",
+              "zh": "马赛（法国）",
+              "start": 49.59,
+              "end": 50.47
+            },
+            {
+              "id": "L12_V21",
+              "word": "méditerranéen(enne)",
+              "speak": "méditerranéen, méditerranéenne",
+              "pos": "adj.",
+              "zh": "地中海的",
+              "start": 52.87,
+              "end": 54.51
+            },
+            {
+              "id": "L12_V22",
+              "word": "office",
+              "speak": "office",
+              "pos": "n.m.",
+              "zh": "事务所，营业所",
+              "start": 56.07,
+              "end": 56.41
+            },
+            {
+              "id": "L12_V23",
+              "word": "palais",
+              "speak": "palais",
+              "pos": "n.m.",
+              "zh": "宫殿，王宫；高大华丽的建筑物",
+              "start": 57.43,
+              "end": 58.81
+            },
+            {
+              "id": "L12_V24",
+              "word": "port",
+              "speak": "port",
+              "pos": "n.m.",
+              "zh": "港口",
+              "start": 60.01,
+              "end": 60.63
+            },
+            {
+              "id": "L12_V25",
+              "word": "postal(e)",
+              "speak": "postal, postale",
+              "pos": "adj.",
+              "zh": "邮政的，邮务的",
+              "start": 63.37,
+              "end": 63.97
+            },
+            {
+              "id": "L12_V26",
+              "word": "carte postale",
+              "speak": "carte postale",
+              "pos": "",
+              "zh": "明信片",
+              "start": 65.51,
+              "end": 66.51
+            },
+            {
+              "id": "L12_V27",
+              "word": "prison",
+              "speak": "prison",
+              "pos": "n.f.",
+              "zh": "监狱",
+              "start": 67.81,
+              "end": 68.51
+            },
+            {
+              "id": "L12_V28",
+              "word": "quai",
+              "speak": "quai",
+              "pos": "n.m.",
+              "zh": "站台；堤岸",
+              "start": 69.75,
+              "end": 70.49
+            },
+            {
+              "id": "L12_V29",
+              "word": "quartier",
+              "speak": "quartier",
+              "pos": "n.m.",
+              "zh": "街区",
+              "start": 71.87,
+              "end": 72.63
+            },
+            {
+              "id": "L12_V30",
+              "word": "SNCF",
+              "speak": "SNCF",
+              "pos": "n.f.",
+              "zh": "法国国营铁路公司（=Société nationale des chemins de fer français）",
+              "start": 73.65,
+              "end": 75.09
+            },
+            {
+              "id": "L12_V31",
+              "word": "TGV",
+              "speak": "TGV",
+              "pos": "n.m.",
+              "zh": "高速火车（=Train à grande vitesse）",
+              "start": 79.09,
+              "end": 80.67
+            },
+            {
+              "id": "L12_V32",
+              "word": "tourisme",
+              "speak": "tourisme",
+              "pos": "n.m.",
+              "zh": "旅游业",
+              "start": 83.75,
+              "end": 85.19
+            },
+            {
+              "id": "L12_V33",
+              "word": "train",
+              "speak": "train",
+              "pos": "n.m.",
+              "zh": "火车",
+              "start": 86.63,
+              "end": 87.27
+            },
+            {
+              "id": "L12_V34",
+              "word": "vieux (vieille)",
+              "speak": "vieux, vieille",
+              "pos": "adj.",
+              "zh": "年老的；古老的，旧的",
+              "start": 88.65,
+              "end": 89.47
+            },
+            {
+              "id": "L12_V35",
+              "word": "vitesse",
+              "speak": "vitesse",
+              "pos": "n.f.",
+              "zh": "速度",
+              "start": 91.65,
+              "end": 92.63
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 70,
+      "pdf_page": 78,
+      "label": "P.70 · 交际 / 文化一瞥",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Carte postale  Lisez la carte postale d'Audrey. À votre tour, écrivez une carte postale de Marseille à un(e) ami(e).",
+              "zh": "明信片  阅读奥德蕾寄来的明信片。你正在马赛旅游，给你的朋友写一张明信片。",
+              "subitems": [
+                "[摘要] Audrey从法国北部的里尔（Lille）给朋友Pauline写信，介绍自己与西班牙朋友Idoia合租市中心的两居室（50平方米），平时去电影院、酒吧和免费对学生开放的现代艺术博物馆，周末将乘火车前往巴黎。"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L12_p070_1.jpg",
+              "caption": "奥德蕾寄来的手写明信片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL",
+          "title_zh": "文化一瞥 · 法国的交通",
+          "audio_files": [],
+          "paragraphs": [
+            "[摘要] 介绍法国发达的公路与铁路运输网络（以巴黎为中心辐射全国及欧洲，SNCF运营及TGV高速列车纪录）、乘客年龄优惠（26岁以下及60岁以上）与分时段票价制度（白色时段与蓝色时段，附图La semaine-type展示周一至周日各时段分布），以及巴黎的戴高乐机场（CDG）、奥利机场（ORY）和六大火车站（北站、东站、圣拉扎尔站、蒙帕纳斯站、奥斯特里茨站、里昂站）。"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L12_p070_2.jpg",
+              "caption": "法国铁路一周典型票价时段示意图（La semaine-type）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 71,
+      "pdf_page": 79,
+      "label": "P.71 · 文化一瞥（续）/ 课文译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL (suite)",
+          "title_zh": "文化一瞥 · 法国的交通（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "[摘要] 介绍巴黎地铁（le métro，1900年开通，由RATP运营，覆盖1-2圈共16条线路，含1-14号线及3bis、7bis线）与大区快速铁路（RER，A至E共5条线路，超出2圈），以及巴黎1-6圈的各类车票（单张票、十张本票un carnet、周票、月票Carte orange、年票、Paris Visite观光票及Mobilis一日至五日票）。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "Traduction & Vidéo",
+          "title_zh": "课文译文与视频",
+          "audio_files": [],
+          "paragraphs": [
+            "第68页中文译文对应板块：怎么去马赛（乘飞机、乘火车、自驾、乘船）、值得一游（城区游、博物馆）、马赛周边（乘船游览）。",
+            "VIDÉO Reportage > L'île de la Réunion 留尼汪岛",
+            "DVD-Rom ▶ AUDIO pistes 30 et 31"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "012.mp3",
+      "label": "012 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "049.mp3",
+      "label": "049 · 初识",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 12 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "aéroport": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 2.01,
+      "end": 3.21,
+      "source": "vocab"
+    },
+    "aquarium": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 4.51,
+      "end": 5.19,
+      "source": "vocab"
+    },
+    "archéologie": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 6.55,
+      "end": 7.69,
+      "source": "vocab"
+    },
+    "art": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 9.15,
+      "end": 9.63,
+      "source": "vocab"
+    },
+    "avion": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 11.07,
+      "end": 11.65,
+      "source": "vocab"
+    },
+    "autour de": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 13.07,
+      "end": 13.85,
+      "source": "vocab"
+    },
+    "bateau": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 14.85,
+      "end": 15.95,
+      "source": "vocab"
+    },
+    "billet": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 17.19,
+      "end": 17.81,
+      "source": "vocab"
+    },
+    "bise": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 17.57,
+      "end": 19.87,
+      "source": "vocab"
+    },
+    "carte": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 20.17,
+      "end": 21.83,
+      "source": "vocab"
+    },
+    "centre": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 23.59,
+      "end": 24.09,
+      "source": "vocab"
+    },
+    "château": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 25.61,
+      "end": 26.33,
+      "source": "vocab"
+    },
+    "contemporain": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 27.59,
+      "end": 29.95,
+      "source": "vocab"
+    },
+    "contemporaine": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 27.59,
+      "end": 29.95,
+      "source": "vocab"
+    },
+    "destination": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 31.25,
+      "end": 31.99,
+      "source": "vocab"
+    },
+    "gratuit": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 33.43,
+      "end": 35.45,
+      "source": "vocab"
+    },
+    "gratuite": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 33.43,
+      "end": 35.45,
+      "source": "vocab"
+    },
+    "hôtel": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 36.21,
+      "end": 37.75,
+      "source": "vocab"
+    },
+    "hôtel de ville": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 38.03,
+      "end": 40.13,
+      "source": "vocab"
+    },
+    "intéressant": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 43.47,
+      "end": 45.87,
+      "source": "vocab"
+    },
+    "intéressante": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 43.47,
+      "end": 45.87,
+      "source": "vocab"
+    },
+    "kilomètre": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 46.73,
+      "end": 48.21,
+      "source": "vocab"
+    },
+    "marseille": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 49.59,
+      "end": 50.47,
+      "source": "vocab"
+    },
+    "méditerranéenne": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 52.87,
+      "end": 54.51,
+      "source": "vocab"
+    },
+    "méditerranéen": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 52.87,
+      "end": 54.51,
+      "source": "vocab"
+    },
+    "méditerranéenenne": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 52.87,
+      "end": 54.51,
+      "source": "vocab"
+    },
+    "office": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 56.07,
+      "end": 56.41,
+      "source": "vocab"
+    },
+    "palais": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 57.43,
+      "end": 58.81,
+      "source": "vocab"
+    },
+    "port": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 60.01,
+      "end": 60.63,
+      "source": "vocab"
+    },
+    "postal": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 63.37,
+      "end": 63.97,
+      "source": "vocab"
+    },
+    "postale": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 63.37,
+      "end": 63.97,
+      "source": "vocab"
+    },
+    "carte postale": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 65.51,
+      "end": 66.51,
+      "source": "vocab"
+    },
+    "prison": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 67.81,
+      "end": 68.51,
+      "source": "vocab"
+    },
+    "quai": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 69.75,
+      "end": 70.49,
+      "source": "vocab"
+    },
+    "quartier": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 71.87,
+      "end": 72.63,
+      "source": "vocab"
+    },
+    "sncf": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 73.65,
+      "end": 75.09,
+      "source": "vocab"
+    },
+    "tgv": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 79.09,
+      "end": 80.67,
+      "source": "vocab"
+    },
+    "tourisme": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 83.75,
+      "end": 85.19,
+      "source": "vocab"
+    },
+    "train": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 86.63,
+      "end": 87.27,
+      "source": "vocab"
+    },
+    "vieux": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 88.65,
+      "end": 89.47,
+      "source": "vocab"
+    },
+    "vieille": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 88.65,
+      "end": 89.47,
+      "source": "vocab"
+    },
+    "vitesse": {
+      "track": "Lecon 12 Vocabulaire.mp3",
+      "start": 91.65,
+      "end": 92.63,
+      "source": "vocab"
+    }
+  }
+}

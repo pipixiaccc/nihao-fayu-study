@@ -1,0 +1,187 @@
+{
+  "id": "SF4",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 4 · Au rythme du temps",
+  "unit_zh": "跟随时间的节奏",
+  "code": "Savoir-faire",
+  "title_fr": "Savoir-faire 4",
+  "title_zh": "学以致用",
+  "book_pages": [
+    92,
+    92
+  ],
+  "page_images": [
+    {
+      "book_page": 92,
+      "pdf_page": 100,
+      "label": "P.92"
+    }
+  ],
+  "audio_refs": [
+    "063"
+  ],
+  "pages": [
+    {
+      "book_page": 92,
+      "pdf_page": 100,
+      "label": "P.92 · Savoir-faire 学以致用",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "1. Quel film choisir ?",
+          "title_zh": "看哪部电影呢？",
+          "audio_files": [
+            "063.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "a",
+              "fr": "Vous êtes étudiant(e) dans une école de langues. Avec des amis, vous voulez aller au cinéma mercredi soir. Écoutez le message du cinéma CGR et indiquez : les horaires des films, les salles, le prix des billets.",
+              "zh": "你是一所语言学校的学生。周三晚上你要和朋友们去看电影。听CGR电影院的语音播报并记录电影场次、放映厅、票价等信息。",
+              "subitems": [
+                "Julia",
+                "L'Heure d'été",
+                "John Rambo",
+                "La Maison jaune",
+                "Paris",
+                "Taken"
+              ]
+            },
+            {
+              "num": "b",
+              "fr": "Avec vos amis, vous allez au cinéma à huit heures et demie. Quel film allez-vous voir ? Dans quelle salle passe ce film ? Quel prix payez-vous ?",
+              "zh": "你和朋友们决定在去看八点半的那场电影。你们会看哪部电影呢？这部电影在几号厅放映？票价是多少？",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF4_p092_1.jpg",
+              "caption": "电影清单便签（Julia 与多部电影片名）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "2. À l'hôtel",
+          "title_zh": "在旅馆里",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous êtes en vacances dans une ville inconnue. / 你来到一个陌生的城市度假。",
+            "À la réception de votre hôtel, vous posez des questions sur... / 在宾馆前台，你询问："
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "– les heures du petit déjeuner ;",
+              "zh": "早餐时间；",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "– les heures des repas, au restaurant de l'hôtel ;",
+              "zh": "宾馆餐厅的午餐和晚餐时间；",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "– les heures d'ouverture des magasins en ville ;",
+              "zh": "市内商店的营业时间；",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "– les horaires des films, au cinéma ;",
+              "zh": "电影院的影讯信息；",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "– les heures des bus.",
+              "zh": "公交运营时间。",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "Jouez la scène à deux. 两人一组表演该场景。"
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "3. Invitation",
+          "title_zh": "邀请",
+          "audio_files": [],
+          "paragraphs": [
+            "Répondez à l'invitation de Paul. Vous refusez son invitation. 回复保罗的邀请信：你拒绝了他的邀请。"
+          ],
+          "items": [
+            {
+              "num": "Note",
+              "fr": "Qu'est-ce que tu fais dimanche après-midi ? Il y a un match de tennis à Roland-Garros et j'ai deux billets. Est-ce que tu es libre ? Rendez-vous chez moi à midi pour le déjeuner. Ça te va ? — Paul",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF4_p092_2.jpg",
+              "caption": "Paul 的手写邀请便条卡片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "4. Demande d'informations",
+          "title_zh": "询问信息",
+          "audio_files": [],
+          "paragraphs": [
+            "Un(e) ami(e) cherche un club de sport à Toulouse. Vous avez les informations ci-dessous. Écrivez-lui un e-mail pour lui donner des informations sur ce club. 一位朋友在找图卢兹的健身俱乐部。下面是你找到的信息，给他写一封邮件提供这家健身俱乐部的信息。"
+          ],
+          "items": [
+            {
+              "num": "Activités",
+              "fr": "monclubdesport.com — Activités : gymnastique, natation, jacuzzi, vélo, danse, tennis",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "Horaires",
+              "fr": "Horaires : toute l'année, 7 jours sur 7 ; du lundi au vendredi de 7 h à 21 h ; les samedis et dimanches de 7 h à 18 h",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "Contact",
+              "fr": "Contact : 10, rue de Genève – 31400 Toulouse / 05 61 52 50 52",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF4_p092_3.jpg",
+              "caption": "健身俱乐部网站页面截图（monclubdesport.com）"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "063.mp3",
+      "label": "063 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

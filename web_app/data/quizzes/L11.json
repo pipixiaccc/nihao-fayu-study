@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L11",
+  "lesson_code": "Leçon 11",
+  "title_fr": "Bon voyage !",
+  "title_zh": "旅途愉快！",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与地图 · Dialogue 行程安排、酒店设施与马提尼克岛游览（Dialogue & Découvrez）",
+      "prompt": "À propos du voyage organisé en Martinique, de sa situation géographique, de l'hôtel La Marina et des visites prévues, quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "La conversation a lieu à la réception d'un hôtel ; la Martinique est au nord de la Guadeloupe, et l'hôtel dispose d'un bar, d'un restaurant et d'une piscine.",
+        "La conversation a lieu dans une agence de voyages ; la Martinique est une île des Antilles située au sud de la Guadeloupe ; l'hôtel possède deux bars, deux restaurants, des boutiques et une piscine ; on fait le tour de l'île en hélicoptère, on va en bus à Sainte-Luce (au sud) ainsi qu'à la montagne Pelée et Saint-Pierre (au nord), et on visite le musée Gauguin près de l'hôtel.",
+        "La conversation a lieu à l'aéroport ; on fait le tour de l'île en bateau, puis on va en bus à Saint-Pierre au sud et à Sainte-Luce au nord ; le musée Gauguin est à l'est de l'île.",
+        "Les chambres ont seulement une salle de bains, la télévision et le téléphone, sans air conditionné ; les touristes restent sur la plage toute la semaine sans visiter l'île."
+      ],
+      "answer": 1,
+      "explanation": "逐句核对 P.64–65《Dialogue》与《Découvrez》：1）对话情景（Découvrez 2.1a）：两名说话者正在旅行社（dans une agence de voyages [dɑ̃zyn aʒɑ̃s də vwajaʒ]）商定马提尼克岛一周行程；2）岛屿位置（Découvrez 1）：La Martinique [la maʁtinik], c'est une île [yn il] des Antilles [dezɑ̃tij], au sud de la Guadeloupe [la ɡwadlup]；3）酒店（La Marina）与客房配置：客房配浴室（salle de bains [sal də bɛ̃]）、电话（téléphone）、电视（télévision）和空调（l'air conditionné），酒店内有两间酒吧（deux bars）、两家餐厅（deux restaurants）、几家店铺（des boutiques）和一个游泳池（une piscine [yn pisin]）；4）游览方式与南北方位：乘直升机（en hélicoptère [ɑ̃nelikɔptɛʁ]）环岛游览，乘大巴去法兰西堡和南边的圣吕斯（Sainte-Luce [sɛ̃t lys] au sud [syd]），去北边的培雷山（la montagne Pelée [la mɔ̃taɲ pəle]）和圣皮埃尔（Saint-Pierre [sɛ̃ pjɛʁ] au nord [nɔʁ]），并参观就在酒店旁（à côté de votre hôtel）的高更博物馆（le musée Gauguin [lə myze ɡoɡɛ̃]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · bon(ne) 祝愿表达、au bord de 缩合与 bien sûr 应答（Notes 1–3）",
+      "prompt": "Choisissez la série d'expressions de vœux, de lieu (« au bord de ») et de réponse polie toutes correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Bon voyage ! / Bon fête ! / Bonne week-end ! / Il y a une jolie maison au bord de le bois.",
+        "Bonne voyage ! / Bonne fête ! / Bon anniversaire ! / « Bien sûr » s'emploie pour refuser poliment une invitation.",
+        "Bon voyage ! / Bonne fête ! / Bon week-end ! / Bon anniversaire ! / Elle habite au bord de la mer. / Il y a une jolie maison au bord du bois. / – Tu vas à la bibliothèque avec moi ? – (Oui !) Bien sûr.",
+        "Bon voyage ! / Bonne anniversaire ! / Elle habite au bord du mer. / Il y a une jolie maison au bord de bois."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.64 注释 1–3：1）Note 1：形容词 bon [bɔ̃] / bonne [bɔn] 置于名词前可表示祝愿，必须与后面名词保持阴阳性一致：voyage [vwajaʒ]、week-end [wikɛnd]、anniversaire [anivɛʁsɛʁ] 均为阳性名词，故用 Bon voyage !、Bon week-end !、Bon anniversaire !（须联诵读作 [bɔnanivɛʁsɛʁ]）；fête [fɛt] 为阴性名词，须用 Bonne fête !（不可作 *Bon fête !）；2）Note 2：au bord de [o bɔʁ də]（在……边上）遇定冠词 le 必须缩合为 au bord du（au bord du bois），遇阴性定冠词 la 保持 au bord de la（au bord de la mer [mɛʁ]）；3）Note 3：bien sûr [bjɛ̃ syʁ]（当然了）在口语中可用于愉快地接受对方的邀请（– Tu vas à la bibliothèque avec moi ? – (Oui !) Bien sûr.）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 · 中性指示代词 ce 与 C'est / Ce sont 的搭配及口语替代（Grammaire 1）",
+      "prompt": "Quelle affirmation sur l'emploi du pronom « ce » et de « C'est / Ce sont » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« C'est » peut être suivi d'un lieu (« C'est à l'ouest de l'île. »), d'un nom avec déterminant (« C'est un hôtel au bord de la plage. ») ou d'un adjectif au masculin singulier (« C'est parfait ! ») ; au pluriel on emploie « Ce sont » (« Ce sont mes amis. »), mais à l'oral « c'est » remplace souvent « ce sont » (« C'est mon ami Jean et son frère Jacques. »).",
+        "« C'est » ne peut jamais être suivi d'un complément de lieu, et à l'oral il est strictement interdit de remplacer « ce sont » par « c'est » devant plusieurs personnes.",
+        "Quand « C'est » est suivi d'un adjectif pour qualifier une ville ou un hôtel, l'adjectif peut s'accorder au féminin (« *C'est parfaite ! »).",
+        "Pour situer un lieu, on peut utiliser « Ce sont » devant un complément de lieu (« *Ce sont à l'ouest de l'île. »)."
+      ],
+      "answer": 0,
+      "explanation": "逐条核对 P.65 语法 1《C'est》：1）ce 为中性指示代词（pronom démonstratif neutre），意为“这”，可指人或物，主要有三种搭配：① C'est + 地点状语（– Où se trouve l'hôtel ? – C'est à l'ouest de l'île.）；② C'est / Ce sont + 限定词 + 名词（单数 C'est un hôtel au bord de la plage.；复数规范用 Ce sont les livres de Paul. / Ce sont mes amis.）；③ C'est + 形容词（因 ce 为中性，形容词固定使用阳性单数形式，如 C'est parfait ! [sɛ paʁfɛ]、C'est très sympa ! [sɛ tʁɛ sɛ̃pa]，绝不写作 *C'est parfaite !）；2）口语习惯（请注意）：在口语中，c'est 经常代替 ce sont，如 C'est mon ami Jean et son frère Jacques.。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "语法 · 泛指人称代词 on 的指代意义与第三人称单数变位规则（Grammaire 2 & Découvrez 2.2）",
+      "prompt": "Quelle affirmation sur le sens et la conjugaison du pronom indéfini « on » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « On est au bord de la mer ? Et on visite l'île aussi ? », « on » remplace « vous » ; comme il peut désigner plusieurs personnes, on peut écrire « *On visitons l'île. ».",
+        "« on » signifie uniquement « les gens » et ne peut jamais remplacer « nous » à l'oral pour proposer une activité.",
+        "Quand « on » signifie « les gens », le verbe se conjugue à la 3e personne du pluriel (« *À la Martinique, on parlent français. »).",
+        "« on » peut remplacer « nous » à l'oral (notamment pour faire une proposition : « On fait des crêpes, ce soir ? », « On visite Paris cet après-midi ? ») ou désigner les gens en général (« À la Martinique, on parle français. ») ; dans tous les cas, le verbe se conjugue à la 3e personne du singulier."
+      ],
+      "answer": 3,
+      "explanation": "核心铁律（P.65–66 语法 2 & Découvrez 2.2）：1）语法规则：泛指人称代词 on [ɔ̃] 无论指代的是单数还是复数，其后的谓语动词**永远使用单数第三人称变位形式**（绝不可使用 nous 的 -ons 词尾或 ils 的 -ent 词尾）；2）本课两大高频用法：① on = nous（我们），多用于口语中提议某项活动或表达共同行动，如课文中的 On est au bord de la mer ? Et on visite l'île aussi ?（意为 Nous sommes... et nous visitons...）以及 On fait des crêpes, ce soir ? / On visite Paris cet après-midi ?；② on = les gens（人们，大家），如 À la Martinique, on parle français.。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "knowledge_point": "语法 · 泛指人称代词 on 配合动词 visiter 的现在时变位（Grammaire 2）",
+      "prompt": "Conjuguez « visiter » au présent de l'indicatif : On ___ Paris cet après-midi ?",
+      "prompt_zh": "",
+      "placeholder": "例如：parle",
+      "acceptable_answers": [
+        "visite"
+      ],
+      "answer": "visite",
+      "explanation": "本句源自 P.65 语法 2 例句“On visite Paris cet après-midi ?”（咱们下午参观巴黎吧？）。尽管 on 在此处相当于 nous（咱们，我们），但语法上 on 后的动词必须严格使用**单数第三人称**变位形式：第一组动词 visiter [vizite] 去掉 -er 加 -e，写作 visite [vizit]（不可受 nous 影响误写成 *visitons）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 · 方位介词 à（界点）与 dans（区域内部）及缩合规则（Grammaire 3）",
+      "prompt": "Choisissez la série de phrases où les prépositions devant les points cardinaux (« nord », « sud », « ouest », « est ») sont toutes correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Orléans se trouve dans sud de Paris. / L'hôtel est au ouest de l'île. / Ils voyagent au nord de la Chine.",
+        "Orléans se trouve au sud de Paris. / L'hôtel La Marina est à l'ouest de l'île. / Saint-Pierre se trouve au nord de la Martinique. / Ils voyagent dans le sud de la Chine.",
+        "Orléans se trouve à le sud de Paris. / L'hôtel est à ouest de l'île. / Ils voyagent dans sud de la Chine.",
+        "Orléans se trouve au sud de Paris. / L'hôtel est à l'est de l'île. / Ils voyagent dans l'est de Chine."
+      ],
+      "answer": 1,
+      "explanation": "P.66 语法 3 方位介词核心对比：1）四个方位词 le nord [lə nɔʁ]、le sud [lə syd]、l'ouest [lwɛst]、l'est [lɛst] 均为阳性名词（单独词形分别为 nord [nɔʁ]、sud [syd]、ouest [wɛst]、est [ɛst]），其中 ouest 与 est 以元音开头，须使用省音定冠词 l'；2）介词 **à** 表示所处的方位“界点”（如某地以南/以北，或岛上/城内具体方位点），与定冠词搭配为：**au sud de**（在……以南/南边）、**au nord de**（在……以北/北边）、**à l'ouest de**（在……以西/西边）、**à l'est de**（在……以东/东边），如 Orléans [ɔʁleɑ̃] se trouve au sud de Paris.、L'hôtel est à l'ouest de l'île.（不可写作 *à le sud 或 *au ouest）；3）介词 **dans** 表示在某个**较大地理区域内**的某一部分，须保留完整定冠词：**dans le nord / sud de**、**dans l'ouest / est de**，如 Ils voyagent dans le sud de la Chine [la ʃin].（不能漏写 le 或国家前的 la）。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "语法 · 地理区域方位表达 dans le sud de（Grammaire 3）",
+      "prompt": "Complétez avec la préposition de lieu (à l'intérieur d'un pays, 1 mot) : Ils voyagent ___ le sud de la Chine.",
+      "prompt_zh": "",
+      "placeholder": "例如：à",
+      "acceptable_answers": [
+        "dans"
+      ],
+      "answer": "dans",
+      "explanation": "本句源自 P.66 语法 3 例句“Ils voyagent dans le sud de la Chine.”（他们在中国南方旅行）。表示“在某个较大地理区域（如国家、大区）内部的南部/北部/东部/西部地区”时，固定使用介词 **dans** + 定冠词 + 方位名词（dans le sud de / dans le nord de / dans l'est de / dans l'ouest de）；而介词 à 表示外部或地图界点时必须与 le 缩合为 au（如 au sud de），绝不能出现在 *à le sud 的结构中。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "变位 · 动词 partir 的直陈式现在时全变位与读音（Lecon 11 Conjugaison.mp3）",
+      "prompt": "Choisissez la série de phrases où le verbe « partir » est correctement conjugué au présent de l'indicatif.",
+      "prompt_zh": "",
+      "options": [
+        "Je part de Paris. / Tu pars en bus. / Nous parons ce week-end. / Elles partent de Fort-de-France.",
+        "Je pars de Paris. / Il pars de l'hôtel. / Vous partez maintenant. / Ils parent en bus.",
+        "Je pars de Paris. / Tu pars en bus. / Il part de l'hôtel. / Nous partons ce week-end. / Vous partez maintenant. / Elles partent de Fort-de-France.",
+        "Je parts de Paris. / Elle part de l'hôtel. / Nous partons ce week-end. / Vous partez maintenant."
+      ],
+      "answer": 2,
+      "explanation": "动词 partir [paʁtiʁ]（出发，离开）直陈式现在时全变位（对应 Lecon 11 Conjugaison.mp3）：je pars [paʁ]、tu pars [paʁ]、il/elle part [paʁ]、nous partons [paʁtɔ̃]、vous partez [paʁte]、ils/elles partent [paʁt]。两大必考规律：1）**单数词干去 t**：je pars、tu pars、il/elle part 均去掉词干字母 t，前两人称词尾为 -s，第三人称单数为 -t（读音均为 [paʁ]，词末 s / t 不发音，绝不能误写作 *je parts 或 *il pars）；2）**复数词干留 t**：nous partons、vous partez、ils/elles partent 恢复词干字母 t，尤其第三人称复数 ils/elles partent 中词尾 -ent 不发音，但必须读出清晰的 [t] 音（[paʁt]），借此在听力中区分单数 il part [paʁ] 与复数 ils partent [paʁt]。搭配提醒：partir 表起点用 partir de（如 partir de Paris / de l'hôtel），表交通方式用 partir en（如 partir en bus）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "变位 · 动词 partir 第三人称复数现在时变位（Conjugaison）",
+      "prompt": "Conjuguez « partir » au présent de l'indicatif : Le premier jour, Paul et Sophie ___ de Paris pour aller à Fort-de-France.",
+      "prompt_zh": "",
+      "placeholder": "例如：part",
+      "acceptable_answers": [
+        "partent"
+      ],
+      "answer": "partent",
+      "explanation": "主语 Paul et Sophie 相当于第三人称复数 ils，动词 partir [paʁtiʁ] 变为复数人称时词干恢复字母 t（part-），加第三人称复数词尾 -ent，写作 partent [paʁt]（不可漏掉 t 误作 *parent，也不可误用单数形式 *part）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "学会说与练习 · 地图定位、提出建议与生活情景配对（Savoir dire & Entraînez-vous 3）",
+      "prompt": "Choisissez la série d'échanges pour localiser un lieu et donner un conseil tous grammaticalement corrects et cohérents.",
+      "prompt_zh": "",
+      "options": [
+        "– Où est la montagne Pelée ? – C'est au nord de l'île. / – Il n'y a pas l'air conditionné dans ma chambre ! – Téléphone à la réception. / – Allez au musée Gauguin, c'est très sympa ! Et puis, visitez Fort-de-France.",
+        "– Où est la montagne Pelée ? – C'est dans nord de l'île. / – Il n'y a pas l'air conditionné dans ma chambre ! – Prends un taxi. / – Et puis, visitez à Fort-de-France.",
+        "– Où est la montagne Pelée ? – Ce sont au nord de l'île. / – Je cherche un hôtel à Bordeaux. – Vas à l'hôtel Concorde, c'est bien. / – Allez au musée Gauguin !",
+        "– Où est la montagne Pelée ? – C'est à nord de l'île. / – Mais c'est loin, c'est au nord de la ville ! – Téléphone à la réception. / – Et puis, visite à Fort-de-France."
+      ],
+      "answer": 0,
+      "explanation": "逐条核对 P.66《Savoir dire》与《Entraînez-vous 3》：1）地图定位：– Où est la montagne Pelée ? – C'est au nord de l'île.（不用 *Ce sont，也不得漏掉 à + le 缩合而误作 *à nord 或 *dans nord）；2）提出建议与及物动词 visiter：Allez au musée Gauguin, c'est très sympa ! / Et puis, visitez Fort-de-France.（注意 visiter [vizite] 为直接及物动词 v.t.，直接接参观的地点名词，**不加介词 à**，不可写作 *visitez à Fort-de-France）；3）练习 3 场景配对：房间没有空调 → Téléphone à la réception. [telefɔn a la ʁesɛpsjɔ̃]；目的地在城北很远 → Prends un taxi.；在波尔多找酒店 → Va à l'hôtel Concorde, c'est bien.（tu 命令式为 Va，不带 s，不可写作 *Vas）；周末去巴黎 → Allez à Montmartre, c'est très sympa.。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "练习 · 方位、场所与交通方式介词综合辨析（Entraînez-vous 4 · Où et comment ?）",
+      "prompt": "Choisissez la série de phrases où toutes les prépositions de lieu et de transport sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "1 Nice est au sud de la France, au bord de la Méditerranée. / 2 On visite la ville à pied ou en bus ? / 3 La visite continue sur la Seine, en bateau. / 4 On est dans un hôtel en face de la mer. / 5 Ils vont à Marseille ce week-end.",
+        "1 Nice est en la France, au bord de la Méditerranée. / 2 On visite la ville en pied ou à bus ? / 3 La visite continue dans la Seine, en bateau.",
+        "1 Nice est au sud de la France, sur la Méditerranée. / 3 La visite continue sur la Seine, à bateau. / 4 On est sur un hôtel au bord de la mer. / 5 Ils vont en Marseille ce week-end.",
+        "2 On visite la ville à pied ou en bus ? / 3 La visite continue à la Seine, sur bateau. / 4 On est à un hôtel en face de la mer. / 5 Ils vont au Marseille ce week-end."
+      ],
+      "answer": 0,
+      "explanation": "逐句核对 P.66 练习 4 核心介词辨析：1）**sur（河面/水面表面）vs dans（建筑物内部）**：游船行驶在塞纳河水面上用 sur la Seine [syʁ la sɛn]（不用 *dans la Seine 或 *à la Seine）；身处酒店内部用 dans un hôtel [dɑ̃zœ̃notɛl]（不用 *sur un hôtel）；2）**à（城市名与步行）vs en（乘载式交通工具）**：城市名前固定用 à（à Marseille [a maʁsɛj]，绝不用 *en Marseille 或 *au Marseille）；步行固定用 à pied [a pje]（不用 *en pied），而乘坐在内部空间中的公交车和轮船固定用 en（en bus [ɑ̃ bys]、en bateau [ɑ̃ bato]，不用 *à bus / *à bateau / *sur bateau）；3）**海滨方位短语**：au bord de la Méditerranée [o bɔʁ də la mediteʁane]（在地中海边）、en face de la mer [ɑ̃ fas də la mɛʁ]（正对着大海，此空用 au bord de la mer 亦通）；按本课练习 4 备用词库第 1 句填 au sud de la France（补充提示：若脱离词库单论“在法国南部区域内部”，按本课语法 3 规范表达通常用 dans le sud de la France）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇与语音 · 本课核心名词词性、P.66 图示词汇与特殊拼读规则（Vocabulaire & Communiquez 5 图示）",
+      "prompt": "Quelle affirmation sur le genre, les abréviations familières et la prononciation du vocabulaire du voyage et de l'hôtel est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« île », « carte » et « salle de sport » sont masculins ; « ville » se prononce [vij] et le « t » final de « sport » se prononce.",
+        "« week-end », « voyage » et « hélicoptère » sont féminins ; le point cardinal « est » se prononce [ɛ] et le « h » de « hélicoptère » est aspiré.",
+        "« air » et « circuit » sont féminins ; à l'oral, « resto » est féminin et « télé » est masculin ; le « t » final de « circuit » se prononce.",
+        "« voyage », « week-end », « conseil », « circuit » et « hélicoptère » (h muet -> « l'hélicoptère ») sont masculins ; « île », « carte », « ville », « plage », « piscine » et « salle de sport » sont féminins ; « ville » se prononce [vil], le « t » final de « sport » et « circuit » est muet, mais les consonnes finales de « est » ([ɛst]) et « sud » ([syd]) se prononcent."
+      ],
+      "answer": 3,
+      "explanation": "本课《词汇表》与 P.66 酒店设施图示高频考点汇总：1）易错词性：voyage [vwajaʒ]（旅行）、week-end [wikɛnd]（周末）、conseil [kɔ̃sɛj]（建议）、circuit [siʁkɥi]（旅游线路）、hélicoptère [elikɔptɛʁ]（直升机，词首为哑音 h，定冠词省音作 l'hélicoptère [lelikɔptɛʁ]，介词 en 后联诵作 en‿hélicoptère [ɑ̃nelikɔptɛʁ]）、air [ɛʁ]（空气）、bar [baʁ]（酒吧）、bord [bɔʁ]（边）、restaurant [ʁɛstɔʁɑ̃]（饭店，俗语缩略 le resto [lə ʁɛsto]）均为**阳性名词（n.m.）**；île [il]（岛，注意长音符 î）、carte [kaʁt]（地图）、ville [vil]（城市）、plage [plaʒ]（沙滩）、piscine [pisin]（游泳池）、terrasse [tɛʁas]（露台）、réception [ʁesɛpsjɔ̃]（接待处）、télévision [televizjɔ̃]（电视，俗语缩略 la télé [la tele]）、salle de bains [sal də bɛ̃]（浴室）、salle de sport [sal də spɔʁ]（健身房）均为**阴性名词（n.f.）**；2）易错拼读：ville 固定读作 [vil]（-ill- 在此不发 [j]）；sport [spɔʁ] 与 circuit [siʁkɥi] 词末 t 不发音；nord [nɔʁ]、bord [bɔʁ] 词末 d 不发音；而方位词 est [ɛst]（区别于动词 est [ɛ]）、ouest [wɛst] 与 sud [syd] 词末辅音均须清晰发音。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 必须联诵与禁止联诵辨听（048.mp3 · Prononcez）",
+      "prompt": "Écoutez la phrase. Quelle proposition correspond exactement à la phrase entendue et à ses liaisons ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "048.mp3",
+        "start": 20.65,
+        "end": 22.35
+      },
+      "transcript": "Vous allez à l'hôtel ?",
+      "options": [
+        "« Vous allez à l'hôtel ? » - Liaison interdite entre « vous » et « allez », liaison obligatoire en [z] entre « allez » et « à ».",
+        "« Vous allez à l'hôtel ? » - Liaison obligatoire en [z] entre « vous » et « allez », liaison interdite entre « allez » et « à ».",
+        "« Vous êtes à l'hôtel ? » - Liaison obligatoire en [z] entre « vous » et « êtes », et aussi entre « êtes » et « à ».",
+        "« Vous avez une chambre ? » - Liaison obligatoire en [z] entre « vous » et « avez », liaison interdite entre « avez » et « une »."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 P.67 语音练习第 3 句：“Vous allez à l'hôtel ?” [vuzale a lotɛl]（您要去酒店吗？）。仔细辨听：1）主语代词 vous 与动词 allez 之间发出了清晰的联诵音 [z]（Vous‿allez [vuzale]）；2）动词 allez 词尾 -z 在介词 à 前**禁止联诵**（allez // à l'hôtel）；3）掌握本课《Prononcez》全部 5 句的通用规律——主语代词 nous / vous 与元音开头动词之间**必须联诵**，而变位动词或命令式动词与后面的介词 à 或名词短语之间**禁止联诵**：Nous‿allons // à la plage. / Vous‿êtes // à pied. / Vous‿allez // à l'hôtel ? / Vous‿avez // une chambre ? / Visitez // à pied. [vizite a pje]。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 行程首日交通安排与海滨酒店位置（046.mp3 · Dialogue）",
+      "prompt": "Écoutez le dialogue. Quelle information est correcte concernant le premier jour du voyage et l'hôtel La Marina ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "046.mp3",
+        "start": 10.45,
+        "end": 28.4
+      },
+      "transcript": "– Bien, alors, le premier jour, vous partez de Paris et vous arrivez à l'aéroport de Fort-de-France. Là, vous prenez un bus jusqu'à votre hôtel, La Marina, à l'ouest de l'île. – On est au bord de la mer ? – Oui, c'est un hôtel à côté de la plage. Votre chambre a une terrasse en face de la mer.",
+      "options": [
+        "Départ de Paris pour Fort-de-France, puis taxi jusqu'à l'hôtel La Marina à l'est de l'île ; l'hôtel n'est pas au bord de la mer.",
+        "Départ de Fort-de-France pour Paris, puis bus jusqu'à l'hôtel ; la chambre n'a pas de terrasse.",
+        "Départ de Paris pour Fort-de-France, puis bus jusqu'à l'hôtel La Marina à l'ouest de l'île, près de la plage, avec une chambre ayant une terrasse face à la mer.",
+        "Départ de Paris pour Fort-de-France, puis trajet à pied jusqu'à l'hôtel à l'ouest de l'île ; la terrasse donne sur le centre-ville."
+      ],
+      "answer": 2,
+      "explanation": "录音逐句解码：1）第一天出发与抵达：“le premier jour, vous partez de Paris et vous arrivez à l'aéroport de Fort-de-France.”（从巴黎出发，到达法兰西堡机场 [laeʁɔpɔʁ də fɔʁ də fʁɑ̃s]）；2）机场到酒店交通与方位：“Là, vous prenez un bus jusqu'à votre hôtel, La Marina, à l'ouest de l'île.”（乘巴士前往位于岛西边 à l'ouest de l'île [a lwɛst də lil] 的 La Marina 酒店）；3）海边位置与房间特点：“– On est au bord de la mer ? – Oui, c'est un hôtel à côté de la plage. Votre chambre a une terrasse en face de la mer.”（酒店就在海边沙滩旁 à côté de la plage，房间带有一面正对大海的露台 une terrasse [yn tɛʁas] en face de la mer）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 酒店设施对比与旅行社推荐建议（047.mp3 · Communiquez 5）",
+      "prompt": "Écoutez la conversation à l'agence de voyages. Que dit-on sur les deux hôtels et lequel est recommandé ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "047.mp3",
+        "start": 23.35,
+        "end": 48.2
+      },
+      "transcript": "– Mais à l'Hôtel Continental, vous avez une piscine. – Ah, une piscine ? Et les chambres, elles sont comment ? – Dans les deux hôtels, vous avez des chambres avec salle de bains, l'air conditionné et le téléphone. Et puis à l'Hôtel Pacifique, il y a aussi une terrasse et la télévision. – Eh bien alors, Delphine, le Pacifique ou le Continental ? – Prenez le Pacifique. Il est au bord de la mer et c'est un hôtel très sympa.",
+      "options": [
+        "Seul l'Hôtel Continental a l'air conditionné et le téléphone ; la conseillère recommande le Continental grâce à sa piscine.",
+        "Les deux hôtels ont salle de bains, air conditionné et téléphone ; le Continental a une piscine, le Pacifique a en plus une terrasse et la télévision, et la conseillère recommande le Pacifique car il est au bord de la mer et très sympa.",
+        "Les deux hôtels ont une piscine et une terrasse, mais le Pacifique n'a pas de télévision ; la conseillère recommande le Continental.",
+        "Le Pacifique a une piscine et la télévision, tandis que le Continental n'a pas d'air conditionné ; la conseillère dit que les deux se valent."
+      ],
+      "answer": 1,
+      "explanation": "录音逐句解码：1）大陆酒店特色：“Mais à l'Hôtel Continental, vous avez une piscine.”（大陆酒店配有游泳池 une piscine [yn pisin]）；2）两家酒店共有设施：“Dans les deux hôtels, vous avez des chambres avec salle de bains, l'air conditionné et le téléphone.”（两家酒店均配浴室、空调 l'air conditionné [lɛʁ kɔ̃disjɔne] 和电话）；3）太平洋酒店独有设施：“Et puis à l'Hôtel Pacifique, il y a aussi une terrasse et la télévision.”（太平洋酒店还有露台 une terrasse 和电视 la télévision）；4）最终建议（对应 P.66 问题 2）：旅行社人员用命令式给出建议：“Prenez le Pacifique. Il est au bord de la mer et c'est un hôtel très sympa.”（选太平洋酒店吧，它在海边，而且是一家非常不错的酒店）。"
+    }
+  ]
+}

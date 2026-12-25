@@ -1,0 +1,50 @@
+[
+  {
+    "lesson_id": "L36",
+    "book_page": 183,
+    "pdf_page": 191,
+    "anchor": "Aperçu culturel",
+    "caption": "法国行政区划与大区徽章地图",
+    "box": {"ymin": 215, "xmin": 570, "ymax": 522, "xmax": 935}
+  },
+  {
+    "lesson_id": "L36",
+    "book_page": 183,
+    "pdf_page": 191,
+    "anchor": "Reportage > Les petits boulots",
+    "caption": "视频报导：打零工（3张场景照片）",
+    "box": {"ymin": 818, "xmin": 532, "ymax": 902, "xmax": 952}
+  },
+  {
+    "lesson_id": "SF9",
+    "book_page": 184,
+    "pdf_page": 192,
+    "anchor": "2. Rendez-vous",
+    "caption": "日程安排手写便签（A与B）",
+    "box": {"ymin": 645, "xmin": 528, "ymax": 880, "xmax": 925}
+  },
+  {
+    "lesson_id": "EV3",
+    "book_page": 185,
+    "pdf_page": 193,
+    "anchor": "OBJECTIF 2",
+    "caption": "Utopia俱乐部活动手册插图",
+    "box": {"ymin": 802, "xmin": 378, "ymax": 974, "xmax": 812}
+  },
+  {
+    "lesson_id": "EV3",
+    "book_page": 186,
+    "pdf_page": 194,
+    "anchor": "COMPRÉHENSION DES ÉCRITS",
+    "caption": "Vanessa的18岁生日邀请手写卡片",
+    "box": {"ymin": 208, "xmin": 52, "ymax": 446, "xmax": 756}
+  },
+  {
+    "lesson_id": "EV3",
+    "book_page": 186,
+    "pdf_page": 194,
+    "anchor": "COMPRÉHENSION DES ÉCRITS",
+    "caption": "看图选择插图（a 礼物、b 生日蛋糕、c 果汁）",
+    "box": {"ymin": 665, "xmin": 72, "ymax": 840, "xmax": 666}
+  }
+]

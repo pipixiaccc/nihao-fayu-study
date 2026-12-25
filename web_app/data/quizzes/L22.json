@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L22",
+  "lesson_code": "Leçon 22",
+  "title_fr": "Petites annonces",
+  "title_zh": "启事",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.116 招聘启事《HÔTEL DU MUSÉE · NICE》与《Découvrez 1–2》求职评估",
+      "prompt": "À propos de l'offre d'emploi de l'Hôtel du Musée à Nice et de la candidate à l'entretien, quelle affirmation est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "L'hôtel cherche un(e) réceptionniste de 25 à 35 ans parlant anglais, français et italien ; la candidate a travaillé à Berlin, mais son principal point faible est qu'elle ne peut pas travailler le week-end.",
+        "L'hôtel cherche un(e) réceptionniste de 25 à 35 ans, souriant(e) et dynamique, aimant le contact avec des clients français et étrangers, parlant anglais, espagnol et italien, disponible parfois le week-end ; les points forts de la candidate sont son expérience d'un an à la réception d'un hôtel à Berlin, sa maîtrise de l'allemand et de l'anglais et sa disponibilité le week-end, tandis que ses points faibles sont son âge (elle va avoir 22 ans dans un mois) et le fait qu'elle ne parle pas encore espagnol ni italien.",
+        "L'hôtel cherche deux serveurs de 22 à 35 ans parlant allemand et anglais ; la candidate n'a jamais travaillé dans un hôtel et refuse de travailler le week-end.",
+        "L'hôtel se trouve à Cannes et demande d'aimer le tennis et la natation ; la candidate parle couramment anglais, espagnol et italien mais n'a aucune expérience."
+      ],
+      "answer": 1,
+      "explanation": "逐项核对 P.116 招聘启事与 P.117/119《Découvrez 1–2》：1）P.116 法语原文要求应聘者年龄在 25–35 岁（entre 25 et 35 ans）、`souriant(e) [suʁjɑ̃ / suʁjɑ̃t]` 且 `dynamique [dinamik]`，会讲**英语、西班牙语和意大利语**（`anglais, espagnol et italien`——请特别注意教材 P.119 印本中文译文将 `espagnol` 误印作“法语”，一切以 P.116 法语原文及 Note 2 正确译文为准！），有时周末工作（`parfois le week-end`），诚聘 `réceptionniste [ʁesɛpsjɔnist]`；2）面试中共有 2 人对话（应聘女士与酒店招聘方），女士的**优势（points forts）**：在柏林酒店前台工作过一年（`j'ai travaillé un an à la réception d'un hôtel, à Berlin`）、会讲德语和英语、周末可以上班（`pas de problème`）；**不足（points faibles）**：过一个月才满 22 岁（未到 25 岁最低年龄），目前还不会讲西班牙语（`je vais apprendre l'espagnol`）且未提及意大利语。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · P.116 Notes 1–3（启事缩略语、savoir + 不定式、英国人漫步大道）",
+      "prompt": "Quelle série d'explications sur les abréviations des petites annonces, « savoir + infinitif » et la promenade des Anglais est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans les petites annonces, H = homme, F = femme, JF = jeune femme, cél = célibataire, yx = yeux, ss = sans, rech = recherche, env. = environ, dyn. = dynamique ; « savoir + infinitif » exprime un savoir-faire (« Il sait nager. ») ; à Nice, la promenade des Anglais a été financée en 1830 par des résidents anglais et longe la baie des Anges.",
+        "Dans les petites annonces, « cél » signifie « célèbre », « ss » signifie « ses », « yx » signifie « ans » et « rech » signifie « riche » ; on écrit « savoir de + infinitif » (« Il sait de nager. »).",
+        "« JF » signifie « jeune fils », « env. » signifie « enfants » et « dyn. » signifie « dîner » ; la promenade des Anglais à Nice a été construite en 1930 et était interdite aux touristes anglais.",
+        "« Savoir + infinitif » sert uniquement à exprimer l'obligation (comme « il faut ») ; dans les annonces, H et F signifient « heure » et « février »."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.116 Notes 1–3：1）**Note 1 启事高频缩略语**：`un H = un homme`、`une F = une femme`、`JF = jeune femme`、`30 a = 30 ans`、`cél = célibataire`、`yx bleus = yeux bleus`、`ss enfants = sans enfants`、`rech = recherche`、`env. = environ`、`dyn. = dynamique`；2）**Note 2**：`savoir + 动词不定式`（直接接原形，不加介词）表示“有做某事的能力，会做某事”（`Vous savez parler anglais, espagnol et italien.` / `Il sait nager.` [il sɛ naʒe]）；3）**Note 3**：`promenade des Anglais` [pʁɔmnad dez‿ɑ̃ɡlɛ] 位于法国尼斯，1830 年由英国侨民募款修建，通往天使湾（Baie des Anges），现长约 5 公里。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 1 与变位 · P.117 动词 vouloir 与 savoir 的直陈式现在时全变位",
+      "prompt": "Dans quelle série toutes les formes des verbes « vouloir » et « savoir » au présent sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Je veus parler avec Madame Davoust. / Tu sait nager ? / Nous voulons travailler ici. / Vous saivez parler anglais ?",
+        "Il veux acheter une voiture. / Elle sais parler espagnol. / Vous voulez de réserver une place ? / Ils voulent venir samedi.",
+        "Je veux travailler à Nice. / Tu sais nager ? / Elle veut réserver une chambre. / Nous voulons apprendre l'italien. / Vous savez parler allemand ? / Ils veulent partir demain. / Elles savent répondre au téléphone.",
+        "Je veut un thé, s'il vous plaît. / Tu veux de travailler le week-end ? / Nous savons à parler italien. / Ils sait déjà parler anglais."
+      ],
+      "answer": 2,
+      "explanation": "牢记 P.117 第三组不规则动词 `vouloir` [vulwaʁ] 与 `savoir` [savwaʁ] 现在时全变位：1）**vouloir**：`je veux [vø], tu veux [vø], il/elle veut [vø]`（单数一二人称词尾是 `-x`，第三人称是 `-t`），`nous voulons [vulɔ̃], vous voulez [vule]`（词干 `voul-`），`ils/elles veulent [vœl]`（词干元音变为 `veul-`，切勿误作 `*voulent`）；2）**savoir**：`je sais [sɛ], tu sais [sɛ], il/elle sait [sɛ]`（词尾 `-s/-s/-t`），`nous savons [savɔ̃], vous savez [save], ils/elles savent [sav]`（切勿误作 `*saivez`）；3）两词均直接接动词不定式原形，中间绝不加 `de` 或 `à`。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法 1 与变位 · P.117 动词 vouloir 第三人称复数现在时拼写（ils/elles veulent）",
+      "prompt": "Mes parents ___ acheter un appartement à Nice. (vouloir, présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：voulons",
+      "acceptable_answers": [
+        "veulent"
+      ],
+      "answer": "veulent",
+      "explanation": "主语 `Mes parents`（我的父母）为第三人称复数（`ils`），动词 `vouloir` 的词干须由一、二人称复数的 `voul-` 变为 `veul-`，加词尾 `-ent` 写作 `veulent` [vœl]（词尾 `-ent` 不发音，切勿按 `nous voulons / vous voulez` 类推误写作 `*voulent`）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 2 与练习 3 · P.117–118 无人称动词 il faut 的结构、冠词搭配与否定禁令",
+      "prompt": "Dans quelle série toutes les phrases avec la tournure impersonnelle « il faut » (et son sens à la forme négative) sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Vous faut finir ce travail avant midi. / Il faut de prendre un taxi. / Combien de kilos de farine faut-il ? / « Il ne faut pas fumer dans cette salle. » signifie qu'il n'est pas nécessaire de fumer.",
+        "Il faut de la farine et des œufs, c'est ça ? / Il faut un ingénieur ici pour ce travail. / Combien de kilos de farine faut-il ? / Il faut finir ce travail avant midi. / Il faut réserver des places. / « Il ne faut pas fumer dans cette salle. » exprime une interdiction.",
+        "Ils faut réserver deux chambres d'hôtel. / Il faut à finir ce travail avant midi. / Est-ce qu'il faut de prendre un taxi ? / Il faut pas de fumer ici.",
+        "Il faut la farine et des œufs. / Combien des kilos de farine faut-il ? / Il faut finis ce travail avant midi. / Vous ne faut pas fumer dans cette salle."
+      ],
+      "answer": 1,
+      "explanation": "全面掌握 P.117–118 无人称句型 `il faut` [il fo]（动词原形 `falloir`）四大铁律：1）**无人称限制**：只有单数第三人称 `il faut`，`il` 为无实际意义的形式主语，绝不随对话对象或后面名词复数变作 `*vous faut` 或 `*ils faut`；2）**接名词（词组）**：保持正常冠词或数量结构，如 `Il faut de la farine [faʁin] et des œufs [dez‿ø].`、`Combien de kilos de farine faut-il [fot‿il] ?`、`Il faut un ingénieur...`；3）**接动词不定式**：直接接原形（不加 `de` 或 `à`），如 `Il faut finir ce travail avant midi.`、`Il faut réserver des places.`、`Est-ce qu'il faut prendre un taxi ?`；4）**否定句高能陷阱**：`Il ne faut pas + 不定式` 意为“**禁止 / 不应该做某事**”（`Il ne faut pas fumer dans cette salle.`），绝不是“不需要/不必”！"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法 2 · P.117 无人称动词 falloir 倒装疑问句（faut-il）",
+      "prompt": "Pour faire des crêpes, combien de kilos de farine ___-il ? (falloir, présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：est",
+      "acceptable_answers": [
+        "faut"
+      ],
+      "answer": "faut",
+      "explanation": "无人称动词 `falloir` 的直陈式现在时唯一形式为 `faut` [fo]。在书面语倒装疑问句中，将 `faut` 置于形式主语 `il` 前并用连字符连接，写作 `faut-il`（必须联诵读作 `[fot‿il]`），切勿误写作 `*fait` 或 `*faux`；同时注意 `combien de` 后直接接零冠词复数名词 `kilos`。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 3 与练习 4 · P.118 最近将来时（Le futur proche）构成与代词定位规则",
+      "prompt": "Dans quelle série toutes les phrases au futur proche (y compris la place des pronoms) sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Il va a 22 ans dans un mois. / Elle va habiter y. / Je vais téléphoner lui demain. / Ils vont se promènent ce soir.",
+        "Je vais achète une nouvelle voiture. / Elle y va habiter. / Je lui vais téléphoner demain. / Elle va s'est levée.",
+        "Il va avoir 22 ans dans un mois. / Elle va y habiter. / Je vais lui téléphoner demain. / Elle va se lever bientôt. / Ils vont se promener ce soir. / Je ne vais pas travailler dimanche.",
+        "Il vais avoir 22 ans. / Je vais d'acheter une nouvelle voiture. / Vous allez vous promenez ce soir. / Je vais ne pas travailler dimanche."
+      ],
+      "answer": 2,
+      "explanation": "牢记 P.118 最近将来时三大铁律：1）**基本结构**：`aller` 的直陈式现在时（`je vais, tu vas, il/elle/on va, nous allons, vous allez, ils/elles vont`）+ **动词不定式**（不加 `de`，后面也不可接第二重变位动词），如 `Il va avoir 22 ans.`、`Je vais acheter une nouvelle voiture.`；否定时 `ne ... pas` 夹在变位动词 `aller` 两侧（`Je ne vais pas travailler dimanche.`）；2）**Tip 核心考点——代词位置**：逻辑上与不定式直接相关的间接宾语人称代词（COI：`lui / leur / me / te / nous / vous`）、副代词 `y` 以及代动词自反代词（`se` 等），必须放在**动词不定式的前面**（绝不可放在 `aller` 前或不定式后）：`Elle va y habiter.` [ɛl va i abite]、`Je vais lui téléphoner demain.` [ʒə vɛ lɥi telefɔne dəmɛ̃]、`Elle va se lever bientôt.`、`Ils vont se promener ce soir.`。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法 3 Tip 与练习 4 · 最近将来时中副代词 y 的定位（elle va y aller）",
+      "prompt": "– Mathilde est allée à la poste ? – Non, mais elle va ___ aller cet après-midi. (pronom remplaçant « à la poste »)",
+      "prompt_zh": "",
+      "placeholder": "例如：lui",
+      "acceptable_answers": [
+        "y"
+      ],
+      "answer": "y",
+      "explanation": "本句为 P.118 练习 4 原型例句：副代词 `y` [i] 代替前面出现过的地点状语 `à la poste`。根据本课语法 3 Tip 规则，在最近将来时（`va + aller`）中，与不定式 `aller` 逻辑直接相关的 `y` 必须置于**动词不定式之前**，写作 `elle va y aller` `[ɛl va i ale]`（不可省略 `y`，也不可把 `y` 放到 `va` 前面）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "学会说与练习 2 · P.118《Savoir dire》四大交际功能与核心动词辨析",
+      "prompt": "Quelle association entre les quatre fonctions communicatives (possibilité, savoir-faire, volonté, obligation) et les phrases est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Possibilité : Oui, je peux travailler le week-end. / – Ils peuvent venir samedi ? – Non, ce n'est pas possible. ; Savoir-faire : Je sais parler anglais et allemand. ; Volonté : Elle veut travailler. ; Obligation : Il faut travailler le week-end.",
+        "Possibilité : Il faut travailler le week-end. ; Savoir-faire : Elle veut travailler. ; Volonté : Je sais parler anglais et allemand. ; Obligation : Oui, je peux travailler le week-end.",
+        "Possibilité : – Ils savent venir samedi ? – Non, ce n'est pas possible. ; Savoir-faire : Qu'est-ce que tu sais boire ? – Je sais un thé. ; Volonté : Il veut travailler le week-end. (= obligation) ; Obligation : Il faut de travailler le week-end.",
+        "Possibilité : Tu veux mettre cette lettre à la poste ? ; Savoir-faire : Je peux parler anglais et allemand. ; Volonté : Vous savez aller au cinéma ce soir ? ; Obligation : Il fauts travailler parfois."
+      ],
+      "answer": 0,
+      "explanation": "精准区分 P.118《Savoir dire》四大功能与动词语义：1）**可能性（possibilité）→ `pouvoir`**（主观/客观条件允许与否：`Oui, je peux travailler le week-end.` / `Non, ce n'est pas possible.`）；2）**能力才干（savoir-faire）→ `savoir`**（后天学得的知识或技能，如语言、游泳：`Je sais parler anglais et allemand.`）；3）**意愿（volonté）→ `vouloir`**（想要、邀请：`Elle veut travailler.` / `Vous voulez aller au cinéma ?`）；4）**必须性（obligation）→ `il faut`**（规定/必要性：`Il faut travailler le week-end.`）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "交际 6 · P.119 招聘启事《LA BONNE ASSIETTE》与面试交际核心要点",
+      "prompt": "À propos de l'annonce du restaurant « La Bonne Assiette », quelle information est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le restaurant se trouve à Nice et cherche un réceptionniste d'hôtel de moins de 23 ans, sans expérience, parlant italien.",
+        "Le restaurant se trouve à Bordeaux et cherche une serveuse (« serveur » désigne une femme et « serveuse » un homme) ; pour répondre, on écrit « Contactez à M. André ».",
+        "Le restaurant se trouve à Bordeaux (7, place de la Victoire) et cherche un serveur ou une serveuse d'au moins 23 ans, avec deux années d'expérience dans la restauration et un niveau d'anglais indispensable ; on contacte directement M. André (« Contactez M. André », sans préposition).",
+        "Le restaurant se trouve à Paris et demande deux ans d'expérience à la réception d'un hôtel ; « Anglais indispensable » signifie que l'anglais est facultatif."
+      ],
+      "answer": 2,
+      "explanation": "核对 P.119《LA BONNE ASSIETTE》招聘启事关键信息与高频词：1）地点与岗位：波尔多（`33000 Bordeaux [bɔʁdo]`），诚聘男服务员 `serveur` [sɛʁvœʁ] 或女服务员 `serveuse` [sɛʁvøz]；2）任职门槛：`minimum [minimɔm] 23 ans`（最低/至少 23 岁）、`deux années d'expérience [ɛkspeʁjɑ̃s] dans la restauration [ʁɛstoʁasjɔ̃]`（两年餐饮业经验）、`Anglais indispensable [ɛ̃dispɑ̃sabl]`（英语不可或缺）；3）联系方式：`contacter` [kɔ̃takte] 为**直接及物动词（v.t.）**，后面直接接联系对象（`Contactez M. André`），绝不加介词 `à`。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · P.117《词汇表》阴阳性、词义与易错拼读规则",
+      "prompt": "Quelle série d'informations sur le genre, l'orthographe et la prononciation du vocabulaire est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Problème » et « entretien » sont féminins (« une problème / une entretien ») ; le nom de langue « italien » est féminin et prend une majuscule (« l'Italienne »).",
+        "Le « t » final de « mot » se prononce ([mɔt]) ; le « s » final de « parfois » se prononce ([paʁfwas]) ; « déjà » s'écrit sans accents (« deja ») ; le « u » de « langue » se prononce ([lɑ̃ɡy]).",
+        "Dans « entretien », « -tien » se prononce [sjɛ̃] ; dans « réserver », le « s » se prononce [s] ; au masculin, le « t » final de « souriant » se prononce ([suʁjɑ̃t]).",
+        "Noms masculins : entretien [ɑ̃tʁətjɛ̃] (« -tien » = [tjɛ̃]), mot [mo] (« t » muet), problème [pʁɔblɛm], italien [italjɛ̃] (les noms de langues sont masculins et sans majuscule) ; noms féminins : école [ekɔl], expérience [ɛkspeʁjɑ̃s] (« ex- » = [ɛks]), langue [lɑ̃ɡ] (« gu » = [ɡ], « u » muet), lettre [lɛtʁ], promenade [pʁɔmnad], qualité [kalite] ; nom masculin/féminin : réceptionniste [ʁesɛpsjɔnist] ; adjectifs invariables en genre : dynamique [dinamik], indispensable [ɛ̃dispɑ̃sabl] ; privé(e) [pʁive], souriant(e) [suʁjɑ̃ / suʁjɑ̃t], étranger(ère) [etʁɑ̃ʒe / etʁɑ̃ʒɛʁ] ; réserver [ʁezɛʁve] (« s » = [z]), déjà [deʒa] (avec « é » et « à »)."
+      ],
+      "answer": 3,
+      "explanation": "系统盘点本课 P.117《词汇表》五大词汇与拼读陷阱：1）**易错阴阳性与特定词义**：`problème` 虽以 `-e` 结尾却是**阳性**（`un problème / pas de problème`）；`entretien`、`mot`、`italien`（语言名均阳性小写）亦为阳性；`école [ekɔl]`（本课词汇表特指“小学”，可与 `078.mp3` 中的大学 `fac` 相对比）、`expérience`、`langue`、`lettre`、`promenade`、`qualité` 为阴性；`réceptionniste` 为男女同形名词，`dynamique`、`indispensable` 为阴阳性同形形容词；2）**特殊辅音读音**：`entretien` [ɑ̃tʁətjɛ̃] 中 `-tien` 读 **`[tjɛ̃]`**；`réceptionniste` [ʁesɛpsjɔnist] 中 `-tionn-` 读 **`[sjɔn]`**（`-tion-` 在双写 `n` 前去鼻化读 `[sjɔ]`，且不可漏掉 `[n]`）；`langue` [lɑ̃ɡ] 中 `gu` 读 **`[ɡ]`**（`u` 不发音）；`réserver` [ʁezɛʁve] 元音间单 `s` 读浊音 **`[z]`**；3）**哑音词尾与阴阳变化**：`mot` [mo] 末 `t` 不发音、`parfois` [paʁfwa] 末 `s` 不发音；`privé(e)` [pʁive]（私人的）阴性加 `-e` 读音不变，而 `souriant` [suʁjɑ̃] → `souriante` [suʁjɑ̃t]（阴性发 `[t]`）、`étranger` [etʁɑ̃ʒe] → `étrangère` [etʁɑ̃ʒɛʁ]（阴性改为 `è` 并发出 `[ʁ]`）；4）**重音必写**：`déjà` [deʒa] 的 `é` 和 `à` 缺一不可。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语法与变位 · P.117 Tip 礼貌请求（Je veux ..., s'il vous plaît. vs Je voudrais ...）与配套变位动词 dire（vous dites）",
+      "prompt": "Dans quelle série toutes les demandes polies (« vouloir ») et les formes du verbe « dire » au présent ou à l'impératif sont-elles correctes ?",
+      "prompt_zh": "",
+      "options": [
+        "Je veus un thé, s'il vous plaît. / Je voudrais à savoir votre âge. / Vous disez toujours ça. / Ils dient oui.",
+        "Je veut un thé, s'il vous plaît. / Disez-moi, est-ce que vous faites du sport ? / Tu disons oui ? / Ils disont la même chose.",
+        "Je voudrais de un thé. / Dite-moi, est-ce que vous faites du sport ? / Elle dis toujours la même chose. / Nous dites oui.",
+        "Je veux un thé, s'il vous plaît. / Je voudrais un thé. / Je voudrais savoir votre âge. / Dites-moi, est-ce que vous faites du sport ? / Qu'est-ce qu'ils disent ? – Ils disent oui."
+      ],
+      "answer": 3,
+      "explanation": "把握两大高频考点：1）**礼貌点单/请求双轨表达（P.117 Tip）**：使用直陈式 `Je veux un thé, s'il vous plaît.` 借助 `s'il vous plaît` 表礼貌，或直接用 `vouloir` 的条件式现在时 `Je voudrais un thé.` / `Je voudrais savoir...` [ʒə vudʁɛ savwaʁ] 体现婉转客气（注意 `voudrais` 后直接接名词或动词原形，不加 `de` 或 `à`）；2）**不规则动词 `dire` [diʁ] 现在时全变位（`Lecon 22 Conjugaison.mp3`）**：`je dis [di], tu dis [di], il/elle dit [di], nous disons [dizɔ̃], vous dites [dit], ils/elles disent [diz]`。务必死记第二人称复数及命令式为 **`vous dites / dites-moi`**（绝非 `*disez` 或少 `-s` 的 `*dite`；与已学的 `vous êtes`、`vous faites` 并称法语三大 `-tes` 特殊变位）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.119《Prononcez》半元音 [ɥ] 与 [w] 辨音（079.mp3 · 第 5 句）",
+      "prompt": "Écoutez l'audio. Quelle semi-voyelle entendez-vous dans le dernier mot et quelle remarque sur la phrase est exacte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "079.mp3",
+        "start": 31.6,
+        "end": 33.75
+      },
+      "transcript": "Ils arrivent aujourd'hui.",
+      "options": [
+        "La semi-voyelle [ɥ] dans « aujourd'hui » ([oʒuʁdɥi]), avec la liaison obligatoire [z] dans « ils‿arrivent » ([ilz‿aʁiv]).",
+        "La semi-voyelle [w] dans « aujourd'hui » (*[oʒuʁdwi]), car toutes les combinaisons avec « u » se prononcent [w].",
+        "La semi-voyelle [ɥ] dans « aujourd'hui », sans liaison entre « ils » et « arrivent » (*[il aʁiv]).",
+        "La semi-voyelle [w], car « aujourd'hui » se prononce avec le même son que « oui » ([wi]) et « Louis » ([lwi])."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.119《Prononcez》第 5 句 `Ils arrivent aujourd'hui.` [ilz‿aʁiv oʒuʁdɥi]（注意 `ils‿arrivent` 必须联诵读出 `[z]`）。掌握半元音 **`[ɥ]`** 与 **`[w]`** 的核心拼读规律：1）**`u + 元音`（常见 `ui / uy`）→ 前圆唇半元音 `[ɥ]`**：如本课第 1 句 `cuisine` [kɥizin]、第 3 句 `bruyant` [bʁɥijɑ̃]、第 5 句 `aujourd'hui` [oʒuʁdɥi]（以及代词 `lui` [lɥi]）；2）**`ou + 元音` 或 `oi` → 后圆唇半元音 `[w]`**：如第 2 句 `oui` [wi]、第 4 句 `Louis` [lwi]（以及本课动词 `vouloir` [vulwaʁ]、`savoir` [savwaʁ]）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.117 动词 savoir 第三人称单复数听辨（il sait vs ils savent）（Lecon 22 Conjugaison.mp3）",
+      "prompt": "Écoutez l'audio. Quelle forme du verbe « savoir » au présent entendez-vous ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 22 Conjugaison.mp3",
+        "start": 29.3,
+        "end": 30.85
+      },
+      "transcript": "ils savent",
+      "options": [
+        "3e personne du singulier (il sait) : le verbe se termine par [ɛ] et le « t » final est muet ([il sɛ]).",
+        "3e personne du pluriel (ils savent) : « il » et « ils » se prononcent pareil devant « s », mais on entend la voyelle [a] et le [v] final ([il sav]).",
+        "2e personne du pluriel (vous savez) : le verbe se termine par [e] ([vu save]).",
+        "3e personne du pluriel (elles savent) : on entend une liaison [z] entre « elles » et « savent » (*[ɛlz sav])."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 `ils savent` [il sav]（他们知道/会）。这是 TCF 听力单复数辨音的核心规律：在辅音开头的变位动词前，单数 `il` 与复数 `ils` 读音完全一致（均读 `[il]`，绝无 `[z]` 联诵），因此只能紧盯动词词尾读音：单数 `il sait` 结束于元音 **`[ɛ]`**（`[il sɛ]`，词末 `t` 不发音），而复数 `ils savent` 则转为 **`[a]`** 并清晰发出词尾辅音 **`[v]`**（`[il sav]`，词尾 `-ent` 不发音）。同类规律也适用于本课 `vouloir`（`il veut` `[il vø]` vs `ils veulent` `[il vœl]`）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.118《Communiquez 5 · Cours particulier》完整电话咨询细节解码（078.mp3）",
+      "prompt": "Écoutez la conversation téléphonique. Quelle information sur la demande de cours particuliers est exacte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "078.mp3",
+        "start": 8.85,
+        "end": 44.9
+      },
+      "transcript": "– Allô ! bonjour. Je téléphone pour l'annonce. – Vous êtes étudiant ? – Oui, je suis étudiant à la fac de langues, à Bordeaux. – Ah ! très bien. – Et je voudrais savoir, les cours, c'est pour un enfant de quel âge ? – Douze ans. C'est ma fille. Elle a fait un an d'anglais à l'école, mais elle ne peut pas dire un mot. – Et vous voulez combien d'heures de cours par semaine ? – Je ne sais pas, deux ou trois heures. Vous pouvez donner les cours le soir, après 18 heures ? – Alors, le mardi et le jeudi, ce n'est pas possible, mais les autres jours, pas de problème.",
+      "options": [
+        "L'étudiant est en faculté de français à Bordeaux ; le fils de la dame a 12 ans et ne dit pas un mot d'anglais ; elle veut 4 ou 5 heures par semaine, et l'étudiant n'est libre que le mardi et le jeudi soir.",
+        "L'étudiant est en faculté de langues à Nice ; la fille de la dame a 12 ans, parle bien anglais mais ne sait pas écrire ; la mère veut 2 ou 3 heures par semaine avant 16 heures.",
+        "L'homme est serveur dans un restaurant à Bordeaux ; la dame cherche 2 heures de cours d'anglais pour elle-même après 18 heures, et il est libre tous les jours.",
+        "L'homme est étudiant en fac de langues à Bordeaux ; la fille de la dame a 12 ans et ne peut pas dire un mot d'anglais après un an à l'école ; la mère veut 2 ou 3 heures par semaine le soir après 18 heures, et l'étudiant est libre sauf le mardi et le jeudi."
+      ],
+      "answer": 3,
+      "explanation": "录音逐句解码（对应 P.118 Communiquez 5 三道设问）：1）来电者身份：`je suis étudiant à la fac de langues [fak də lɑ̃ɡ], à Bordeaux [bɔʁdo]`（波尔多大学语言系学生）；2）孩子年龄与问题：`Douze ans [duz‿ɑ̃]. C'est ma fille. Elle a fait un an d'anglais à l'école, mais elle ne peut pas dire un mot [mo].`（12 岁女儿，在学校学了一年英语，却一个词都说不出来）；3）课时与时段需求：`deux ou trois heures [tʁwaz‿œʁ]`（每周 2 到 3 小时，注意 `trois‿heures` 必联诵 `[z]`）、`le soir, après 18 heures [dizɥit‿œʁ]`（晚上 18 点以后）；4）可授课时间：`le mardi et le jeudi, ce n'est pas possible, mais les autres jours, pas de problème.`（周二和周四晚上不行，其他日子没问题）。"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L30",
+  "lesson_code": "Leçon 30",
+  "title_fr": "Fait divers",
+  "title_zh": "社会杂闻",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.154–155《Fait divers》广播报道事实与背景细节及《Découvrez 1–2》时态分工",
+      "prompt": "D'après le reportage radio sur l'accident de l'autoroute A9, quelle synthèse des faits et de l'emploi des temps est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Michel Rebourd annonce un accident entre cinq camions et une voiture avec 15 blessés ; Aline Besson traversait un tunnel en voiture par temps sec ; on utilise l'imparfait pour les faits et le passé composé pour les circonstances.",
+        "À midi sur Sud Radio, Michel Rebourd annonce un accident sur l'A9 près de Nîmes entre un camion et cinq voitures (onze blessés) ; Jérôme Duchamp interroge Aline Besson qui traversait un pont à vélo au-dessus de l'autoroute : elle a vu un camion se coucher, puis trois voitures qui roulaient trop vite sur une route glissante (il venait de pleuvoir) ont heurté le camion, et elle était terrifiée ; on emploie le passé composé pour les faits et l'imparfait pour les circonstances.",
+        "Michel Rebourd interroge Jérôme Duchamp près de Paris ; le camion s'est arrêté volontairement, une seule voiture l'a touché sans faire de blessés, et Aline Besson marchait sur le pont.",
+        "L'accident a eu lieu la veille au soir ; Aline Besson conduisait le camion ; on utilise uniquement le passé composé pour les faits comme pour les circonstances."
+      ],
+      "answer": 1,
+      "explanation": "全面核对 P.154 对话与 P.155《Découvrez 1–2》核心要点：1）**播报背景与事实（`passé composé`）**：正午 12 点（`il est midi`）南方电台（`Sud Radio`）主播 `Michel Rebourd` 播报尼姆（`Nîmes [nim]`）附近 A9 高速公路（`sur l'autoroute A9, à côté de Nîmes`）发生严重事故：1 辆卡车（`un camion`）与 5 辆汽车（`cinq voitures`）相撞，造成 **11 人受伤（`onze blessés`）**；卡车侧翻在公路上（`s'est couché sur la route`），后方车辆试图停下（`ont voulu s'arrêter`），但接连三辆车撞上了卡车（`a heurté le camion`）；2）**背景与原因（`imparfait`）**：后车没停住是因为车速太快（`elles roulaient trop vite`）、刚下过雨（`il venait de pleuvoir`）且路面湿滑（`la route était glissante`）；`Aline Besson` 目睹经过是因为她当时正骑车穿过高速公路上方的一座桥（`elle traversait, à vélo, un pont au-dessus de l'autoroute`）；3）**《Découvrez 2》结论**：**事实/核心动作**用复合过去时（`passé composé`），**背景/环境状态**用未完成过去时（`imparfait`）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 1–3 · P.154《Notes 1–3》固定短语 sur les lieux de、动词 arriver / se passer 及主语疑问词 qu'est-ce qui",
+      "prompt": "Choisissez la proposition où les règles et exemples sur « sur les lieux de », « arriver / se passer » et « qu'est-ce qui » sont tous exacts.",
+      "prompt_zh": "",
+      "options": [
+        "« sur les lieux de » s'écrit au pluriel (La police est sur les lieux de l'attentat.) ; « arriver » (= se passer) a pour sujet un événement (quand l'accident est arrivé / Un malheur n'arrive jamais seul.) et se construit avec « à qn » (Cela ne m'est jamais arrivé. / Qu'est-ce qui vous est arrivé ?) ; « qu'est-ce qui » (sujet chose, verbe à la 3e pers. sing.) s'oppose à « qui » (sujet personne) : Qu'est-ce qui fait ce bruit ? / Qu'est-ce qui s'est passé exactement ? / Qui fait ce bruit ?",
+        "On écrit « sur le lieu de » (La police est sur le lieu de l'attentat.), « Cela ne m'a jamais arrivé » avec l'auxiliaire « avoir », et « Qu'est-ce que fait ce bruit ? » pour interroger sur le sujet.",
+        "« arriver » et « se passer » prennent une personne comme sujet (Je suis arrivé un accident) ; on dit « Cela ne me est jamais arrivé » et « Qui s'est passé exactement ? ».",
+        "On dit « sur les lieux à l'accident », « Un malheur arrive jamais seul » sans « ne », et « Qu'est-ce qui vous ont arrivé ? » / « Qu'est-ce que vous est arrivé ? »."
+      ],
+      "answer": 0,
+      "explanation": "逐条落实 P.154 Notes 1–3 四大考点：1）**Note 1 `sur les lieux de...`** `[syʁ le ljø də]`（在……现场）：注意固定使用复数 `lieux`（`La police est sur les lieux de l'attentat.` `[latɑ̃ta]` 警察在凶杀事件现场）；2）**Note 2 `arriver` 与 `se passer`**：作不及物动词表“发生”时必须以**事件为主语**（`quand l'accident est arrivé`、`Un malheur n'arrive jamais seul.` `[œ̃ malœʁ naʁiv ʒamɛ sœl]` 祸不单行，不可省 `n'`）；表“发生在某人身上”用 **`arriver à qn`**，间接宾语可用 `me / te / lui / nous / vous / leur` 替代且复合过去时助动词依然是 **`être`**（`Cela ne m'est jamais arrivé.` `[səla nə mɛ ʒamɛ aʁive]`）；3）**Note 3 `qu'est-ce qui` vs `qui`**：`qu'est-ce qui` `[kɛs ki]` 作**主语**，专问“什么东西、什么事情”，后面动词**永远用第三人称单数**（`Qu'est-ce qui fait ce bruit ?` `[bʁɥi]`、`Qu'est-ce qui s'est passé exactement ?` `[ɛɡzaktəmɑ̃]`），切勿混用提问宾语的 `qu'est-ce que`；提问“什么人”作主语则用 `qui`（`Qui fait ce bruit ?`）。特别提示：询问“您出什么事儿了？”规范写法为 **`Qu'est-ce qui vous est arrivé ?`**（`qu'est-ce qui` 是三单主语、`vous` 是间接宾语 `à vous`，教材 P.154 注 3 印作 `êtes` 系印刷笔误）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "knowledge_point": "注释 5 主动产出 · venir de + 动词不定式用于未完成过去时（过去某时点前刚刚发生）",
+      "prompt": "Conjuguez à l'imparfait (passé récent dans le passé) : Hier matin, la route était très glissante parce qu'il ___ de pleuvoir. (venir)",
+      "prompt_zh": "",
+      "placeholder": "例如：allait",
+      "acceptable_answers": [
+        "venait"
+      ],
+      "answer": "venait",
+      "explanation": "根据 P.154 Note 5：“`venir de + 动词不定式`”用于现在时表示相对于**现在**刚刚发生的事（`il vient de pleuvoir`）；而在回顾过去事件时，需将 `venir` 变为**未完成过去时（`imparfait`）**，表示在**过去那个参照时间点之前刚刚发生的事**。本句时间背景为 `Hier matin, la route était très glissante`（过去未完成过去时），主语为无人称中性代词 `il`，故由 `nous ven-ons` 派生出三单未完成过去时 **`venait`** `[vənɛ]`（整句读作 `parce qu'il venait de pleuvoir [paʁs kil vənɛ də pløvwaʁ]`）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "注释 4–5 · P.154《Notes 4–5》连词 comme 比较、voir + COD + 不定式、en plus 及无人称动词 pleuvoir",
+      "prompt": "Choisissez la proposition où toutes les règles et tous les exemples sur « comme », « voir + infinitif », « en plus » et « pleuvoir » sont exacts.",
+      "prompt_zh": "",
+      "options": [
+        "On dit « comme d'une habitude », « j'ai vu un camion à se coucher sur la route », et « pleuvoir » peut avoir le sujet « elle » (Elle pleut beaucoup).",
+        "On dit « j'ai vu un camion de se coucher sur la route » ; « en plus » exprime une opposition (« mais ») ; « pleuvoir » peut avoir pour sujet « la pluie » (La pluie pleut très fort).",
+        "« comme » exprime la comparaison (comme tous les matins / comme d'habitude / rapide comme l'éclair / comme prévu) ; dans « j'ai vu un camion se coucher sur la route », « voir » est suivi directement de l'infinitif sans préposition ; « (et,) en plus » ajoute une idée supplémentaire (La montagne était haute, et en plus, escarpée.) ; « pleuvoir » est un verbe impersonnel employé uniquement avec « il » (il pleut / il pleuvait).",
+        "On peut dire « comme les tous matins », « j'ai vu à un camion se coucher » et « Les nuages pleuvent »."
+      ],
+      "answer": 2,
+      "explanation": "全面落实 P.154 Notes 4–5 四大重点：1）**Note 4a 连词 `comme` `[kɔm]` 表比较**：`comme tous les matins`（和每天早上一样，`tous` 须置于 `les` 之前读 `[tu]`）、`comme d'habitude` `[kɔm dabityd]`（像平常一样，不加冠词）、`rapide comme l'éclair` `[eklɛʁ]`（如闪电般迅速）、`comme prévu` `[pʁevy]`（跟预期一样）；2）**Note 4b 感官动词 `voir + COD + 动词不定式`**：`j'ai vu un camion se coucher sur la route` 中，`un camion` 既是 `voir` 的直接宾语（中间不加介词），又是不定式 `se coucher` `[sə kuʃe]` 的逻辑主语（“看到一辆卡车侧翻在路上”）；3）**Note 5a `(et,) en plus`** `[ɑ̃ plys]`：表示内容补充或语义递进（“而且，并且”），注意 `plus` 在此词尾 **`s` 必须发音**（`La montagne était haute, et en plus, escarpée.`、`Il est stupide, en plus, prétentieux.`）；4）**Note 5c 无人称动词 `pleuvoir` (`v.impers.`)**：只能以中性代词 **`il`** 作主语，绝无 `je/tu/elle/ils/la pluie` 变位。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "动词变位 · 本课核心动词 suivre（跟随）与无人称动词 pleuvoir（下雨）的变位、读音与及物用法",
+      "prompt": "Quelle proposition présente correctement la conjugaison, la prononciation et l'emploi des verbes « suivre » et « pleuvoir » ?",
+      "prompt_zh": "",
+      "options": [
+        "Au présent, on écrit « il suivit » et « ils suis » ; « suivre » se construit avec la préposition « à » (Des voitures suivaient au camion).",
+        "Au présent, on écrit « je suit » et « nous suions » ; le « v » de « ils suivent » ne se prononce pas ([il sɥi]) ; « pleuvoir » se conjugue au pluriel (elles pleuvent).",
+        "Au présent, on écrit « tu suit » et « ils suivont » ; « je suis » (suivre) et « je suis » (être) se prononcent différemment ; « il pleut » se prononce [il pløt] et l'imparfait est « il pleuvais ».",
+        "« suivre » au présent : je suis, tu suis, il/elle suit [sɥi], nous suivons, vous suivez, ils/elles suivent [sɥiv] (« je suis » s'écrit et se prononce comme « être » ; on entend [v] dans « suivent ») ; imparfait : Des voitures suivaient [sɥivɛ] le camion (verbe transitif direct, sans « à ») ; « pleuvoir » (impersonnel) : il pleut [il plø] au présent, il pleuvait [il pløvɛ] à l'imparfait."
+      ],
+      "answer": 3,
+      "explanation": "彻底掌握 `Lecon 30 Conjugaison.mp3` 两大核心动词变位：1）**`suivre` `[sɥivʁ]`（`v.t.` 跟随）**：① **直陈式现在时**：单数去掉词干末尾 `v`（`je suis, tu suis, il/elle suit`，均读 **`[sɥi]`**，`ui` 发半元音 `[ɥi]`，切勿读成 `*[swi]`；注意 **`je suis`** 既可能是 `être`“我是”，也可能是 `suivre`“我跟随”，需靠上下文分辨！）；复数恢复词干 `v`（`nous suivons [sɥivɔ̃], vous suivez [sɥive], ils/elles suivent [sɥiv]`，`ils/elles suivent` 词尾 `-ent` 静音但 **`[v]` 音必须发出**，构成单复数听辨核心）；② **未完成过去时**：由 `nous suiv-ons` 派生（`je suivais, tu suivais, il/elle suivait, nous suivions, vous suiviez, ils/elles suivaient [sɥivɛ]`），如课文 `Des voitures suivaient le camion.`；③ **直接及物**：直接接宾语 `suivre qn/qch.`，绝不加 `à`；2）**`pleuvoir` `[pløvwaʁ]`（`v.impers.` 下雨）**：仅用三单中性主语 `il`，现在时 **`il pleut`** `[il plø]`（闭元音 `[ø]`，末 `t` 静音），未完成过去时 **`il pleuvait`** `[il pløvɛ]`（复原 `v`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "动词变位主动产出 · 动词 suivre 直陈式现在时复数第三人称变位（ils/elles suivent）",
+      "prompt": "Conjuguez au présent : Maintenant, sur l'autoroute, deux voitures ___ le camion trop vite. (suivre)",
+      "prompt_zh": "",
+      "placeholder": "例如：partent",
+      "acceptable_answers": [
+        "suivent"
+      ],
+      "answer": "suivent",
+      "explanation": "时间副词 `Maintenant`（现在）限定为直陈式现在时；主语 `deux voitures` 为第三人称复数（`elles`）。动词 `suivre` 在复数人称中必须恢复词干末尾的字母 **`v`**，再加三复词尾 `-ent`，写作 **`suivent`** `[sɥiv]`（切勿误拼成单数 `*suit` 或漏掉 `v` 写成 `*suient`，也不要误写成未完成过去时 `suivaient`）。整句读作 `[mɛ̃tnɑ̃ | syʁ lotɔʁut | dø vwatyʁ sɥiv lə kamjɔ̃ tʁo vit]`。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 1 · P.156《Les emplois de l'imparfait》未完成过去时三大叙事功能与教材例句",
+      "prompt": "Quelle synthèse sur les emplois de l'imparfait et les exemples correspondants est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "L'imparfait exprime uniquement des habitudes passées et ne peut jamais décrire un état ou une émotion ponctuelle (Hier soir, elle était bien triste est incorrect) ; on dit « Quand j'étais petit, je me lève toujours très tôt ».",
+        "L'imparfait sert à : 1) exprimer une action ou un état qui dure dans le passé sans limites précises ; 2) décrire le cadre, l'atmosphère, l'apparence ou l'état d'esprit (La route était très glissante. / Elle portait une robe bleue. / Il faisait très froid, elle a mis un manteau. / Le camion a voulu s'arrêter mais il roulait trop vite. / À ce moment-là, j'étais terrifiée ! / Hier soir, elle était bien triste.) ; 3) décrire des habitudes passées (Ce jour-là, comme d'habitude, je traversais le pont. / Avant, je prenais un café tous les matins. / Quand j'étais petit, je me levais toujours très tôt.).",
+        "L'imparfait sert à raconter un événement unique et terminé ; on écrit « Il faisais très froid, elle a met un manteau » et « Avant, je prenons un café tous les matins ».",
+        "Pour la météo ou les sentiments, il faut utiliser le passé composé ; on écrit « Le camion a voulu s'arrêter mais il roulaient trop vite » et « Ce jour-là, je suis traversé le pont »."
+      ],
+      "answer": 1,
+      "explanation": "全面掌握 P.156 Grammaire 1《未完成过去时的用法》三大支柱：1）**无明确起止的延续动作/状态**：不知何时开始、不知何时结束；2）**背景、氛围、外貌与内心状态**（教材 6 个经典例句须牢记）：环境路面 `La route était très glissante [ɡlisɑ̃t].`、衣着外貌 `Elle portait une robe bleue [ʁɔb blø].`、天气原因 `Il faisait [fəzɛ] très froid [fʁwa], elle a mis [a mi] un manteau.`（天气背景用 `faisait`，注意 `ai` 弱读 `[ə]`；随后穿大衣这一完成动作用 `a mis`）、进行中状态 `Le camion a voulu s'arrêter mais il roulait trop vite.`、心理感受 `À ce moment-là, j'étais terrifiée [tɛʁifje] !` 与 `Hier soir, elle était bien triste.`（即使带具体时间 `Hier soir / À ce moment-là`，只要强调当时的持续状态或情绪，依然用未完成过去时！）；3）**过去习惯与重复活动**：`Ce jour-là, comme d'habitude, je traversais le pont.`、`Avant, je prenais [pʁənɛ] un café tous les matins [tu le matɛ̃].`、`Quand j'étais [kɑ̃ ʒetɛ] petit, je me levais toujours très tôt [to].`。另注意动词搭配：`traverser` 复合过去时用 `avoir`（绝不写 `*je suis traversé`），`mettre` 过去分词为 `mis`（绝不写 `*a met`）。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语法 2 与练习 3, 5 · P.156《复合过去时与未完成过去时》叙事对比、因果配对及 Avant... Et un jour... 句型",
+      "prompt": "Choisissez la série où l'opposition entre passé composé et imparfait est partout correcte.",
+      "prompt_zh": "",
+      "options": [
+        "Elle a traversé le pont quand l'accident arrivait. / Elle a eu 20 ans quand elle s'est marié avec Pierre. / La voiture n'a pas pu s'arrêter ; la route a été glissante.",
+        "Il prenait un parapluie parce qu'il a plu. / Avant, j'ai habité à Paris. Et un jour, je trouvais un travail à Montréal. / Il n'a pas pris son chien avec lui ; c'a été interdit dans l'hôtel.",
+        "Elle traversait le pont quand l'accident est arrivé. / Il a pris un parapluie parce qu'il pleuvait. / Elle avait 20 ans quand elle s'est mariée avec Pierre. / Avant, j'habitais à Paris. Et un jour, j'ai trouvé un travail à Montréal. / La voiture n'a pas pu s'arrêter ; la route était glissante. / Il n'a pas pris son chien avec lui ; c'était interdit dans l'hôtel. / Ils n'ont pas pu entrer dans la salle ; ils n'avaient pas leurs billets. / Elle a acheté un appartement ; l'autre était trop petit. / J'ai retrouvé son sac ; il était chez moi.",
+        "Elle traversait le pont quand l'accident a arrivé. / Ils n'ont pas pu entrer dans la salle ; ils n'ont pas eu leurs billets. / J'ai retrouvé son sac ; il a été chez moi."
+      ],
+      "answer": 2,
+      "explanation": "全面落实 P.156 Grammaire 2 橙色对照表及 Ex. 3 & Ex. 5：1）**黄金分工法则**：**复合过去时（`passé composé`）**交代在特定时间内**一次性发生并已经完成**的核心动作事件（推动故事往前走），如 `l'accident est arrivé [laksidɑ̃ ɛ aʁive]`（助动词须用 `être`）、`Il a pris un parapluie [paʁaplɥi]`、`elle s'est mariée [maʁje]`（代词式动词用 `être` 且女性主语须配合 `-e`）、`j'ai trouvé un travail à Montréal [mɔ̃ʁeal]`；**未完成过去时（`imparfait`）**交代**持续状态、进行中动作、背景原因、年龄外貌及过去习惯**，如 `Elle traversait [tʁavɛʁsɛ] le pont`、`parce qu'il pleuvait [pløvɛ]`、`Elle avait 20 ans [vɛ̃t‿ɑ̃] quand elle [kɑ̃t‿ɛl]...`（注意 `vingt ans` 与 `quand elle` 均须联诵 `[t]`）、`Avant, j'habitais à Paris`；2）**P.156 Ex. 3《Mais pourquoi ?》全五组标准配对（结果用 PC，原因背景用 Imparfait）**：① `La voiture n'a pas pu s'arrêter ; la route était glissante.`（1-c）；② `Il n'a pas pris son chien avec lui ; c'était interdit [ɛ̃tɛʁdi] dans l'hôtel.`（2-b）；③ `Ils n'ont pas pu entrer dans la salle ; ils n'avaient pas leurs billets [bijɛ].`（3-e）；④ `Elle a acheté un appartement ; l'autre était trop petit.`（4-a）；⑤ `J'ai retrouvé son sac ; il était chez moi.`（5-d）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "练习 4 主动产出 · P.156《Entraînez-vous 4》复合过去时 vs 未完成过去时及 faire 特殊变位（faisions）",
+      "prompt": "Conjuguez au temps du passé qui convient (habitude passée) : Nous ___ un footing toutes les semaines et, un jour, nous avons arrêté. (faire)",
+      "prompt_zh": "",
+      "placeholder": "例如：traversions",
+      "acceptable_answers": [
+        "faisions"
+      ],
+      "answer": "faisions",
+      "explanation": "本题出自 P.156 练习 4 第 2 句。前半句 `toutes les semaines`（以前每个星期）表示**过去反复进行的习惯性动作**，必须使用**未完成过去时**；后半句 `et, un jour, nous avons arrêté`（有一天我们停下来了）表示某天突然完成的事件，使用复合过去时。动词 `faire` 的未完成过去时第一人称复数由 `nous fais-ons` 派生，写作 **`faisions`** `[fəzjɔ̃]`（特别注意发音：`ai` 在此弱读为 `[ə]`，整组读作 `nous faisions [nu fəzjɔ̃]`，切勿读成 `*[fɛzjɔ̃]`）。附练习 4 其余三题标准答案：1) `ne suis pas allé(e)` / `avais`；3) `as téléphoné` / `étais`；4) `sommes rentré(e)s` / `dormiez`。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · P.156《Savoir dire》三大功能句型与 P.157《Communiquez 6–7》失窃报案及目击陈述表达",
+      "prompt": "Choisissez la série où toutes les phrases pour raconter un fait divers, décrire les circonstances ou signaler un vol sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "J'ai vu un camion se coucher sur la route. / Un homme a pris les clés de la femme, il est monté dans la voiture et il est parti. / Quand l'accident est arrivé, la route était glissante. / La femme venait de sortir de sa voiture. / J'étais terrifiée. / Au voleur ! On m'a volé mon sac ! Qu'est-ce qui s'est passé ?",
+        "J'ai vu un camion de se coucher sur la route. / Un homme a pris les clés de la femme, il a monté dans la voiture et il a parti. / On m'a volé de mon sac !",
+        "Quand l'accident a arrivé, la route était glissante. / La femme venait de sortir à sa voiture. / Au voleur ! Qu'est-ce qui s'a passé ?",
+        "J'ai vu un camion se couche sur la route. / Quand c'a arrivé, je suis été à ma fenêtre. / On a volé moi mon sac !"
+      ],
+      "answer": 0,
+      "explanation": "全面整合 P.156《Savoir dire》与 P.157《Communiquez 6–7》核心表达：1）**`Savoir dire` 三大模块**：① `Rapporter des événements passés`（讲述过去发生的事件）：`J'ai vu un camion se coucher sur la route.`（`voir` 后直接加不定式，不插 `de`）；② `Décrire les circonstances de l'action`（描述行为的背景情况）：`Quand l'accident est arrivé, la route était glissante.`（`arriver` 复合过去时助动词用 `être`，不可作 `*a arrivé`）；③ `Rapporter des états passés`（描述过去的状态）：`J'étais terrifiée.`（`[ʒetɛ tɛʁifje]`）；2）**`Communiquez 6`（`098.mp3` 目击陈述）**：`La femme venait de sortir de sa voiture.`（“从车里出来”须用 **`sortir de`**，不可用 `*sortir à`）；`Un homme a pris les clés de la femme, il est monté dans la voiture et il est parti.`（`monter dans` 与 `partir` 复合过去时均须用助动词 **`être`**，绝不可写作 `*a monté / *a parti`）；3）**`Communiquez 7`（`Au voleur !` 抓小偷！）**：`voler qch. à qn`（偷某人的某物），当“某人”为人称代词时，用间接宾语前置在助动词前：**`On m'a volé mon sac !`**（直接跟 `mon sac`，不加 `de`，也不可把重读代词 `moi` 放到动词后）；代词式动词 `se passer` 复合过去时用 `être`（`Qu'est-ce qui s'est passé ?`）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与词性 · P.155《Vocabulaire》名词阴阳性、词义辨析、动词及物性及副词 vite 用法",
+      "prompt": "Quelle affirmation sur le genre, la catégorie grammaticale et l'emploi de ces mots est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« un autoroute » et « une reportage » sont corrects ; on dit « heurter au camion » et « elles roulaient vites ».",
+        "On dit « un nouvelle » et « une fait divers » ; « au-dessus de » signifie sous ; « se passer » se conjugue avec « avoir » (L'accident s'a passé à midi).",
+        "« reportage » est féminin et « route » est masculin ; « vite » est un adjectif qui s'accorde au féminin (une voiture vite) ; « blessé » signifie indemne.",
+        "Noms masculins : un accident, un camion, un fait (un fait divers), midi, un reportage ; noms féminins : une autoroute (l'autoroute), une circonstance, une nouvelle, une radio, une route ; masculin ou féminin : un(e) blessé(e), un(e) journaliste ; verbes et expressions : arriver (v.i.), se passer (v.pr., avec « être »), rouler (v.i.), heurter qch. (v.t., sans « à »), au-dessus de (plus haut que), sur place, du jour, et vite (adverbe invariable)."
+      ],
+      "answer": 3,
+      "explanation": "全面梳理 P.155《Vocabulaire》28 词的词性、阴阳性与搭配防错：1）**易错阳性名词（`n.m.`）**：`reportage`（`-age` 结尾名词在法语中绝大多数为阳性，如 `un reportage`）、`accident`、`camion`、`fait`（`un fait divers`）、`midi`（“中午”，表达时间 `il est midi / à midi` 不加冠词）；2）**阴性名词（`n.f.`）**：`autoroute`（元音开头，定冠词省音 `l'autoroute`，注意它是**阴性** `une autoroute`！）、`circonstance`、`nouvelle`（在本课指“新闻，消息”，常用复数 `les nouvelles du jour` 当日新闻）、`radio`、`route`；3）**同形男女兼指名词（`n.`）**：`journaliste`（`un/une journaliste`）与 `blessé(e)`（`onze blessés` 11 名伤者）；4）**四大语法陷阱**：① **`*heurter`** 为**直接及物动词（`v.t.`）**，直接加碰撞对象（`Une première voiture a heurté le camion.`，不可加 `à`）；② **`se passer`** 为代词式动词，主语多为事件，复合过去时助动词用 **`être`**（`s'est passé`）；③ **`au-dessus de`** 意为“在……上面”（区别于第 5 课学过的 `au-dessous`〔`loc.adv.` 在下面；后加 `de` 构成 `au-dessous de`“在……下面”〕）；④ **`vite`** `[vit]` 在词汇表中标注为**副词（`adv.`）**，**无阴阳性或单复数变化**（`elles roulaient trop vite`，绝不可写作 `*vites`）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇拼读与语音 · P.155《Vocabulaire》标准 IPA、*heurter 嘘音 h、en plus [plys] 与 P.157 对比 [ʃ]/[ʒ]",
+      "prompt": "Quelle affirmation sur la prononciation (API), le « h » aspiré et l'opposition [ʃ] / [ʒ] est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« en plus » se prononce [ɑ̃ ply] ; « heurter » a un « h » muet (j'heurte / elles‿heurtent) ; « fait divers » se prononce [fɛt divɛʁs].",
+        "« accident » se prononce [akkidɑ̃] ; « suivre » se prononce [swivʁ] ; « Nîmes » se prononce [nims] ; « glissant » et « glissante » se prononcent pareil ([ɡlisɑ̃]).",
+        "« en plus » se prononce [ɑ̃ plys] (avec le « s » final, contrairement à « ne... plus » [ply]) ; « heurter » [œʁte] a un « h » aspiré (pas d'élision ni de liaison : je heurte, elles heurtent) ; « fait divers » [fɛ divɛʁ] (« t » et « s » muets) ; suivre [sɥivʁ], pleuvoir [pløvwaʁ], accident [aksidɑ̃], autoroute [otɔʁut], glissant/glissante [ɡlisɑ̃ / ɡlisɑ̃t], terrifié(e) [tɛʁifje], Nîmes [nim] ; [ʃ] dans coucher, chute, chez, cher, achète vs [ʒ] dans journaliste, reportage, du jour, jupe, jouer.",
+        "« reportage » se termine par le son [ɡ] ; « autoroute » commence par [au] ; « chute » et « jupe » commencent tous les deux par [ʃ], tandis que « coucher » contient [ʒ]."
+      ],
+      "answer": 2,
+      "explanation": "全面攻克本课 10 大语音与拼读高频易错点：1）**`en plus [ɑ̃ plys]`（教材明确标音 `[plys]`）**：表“而且，并且”时 **`plus` 词末字母 `s` 必须发出 `[s]` 音**，与第 25 课否定结构 `ne... plus [ply]`（末 `s` 静音）形成核心对比；2）**`*heurter`（嘘音 `h` / `h aspiré`）**：词汇表星号 `*` 提示其词首为**嘘音 `h`**，因此前面**禁止省音与联诵**（`je heurte [ʒə œʁt]`、`les voitures heurtent [le vwatyʁ œʁt]`、`en heurtant` 不可连读），`eu` 在 `r` 前发开音 `[œ]`（`[œʁte]` / `[ʼœʁte]`）；3）**`fait divers [fɛ divɛʁ]`**：`fait`（`n.m.`）词末 `t` 不发音，`divers` 词末 `s` 也不发音；4）**易错音素与静音字母**：`suivre [sɥivʁ]`（`ui` 发圆唇前半元音 `[ɥi]`，切勿发成 `[w]`）、`pleuvoir [pløvwaʁ]`（`eu` 发闭音 `[ø]`，过去时 `pleuvait [pløvɛ]`）、`accident [aksidɑ̃]`（`cc` 在 `i` 前拆分读 `[ks]`，末 `t` 静音）、`autoroute [otɔʁut]`（`au=[o]`、`ou=[u]`）、`circonstance [siʁkɔ̃stɑ̃s]`、`au-dessus de [odsy də]`（`u=[y]`、`ss=[s]`）、`glissant [ɡlisɑ̃]` → 阴性 `glissante [ɡlisɑ̃t]`（阴性发出 `[t]`）、`terrifié(e) [tɛʁifje]`（男女同音）、`Nîmes [nim]`（`î=[i]`，末 `es` 静音）；5）**P.157《Prononcez B》清浊硬腭擦音 `[ʃ]` vs `[ʒ]`**：字母组合 `ch` 固定发清音 **`[ʃ]`**（`coucher [kuʃe]`、`chute [ʃyt]`、`chez [ʃe]`、`cher [ʃɛʁ]`、`achète [aʃɛt]`）；字母 `j` 及 `e/i/y` 前的 `g` 固定发浊音 **`[ʒ]`**（`journaliste [ʒuʁnalist]`、`reportage [ʁəpɔʁtaʒ]`、`du jour [dy ʒuʁ]`、`jupe [ʒyp]`、`jouer [ʒwe]`）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.157《Prononcez A · Opposer [f] et [v]》形容词阴阳性词尾清浊擦音交替听辨（099.mp3 · 第 3 组）",
+      "prompt": "Écoutez les deux phrases. Quelle proposition correspond exactement à l'audio et à la règle de prononciation ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "099.mp3",
+        "start": 24.0,
+        "end": 28.15
+      },
+      "transcript": "Ils sont neufs. Elles sont neuves.",
+      "options": [
+        "« Ils sont neufs. Elles sont neuves. » : on entend [f] au masculin et [v] au féminin, et le « s » final ne se prononce pas.",
+        "« Ils sont neufs. Elles sont neuves. » : la consonne finale se prononce [f] dans les deux phrases.",
+        "« Ils sont vieux. Elles sont vieilles. » : on oppose le son [f] au masculin et le son [j] au féminin.",
+        "« C'est un sportif. C'est une sportive. » : on oppose la consonne [p] et la consonne [b]."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.157《Prononcez A》第 3 组：`Ils sont neufs.` `[il sɔ̃ nœf]` / `Elles sont neuves.` `[ɛl sɔ̃ nœv]`（它们是新的）。两大听辨要点：1）**`[f]` vs `[v]` 词尾清浊交替**：形容词 `neuf`（新的）阳性词尾发清唇齿擦音 **`[f]`**（复数 `neufs` 词末 `-s` 静音，仍读 `[nœf]`，且与数词 `neuf`“九”同音）；变为阴性时 `-f` 须改写为 `-ve`（复数 `neuves`），发音转为声带振动的浊唇齿擦音 **`[v]`**（`[nœv]`），这与同组第 4 句 `C'est un sportif [spɔʁtif]. / C'est une sportive [spɔʁtiv].` 遵循完全相同的规律；2）**对照本段录音 `099.mp3` 其余两组 `[f]`/`[v]` 最小对立**：第 1 组 `C'est faux [fo] ! Ça ne vaut [vo] rien.`（这是假的！它一文不值。）；第 2 组 `C'est à faire [sɛt‿afɛʁ]. C'est à voir [sɛt‿avwaʁ].`（这事得做。这事还得看看。）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.157《Communiquez 6 · Pas tous d'accord !》三位目击证人证词细节对比解码（098.mp3）",
+      "prompt": "Écoutez les trois témoignages sur le vol d'une voiture. Quelle comparaison est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "098.mp3",
+        "start": 6.2,
+        "end": 49.8
+      },
+      "transcript": "1. La femme venait d'entrer chez le boulanger en face, et l'homme, il était à côté de sa voiture. Il est monté dans la voiture et il est parti. 2. Quand c'est arrivé, j'étais à ma fenêtre. La femme venait de sortir de sa voiture. Alors un homme a pris les clés de la femme, il est monté dans la voiture et il est parti. 3. Il y avait deux hommes, un grand et un petit. Alors, la femme venait de sortir de la voiture, le grand a pris les clés de la femme et ils sont partis.",
+      "options": [
+        "Selon le témoin 1, la femme sortait de la boulangerie ; selon le témoin 2, deux hommes ont volé les clés ; selon le témoin 3, un seul homme grand était là.",
+        "Selon le témoin 1, la femme venait d'entrer chez le boulanger et un homme est parti avec la voiture ; selon le témoin 2, la femme sortait de sa voiture et un homme a pris ses clés ; selon le témoin 3, il y avait deux hommes et le grand a pris les clés.",
+        "Les trois témoins disent tous que la femme était dans la boulangerie ; ils ne sont pas d'accord seulement sur le nombre de voleurs.",
+        "Selon le témoin 1, l'homme regardait par la fenêtre ; selon le témoin 2, la femme achetait du pain ; selon le témoin 3, le petit homme est parti seul."
+      ],
+      "answer": 1,
+      "explanation": "逐段精准解码 P.157《Communiquez 6》（`098.mp3`）三份互相矛盾的证词（均使用“未完成过去时/最近过去时表背景 + 复合过去时表动作”）：1）**证词 1**：`La femme venait d'entrer chez le boulanger en face [ɑ̃ fas], et l'homme, il était à côté de sa voiture. Il est monté dans la voiture et il est parti.`（女士刚走进对面面包店，男子在车旁，随后上车开走）；2）**证词 2**：`Quand c'est arrivé, j'étais à ma fenêtre [fnɛtʁ]. La femme venait de sortir de sa voiture. Alors un homme a pris les clés [kle] de la femme, il est monté dans la voiture et il est parti.`（事发时证人在窗边；女士刚下车，**一名男子**拿走钥匙、上车开走——注：对比教材 P.157 插图可知，**第 2 段证词完全符合画面实情**）；3）**证词 3**：`Il y avait deux hommes, un grand et un petit. Alors, la femme venait de sortir de la voiture, le grand a pris les clés de la femme et ils sont partis.`（现场有一高一矮**两名男子**，高个子拿走钥匙，随后两人一起离开）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.154《Fait divers》完整南方电台新闻报道与目击者采访原声全解码（097.mp3）",
+      "prompt": "Écoutez ce journal radio. Quelle information sur l'accident est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "097.mp3",
+        "start": 8.55,
+        "end": 66.45
+      },
+      "transcript": "– Sud Radio... Il est midi. Les nouvelles du jour. Michel Rebourd. – Bonjour. Un terrible accident vient de se passer sur l'autoroute A9, à côté de Nîmes, entre un camion et cinq voitures : il y a onze blessés. Sur place, notre journaliste, Jérôme Duchamp... – Oui, bonjour, Michel. Alors voilà, je viens d'arriver sur l'autoroute A9, sur les lieux de l'accident et j'ai devant moi Aline Besson. Quand l'accident est arrivé, Mme Besson traversait, à vélo, un pont au-dessus de l'autoroute. Et elle a tout vu. Alors, madame, qu'est-ce qui s'est passé exactement ? – Eh bien... Comme tous les matins, je traversais le pont et alors... j'ai vu un camion se coucher sur la route. Des voitures suivaient le camion. Elles ont voulu s'arrêter mais elles roulaient trop vite, je pense. Et, en plus, il venait de pleuvoir, la route était glissante... Une première voiture a heurté le camion, et puis une deuxième, une troisième... J'étais terrifiée. Vraiment !",
+      "options": [
+        "À midi, une voiture a percuté cinq camions sur l'A9 sans faire de blessés ; Aline Besson marchait sous le pont et parle de fatigue du conducteur.",
+        "Le soir, un accident près de Lyon a fait cinq blessés ; Aline Besson traversait le pont en voiture et a vu une troisième voiture se renverser en premier.",
+        "La présentatrice Aline Besson interroge le conducteur Michel Rebourd ; il ne pleuvait pas et une seule voiture a touché le camion.",
+        "À midi sur Sud Radio, un accident sur l'A9 près de Nîmes entre un camion et cinq voitures fait onze blessés ; Aline Besson, qui traversait un pont à vélo, explique que le camion s'est couché et que des voitures ont percuté le camion à cause de la vitesse et de la route glissante."
+      ],
+      "answer": 3,
+      "explanation": "完整新闻原声逐段解码：1）**电台导语与快讯**：`Sud Radio... Il est midi. Les nouvelles du jour.`（南方电台正午新闻）；`Un terrible accident vient de se passer sur l'autoroute A9, à côté de Nîmes, entre un camion et cinq voitures : il y a onze blessés.`（1 辆卡车与 5 辆小汽车在尼姆旁 A9 高速相撞，11 人受伤；注意连诵与音变 `terrible accident [tɛʁibl‿aksidɑ̃]`、`cinq voitures [sɛ̃k vwatyʁ]`、`onze blessés [ɔ̃z blese]`）；2）**现场连线**：记者 `Jérôme Duchamp` 刚抵达现场（`je viens d'arriver... sur les lieux de l'accident`），采访正骑车经过高速上方桥梁的 `Aline Besson`（`traversait, à vélo, un pont au-dessus de l'autoroute`）；3）**目击经过与背景原因**：`j'ai vu un camion se coucher sur la route.`（看到卡车侧翻）→ `Des voitures suivaient le camion. Elles ont voulu s'arrêter mais elles roulaient trop vite, je pense.`（后车试图刹车但开得太快）→ `Et, en plus [ɑ̃ plys], il venait de pleuvoir, la route était glissante...`（而且刚下过雨，路很滑）→ `Une première voiture a heurté [a œʁte] le camion, et puis une deuxième, une troisième...`（第一、二、三辆车相继撞上卡车，注意 `heurter` 为嘘音 `h`）→ `J'étais terrifiée. Vraiment !`（当时吓坏了）。"
+    }
+  ]
+}

@@ -1,0 +1,1129 @@
+{
+  "id": "L26",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 7 · Un peu, beaucoup, passionnément...",
+  "unit_zh": "一点儿，非常，特别……",
+  "code": "Leçon 26",
+  "title_fr": "Quitter Paris",
+  "title_zh": "离开巴黎",
+  "book_pages": [
+    136,
+    139
+  ],
+  "page_images": [
+    {
+      "book_page": 136,
+      "pdf_page": 144,
+      "label": "P.136"
+    },
+    {
+      "book_page": 137,
+      "pdf_page": 145,
+      "label": "P.137"
+    },
+    {
+      "book_page": 138,
+      "pdf_page": 146,
+      "label": "P.138"
+    },
+    {
+      "book_page": 139,
+      "pdf_page": 147,
+      "label": "P.139"
+    }
+  ],
+  "audio_refs": [
+    "087",
+    "088"
+  ],
+  "pages": [
+    {
+      "book_page": 136,
+      "pdf_page": 144,
+      "label": "P.136 · 课文对话 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Quitter Paris 离开巴黎",
+          "audio_file": "087.mp3",
+          "lines": [
+            {
+              "id": "L26_D1_1",
+              "fr": "– Comment ! Céline et toi, vous quittez Paris ?",
+              "zh": "– 怎么！你和塞丽娜，你们要离开巴黎？",
+              "start": 10.36,
+              "end": 14.02
+            },
+            {
+              "id": "L26_D1_2",
+              "fr": "– Eh oui, on a acheté une maison à la campagne, à côté d'Albi.",
+              "zh": "– 是啊，我们在乡下买了一座房子，在阿尔比附近。",
+              "start": 14.18,
+              "end": 18.16
+            },
+            {
+              "id": "L26_D1_3",
+              "fr": "– Et vous... ?",
+              "zh": "– 那你们……",
+              "start": 18.48,
+              "end": 19.68
+            },
+            {
+              "id": "L26_D1_4",
+              "fr": "– Eh oui, on va habiter là-bas.",
+              "zh": "– 对，我们要去那边定居。",
+              "start": 20.06,
+              "end": 22.08
+            },
+            {
+              "id": "L26_D1_5",
+              "fr": "– Mais attends... Je ne comprends pas... Pourquoi est-ce que vous partez à la campagne ?",
+              "zh": "– 等一下，我搞不明白这是怎么一回事儿。你们为什么要搬到乡下去啊？",
+              "start": 22.4,
+              "end": 27.9
+            },
+            {
+              "id": "L26_D1_6",
+              "fr": "– Mais parce qu'à Paris, il y a trop de voitures, trop de pollution, il n'y a pas assez d'espaces verts... Et puis, c'est trop bruyant aussi ! Moi, tu comprends, je ne peux plus vivre ici.",
+              "zh": "– 因为在巴黎车太多，污染太重，绿地太少，而且，实在是太吵了。你明白的，我在这儿住不下去了。",
+              "start": 28.16,
+              "end": 38.0
+            },
+            {
+              "id": "L26_D1_7",
+              "fr": "– Écoute, il y a aussi beaucoup d'avantages à Paris ! Il y a des théâtres, des cinémas... On peut sortir tous les jours dans les bars ou en boîte... Il y a des magasins ouverts le dimanche...",
+              "zh": "– 听我说，住在巴黎也有很多好处！这里有剧院、电影院……每天晚上都可以去酒吧、夜总会……星期天也有商店开门……",
+              "start": 38.2,
+              "end": 48.42
+            },
+            {
+              "id": "L26_D1_8",
+              "fr": "– Mais attends, mais qu'est-ce que tu t'imagines ! À la campagne aussi, il y a des choses à faire.",
+              "zh": "– 等等，你想什么呢！在乡下也有事儿可做的。",
+              "start": 48.7,
+              "end": 54.18
+            },
+            {
+              "id": "L26_D1_9",
+              "fr": "– Oui, mais alors vraiment pas beaucoup ! Et puis, tout le monde se connaît ; moi, je n'aime pas ça !",
+              "zh": "– 是有，但实在是不多啊！而且，所有人都相互认识，我可不喜欢这个。",
+              "start": 54.46,
+              "end": 60.78
+            },
+            {
+              "id": "L26_D1_10",
+              "fr": "– Eh bien, moi, je trouve ça pas mal du tout. On connaît les gens, on parle ensemble... Ici, dans mon immeuble, je ne connais pas du tout mes voisins.",
+              "zh": "– 我倒觉得这挺好啊。大家都认识，一起聊天儿……在城里，楼里的邻居我连一个都不认识。",
+              "start": 61.02,
+              "end": 69.18
+            },
+            {
+              "id": "L26_D1_11",
+              "fr": "– Eh bien, moi, je les connais tous... Et Céline, qu'est-ce qu'elle en pense ?",
+              "zh": "– 楼里的邻居我可全都认识……那塞丽娜呢？她对这件事是怎么想的？",
+              "start": 69.08,
+              "end": 74.74
+            },
+            {
+              "id": "L26_D1_12",
+              "fr": "– Ah ! Céline, elle est d'accord avec moi. Elle aussi, elle préfère partir.",
+              "zh": "– 啊，塞丽娜，她跟我想法一样。她也宁愿离开（巴黎）。",
+              "start": 75.08,
+              "end": 79.62
+            },
+            {
+              "id": "L26_D1_13",
+              "fr": "– Vous avez peut-être raison...",
+              "zh": "– 可能你们是对的吧……",
+              "start": 80.72,
+              "end": 82.04
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L26_p136_1.jpg",
+              "caption": "乡村小镇风景照片（阿尔比附近）"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 26 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L26_V01",
+              "word": "Albi",
+              "speak": "Albi",
+              "pos": "",
+              "zh": "阿尔比（法国城镇，位于塔恩省Tarn）",
+              "start": 1.68,
+              "end": 2.96
+            },
+            {
+              "id": "L26_V02",
+              "word": "attendre",
+              "speak": "attendre",
+              "pos": "v.t.",
+              "zh": "等待",
+              "start": 6.24,
+              "end": 7.18
+            },
+            {
+              "id": "L26_V03",
+              "word": "argent",
+              "speak": "argent",
+              "pos": "n.m.",
+              "zh": "银，白银；钱",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L26_V04",
+              "word": "avantage",
+              "speak": "avantage",
+              "pos": "n.m.",
+              "zh": "好处，利处，优点",
+              "start": 8.42,
+              "end": 9.06
+            },
+            {
+              "id": "L26_V05",
+              "word": "comment",
+              "speak": "comment",
+              "pos": "adv.",
+              "zh": "怎么！[表示惊讶、愤怒、谴责]",
+              "start": 12.68,
+              "end": 13.32
+            },
+            {
+              "id": "L26_V06",
+              "word": "comprendre",
+              "speak": "comprendre",
+              "pos": "v.t.",
+              "zh": "理解，懂得",
+              "start": 14.58,
+              "end": 15.4
+            },
+            {
+              "id": "L26_V07",
+              "word": "contre",
+              "speak": "contre",
+              "pos": "n.m.",
+              "zh": "反对；不利",
+              "start": 16.24,
+              "end": 17.38
+            },
+            {
+              "id": "L26_V08",
+              "word": "ensemble",
+              "speak": "ensemble",
+              "pos": "adv.",
+              "zh": "一起",
+              "start": 18.64,
+              "end": 19.38
+            },
+            {
+              "id": "L26_V09",
+              "word": "espace",
+              "speak": "espace",
+              "pos": "n.m.",
+              "zh": "空间；场地，场所",
+              "start": 20.14,
+              "end": 21.7
+            },
+            {
+              "id": "L26_V10",
+              "word": "espace vert",
+              "speak": "espace vert",
+              "pos": "",
+              "zh": "绿地",
+              "start": 21.82,
+              "end": 24.1
+            },
+            {
+              "id": "L26_V11",
+              "word": "fatigué(e)",
+              "speak": "fatigué, fatiguée",
+              "pos": "adj.",
+              "zh": "疲倦的",
+              "start": 24.5,
+              "end": 26.4
+            },
+            {
+              "id": "L26_V12",
+              "word": "gagner",
+              "speak": "gagner",
+              "pos": "v.t.",
+              "zh": "赢得；赢",
+              "start": 27.86,
+              "end": 29.58
+            },
+            {
+              "id": "L26_V13",
+              "word": "gens",
+              "speak": "gens",
+              "pos": "n.pl.",
+              "zh": "人，人们",
+              "start": 29.88,
+              "end": 31.36
+            },
+            {
+              "id": "L26_V14",
+              "word": "ici",
+              "speak": "ici",
+              "pos": "adv.",
+              "zh": "这里",
+              "start": 32.6,
+              "end": 33.3
+            },
+            {
+              "id": "L26_V15",
+              "word": "inconvénient",
+              "speak": "inconvénient",
+              "pos": "n.m.",
+              "zh": "弊端，不便之处",
+              "start": 36.22,
+              "end": 37.86
+            },
+            {
+              "id": "L26_V16",
+              "word": "marier(se)",
+              "speak": "se marier",
+              "pos": "v.pr.",
+              "zh": "结婚",
+              "start": 39.26,
+              "end": 39.96
+            },
+            {
+              "id": "L26_V17",
+              "word": "monde",
+              "speak": "monde",
+              "pos": "n.m.",
+              "zh": "人们",
+              "start": 41.24,
+              "end": 41.92
+            },
+            {
+              "id": "L26_V18",
+              "word": "ouvert(e)",
+              "speak": "ouvert, ouverte",
+              "pos": "adj.",
+              "zh": "打开的；开放的，开门营业的",
+              "start": 43.26,
+              "end": 45.28
+            },
+            {
+              "id": "L26_V19",
+              "word": "parce que",
+              "speak": "parce que",
+              "pos": "conj.",
+              "zh": "因为",
+              "start": 46.28,
+              "end": 47.44
+            },
+            {
+              "id": "L26_V20",
+              "word": "penser",
+              "speak": "penser",
+              "pos": "v.t.",
+              "zh": "认为，以为",
+              "start": 47.2,
+              "end": 49.32
+            },
+            {
+              "id": "L26_V21",
+              "word": "pollution",
+              "speak": "pollution",
+              "pos": "n.f.",
+              "zh": "污染",
+              "start": 49.76,
+              "end": 51.42
+            },
+            {
+              "id": "L26_V22",
+              "word": "pour",
+              "speak": "pour",
+              "pos": "n.m.",
+              "zh": "赞成；有利的方面；肯定的方面",
+              "start": 52.88,
+              "end": 53.3
+            },
+            {
+              "id": "L26_V23",
+              "word": "raison",
+              "speak": "raison",
+              "pos": "n.f.",
+              "zh": "理智，理性；道理",
+              "start": 54.7,
+              "end": 55.24
+            },
+            {
+              "id": "L26_V24",
+              "word": "avoir raison",
+              "speak": "avoir raison",
+              "pos": "",
+              "zh": "有理，正确",
+              "start": 56.62,
+              "end": 57.6
+            },
+            {
+              "id": "L26_V25",
+              "word": "trop",
+              "speak": "trop",
+              "pos": "adv.",
+              "zh": "过多地",
+              "start": 58.44,
+              "end": 59.4
+            },
+            {
+              "id": "L26_V26",
+              "word": "tous, toutes",
+              "speak": "tous, toutes",
+              "pos": "pron. indéf.pl.",
+              "zh": "所有的人；所有的事物",
+              "start": 60.74,
+              "end": 62.18
+            },
+            {
+              "id": "L26_V27",
+              "word": "vivre",
+              "speak": "vivre",
+              "pos": "v.i.",
+              "zh": "生活",
+              "start": 63.78,
+              "end": 64.28
+            },
+            {
+              "id": "L26_V28",
+              "word": "voyager",
+              "speak": "voyager",
+              "pos": "v.t.",
+              "zh": "旅行",
+              "start": 65.74,
+              "end": 66.44
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 137,
+      "pdf_page": 145,
+      "label": "P.137 · 注释 / 初识",
+      "blocks": [
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Mais attends, mais qu'est-ce que tu t'imagines ! 等等，你想什么呢！",
+              "paragraphs": [
+                "■ attends是动词attendre单数第二人称的命令式形式，起到语气词的作用。",
+                "■ 代词式动词s'imaginer与动词imaginer都可以表示“想象”，但s'imaginer还包含另一层含义：主语对想象的景象非常确信，以为那是符合现实的。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "J'imagine que je réussirai. = Je conçois mon succès comme possible.",
+                  "zh": "我想象我会成功（暗指我想我可能成功。）",
+                  "mark": ""
+                },
+                {
+                  "fr": "Je m'imagine que je réussirai. = J'ai la confiance que je réussirai.",
+                  "zh": "我想象我会成功（暗指我相信我会成功。）",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "tout le monde se connaît 所有人都相互认识。",
+              "paragraphs": [
+                "■ 集合名词tout le monde意为“人人，大家”，用作主语时，谓语动词用单数第三人称的变位形式。例如：",
+                "注意：le monde entier意为“全世界”。",
+                "■ se connaître除了具有相互意义（“相互认识”）之外，还可以具有自反意义（“认识、了解自己，有自知之明”）。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "On peut commencer, tout le monde est là.",
+                  "zh": "可以开始了，大家都到了。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Ils se connaissent en Chine.",
+                  "zh": "他们是在中国相识的。（相互意义）",
+                  "mark": ""
+                },
+                {
+                  "fr": "Il ne se connaît pas très bien.",
+                  "zh": "他不太了解自己。（自反意义）",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "je trouve ça pas mal du tout 我倒觉得这挺好啊。",
+              "paragraphs": [
+                "否定形式pas du tout有时可以根据需要插入其他成分，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Je me sens pas bien du tout.",
+                  "zh": "我感觉一点儿都不好。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "title": "On connaît les gens 大家都认识。",
+              "paragraphs": [
+                "gens是一个复数名词，其阴阳属性比较独特，有以下三种情况：",
+                "■ 当形容词位于gens的前面，这时的gens为阴性名词，形容词本身也要变为阴性复数形式，例如：les vieilles gens（老人们），de(s) petites gens（收入微薄者）。",
+                "■ 形容词、代词或分词位于gens的后面或者作为gens的表语时，这时的gens是阳性名词，例如：les gens sots（愚蠢的人们）。",
+                "■ 当gens后面紧跟由介词de引导的表示性质、职业的名词时，gens为阳性名词，例如：gens d'affaires（商界人士），gens de lettres（文人，作家）。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "5",
+              "title": "Qu'est-ce qu'elle en pense ? 她对这件事是怎么想的？",
+              "paragraphs": [
+                "■ 这里，en代替的是“de+ça”，ça指的是离开巴黎、搬到乡下去这件事儿。que就penser的直接宾语提问。",
+                "■ “penser... de+某个事件或事物”表示“对某事儿或某物有……的看法”，在上下文中为了避免重复，可以用代词en替代de及其后面的补语。",
+                "■ “penser... de+某人”表示“对某人有……的看法”。",
+                "请注意：当de后面的宾语指代人时，不能用en，而应该采用“de +重读人称代词”的结构来避免行文的重复。"
+              ],
+              "examples": [
+                {
+                  "fr": "Que pensez-vous de cette solution ?",
+                  "zh": "你们对这个解决办法有怎样的看法？",
+                  "mark": ""
+                },
+                {
+                  "fr": "As-tu vu le dernier film de Luc Besson. Qu'en penses-tu ?",
+                  "zh": "你看了吕克·贝松的新作吗？你觉得怎么样？",
+                  "mark": ""
+                },
+                {
+                  "fr": "Que penses-tu de ton patron ?",
+                  "zh": "你觉得你老板怎么样？",
+                  "mark": ""
+                },
+                {
+                  "fr": "Tu as parlé à Mme Dupont, la nouvelle directrice? Que penses-tu d'elle ?",
+                  "zh": "你已经和新来的经理杜邦夫人说过话了吗？你觉得她怎么样？",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "6",
+              "title": "elle est d'accord avec moi 她跟我想法一样。",
+              "paragraphs": [],
+              "examples": []
+            },
+            {
+              "num": "7",
+              "title": "Vous avez peut-être raison. 可能你们是对的吧。",
+              "paragraphs": [
+                "avoir raison意为“（说的或做的）有理，正确”，后面可以接由介词de引导的动词不定式，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Ils ont raison de quitter Paris.",
+                  "zh": "他们离开巴黎是对的。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Pour ou contre ?",
+          "title_zh": "支持还是反对",
+          "audio_files": [
+            "087.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Regardez la photo et lisez le titre de la leçon. Imaginez le sujet du dialogue.",
+              "zh": "看图，根据课文的题目想象对话的主题。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez et précisez le sujet du dialogue.\nCéline et son mari :",
+              "zh": "听录音，明确对话的主题。",
+              "subitems": [
+                "a ont acheté une maison de vacances à côté d'Albi.",
+                "b quittent Paris pour habiter à la campagne.",
+                "c ont acheté une maison de campagne à côté de Paris."
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 138,
+      "pdf_page": 146,
+      "label": "P.138 · 初识(续) / 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Pour ou contre ? (suite)",
+          "title_zh": "支持还是反对（续）",
+          "audio_files": [
+            "087.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Écoutez à nouveau le dialogue et répondez.",
+              "zh": "再听一遍录音，回答问题。",
+              "subitems": [
+                "a Quels sont les avantages et les inconvénients de la vie à Paris ?",
+                "b Quels sont les avantages et les inconvénients de la vie à la campagne ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "L'expression de la cause",
+              "zh": "表达原因\n提问原因用pourquoi，回答理由用parce que：",
+              "subitems": [
+                "– Pourquoi est-ce que vous partez à la campagne ? 你们为什么要搬到乡下去？",
+                "– Parce que c'est trop bruyant à Paris. 因为巴黎太喧闹了。",
+                "– Parce qu'à Paris, il y a trop de voitures. 因为巴黎的车太多了。"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Trop et assez",
+              "zh": "trop 和 assez\n副词trop和assez既可以用来修饰动词、形容词，表示程度；又可以在其后面接由介词de引导的名词，表示数量。",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Tout",
+              "zh": "tout是法语中一个使用较为广泛的词，可以用作名词、副词、形容词和代词。本课主要介绍后面两种用法。",
+              "subitems": [
+                "■ tout用作泛指形容词（adjectif indéfini）时，一般位于名词（包括其限定词）的前面，与名词保持性、数一致，共有四种词形：tout, toute, tous, toutes。根据单复数形式的不同，其意义有所区别：单数形式可以表示“整个的”；复数形式多表示“所有的”。见下表：",
+                "■ tout用作泛指代词（pronom indéfini）时，表示“一切，所有的事物，所有的人”，在句中可以做主语、宾语、表语或者同位语，共有三种词形：tout, tous, toutes。见下表："
+              ]
+            }
+          ],
+          "tips": [
+            "请注意：无论肯定句还是否定句，“beaucoup / un peu / peu / trop / assez + de + 名词”中名词前面均不带冠词。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Trop et assez 用法表",
+          "color": "orange",
+          "headers": [
+            "结构",
+            "例句与中文"
+          ],
+          "rows": [
+            [
+              "trop/assez + 形容词/动词",
+              "Cette rue est trop bruyante. 这条街太嘈杂了。\nTu travailles trop, tu vas te fatiguer. 你干太多了，会累着的。\nCe manteau est assez chaud. 这件大衣挺暖和。\nVous avez assez travaillé. 您干得够多了。"
+            ],
+            [
+              "trop/assez + de + 名词",
+              "Il y a trop de monde à Beijing. 北京的人太多了。\nNe mange pas trop de viande ! 别吃太多的肉！\nIl y a assez de choses à faire. 有相当多的事情要做。\nIl n'a pas assez de temps libre pour voyager. 他没有足够多的空闲时间去旅行。"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "tout 用作泛指形容词（adjectif indéfini）",
+          "color": "purple",
+          "headers": [
+            "性数",
+            "词形",
+            "例句与中文"
+          ],
+          "rows": [
+            [
+              "阳性单数",
+              "tout",
+              "Tout le monde se connaît.\n所有人都互相认识。"
+            ],
+            [
+              "阴性单数",
+              "toute",
+              "Toute sa famille habite là-bas.\n他（她）的全家都住在那里。"
+            ],
+            [
+              "阳性复数",
+              "tous [tu]",
+              "Tous nos amis viennent ce soir.\n我们所有的朋友今晚都来了。"
+            ],
+            [
+              "阴性复数",
+              "toutes（原书印作 toues）",
+              "Toutes les filles aiment ce film.\n所有女孩都喜欢这部电影。"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "tout 用作泛指代词（pronom indéfini）",
+          "color": "orange",
+          "headers": [
+            "性数",
+            "词形",
+            "例句与中文"
+          ],
+          "rows": [
+            [
+              "阳性单数",
+              "tout",
+              "Tout va bien.\n一切都很好。（主语）\nJe mange tout.\n我什么都吃。（宾语）"
+            ],
+            [
+              "阳性复数",
+              "tous [tus]",
+              "Je les connais tous.\n我认识他们所有的人。（宾语同位语）"
+            ],
+            [
+              "阴性复数",
+              "toutes（原书印作 toues）",
+              "Elles aiment toutes ce chanteur.\n她们都喜欢这位歌手。（主语同位语）"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 26 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Demander et exprimer une opinion",
+              "heading_zh": "询问和表达意见",
+              "lines": [
+                {
+                  "fr": "– Qu'est-ce qu'elle en pense ?",
+                  "zh": "",
+                  "start": 6.96,
+                  "end": 8.42
+                },
+                {
+                  "fr": "– Je trouve ça pas mal du tout.",
+                  "zh": "",
+                  "start": 10.12,
+                  "end": 12.04
+                },
+                {
+                  "fr": "– Je n'aime pas ça.",
+                  "zh": "",
+                  "start": 13.36,
+                  "end": 14.98
+                },
+                {
+                  "fr": "– Je suis d'accord.",
+                  "zh": "",
+                  "start": 16.38,
+                  "end": 17.66
+                },
+                {
+                  "fr": "– Vous avez raison.",
+                  "zh": "",
+                  "start": 19.08,
+                  "end": 20.52
+                }
+              ]
+            },
+            {
+              "heading_fr": "Exprimer une contestation",
+              "heading_zh": "表达异议",
+              "lines": [
+                {
+                  "fr": "– Qu'est-ce que tu t'imagines !",
+                  "zh": "",
+                  "start": 25.22,
+                  "end": 27.06
+                },
+                {
+                  "fr": "– Je ne comprends pas !",
+                  "zh": "",
+                  "start": 28.77,
+                  "end": 29.99
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Pour quelle raison ?\nImaginez une réponse à chaque question avec parce que.",
+              "zh": "因为什么？\n使用parce que给每个问句编一个回答。",
+              "subitems": [
+                "1 Pourquoi est-ce qu'elle est fatiguée ?",
+                "2 Pourquoi est-ce qu'elle va au travail à pied ?",
+                "3 Pourquoi est-ce que tu changes d'appartement ?",
+                "4 Pourquoi est-ce qu'il part à Marseille ?",
+                "5 Pourquoi est-ce que vous lui offrez un cadeau ?"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 139,
+      "pdf_page": 147,
+      "label": "P.139 · 练习(续) / 交际 / 发音 / 课文译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous (suite)",
+          "title_zh": "练习（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Trop ou pas assez ?\nComplétez avec trop (de) ou pas assez (de).",
+              "zh": "trop还是pas assez？\n使用 trop (de) 和 pas assez (de) 把句子补充完整。",
+              "subitems": [
+                "1 Je ne fais ... sport, en ce moment, parce que j'ai ... travail.",
+                "2 Nous quittons notre appartement ; il est ... bruyant et ... grand.",
+                "3 Passe à la boulangerie. Il n'y a ... pain pour le dîner.",
+                "4 La salle est ... petite : il n'y a ... places.",
+                "5 Ce n'est ... calme. Changeons de table."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Tout\nChoisissez la forme soulignée qui convient.",
+              "zh": "选择 tout 的适当形式。",
+              "subitems": [
+                "1 Il y a eu du bruit tout/toute la journée.",
+                "2 J'ai invité tous/toutes mes voisins à la fête, samedi soir.",
+                "3 Il y a tout/toute le temps des problèmes dans cet immeuble.",
+                "4 Tous/Toutes ses amies sont parties habiter à Paris.",
+                "5 Elle aime bien tous/toutes les cuisines du monde."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Tous ou toutes ?\nRépondez avec tous ou toutes.",
+              "zh": "tous还是toutes？\n使用tous（原书印作touts）或toutes回答问题。",
+              "subitems": [
+                "1 – Tes voisins sont venus à la fête ? – Oui, ...",
+                "2 – Les photos sont belles ? – Oui, ...",
+                "3 – Les invités sont arrivés ? – Oui, ...",
+                "4 – Les petits gâteaux sont sur la table ? – Oui, ...",
+                "5 – Vos filles sont mariées ? – Oui, ..."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "6",
+              "fr": "Qu'en pensez-vous ?\nRépondez aux questions suivantes et justifiez vos réponses.\nPréférez-vous :",
+              "zh": "你怎么看？\n回答下列问题并给出理由。",
+              "subitems": [
+                "1 vivre en ville ou à la campagne ?",
+                "2 voyager seul ou avec des amis ?",
+                "3 faire les courses au marché ou dans un supermarché ?",
+                "4 travailler peu et gagner un peu d'argent ou travailler beaucoup et gagner beaucoup d'argent ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Opposer des termes par l'intonation",
+          "title_zh": "使用不同的语调凸显意义相对的词语。",
+          "audio_files": [
+            "088.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et imitez l'intonation. 听录音，模仿语调。"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "026.mp3",
+      "label": "026 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "087.mp3",
+      "label": "087 · 支持还是反对（续）",
+      "kind": "numbered"
+    },
+    {
+      "file": "088.mp3",
+      "label": "088 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 26 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 26 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 26 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "albi": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 1.68,
+      "end": 2.96,
+      "source": "vocab"
+    },
+    "attendre": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 6.24,
+      "end": 7.18,
+      "source": "vocab"
+    },
+    "avantage": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 8.42,
+      "end": 9.06,
+      "source": "vocab"
+    },
+    "comment": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 12.68,
+      "end": 13.32,
+      "source": "vocab"
+    },
+    "comprendre": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 14.58,
+      "end": 15.4,
+      "source": "vocab"
+    },
+    "contre": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 16.24,
+      "end": 17.38,
+      "source": "vocab"
+    },
+    "ensemble": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 18.64,
+      "end": 19.38,
+      "source": "vocab"
+    },
+    "espace": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 20.14,
+      "end": 21.7,
+      "source": "vocab"
+    },
+    "espace vert": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 21.82,
+      "end": 24.1,
+      "source": "vocab"
+    },
+    "fatiguée": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 24.5,
+      "end": 26.4,
+      "source": "vocab"
+    },
+    "fatigué": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 24.5,
+      "end": 26.4,
+      "source": "vocab"
+    },
+    "gagner": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 27.86,
+      "end": 29.58,
+      "source": "vocab"
+    },
+    "gens": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 29.88,
+      "end": 31.36,
+      "source": "vocab"
+    },
+    "ici": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 32.6,
+      "end": 33.3,
+      "source": "vocab"
+    },
+    "inconvénient": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 36.22,
+      "end": 37.86,
+      "source": "vocab"
+    },
+    "marier": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 39.26,
+      "end": 39.96,
+      "source": "vocab"
+    },
+    "marierse": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 39.26,
+      "end": 39.96,
+      "source": "vocab"
+    },
+    "se marier": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 39.26,
+      "end": 39.96,
+      "source": "vocab"
+    },
+    "monde": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 41.24,
+      "end": 41.92,
+      "source": "vocab"
+    },
+    "ouvert": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 43.26,
+      "end": 45.28,
+      "source": "vocab"
+    },
+    "ouverte": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 43.26,
+      "end": 45.28,
+      "source": "vocab"
+    },
+    "parce que": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 46.28,
+      "end": 47.44,
+      "source": "vocab"
+    },
+    "penser": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 47.2,
+      "end": 49.32,
+      "source": "vocab"
+    },
+    "pollution": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 49.76,
+      "end": 51.42,
+      "source": "vocab"
+    },
+    "pour": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 52.88,
+      "end": 53.3,
+      "source": "vocab"
+    },
+    "raison": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 54.7,
+      "end": 55.24,
+      "source": "vocab"
+    },
+    "avoir raison": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 56.62,
+      "end": 57.6,
+      "source": "vocab"
+    },
+    "trop": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 58.44,
+      "end": 59.4,
+      "source": "vocab"
+    },
+    "tous, toutes": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 60.74,
+      "end": 62.18,
+      "source": "vocab"
+    },
+    "toutes": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 60.74,
+      "end": 62.18,
+      "source": "vocab"
+    },
+    "tous": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 60.74,
+      "end": 62.18,
+      "source": "vocab"
+    },
+    "vivre": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 63.78,
+      "end": 64.28,
+      "source": "vocab"
+    },
+    "voyager": {
+      "track": "Lecon 26 Vocabulaire.mp3",
+      "start": 65.74,
+      "end": 66.44,
+      "source": "vocab"
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "id": "D31_u8_listening_dictation",
+  "order": 31,
+  "category": "listening",
+  "unit": "Unité 8",
+  "title": "课外精听微听写 · 未完成过去时变音 / suivre & pleuvoir / 嘘音与时间定位",
+  "subtitle": "100% 课文外全新法语句 · 盲听抓关键词填空，打通耳脑拼写",
+  "description": "12 句完全脱离课本原句的全新法语音频（男女双声线交替），专练 faisais [fəzɛ] 特殊读音、ils étaient [ilzetɛ] 联诵、heureuse 阴性浊音 [z]、pleuvait、suivent 词末 [v]、en plus [ɑ̃ plys] 必读尾音 [s]、jupe [ʒyp] 辅元对比、je m'en souviens、rencontrées 阴性复数配合、jusqu'en、chevaux 与 parapluie 拼写。",
+  "lesson_ids": [
+    "L29",
+    "L30",
+    "L31",
+    "L32"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening_fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "课外精听 · faire 未完成过去时特殊发音 ([fəzɛ])",
+      "tts_voice": "F",
+      "prompt": "Quand j'étais petite, je ___ du basket tous les samedis matin.",
+      "prompt_zh": "听录音，填入动词 faire 的未完成过去时变位（注意听出 [ə] 音并拼作 ai）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q01.mp3"
+      },
+      "transcript": "Quand j'étais petite, je faisais du basket tous les samedis matin.",
+      "acceptable_answers": [
+        "faisais",
+        "Faisais"
+      ],
+      "answer": "faisais",
+      "explanation": "录音为 “Quand j'étais petite, je faisais du basket tous les samedis matin.”。第 29 课重点陷阱：faire 的未完成过去时拼作 faisais，但词干中的 ai 读作央元音 [ə]（[ʒə fəzɛ]），切勿因听到 [ə] 而误拼为 *fesais。"
+    },
+    {
+      "id": "Q02",
+      "type": "listening_fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "课外精听 · ils étaient 联诵辨音 ([ilzetɛ])",
+      "tts_voice": "M",
+      "prompt": "En 1995, ils ___ étudiants à l'université de Lyon.",
+      "prompt_zh": "听录音，填入动词 être 配合复数主语 ils 的未完成过去时（注意联诵后的原词）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q02.mp3"
+      },
+      "transcript": "En 1995, ils étaient étudiants à l'université de Lyon.",
+      "acceptable_answers": [
+        "étaient",
+        "Étaient"
+      ],
+      "answer": "étaient",
+      "explanation": "录音为 “En 1995, ils étaient étudiants à l'université de Lyon.”。听到 [ilzetɛ (t‿)etydjɑ̃] 时，ils 与 étaient 之间发生强制联诵 [z]（étaient 与 étudiants 之间为自由联诵 [t]），动词本身是 être 的第三人称复数未完成过去时 étaient（注意复数词尾 -aient）。"
+    },
+    {
+      "id": "Q03",
+      "type": "listening_fill",
+      "lesson_id": "L29",
+      "lesson_code": "Leçon 29",
+      "knowledge_point": "课外精听 · heureux vs heureuse 阴性浊音 [z] 辨听",
+      "tts_voice": "F",
+      "prompt": "Dans les années 1980, ma grand-mère était très ___ à la campagne.",
+      "prompt_zh": "听录音，填入形容词 heureux（快乐的）的正确阴性形式（注意词尾浊音 [z]）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q03.mp3"
+      },
+      "transcript": "Dans les années 1980, ma grand-mère était très heureuse à la campagne.",
+      "acceptable_answers": [
+        "heureuse",
+        "Heureuse"
+      ],
+      "answer": "heureuse",
+      "explanation": "录音为 “Dans les années 1980, ma grand-mère était très heureuse à la campagne.”。阳性 heureux [øʁø] 结尾不发辅音；配合阴性主语 ma grand-mère 时，-eux 变为 -euse，清晰发出词末浊擦音 [z]，读作 heureuse [øʁøz]（très 与 heureuse 联诵作 [tʁɛz‿øʁøz]）。"
+    },
+    {
+      "id": "Q04",
+      "type": "listening_fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "课外精听 · pleuvoir 未完成过去时辨听 (pleuvait)",
+      "tts_voice": "M",
+      "prompt": "Comme il ___ beaucoup ce matin-là, nous avons pris un taxi pour aller à la gare.",
+      "prompt_zh": "听录音，填入无人称动词 pleuvoir（下雨）的未完成过去时变位",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q04.mp3"
+      },
+      "transcript": "Comme il pleuvait beaucoup ce matin-là, nous avons pris un taxi pour aller à la gare.",
+      "acceptable_answers": [
+        "pleuvait",
+        "Pleuvait"
+      ],
+      "answer": "pleuvait",
+      "explanation": "录音为 “Comme il pleuvait beaucoup ce matin-là, nous avons pris un taxi pour aller à la gare.”。听到清晰的 [pløvɛ]（带词干辅音 [v] 和结尾开元音 [ɛ]），即 pleuvoir 的未完成过去时 pleuvait（区别于现在时 il pleut [il plø]）。"
+    },
+    {
+      "id": "Q05",
+      "type": "listening_fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "课外精听 · suivre 第三人称复数尾音 [v] 辨听 (suivent)",
+      "tts_voice": "F",
+      "prompt": "Trois voitures ___ le gros camion sur la route de Nîmes.",
+      "prompt_zh": "听录音，填入第 30 课动词 suivre（跟随）的复数变位（注意听出词末的 [v] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q05.mp3"
+      },
+      "transcript": "Trois voitures suivent le gros camion sur la route de Nîmes.",
+      "acceptable_answers": [
+        "suivent",
+        "Suivent"
+      ],
+      "answer": "suivent",
+      "explanation": "录音为 “Trois voitures suivent le gros camion sur la route de Nîmes.”。suivre 单数 il suit 读 [sɥi]（词末 t 不发音），而此处清晰听到词尾浊擦音 [v]（[sɥiv]），结合复数主语 trois voitures，拼作 suivent。"
+    },
+    {
+      "id": "Q06",
+      "type": "listening_fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "课外精听 · en plus 必读清音 [s] 辨听 ([ɑ̃ plys])",
+      "tts_voice": "M",
+      "prompt": "Cet appartement au troisième étage est très calme et, ___, il est très clair !",
+      "prompt_zh": "听录音，填入第 30 课表示“而且，此外”的 2 词副词短语（注意词尾字母 s 发音 [plys]）",
+      "placeholder": "输入 2 个法语词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q06.mp3"
+      },
+      "transcript": "Cet appartement au troisième étage est très calme et, en plus, il est très clair !",
+      "acceptable_answers": [
+        "en plus",
+        "En plus"
+      ],
+      "answer": "en plus",
+      "explanation": "录音为 “Cet appartement au troisième étage est très calme et, en plus, il est très clair !”。Leçon 30 词汇表特意标音提示：**en plus** [ɑ̃ plys] 表示“而且，此外”时，词尾的字母 s **必须读出清音 [s]**（与第 25 课否定结构 ne... plus [ply] 末尾 s 不发音形成鲜明对比）。"
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L30",
+      "lesson_code": "Leçon 30",
+      "knowledge_point": "课外精听 · [ʃ]/[ʒ] 与 [y]/[u] 辨听 (jupe)",
+      "tts_voice": "F",
+      "prompt": "Pour aller au théâtre avec ses amies, Claire porte une jolie ___ bleue.",
+      "prompt_zh": "听录音，填入表示“裙子”的法语名词（注意区分 [ʒ]/[ʃ] 与 [y]/[u]）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q07.mp3"
+      },
+      "transcript": "Pour aller au théâtre avec ses amies, Claire porte une jolie jupe bleue.",
+      "acceptable_answers": [
+        "jupe",
+        "Jupe"
+      ],
+      "answer": "jupe",
+      "explanation": "录音为 “Pour aller au théâtre avec ses amies, Claire porte une jolie jupe bleue.”。结合第 30、31 课 Prononcez 训练：jupe 读作 [ʒyp]（浊擦音 [ʒ] 搭配前圆唇元音 [y]，区别于 [ʃ] 与后元音 [u]）。"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "课外精听 · 代词式动词 se souvenir 变位听写 (je m'en souviens)",
+      "tts_voice": "M",
+      "prompt": "Cette belle soirée de mariage ? Oui, je m'en ___ très bien !",
+      "prompt_zh": "听录音，填入第 31 课动词 se souvenir（记得）配合 je 的变位部分（注意字母组合 ou 与 ien）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q08.mp3"
+      },
+      "transcript": "Cette belle soirée de mariage ? Oui, je m'en souviens très bien !",
+      "acceptable_answers": [
+        "souviens",
+        "Souviens"
+      ],
+      "answer": "souviens",
+      "explanation": "录音为 “Cette belle soirée de mariage ? Oui, je m'en souviens très bien !”。听到 [suvjɛ̃]，即 se souvenir 配合第一人称单数 je 的变位 souviens（词末 s 不发音）。注意副代词 en 替代了“de cette belle soirée de mariage”。"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "课外精听 · 代词式动词复合过去时与阴性复数配合 (rencontrées)",
+      "tts_voice": "F",
+      "prompt": "Claire et Léa se sont ___ à l'université de Marseille en 2011.",
+      "prompt_zh": "听录音，填入代动词 se rencontrer（相遇）的过去分词（结合阴性复数主语 Claire et Léa 判断词尾配合）",
+      "placeholder": "输入带配合的过去分词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q09.mp3"
+      },
+      "transcript": "Claire et Léa se sont rencontrées à l'université de Marseille en 2011.",
+      "acceptable_answers": [
+        "rencontrées",
+        "Rencontrées"
+      ],
+      "answer": "rencontrées",
+      "explanation": "录音为 “Claire et Léa se sont rencontrées à l'université de Marseille en 2011.”。尽管词尾 -ées 与 -é 同音，均读 [ʁɑ̃kɔ̃tʁe]，但因为前文明确听到纯女性复数主语 Claire et Léa，且相互代词 se 在 rencontrer qn 中充当直接宾语（COD），过去分词必须加 -es，拼作 rencontrées。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L31",
+      "lesson_code": "Leçon 31",
+      "knowledge_point": "课外精听 · 时间定位短语 jusqu'en ([ʒyskɑ̃])",
+      "tts_voice": "M",
+      "prompt": "Mon grand-père a travaillé dans cette entreprise ___ 1998.",
+      "prompt_zh": "听录音，填入表示“直到（某年）为止”的介词短语（含省音撇号，1 组词）",
+      "placeholder": "jusqu'...",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q10.mp3"
+      },
+      "transcript": "Mon grand-père a travaillé dans cette entreprise jusqu'en 1998.",
+      "acceptable_answers": [
+        "jusqu'en",
+        "Jusqu'en"
+      ],
+      "answer": "jusqu'en",
+      "explanation": "录音为 “Mon grand-père a travaillé dans cette entreprise jusqu'en 1998.”。听到 [ʒyskɑ̃] 后接年份 1998（mille neuf cent quatre-vingt-dix-huit），拼写为 jusqu'en（不可误写作 *jusqu'à）。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening_fill",
+      "lesson_id": "L32",
+      "lesson_code": "Leçon 32",
+      "knowledge_point": "课外精听 · 不规则复数名词 chevaux ([ʃəvo])",
+      "tts_voice": "F",
+      "prompt": "Mon grand-père avait deux ___ et un petit chien à la campagne.",
+      "prompt_zh": "听录音，填入第 32 课名词 cheval（马）的复数形式（注意 -al 变 -aux）",
+      "placeholder": "听录音后输入法语复数名词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q11.mp3"
+      },
+      "transcript": "Mon grand-père avait deux chevaux et un petit chien à la campagne.",
+      "acceptable_answers": [
+        "chevaux",
+        "Chevaux"
+      ],
+      "answer": "chevaux",
+      "explanation": "录音为 “Mon grand-père avait deux chevaux et un petit chien à la campagne.”。第 32 课词汇表重点复数变化：cheval [ʃəval] 的复数形式将 -al 改为 -aux，读作 chevaux [ʃəvo]（2CV 也因此读作 la deux-chevaux [la dø ʃəvo]）。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening_fill",
+      "lesson_id": "L32",
+      "lesson_code": "Leçon 32",
+      "knowledge_point": "课外精听 · 复合词拼读 parapluie ([paʁaplɥi])",
+      "tts_voice": "M",
+      "prompt": "Il vient de pleuvoir : prends ton ___ avant de partir travailler !",
+      "prompt_zh": "听录音，填入第 32 课表示“雨伞”的法语名词（注意末尾字母组合 -uie）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D31_Q12.mp3"
+      },
+      "transcript": "Il vient de pleuvoir : prends ton parapluie avant de partir travailler !",
+      "acceptable_answers": [
+        "parapluie",
+        "Parapluie"
+      ],
+      "answer": "parapluie",
+      "explanation": "录音为 “Il vient de pleuvoir : prends ton parapluie avant de partir travailler !”。parapluie [paʁaplɥi] 为阳性名词（le parapluie，注意词尾虽然有个不发音的 e，但它是阳性），其中 ui 发半元音 [ɥ] 拼元音 [i] 作 [ɥi]。"
+    }
+  ]
+}

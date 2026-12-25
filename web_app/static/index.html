@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>你好！法语 1 · 交互式电子书</title>
+  <link rel="stylesheet" href="/fonts.css" />
+  <link rel="stylesheet" href="/assets/vendor/toastui/toastui-editor.css" />
+  <link rel="stylesheet" href="/assets/vendor/toastui/toastui-editor-dark.css" />
+  <link rel="stylesheet" href="/assets/vendor/toastui/toastui-editor-plugin-table-merged-cell.min.css" />
+  <link rel="stylesheet" href="/styles.css?v=20261224a" />
+</head>
+<body>
+  <!-- Top Study Bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="breadcrumb" id="breadcrumb">
+        <span class="crumb-book">你好！法语 1</span>
+        <span class="crumb-sep">/</span>
+        <button id="btn-toc-dropdown" class="crumb-lesson-btn" type="button" title="展开/收起课本目录 (B)" aria-expanded="false" aria-haspopup="true" aria-controls="toc-dropdown">
+          <span class="crumb-lesson" id="crumb-lesson">Leçon 1 · Bienvenue !</span>
+          <svg class="crumb-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="nav-arrows">
+        <button id="btn-prev" class="icon-btn compact" title="上一课">‹ 上一课</button>
+        <button id="btn-next" class="icon-btn compact" title="下一课">下一课 ›</button>
+      </div>
+
+      <button id="btn-blind" class="toggle-btn" title="盲听/自测模式：隐藏中文翻译 (M)" aria-pressed="false">
+        <span class="dot"></span>
+        <span>盲听模式</span>
+      </button>
+
+      <button id="btn-sel-speak" class="toggle-btn active" title="划词选中后自动朗读开关" aria-pressed="true" type="button">
+        <span class="dot"></span>
+        <span>选中读</span>
+      </button>
+
+      <button id="btn-scan" class="toggle-btn" title="展开/收起原书高清扫描页对照，不遮挡正文 (O)" aria-pressed="false">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+        <span>原书对照</span>
+      </button>
+
+      <select id="voice-select" class="voice-select" title="法语发音人（含加拿大魁北克口音）">
+        <option value="fr-FR-DeniseNeural">Denise 女声 (FR)</option>
+        <option value="fr-FR-HenriNeural">Henri 男声 (FR)</option>
+        <option value="fr-CA-SylvieNeural">Sylvie 女声 (CA)</option>
+        <option value="fr-CA-JeanNeural">Jean 男声 (CA)</option>
+      </select>
+
+      <button id="btn-theme-quick" class="icon-btn compact" title="快速切换暗色/亮色 (T)" aria-label="切换暗色或亮色模式">🌙</button>
+      <button id="btn-theme-panel" class="icon-btn compact" title="自定义主题配色与护眼亮度">调色</button>
+    </div>
+  </header>
+
+  <!-- Textbook TOC Dropdown Menu -->
+  <div id="toc-dropdown" class="toc-dropdown" role="dialog" aria-label="课本目录" aria-hidden="true">
+    <div class="toc-dropdown-header">
+      <span class="toc-dropdown-title">课本目录</span>
+      <span class="toc-dropdown-hint">B / Esc</span>
+    </div>
+    <div class="toc-search-wrap">
+      <input id="toc-search" type="search" placeholder="搜索课名、页码、单元…" autocomplete="off" spellcheck="false" />
+    </div>
+    <div class="toc-tree" id="toc-tree"></div>
+  </div>
+
+  <!-- Main Workspace -->
+  <div class="workspace sidebar-collapsed" id="workspace">
+    <!-- Far-Left Icon-Only Navigation Rail -->
+    <nav class="app-rail" id="app-rail" aria-label="主功能导航">
+      <button class="rail-btn active" data-nav="textbook" data-tooltip="课本" aria-label="课本" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      </button>
+
+      <button class="rail-btn" data-nav="vocab" data-tooltip="生词本" aria-label="生词本" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 9h10"/><path d="M7 13h6"/><circle cx="17" cy="14" r="1.5"/></svg>
+        <span id="rail-vocab-badge" class="rail-badge" hidden>0</span>
+      </button>
+
+      <button class="rail-btn" data-nav="phrasebook" data-tooltip="短语本" aria-label="短语本" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>
+      </button>
+
+      <button class="rail-btn" data-nav="mistakes" data-tooltip="错题本" aria-label="错题本" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M12 7v4"/><path d="M12 14.5h.01"/></svg>
+        <span id="rail-mistakes-badge" class="rail-badge warn" hidden>0</span>
+      </button>
+
+      <button class="rail-btn" data-nav="notes" data-tooltip="笔记" aria-label="笔记" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+      </button>
+
+      <button class="rail-btn" data-nav="organized_notes" data-tooltip="整理版笔记" aria-label="整理版笔记" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7"/><path d="M9 11h7"/><path d="M9 15h4"/></svg>
+      </button>
+
+      <div class="rail-divider" role="separator"></div>
+
+      <button class="rail-btn" data-nav="drills" data-tooltip="专项训练" aria-label="专项训练" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>
+      </button>
+
+      <button class="rail-btn" data-nav="ai_reading" data-tooltip="AI 阅读" aria-label="AI 阅读" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+      </button>
+
+      <button class="rail-btn" data-nav="translation" data-tooltip="中译法实战" aria-label="中译法实战" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+      </button>
+
+      <button class="rail-btn" data-nav="dictation" data-tooltip="默写" aria-label="默写" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 9h18"/><path d="M9 9v12"/><path d="m13 15 2 2 4-4"/></svg>
+      </button>
+
+      <button class="rail-btn" data-nav="tcf" data-tooltip="TCF 冲刺" aria-label="TCF 冲刺" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+      </button>
+
+      <button class="rail-btn" data-nav="daily_plan" data-tooltip="每日计划" aria-label="每日计划" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 16l2 2 4-4"/></svg>
+      </button>
+    </nav>
+
+    <!-- Left Collapsible Sidebar Drawer (Mistakes / Notes / Organized Notes) -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-drawer-header">
+        <span id="sidebar-drawer-title" class="sidebar-drawer-title">本课笔记</span>
+        <button id="btn-sidebar-close" class="mini-btn" title="收起侧边栏" aria-label="收起侧边栏" type="button">✕</button>
+      </div>
+
+      <!-- Drawer 1: Mistakes Book -->
+      <div class="tab-panel" id="panel-mistakes">
+        <div class="mistakes-review-bar" id="mistakes-review-bar">
+          <button id="btn-mistakes-review" class="mk-review-btn" type="button">🔥 重刷待攻克错题 (0)</button>
+          <select id="mistakes-review-scope" class="mk-scope-select" title="选择重刷范围" aria-label="选择重刷范围">
+            <option value="all">全部待攻克</option>
+            <option value="current_lesson">仅当前课</option>
+            <option value="drill">仅专项</option>
+          </select>
+        </div>
+        <div class="mistakes-toolbar">
+          <div class="mistakes-filters" role="tablist" aria-label="错题筛选">
+            <button class="mf-btn active" data-mfilter="pending" type="button">待攻克 <span id="mf-count-pending">0</span></button>
+            <button class="mf-btn" data-mfilter="mastered" type="button">已攻克 <span id="mf-count-mastered">0</span></button>
+            <button class="mf-btn" data-mfilter="all" type="button">全部 <span id="mf-count-all">0</span></button>
+          </div>
+          <button id="btn-mistakes-refresh" class="mini-btn" title="刷新错题本" aria-label="刷新错题本" type="button">↻</button>
+        </div>
+        <div id="mistakes-list" class="mistakes-list"></div>
+      </div>
+
+      <!-- Tab 3: Lesson Notes -->
+      <div class="tab-panel active" id="panel-notes">
+        <div class="panel-actions">
+          <span id="note-status" class="muted-hint">本课笔记 · 自动保存</span>
+          <div class="notes-head-btns">
+            <button id="btn-notes-wide" class="mini-btn" title="加宽笔记栏 (520px)" aria-label="加宽笔记栏" type="button">⤢</button>
+            <a class="link-btn" href="/api/export-markdown" download="nihao_fayu_notes.md">导出 MD</a>
+          </div>
+        </div>
+        <div class="fr-quickbar" aria-label="法语快捷输入">
+          <button class="fr-accent-group-btn" data-accent-group="e" type="button" title="E 系重音 (é è ê ë / É È Ê Ë)">é<span class="fr-caret">▾</span></button>
+          <button class="fr-accent-group-btn" data-accent-group="a" type="button" title="A 系重音 (à â æ / À Â Æ)">à<span class="fr-caret">▾</span></button>
+          <button class="fr-accent-group-btn" data-accent-group="u" type="button" title="U 系重音 (ù û ü / Ù Û Ü)">û<span class="fr-caret">▾</span></button>
+          <button class="fr-accent-group-btn" data-accent-group="o" type="button" title="O 系重音 (ô œ / Ô Œ)">ô<span class="fr-caret">▾</span></button>
+          <button class="fr-accent-group-btn" data-accent-group="i" type="button" title="I 系重音 (î ï / Î Ï)">î<span class="fr-caret">▾</span></button>
+          <button class="fr-accent-group-btn" data-accent-group="c" type="button" title="Ç 与法语符号 (ç Ç « » ’ €)">ç<span class="fr-caret">▾</span></button>
+          <button id="btn-insert-fold" class="fr-tpl-btn" title="插入 /** ... **/ 可折叠区域" type="button">/** 折叠</button>
+          <button id="btn-insert-conj" class="fr-tpl-btn" title="插入 6 人称法语动词变位表" type="button">+ 变位表</button>
+          <button id="btn-note-underline" class="fr-tpl-btn note-fmt-btn" title="给选中文字加/取消下划线 (Ctrl+U)" type="button"><span class="nf-u-letter">U</span> 下划线</button>
+          <button id="btn-note-fg" class="fr-tpl-btn note-fmt-btn" title="修改选中文字的字体颜色" type="button"><span class="nf-fg-letter">A</span> 字色</button>
+          <button id="btn-note-bg" class="fr-tpl-btn note-fmt-btn" title="给选中文字加荧光笔背景色" type="button"><span class="nf-bg-chip">A</span> 背景</button>
+          <button id="btn-note-box" class="fr-tpl-btn note-fmt-btn" title="插入或切换带色重点框" type="button">▣ 色框</button>
+          <button id="btn-note-fmt-painter" class="fr-tpl-btn note-fmt-btn" title="格式刷：单击刷一次，双击连续刷（Esc 取消）" type="button">🖌 格式刷</button>
+          <button id="btn-note-merge" class="fr-tpl-btn note-fmt-btn" title="合并选中的表格单元格（从单元格空白处拖选多个格子后点击或右键）" type="button">⊞ 合并</button>
+          <button id="btn-note-split" class="fr-tpl-btn note-fmt-btn" title="取消合并当前单元格" type="button">⊟ 拆分</button>
+          <button id="btn-note-paste-gemini" class="fr-tpl-btn note-fmt-btn" title="粘贴 Gemini 批改（自动渲染红底划错 / 绿底改正 / 蓝底地道版）" type="button">📋 粘贴批改</button>
+        </div>
+        <div id="notes-editor-host" class="notes-editor-host"></div>
+      </div>
+
+      <!-- Tab 4: Organized Summary Notes (L01-L20 Handbook) -->
+      <div class="tab-panel" id="panel-organized-notes">
+        <div class="panel-actions org-panel-actions">
+          <span id="org-notes-meta" class="muted-hint">L01–L21 · 11 专题</span>
+          <div class="notes-head-btns">
+            <button id="btn-org-toggle-all" class="mini-btn" title="全部收起 / 展开" aria-label="全部收起或展开" type="button">收起</button>
+            <button id="btn-org-fullscreen" class="mini-btn" title="全屏宽幅阅读整理版笔记" aria-label="全屏阅读整理版笔记" type="button">全屏</button>
+            <button id="btn-org-wide" class="mini-btn" title="加宽整理笔记栏 (560px)" aria-label="加宽整理笔记栏" type="button">⤢</button>
+            <a class="link-btn" href="/api/organized-notes/export-md" download="nihao_fayu_organized_notes.md">导出</a>
+          </div>
+        </div>
+        <div class="org-mode-bar" role="group" aria-label="笔记视图模式">
+          <div class="org-mode-seg">
+            <button id="btn-org-mode-topic" class="org-mode-btn active" data-org-mode="topic" type="button">按专题</button>
+            <button id="btn-org-mode-lesson" class="org-mode-btn" data-org-mode="lesson" type="button">按课次</button>
+          </div>
+          <button id="btn-org-follow-lesson" class="org-follow-btn" type="button" title="切换左侧课文时自动同步本课整理笔记" aria-pressed="false">⚡ 跟随当前课文</button>
+        </div>
+        <div class="org-search-wrap">
+          <input id="org-notes-search" type="search" placeholder="搜索语法、变位、介词、避坑…" autocomplete="off" spellcheck="false" />
+          <div id="org-search-nav" class="org-search-nav" hidden>
+            <span id="org-search-count" class="org-search-count"></span>
+            <button id="btn-org-search-prev" class="org-nav-btn" type="button" title="上一个匹配 (Shift+Enter)" aria-label="上一个匹配">▲</button>
+            <button id="btn-org-search-next" class="org-nav-btn" type="button" title="下一个匹配 (Enter)" aria-label="下一个匹配">▼</button>
+          </div>
+        </div>
+        <div id="org-notes-chips" class="org-chips" role="tablist" aria-label="专题筛选"></div>
+        <div id="org-notes-body" class="org-body">
+          <div class="org-empty">正在加载整理版笔记…</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Draggable Sidebar Edge Resizer -->
+    <div id="sidebar-resizer" class="pane-resizer" title="左右拖动调整笔记/侧栏宽度 · 双击重置" aria-label="拖动调整侧栏宽度"></div>
+
+    <!-- Center Reflowed E-Book Canvas -->
+    <main class="reader-pane" id="reader-pane">
+      <div class="reader-inner" id="reader-content">
+        <div class="loading-state">正在加载教材内容…</div>
+      </div>
+    </main>
+
+    <!-- Right Non-Blocking Original Scan Split Drawer (Collapsed by default) -->
+    <aside class="scan-pane" id="scan-pane" aria-hidden="true">
+      <div class="scan-toolbar">
+        <div class="scan-pages" id="scan-page-tabs"></div>
+        <div class="scan-zoom">
+          <button id="scan-zoom-out" class="mini-btn" title="缩小">−</button>
+          <span id="scan-zoom-val" class="zoom-label">100%</span>
+          <button id="scan-zoom-in" class="mini-btn" title="放大">+</button>
+          <button id="scan-zoom-fit" class="mini-btn" title="适应宽度">适应</button>
+          <button id="scan-close" class="mini-btn" title="收起原书对照 (O)">✕</button>
+        </div>
+      </div>
+      <div class="scan-viewport" id="scan-viewport">
+        <img id="scan-img" alt="原书高清扫描页" />
+      </div>
+    </aside>
+  </div>
+
+  <!-- Floating Text Selection Mini-Toolbar -->
+  <div id="selection-bar" class="selection-bar" hidden>
+    <button id="sel-copy" type="button">复制</button>
+    <button id="sel-speak" type="button">朗读选中</button>
+    <button id="sel-translate" type="button">翻译</button>
+    <button id="sel-save" type="button">+ 生词本</button>
+  </div>
+
+  <!-- Floating Selection Translate Popover -->
+  <div id="translate-popover" class="translate-popover" hidden role="dialog" aria-label="划词翻译">
+    <div class="trp-header">
+      <span id="trp-dir" class="trp-dir">法 → 中</span>
+      <span id="trp-pos" class="trp-pos-badge" hidden></span>
+      <span id="trp-book" class="trp-book-badge" hidden></span>
+      <span id="trp-ipa" class="trp-ipa" hidden></span>
+      <button id="trp-close" class="trp-close" type="button" aria-label="关闭">✕</button>
+    </div>
+    <div class="trp-body">
+      <div id="trp-source" class="trp-source"></div>
+      <div id="trp-result" class="trp-result">翻译中…</div>
+      <div id="trp-tcf-tip" class="trp-tcf-tip" hidden></div>
+      <div id="trp-dict" class="trp-dict" hidden></div>
+      <div id="trp-phrases" class="trp-section" hidden></div>
+      <div id="trp-examples" class="trp-section" hidden></div>
+      <div id="trp-synonyms" class="trp-section" hidden></div>
+    </div>
+    <div class="trp-actions">
+      <button id="trp-speak" class="trp-btn" type="button" title="重新朗读法语">🔊 朗读</button>
+      <button id="trp-copy-src" class="trp-btn" type="button" title="复制选中原文">复制原文</button>
+      <button id="trp-copy" class="trp-btn" type="button" title="复制译文">复制译文</button>
+      <button id="trp-save-phrase" class="trp-btn" type="button" title="加入短语本">+ 短语</button>
+      <button id="trp-save" class="trp-btn trp-btn-primary" type="button" title="加入生词本">+ 生词</button>
+    </div>
+  </div>
+
+  <!-- Floating Word IPA Phonetic Tooltip -->
+  <div id="word-tooltip" class="word-tooltip" hidden role="tooltip">
+    <div class="wt-top">
+      <span id="wt-word" class="wt-word"></span>
+      <span id="wt-badge" class="wt-badge"></span>
+    </div>
+    <div class="wt-mid">
+      <span id="wt-ipa" class="wt-ipa"></span>
+      <div class="wt-actions">
+        <button id="wt-replay" class="wt-btn" title="再听一遍" type="button">↻</button>
+        <button id="wt-save" class="wt-btn" title="加入生词本" type="button">☆</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Theme & Custom Color Studio Popover -->
+  <div id="theme-popover" class="theme-popover" hidden>
+    <div class="tp-header">
+      <span class="tp-title">护眼模式与自定义调色</span>
+      <button id="tp-reset" class="tp-reset" type="button">重置</button>
+    </div>
+    <div class="tp-presets">
+      <button class="tp-preset" data-preset="dark" type="button">🌙 暗色护眼</button>
+      <button class="tp-preset" data-preset="midnight" type="button">🌌 深夜柔黑</button>
+      <button class="tp-preset" data-preset="sepia" type="button">📜 暖纸护眼</button>
+      <button class="tp-preset" data-preset="light" type="button">☀ 经典亮色</button>
+    </div>
+    <div class="tp-pickers">
+      <label class="tp-row">
+        <span>页面背景</span>
+        <span class="tp-color-wrap"><input id="cp-bg" type="color" /><code id="hex-bg"></code></span>
+      </label>
+      <label class="tp-row">
+        <span>卡片底色</span>
+        <span class="tp-color-wrap"><input id="cp-surface" type="color" /><code id="hex-surface"></code></span>
+      </label>
+      <label class="tp-row">
+        <span>正文文字</span>
+        <span class="tp-color-wrap"><input id="cp-ink" type="color" /><code id="hex-ink"></code></span>
+      </label>
+      <label class="tp-row">
+        <span>主题强调</span>
+        <span class="tp-color-wrap"><input id="cp-accent" type="color" /><code id="hex-accent"></code></span>
+      </label>
+    </div>
+    <div class="tp-slider-row">
+      <div class="tp-slider-head">
+        <span>原书扫描页护眼亮度</span>
+        <span id="tp-bright-val">100%</span>
+      </div>
+      <input id="tp-bright" type="range" min="0.55" max="1" step="0.03" value="1" />
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" hidden></div>
+
+  <!-- Notes Text Color / Highlight / Callout Box Popover -->
+  <div id="note-format-popover" class="note-format-popover" hidden role="dialog" aria-label="笔记配色与色框"></div>
+
+  <!-- Ephemeral Backquote Accent Cycle Preview Pill -->
+  <div id="accent-cycle-pill" class="accent-cycle-pill" hidden aria-live="polite"></div>
+
+  <!-- Image Click-to-Zoom Lightbox -->
+  <div id="img-lightbox" class="img-lightbox" hidden>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" alt="原图放大预览" />
+      <div id="lightbox-cap" class="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Popover -->
+  <div id="shortcuts-popover" class="shortcuts-popover" hidden role="dialog" aria-label="快捷键说明">
+    <div class="sp-header">键盘快捷键</div>
+    <div class="sp-list">
+      <div class="sp-row"><kbd>空格</kbd><span>播放 / 暂停</span></div>
+      <div class="sp-row"><kbd>← / →</kbd><span>快退 / 快进 3 秒</span></div>
+      <div class="sp-row"><kbd>R</kbd><span>复读当前句</span></div>
+      <div class="sp-row"><kbd>[ / ]</kbd><span>上一页 / 下一页</span></div>
+      <div class="sp-row"><kbd>B</kbd><span>展开 / 收起目录</span></div>
+      <div class="sp-row"><kbd>M</kbd><span>盲听模式</span></div>
+      <div class="sp-row"><kbd>O</kbd><span>原书对照</span></div>
+      <div class="sp-row"><kbd>T</kbd><span>切换暗 / 亮色</span></div>
+      <div class="sp-row"><kbd>字母 + `</kbd><span>循环切换法语重音 (a→à→â, e→é→è→ê)</span></div>
+      <div class="sp-row"><kbd>Esc</kbd><span>关闭弹窗与菜单</span></div>
+    </div>
+  </div>
+
+  <!-- Floating Appendix Listening Transcript Popover -->
+  <div id="transcript-popover" class="transcript-popover" hidden role="dialog" aria-label="附录听力文本">
+    <div class="tsp-head">
+      <div class="tsp-title-wrap">
+        <span id="tsp-badge" class="tsp-badge">🎧</span>
+        <span id="tsp-title" class="tsp-title"></span>
+      </div>
+      <div class="tsp-actions">
+        <button id="tsp-play" class="tsp-act-btn primary" type="button" title="播放教材原声">▶ 原声</button>
+        <button id="tsp-jump-ax2" class="tsp-act-btn" type="button" title="跳转到附录对应页">附录</button>
+        <button id="tsp-close" class="tsp-close" type="button" title="关闭 (Esc)">✕</button>
+      </div>
+    </div>
+    <div id="tsp-body" class="tsp-body"></div>
+  </div>
+
+  <!-- Bottom Sticky Audio Deck -->
+  <footer class="audio-deck" id="audio-deck">
+    <audio id="audio-el" preload="metadata"></audio>
+
+    <div class="deck-left">
+      <button id="btn-play" class="play-circle" title="播放/暂停 (Space)" aria-label="播放或暂停">▶</button>
+      <div class="deck-meta">
+        <div class="deck-title-row">
+          <span id="deck-badge" class="source-badge">待播</span>
+          <span id="deck-title" class="deck-title">点击任意法语词或句子开始听读</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-center">
+      <div class="seek-row">
+        <span id="time-cur" class="time-text">00:00</span>
+        <div class="seek-bar" id="seek-bar">
+          <div class="seek-ab-range" id="seek-ab-range" hidden></div>
+          <div class="seek-fill" id="seek-fill"></div>
+          <div class="seek-thumb" id="seek-thumb"></div>
+        </div>
+        <span id="time-dur" class="time-text">00:00</span>
+      </div>
+    </div>
+
+    <div class="deck-right">
+      <button id="btn-back3" class="deck-btn" title="快退 3 秒 (←)">−3s</button>
+      <button id="btn-fwd3" class="deck-btn" title="快进 3 秒 (→)">+3s</button>
+      <button id="btn-repeat" class="deck-btn" title="循环当前片段 (R)">↻</button>
+
+      <div class="speed-group" role="group" aria-label="倍速">
+        <button class="speed-btn" data-rate="0.75">0.75×</button>
+        <button class="speed-btn active" data-rate="1">1×</button>
+        <button class="speed-btn" data-rate="1.25">1.25×</button>
+      </div>
+
+      <div class="ab-group" role="group" aria-label="A-B 区间复读">
+        <button id="btn-ab-a" class="deck-btn" title="设置循环起点 A">A</button>
+        <button id="btn-ab-b" class="deck-btn" title="设置循环终点 B">B</button>
+        <button id="btn-ab-clear" class="deck-btn" title="清除 A-B 循环" hidden>清AB</button>
+      </div>
+
+      <div class="volume-group" role="group" aria-label="音量调节">
+        <button id="btn-mute" class="deck-btn volume-btn" title="静音/取消静音" aria-label="静音或取消静音">🔊</button>
+        <input id="volume-slider" class="volume-slider" type="range" min="0" max="1" step="0.05" value="1" title="调节音量" aria-label="调节音量" />
+      </div>
+
+      <button id="btn-shortcuts" class="deck-btn shortcuts-btn" title="键盘快捷键说明" aria-label="键盘快捷键说明" aria-expanded="false" type="button">⌨</button>
+    </div>
+  </footer>
+
+  <script src="/assets/vendor/toastui/toastui-editor.js"></script>
+  <script src="/assets/vendor/toastui/zh-cn.js"></script>
+  <script src="/assets/vendor/toastui/toastui-editor-plugin-table-merged-cell.min.js"></script>
+  <script src="/app.js?v=20261224a"></script>
+</body>
+</html>

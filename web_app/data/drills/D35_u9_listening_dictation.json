@@ -1,0 +1,282 @@
+{
+  "id": "D35_u9_listening_dictation",
+  "order": 35,
+  "category": "listening",
+  "unit": "Unité 9",
+  "title": "课外精听微听写 · 简单将来时 / 双写辅音与圆唇音 / Unité 9 高频核心词",
+  "subtitle": "100% 课文外全新法语句 · 盲听抓关键词填空，打通耳脑拼写",
+  "description": "12 句完全脱离课本原句的全新法语音频（男女双声线交替），专练 pleuvra / pourrons 简单将来时辨音、certainement / tout de suite / essayons [nuz‿esɛjɔ̃] / crêperie / mettent [mɛt] / cheminée / peinture / boulangerie / en moyenne [ɑ̃ mwajɛn] / connaîtront [kɔnɛtʁɔ̃] 等核心听写难点。",
+  "lesson_ids": [
+    "L33",
+    "L34",
+    "L35",
+    "L36"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening_fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "课外精听 · pleuvoir 简单将来时辨听 (pleuvra)",
+      "tts_voice": "F",
+      "prompt": "Prends ton parapluie : je crois qu'il ___ toute la journée à Brest.",
+      "prompt_zh": "听录音，填入第 33 课无人称动词 pleuvoir（下雨）的简单将来时变位（注意词干无字母 e）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q01.mp3"
+      },
+      "transcript": "Prends ton parapluie : je crois qu'il pleuvra toute la journée à Brest.",
+      "acceptable_answers": [
+        "pleuvra",
+        "Pleuvra"
+      ],
+      "answer": "pleuvra",
+      "explanation": "录音为 “Prends ton parapluie : je crois qu'il pleuvra toute la journée à Brest.”。听到 [pløvʁa]，即 pleuvoir 的简单将来时 pleuvra（切勿受现在时 il pleut 影响或误在 v 与 r 间加 e 写成 *pleuvera）。另注意 Brest [bʁɛst] 词末 st 发音。"
+    },
+    {
+      "id": "Q02",
+      "type": "listening_fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "课外精听 · pouvoir 简单将来时双写 rr 辨听 (pourrons)",
+      "tts_voice": "M",
+      "prompt": "Si tu finis ton travail ce soir, nous ___ aller au cinéma demain matin.",
+      "prompt_zh": "听录音，填入动词 pouvoir（能够）配合主语 nous 的简单将来时变位（注意双写 rr）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q02.mp3"
+      },
+      "transcript": "Si tu finis ton travail ce soir, nous pourrons aller au cinéma demain matin.",
+      "acceptable_answers": [
+        "pourrons",
+        "Pourrons"
+      ],
+      "answer": "pourrons",
+      "explanation": "录音为 “Si tu finis ton travail ce soir, nous pourrons aller au cinéma demain matin.”。听到清晰的 [puʁɔ̃]（区别于现在时 pouvons [puvɔ̃]），即 pouvoir 的简单将来时 pourrons（必须双写 rr，不可少写写成 *pourons）。"
+    },
+    {
+      "id": "Q03",
+      "type": "listening_fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "课外精听 · 确定性副词听写 (certainement)",
+      "tts_voice": "F",
+      "prompt": "En juillet, le soleil brillera ___ tous les jours à Marseille.",
+      "prompt_zh": "听录音，填入第 33 课表示“肯定地，当然”的副词（注意 -ment 词尾）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q03.mp3"
+      },
+      "transcript": "En juillet, le soleil brillera certainement tous les jours à Marseille.",
+      "acceptable_answers": [
+        "certainement",
+        "Certainement"
+      ],
+      "answer": "certainement",
+      "explanation": "录音为 “En juillet, le soleil brillera certainement tous les jours à Marseille.”。certainement [sɛʁtɛnmɑ̃] 由阴性形容词 certaine 加副词后缀 -ment 构成，ai 发 [ɛ]，词末 t 不发音。另注意 brillera [bʁij(ə)ʁa] 中 ill 发半元音 [j]。"
+    },
+    {
+      "id": "Q04",
+      "type": "listening_fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "课外精听 · 高频副词短语 tout de suite（tout 不变形）",
+      "tts_voice": "M",
+      "prompt": "Attends une minute au téléphone : maman arrive ___ !",
+      "prompt_zh": "听录音，填入第 34 课表示“立即，马上”的 3 词副词短语（注意 tout 不加 e）",
+      "placeholder": "输入 3 个法语词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q04.mp3"
+      },
+      "transcript": "Attends une minute au téléphone : maman arrive tout de suite !",
+      "acceptable_answers": [
+        "tout de suite",
+        "Tout de suite"
+      ],
+      "answer": "tout de suite",
+      "explanation": "录音为 “Attends une minute au téléphone : maman arrive tout de suite !”。听到 [tud(ə) sɥit] / [tut sɥit]（suite 中的 ui 发 [ɥi]，词末加 e 使 t 清晰发音），固定拼作 tout de suite（其中 tout 永远不变性数，切勿写作 *toute de suite）。"
+    },
+    {
+      "id": "Q05",
+      "type": "listening_fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "课外精听 · essayer 现在时与强制联诵 (nous essayons)",
+      "tts_voice": "F",
+      "prompt": "En ce moment, nous ___ de trouver une maison plus calme près du lac.",
+      "prompt_zh": "听录音，填入第 34 课动词 essayer（力争，力图）的现在时变位（注意联诵后的原词与字母 y）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q05.mp3"
+      },
+      "transcript": "En ce moment, nous essayons de trouver une maison plus calme près du lac.",
+      "acceptable_answers": [
+        "essayons",
+        "Essayons"
+      ],
+      "answer": "essayons",
+      "explanation": "录音为 “En ce moment, nous essayons de trouver une maison plus calme près du lac.”。听到 [nuz‿esɛjɔ̃]，前面 /z/ 是 nous 与 essayons 的强制联诵，动词本身拼作 essayons（nous 与 vous 必须保留字母 y，不可写成 *essaions）。"
+    },
+    {
+      "id": "Q06",
+      "type": "listening_fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "课外精听 · 第 34 课核心词汇 crêperie（注意长音符 ê）",
+      "tts_voice": "M",
+      "prompt": "Dans un mois, mon frère ouvre une petite ___ près du port de Brest.",
+      "prompt_zh": "听录音，填入第 34 课表示“薄饼店，可丽饼店”的阴性名词（注意长音符 ê）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q06.mp3"
+      },
+      "transcript": "Dans un mois, mon frère ouvre une petite crêperie près du port de Brest.",
+      "acceptable_answers": [
+        "crêperie",
+        "Crêperie"
+      ],
+      "answer": "crêperie",
+      "explanation": "录音为 “Dans un mois, mon frère ouvre une petite crêperie près du port de Brest.”。crêperie [kʁɛp(ə)ʁi] 为阴性名词（n.f.），第一音节长音符 ê 读开元音 [ɛ]，中间弱读 e 在正常语速中常脱落，词尾 -ie 中的 e 不发音。"
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "课外精听 · mettre 复数尾音 [t] 辨听 (mettent)",
+      "tts_voice": "F",
+      "prompt": "Mes parents ___ tous les nouveaux meubles dans le grand salon.",
+      "prompt_zh": "听录音，填入第 35 课动词 mettre（放置）的第三人称复数现在时（注意听出词末 [t] 与双写 tt）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q07.mp3"
+      },
+      "transcript": "Mes parents mettent tous les nouveaux meubles dans le grand salon.",
+      "acceptable_answers": [
+        "mettent",
+        "Mettent"
+      ],
+      "answer": "mettent",
+      "explanation": "录音为 “Mes parents mettent tous les nouveaux meubles dans le grand salon.”。mettre 单数 il met 读 [mɛ]（词末 t 不发音），而此处清晰听到词末清塞音 [t]（[mɛt]），结合复数主语 mes parents，必须双写 tt 并加 -ent 写作 mettent。"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "课外精听 · 第 35 课家居词汇 cheminée（注意词尾 -ée）",
+      "tts_voice": "M",
+      "prompt": "Si nous achetons cette vieille maison, nous installerons une belle ___ dans le grand salon.",
+      "prompt_zh": "听录音，填入第 35 课表示“壁炉”的阴性名词（注意词尾 -ée）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q08.mp3"
+      },
+      "transcript": "Si nous achetons cette vieille maison, nous installerons une belle cheminée dans le grand salon.",
+      "acceptable_answers": [
+        "cheminée",
+        "Cheminée"
+      ],
+      "answer": "cheminée",
+      "explanation": "录音为 “Si nous achetons cette vieille maison, nous installerons une belle cheminée dans le grand salon.”。cheminée [ʃəmine] 为阴性名词（une cheminée），由 ch [ʃ]、央元音 [ə] 与末尾闭元音 [e]（拼作 -ée）组成。"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "课外精听 · 第 35 课核心词汇 peinture（鼻化元音 [ɛ̃] 与圆唇音 [y]）",
+      "tts_voice": "F",
+      "prompt": "Pour changer la couleur des chambres, il faudra acheter un peu de ___ blanche.",
+      "prompt_zh": "听录音，填入第 35 课表示“油漆，涂料”的阴性名词（注意鼻化元音 ein 与圆唇音 u）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q09.mp3"
+      },
+      "transcript": "Pour changer la couleur des chambres, il faudra acheter un peu de peinture blanche.",
+      "acceptable_answers": [
+        "peinture",
+        "Peinture"
+      ],
+      "answer": "peinture",
+      "explanation": "录音为 “Pour changer la couleur des chambres, il faudra acheter un peu de peinture blanche.”。peinture [pɛ̃tyʁ] 为阴性名词，字母组合 ein 发鼻化元音 [ɛ̃]，u 发前圆唇元音 [y]。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "课外精听 · 第 36 课核心名词 boulangerie（区分面包店与面包师）",
+      "tts_voice": "M",
+      "prompt": "Le matin, j'achète toujours deux baguettes à la ___ du quartier.",
+      "prompt_zh": "听录音，填入第 36 课表示“面包店”的阴性名词（注意词尾 -erie）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q10.mp3"
+      },
+      "transcript": "Le matin, j'achète toujours deux baguettes à la boulangerie du quartier.",
+      "acceptable_answers": [
+        "boulangerie",
+        "Boulangerie"
+      ],
+      "answer": "boulangerie",
+      "explanation": "录音为 “Le matin, j'achète toujours deux baguettes à la boulangerie du quartier.”。boulangerie [bulɑ̃ʒ(ə)ʁi] 为阴性名词，意为“面包店”（区别于阳性名词 boulanger [bulɑ̃ʒe]“面包师”），其中 g 在 e 前发浊擦音 [ʒ]。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening_fill",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "课外精听 · 第 36 课高频短语 en moyenne（oy 读 [waj]，不加冠词）",
+      "tts_voice": "F",
+      "prompt": "Dans notre famille, nous achetons ___ trois baguettes par semaine.",
+      "prompt_zh": "听录音，填入第 36 课表示“平均”的 2 词短语（注意 oy 发 [waj]，且介词 en 后不加冠词）",
+      "placeholder": "输入 2 个法语词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q11.mp3"
+      },
+      "transcript": "Dans notre famille, nous achetons en moyenne trois baguettes par semaine.",
+      "acceptable_answers": [
+        "en moyenne",
+        "En moyenne"
+      ],
+      "answer": "en moyenne",
+      "explanation": "录音为 “Dans notre famille, nous achetons en moyenne trois baguettes par semaine.”。第 36 课重点听写短语 en moyenne [ɑ̃ mwajɛn]：oy 按 o + i + i 拆分为 [waj]；词尾双写 nn 阻止 e 鼻化而读 [ɛn]；且 en 后绝不加冠词。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening_fill",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "课外精听 · connaître 简单将来时辨听 (connaîtront，保留 î)",
+      "tts_voice": "M",
+      "prompt": "Si nous ne visitons pas cette petite boulangerie, nos amis ne ___ jamais le goût de son bon pain.",
+      "prompt_zh": "听录音，填入第 36 课动词 connaître（知晓）配合复数主语 nos amis 的简单将来时（注意长音符 î）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D35_Q12.mp3"
+      },
+      "transcript": "Si nous ne visitons pas cette petite boulangerie, nos amis ne connaîtront jamais le goût de son bon pain.",
+      "acceptable_answers": [
+        "connaîtront",
+        "Connaîtront"
+      ],
+      "answer": "connaîtront",
+      "explanation": "录音为 “Si nous ne visitons pas cette petite boulangerie, nos amis ne connaîtront jamais le goût de son bon pain.”。听到 [kɔnɛtʁɔ̃]，即 connaître 的第三人称复数简单将来时 connaîtront（双写 nn 使首音节读口元音 [ɔ]，t 前须保留长音符 î，去原形词尾 e 加 -ont）。"
+    }
+  ]
+}

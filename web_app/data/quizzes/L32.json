@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L32",
+  "lesson_code": "Leçon 32",
+  "title_fr": "La 2CV",
+  "title_zh": "两马力车",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.162–164《Quatre roues sous un parapluie》与《Découvrez 1–3》车名演变、史实及《En résumé》时间轴",
+      "prompt": "D'après le texte « Quatre roues sous un parapluie », quelle synthèse sur les noms et l'histoire de la 2CV est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Elle s'est d'abord appelée TPV (« Très Petite Vitesse »), présentée au public en 1935 par André Citroën ; la production s'est arrêtée le 3 septembre 1939, et la première 2CV est née le 7 octobre 1948 pour servir uniquement à la poste en France.",
+        "« Quatre roues sous un parapluie » désigne quatre roues de secours ; la 2CV a été fabriquée de 1935 au 7 octobre 1948, puis relancée le 27 juillet 1990 avec un musée réservé aux Français.",
+        "Elle s'est d'abord appelée la TPV (« la Toute Petite Voiture »), puis la 2CV (« la deux-chevaux ») et aujourd'hui la « deudeuche » ; en 1935, Pierre Boulanger (directeur de Citroën) veut une voiture petite et pas chère (« quatre roues sous un parapluie ») ; la première 2CV naît le 3 septembre 1939, tout s'arrête le 4 septembre à cause de la guerre, elle est présentée aux Français le 7 octobre 1948 (voyages, poste, taxi, cinéma), sa fabrication s'arrête le 27 juillet 1990, et ses amis se retrouvent chaque année en France, en Finlande, en Hollande et dans d'autres pays.",
+        "La première 2CV est née le 4 septembre 1939 et a été présentée le 7 octobre 1939 ; elle a été fabriquée jusqu'en 1998 seulement comme taxi parisien, et « deudeuche » est le surnom de Pierre Boulanger."
+      ],
+      "answer": 2,
+      "explanation": "全面核对 P.162–164 课文与《Découvrez 1–3》核心信息：1）**车型名称（Découvrez 2.1）**：起初叫 `la TPV`（`la Toute Petite Voiture`），后来叫 `la 2CV`（`la deux-chevaux`），今天在法国大家叫它 `la « deudeuche »`（文中亦称 `la nouvelle Citroën`、`la petite Citroën préférée des Français`）；2）**完整时间轴（Découvrez 2.2 & 3 · En résumé）**：① **`en 1935`**：雪铁龙总经理 `Pierre Boulanger` 想推出小而便宜的新车（`petite et pas chère`），要求制造“雨伞下面的四个轮子”（`quatre roues sous un parapluie`）；② **`le 3 septembre 1939`**（四年后）：第一辆 2CV 诞生；③ **`le 4 septembre 1939`**：二战爆发，雪铁龙停止一切生产；④ **`le 7 octobre 1948`**：向法国人展示新款雪铁龙，从此它周游世界、为邮局工作、当出租车、拍电影并名声大振；⑤ **`jusqu'en 1990 / le 27 juillet 1990`**：停产；⑥ **`aujourd'hui`**：成立 `le Club des Amis de la 2CV`，每年车迷在法国、芬兰、荷兰及世界其他国家相聚。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 1–2 · P.162《Notes 1–2》动词 appeler 双宾补语结构、tout le monde 动词配合及 2CV 读法/阴阳性",
+      "prompt": "Quelle explication sur le verbe « appeler », le sujet « tout le monde » et le nom « 2CV / cheval » est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "On doit ajouter « comme » ou « pour » dans « appeler qch. XXX » (tout le monde l'appelle comme la « deudeuche »), et « 2CV » est masculin (le deux-chevaux).",
+        "« appeler qn / qch. XXX » se construit directement sans préposition (Aujourd'hui, en France, tout le monde l'appelle la « deudeuche ».) ; « tout le monde » est toujours suivi d'un verbe à la 3e personne du singulier ; au présent, « appeler » prend un seul « l » avec « nous / vous » (nous appelons / vous appelez) et deux « l » aux autres personnes ; « la deux-chevaux » (2CV) est féminin, alors que « un cheval » est masculin (pluriel : des chevaux).",
+        "Comme « tout le monde » désigne plusieurs personnes, le verbe se met au pluriel (tout le monde l'appellent), et le pluriel de « cheval » est « chevals ».",
+        "« appeler » prend deux « l » à toutes les personnes du présent (nous appellons / vous appellez), et « deux-chevaux » est toujours masculin (un deux-chevaux / le deux-chevaux)."
+      ],
+      "answer": 1,
+      "explanation": "全面落实 P.162 Notes 1–2 两大高频考点：1）**`appeler qn / qch. XXX`（Note 1）**：`qn / qch.` 为直接宾语（如 `l'` 指代 `la 2CV`），`XXX` 直接充当宾语名称补语，**中间绝不加 `comme`、`pour` 或 `à`**（`Aujourd'hui, en France, tout le monde l'appelle la « deudeuche ».`）；`tout le monde` `[tu lə mɔ̃d]` 虽然语义是“大家/所有人”，语法上**恒按第三人称单数变位**（`l'appelle`，绝不可写作 `*appellent`）；`appeler` `[aple]` 直陈式现在时遵循“-eler”读音双写规则：`j'appelle, tu appelles, il/elle/tout le monde appelle, ils/elles appellent`（其中动词部分读 `[apɛl]`，双写 `ll`），而 `nous appelons [nuz‿aplɔ̃], vous appelez [vuz‿aple]`（词尾重读，只写**单 `l`**）；2）**`2CV` 读法与阴阳性区分（Note 2 & Vocabulaire）**：`2CV` 读作 **`la deux-chevaux`** `[la dø ʃəvo]`，词汇表明确标注其为**阴性名词（`n.f.`）**（因隐含阴性词 `voiture`）；而单个名词 `cheval [ʃəval]`（马/马力）为**阳性名词（`n.m.`）**，复数为不规则变化 **`chevaux [ʃəvo]`**。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "knowledge_point": "注释 1 与动词变位主动产出 · 代动词 s'appeler 复合过去时阴性配合与单写 l（appelée）",
+      "prompt": "Complétez avec le participe passé accordé : Cette petite voiture s'est d'abord ___ la TPV, la Toute Petite Voiture. (s'appeler)",
+      "prompt_zh": "",
+      "placeholder": "例如：demandé",
+      "acceptable_answers": [
+        "appelée"
+      ],
+      "answer": "appelée",
+      "explanation": "本题对应 P.162 课文首句：`Elle s'est d'abord appelée la TPV, la Toute Petite Voiture.`。两大核心考点：1）**词干单双写 `l` 区分**：动词 `appeler` `[aple]` 仅在直陈式现在时词尾静音的人称（`j'appelle / il appelle / ils appellent`）中双写 `l`，而在不定式 `appeler` 与过去分词 **`appelé(e)`** `[aple]` 中只写**一个 `l`**（切勿受现在时影响误写作 `*appellée`）；2）**代动词复合过去时配合**：`s'appeler` 用助动词 **`être`**，由于自反代词 `s'` 是动词的直接宾语并指代阴性单数主语 `Cette petite voiture` `[sɛt pətit vwatyʁ]`，因此过去分词必须加阴性词尾 `-e`，写作 **`appelée`**。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "注释 3–4 · P.162《Notes 3–4》泛指代词 tout 作直宾位置与“部分冠词 + 职业活动（faire du cinéma）”",
+      "prompt": "Quelle affirmation sur l'emploi du pronom « tout » et des expressions « elle a fait du cinéma » / « elle a été taxi » est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le pronom neutre invariable « tout » (COD) se place généralement entre l'auxiliaire et le participe passé au passé composé (on a tout arrêté ! / la « deudeuche » a tout fait) ; l'article partitif devant une activité professionnelle indique qu'on exerce cette activité (elle a fait du cinéma), tandis qu'on ne met pas d'article après « être » devant un métier (elle a été taxi) ; le pronom « elle » personnifie la 2CV.",
+        "Au passé composé, « tout » (COD) se place obligatoirement après le participe passé (on a arrêté tout ! / elle a fait tout) et on dit « elle a fait le cinéma ».",
+        "Dans « on a tout arrêté ! », « tout » s'accorde avec la 2CV (on a toute arrêté) ou au pluriel (on a tous arrêté), et on dit « elle a fait de cinéma ».",
+        "Dans « elle a fait du cinéma », « du » est un article contracté désignant un bâtiment ; on dit « elle a été du taxi » et « elle » désigne la directrice de Citroën."
+      ],
+      "answer": 0,
+      "explanation": "逐条落实 P.162 Notes 3–4 核心考点：1）**泛指代词 `tout` 的位置与词形（Note 3）**：`tout` 作中性泛指代词（“一切、所有”）充当动词直接宾语时，词形**恒为阳性单数 `tout`**（绝不随前文主语变为 `*toute` 或 `*tous`），且在复合过去时中常置于**助动词与过去分词之间**（`on a tout arrêté !` / `la « deudeuche » a tout fait`）；发音提醒：在 `on a tout arrêté` `[ɔ̃n‿a tut‿aʁete]` 等搭配中，`tout` 遇元音或哑音 `h`（非嘘音 `h`）开头的过去分词时常联诵读出 `[t]`，而遇辅音开头则末 `t` 静音（如 `a tout fait` `[a tu fɛ]`）；2）**部分冠词与拟人修辞（Note 4）**：`faire + 部分冠词（du / de la / de l'）+ 职业活动名词` 表示从事该行业的活动，如 **`elle a fait du cinéma`** `[ɛl a fɛ dy sinema]`（拍电影，绝不去掉部分冠词作 `*de cinéma` 或改作 `*le cinéma`）；而在 `elle a été taxi` 中，表职业身份作 `être` 表语时直接用无冠词名词；全段以 `elle` 指代 `la 2CV`，运用**拟人**（`personnification`）修辞展现其多面传奇经历。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "knowledge_point": "语法与词法主动产出 · 泛指形容词 tous 配合阳性复数名词（tous les ans）",
+      "prompt": "Complétez avec l'adjectif indéfini qui convient (tout / tous / toute / toutes) : Et, ___ les ans, ces amis de la « deudeuche » se rencontrent en France, en Finlande et en Hollande.",
+      "prompt_zh": "",
+      "placeholder": "例如：toutes",
+      "acceptable_answers": [
+        "tous"
+      ],
+      "answer": "tous",
+      "explanation": "本句出自 P.163 课文第 2 段：`Et, tous les ans, ces amis de la « deudeuche » se rencontrent...`。名词 `an` `[ɑ̃]`（年）为阳性，复数 `les ans` 必须搭配阳性复数泛指形容词 **`tous`**（`tous les ans` `[tu lez‿ɑ̃]` 每年；同理还有课文第 1 段的 `tous les pays` `[tu le pei]` 所有国家）。核心发音与用法对比：1）`tous` 作形容词置于复数限定词 `les` 前时词末 `s` **不发音**，读作 `[tu]`（`les` 与元音开头的 `ans` 之间须强制联诵 `[z]`）；2）与注释 3 中作中性泛指代词的 `tout`（`on a tout arrêté`）及表“完全、非常”修饰阴性形容词 `petite` 的 `toute`（`la Toute Petite Voiture`）严格区分。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "动词变位与时态 · 本课核心动词（naître / sortir / connaître / se rencontrer / demander de / arrêter de）与过去时态分工",
+      "prompt": "Choisissez la série où toutes les formes verbales, les prépositions et les temps du passé sont corrects.",
+      "prompt_zh": "",
+      "options": [
+        "La première 2CV a né le 3 septembre 1939. / Citroën est sorti une nouvelle voiture petite et pas chère. / Est-ce que vous connaisez son histoire ? / On a arrêté à fabriquer la 2CV.",
+        "La première 2CV est né le 3 septembre 1939. / Il a demandé fabriquer « quatre roues sous un parapluie ». / En 1939, c'a été la guerre et elle étais célèbre. / Ces amis se sont rencontré en France.",
+        "Est-ce que vous connaîte son histoire ? / Citroën a sortie une nouvelle voiture. / On a arrêté de fabrique cette petite voiture. / Ces amis s'ont rencontrés en France, et elle étais célèbre.",
+        "La première 2CV est née le 3 septembre 1939. / Citroën a sorti une nouvelle voiture petite et pas chère. / Est-ce que vous connaissez son histoire ? / Il a demandé de fabriquer « quatre roues sous un parapluie ». / On a arrêté de fabriquer la petite Citroën en 1990. / Ces amis se sont rencontrés en France. / En 1939, c'était la guerre ; après 1948, la 2CV était célèbre."
+      ],
+      "answer": 3,
+      "explanation": "全面核对本课 6 大动词与过去时态铁律：1）**`naître` `[nɛtʁ]`（诞生）**：复合过去时用助动词 **`être`** 且过去分词 `né(e)` `[ne]` 须与阴性主语配合（`La première 2CV est née`，其中 `est née` 读作 `[ɛ ne]`，绝不作 `*a né` 或 `*est né`）；2）**`sortir` `[sɔʁtiʁ]`（`v.t.` 推出、出产）**：带直接宾语作及物动词时，复合过去时助动词必须用 **`avoir`**（`Citroën a sorti une nouvelle voiture`，且过去分词不与后面的宾语配合，绝不作 `*est sorti` 或 `*a sortie`）；3）**`connaître` `[kɔnɛtʁ]`（了解、知道）**：复数人称词干须双写 **`ss`**（`nous connaissons, vous connaissez, ils connaissent`，绝不作 `*connaisez` 或 `*connaîte`）；4）**`demander (à qn) de + 不定式` 与 `arrêter de + 不定式`**：表示“要求（某人）做某事”固定用 `demander de + 不定式`（区别于表“请求允许自己做某事”的 `demander à + 不定式`），表示“停止做某事”固定用 `arrêter de + 不定式`，两者均不可省略 `de`，且 `arrêter` 后不可换作 `à` 或接非不定式（如 `*de fabrique`）；5）**`se rencontrer`**：相互代词式动词用 **`être`**（不可用 `*s'ont rencontrés`）且复数配合加 `-s`（`Ces amis se sont rencontrés`）；6）**时态分工与史实**：表示 1939 年战争背景状态与 1948 年之后成名状态均用未完成过去时（`c'était la guerre`、`elle était célèbre`），注意第三人称单数词尾为 `-ait`（绝不作 `*étais`），且 `être` 不用 `*c'a été`。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法整合 · 本课时间定位表达（en / le / plus tard / jusqu'en）、国名介词及嘘音 h（*Hollande / *haut）vs 哑音 h（histoire）",
+      "prompt": "Choisissez la série où les expressions de temps, les prépositions devant les pays et l'emploi du « h » aspiré ou muet sont tous corrects.",
+      "prompt_zh": "",
+      "options": [
+        "Tout a commencé à 1935. / Quatre ans plus tard, en 3 septembre 1939, la première 2CV est née. / On a fabriqué la 2CV jusqu'à 1990. / Ils se rencontrent en France, en Finlande et en les autres pays du monde.",
+        "Tout a commencé le 1935. / On a présenté la nouvelle Citroën à les Français le 7 octobre 1948. / Mais est-ce que vous connaissez sa histoire ? / Voici l'haute couture.",
+        "Tout a commencé en 1935. / Quatre ans plus tard, le 3 septembre 1939, la première 2CV est née. / On a présenté la nouvelle Citroën aux Français le 7 octobre 1948. / On a fabriqué la 2CV jusqu'en 1990. / Ils se rencontrent en France, en Finlande, en Hollande et dans d'autres pays du monde. / Voici la Hollande, la haute couture et son histoire.",
+        "On a présenté la voiture en le 7 octobre 1948. / Ils se rencontrent en la France et au Finlande. / Le 27 juillet 1990, on a arrêté la 2CV à fabriquer. / Voici l'Hollande et sa histoire."
+      ],
+      "answer": 2,
+      "explanation": "全面整合本课时间、地点与词首 `h` 核心语法：1）**时间定位**：单独年份用 **`en`**（`en 1935`，不用 `*à / *le`），截至某年用 **`jusqu'en`** `[ʒyskɑ̃]`（如 `jusqu'en 1990`，不用 `*jusqu'à`）；具体日期“某月某日”固定用定冠词 **`le`** 不加介词（`le 3 septembre 1939`、`le 7 octobre 1948`，不用 `*en / *en le`）；相对过去时间后推用 **`一段时间 + plus tard`**（`Quatre ans plus tard`）；2）**国名介词与冠词缩合**：`France`、`Finlande`、`Hollande` 均是以 `-e` 结尾的阴性单数国名，表示“在某国”用介词 **`en`** 且**不加冠词**（`en France, en Finlande, en Hollande`，绝不作 `*en la France / *au Finlande`）；“向法国人”用 `à + les = aux`（`aux Français`，不拆写 `*à les`）；3）**嘘音 `h` vs 哑音 `h`（本课极高频易错对比）**：词汇表带 `*` 号的 **`*Hollande`** 与 **`*haut(e)`** 均为**嘘音 `h`（h aspiré）**，前面**禁止省音与联诵**，故必须写作 **`la Hollande`** `[la ɔlɑ̃d]`、**`la haute couture`** `[la ot kutyʁ]`（绝不可写作 `*l'Hollande / *l'haute couture`），`en Hollande` 规范读作 `[ɑ̃ ɔlɑ̃d]`（不联诵 `[n]`）；而 `histoire [istwaʁ]`（`n.f.`）词首为**哑音 `h`**，元音/哑音 `h` 开头的阴性单数名词前必须借用阳性主有形容词 **`son`** 并强制联诵 `[n]`，即 **`son histoire [sɔ̃n‿istwaʁ]`**（绝不可写作 `*sa histoire`）。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "交际与写作 · P.164《Communiquez 4–5》法国十大象征标志（含 la tour vs le tour）与埃菲尔铁塔仿写《Moi, la tour Eiffel》",
+      "prompt": "Choisissez la proposition où le genre des symboles de la France et le texte sur la tour Eiffel sont entièrement corrects.",
+      "prompt_zh": "",
+      "options": [
+        "Symboles : le tour Eiffel, la tour de France, la champagne, le baguette ; texte : Il est né le 31 mai 1889. Il a trois étages ; il est grand, brun et célèbre.",
+        "Symboles : la tour Eiffel (féminin) et le tour de France (masculin), le TGV, Marianne, la baguette, la haute couture, le champagne, le camembert, le croissant, le coq ; texte : Elle est née le 31 mars 1889. Son père s'appelait Gustave Eiffel. Le coût de la construction était de 1 200 000 euros. Elle a trois étages ; elle est grande, brune et célèbre. Elle est utilisée pour la radio et la télévision.",
+        "Symboles : la tour Eiffel, l'haute couture, la camembert, la coq ; texte : Elle est née en 31 mars 1889. Son père s'appelait Gustave Eiffel, et elle est grand et brun.",
+        "Symboles : la tour Eiffel, le tour de France, la baguette (un fromage), le croissant (un train) ; texte : Elle est né le 3 mars 1889. Elle a trois étage et elle est utilisée à la radio, à la télévision."
+      ],
+      "answer": 1,
+      "explanation": "全面落实 P.164《Communiquez 4–5》两大交际模块：1）**十大法国象征标志（Communiquez 4）**：`le TGV`（法国高铁，`n.m.`）、`Marianne`（玛丽安娜 / 玛利亚娜，法国的别称，共和国的象征）、`la tour Eiffel`（埃菲尔铁塔，`n.f.`）、`la baguette`（法棍面包，`n.f.`）、`la haute couture`（高档时装业，`n.f.`，嘘音 `h` 不省音）、`le champagne`（香槟酒，`n.m.`）、`le camembert`（卡芒贝尔奶酪，`n.m.`）、`le tour de France`（环法自行车赛，`n.m.`）、`le croissant`（羊角面包，`n.m.`）、`le coq`（高卢雄鸡，`n.m.`）。特别注意同形异义变性词：**`la tour`**（`n.f.` 塔，如 `la tour Eiffel [la tuʁ efɛl]`）vs **`le tour`**（`n.m.` 周游/一圈，如 `le tour de France`）；2）**埃菲尔铁塔仿写（Communiquez 5 · `Moi, la tour Eiffel`）**：① 法语日期格式 `日/月/年`，故 `31/03/1889` 须写作 **`le 31 mars 1889`**（`31 mars` 三月三十一日，不用 `en` 也不误作 `mai` 五月）；② 因 `la tour Eiffel` 为**阴性**，故拟人主语用 `Elle` 且分词、形容词全部阴性配合：**`Elle est née`**、**`grande, brune et célèbre`**、**`utilisée`**；③ `trois étages [tʁwaz‿etaʒ]` 须加复数 `-s` 且联诵 `[z]`；`pour la radio et la télévision` 表用途。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语法巩固主动产出 · 动词 vouloir 配合第三人称单数主语的未完成过去时（voulait）",
+      "prompt": "Conjuguez à l'imparfait : En 1935, Pierre Boulanger, le directeur de Citroën, ___ sortir une nouvelle voiture, petite et pas chère : il a alors demandé de fabriquer « quatre roues sous un parapluie ». (vouloir)",
+      "prompt_zh": "",
+      "placeholder": "例如：allait",
+      "acceptable_answers": [
+        "voulait"
+      ],
+      "answer": "voulait",
+      "explanation": "本题出自 P.162 课文第 1 段。由动词 `vouloir` `[vulwaʁ]` 的直陈式现在时第一人称复数 `nous voulons` 去掉 `-ons` 得到未完成过去时词干 **`voul-`**，配合第三人称单数主语 `Pierre Boulanger` 加词尾 `-ait`，写作 **`voulait`** `[vulɛ]`（词末 `-t` 静音；切勿误拼为单数第一/二人称的 `*-ais`，也不可受现在时词干影响误写 `*veulait`）。时态分工提醒：当时想推出新车的愿望状态用未完成过去时（`voulait`），紧接着在 1935 年具体发出的指令动作则用复合过去时（`il a alors demandé de fabriquer...`）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "词汇与词法 · P.163《Vocabulaire》全部重点新词的阴阳性、词义辨析及特殊复数（cheval / chevaux）",
+      "prompt": "Quelle affirmation sur le genre, le pluriel et l'emploi de ces mots est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« parapluie » et « symbole » sont féminins (une parapluie / une symbole) ; « tour » (Eiffel) est masculin ; le pluriel de « cheval » est « chevals » ; « sortir une voiture » se conjugue avec « être » (Citroën est sorti la 2CV).",
+        "« camembert » et « champagne » sont féminins ; « construction » et « baguette » sont masculins ; le féminin de « célèbre » est « célèbreuse ».",
+        "« deux-chevaux » est masculin (le deux-chevaux) ; le pluriel de « pays » est « payx » ; « finalement » signifie d'abord ; « roue » et « guerre » sont masculins.",
+        "Noms masculins : parapluie, symbole, camembert, champagne, cheval (pl. chevaux), club, coq, croissant, pays (invariable), taxi, septembre, octobre ; noms féminins : baguette, construction, couture / haute couture, deux-chevaux, Finlande, guerre, Hollande, roue, tour (la tour Eiffel, vs le tour de France) ; « célèbre » a la même forme au masculin et au féminin ; « sortir » (lancer un produit) se conjugue avec « avoir »."
+      ],
+      "answer": 3,
+      "explanation": "全面梳理 P.163《Vocabulaire》30 个词条的核心词性与形态要点：1）**以 `-e` 结尾却为阳性的高频陷阱名词（`n.m.`）**：`parapluie` `[paʁaplɥi]`（`un parapluie`，雨伞）、`symbole` `[sɛ̃bɔl]`（`un symbole`，象征）、`champagne` `[ʃɑ̃paɲ]`（`le champagne`，香槟酒），以及所有月份名称 `septembre`、`octobre`（句中首字母小写）；2）**不以 `-e` 结尾却为阴性的名词（`n.f.`）**：`construction` `[kɔ̃stʁyksjɔ̃]`（`une construction`，`-tion` 结尾常为阴性）、`la tour` `[la tuʁ]`（“塔”，严格区分于阳性 `le tour` `[lə tuʁ]`“周游/环行”）、`la deux-chevaux`（虽然 `cheval` `[ʃəval]` 为阳性，但指“两马力小汽车”时为阴性）；3）**特殊名词复数与单复同形**：`cheval`（`-al` 结尾）→ 复数 **`chevaux`** `[ʃəvo]`；`pays` `[pei]` 以 `-s` 结尾，单复数同形（`un pays / tous les pays`）；4）**形容词与动词**：`célèbre` `[selɛbʁ]` 男女同形；`finalement` `[finalmɑ̃]` 意为“最终，终于”；`présenter` `[pʁezɑ̃te]` 意为“展示；介绍”；`sortir` 作及物动词“出产、推出”带直接宾语时复合过去时用 **`avoir`**（`Citroën a sorti une nouvelle voiture`）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇拼读与语音 · P.163《Vocabulaire》及课文高频词标准 IPA、静音/发音字母、嘘音 h 与联诵规则",
+      "prompt": "Quelle proposition indique correctement la prononciation (API), les lettres muettes, le « h » aspiré et les liaisons de ces mots ?",
+      "prompt_zh": "",
+      "options": [
+        "camembert [kamɑ̃bɛʁ] (« am » non nasalisé, « t » muet) ; septembre [sɛptɑ̃bʁ] (« p » prononcé, contrairement à sept [sɛt]) ; coq [kɔk] (« q » prononcé) ; pays [pei] (« s » muet) ; haut / haute [o / ot] et Hollande [ɔlɑ̃d] ont un « h » aspiré (la haute couture, la Hollande, en Hollande [ɑ̃ ɔlɑ̃d]) ; son histoire [sɔ̃n‿istwaʁ] (h muet, liaison en [n]) ; parapluie [paʁaplɥi], symbole [sɛ̃bɔl], baguette [baɡɛt], guerre [ɡɛʁ], champagne [ʃɑ̃paɲ], croissant [kʁwasɑ̃], présenter [pʁezɑ̃te] ; on a tout arrêté [ɔ̃n‿a tut‿aʁete] (liaison en [t]) vs a tout fait [a tu fɛ] (« t » muet).",
+        "camembert se prononce [kamɑ̃bɛʁt] ; septembre se prononce [sɛtɑ̃bʁ] sans « p » ; coq se prononce [kɔ] ; pays se prononce [pɛ].",
+        "Hollande a un « h » muet (l'Hollande / en Hollande [ɑ̃n‿ɔlɑ̃d]) ; haut et haute se prononcent pareil ([o]) ; histoire a un « h » aspiré (pas de liaison dans « son histoire »).",
+        "Dans « baguette » et « guerre », « gu » se prononce [ʒ] ; dans « champagne », « gn » se prononce [ɡn] ; dans « présenter », le « s » se prononce [s] ; dans « tout arrêté », le « t » de « tout » est muet."
+      ],
+      "answer": 0,
+      "explanation": "全面攻克本课 14 大高频拼读与语音难点：1）**`camembert [kamɑ̃bɛʁ]`**：字母组合 `am` 后接元音 `e` **不鼻化**（发 `[a]`），`em` 在 `b` 前发鼻化元音 `[ɑ̃]`，词末 `r` 清晰发音而 **`t` 不发音**；2）**`septembre [sɛptɑ̃bʁ]` vs `sept [sɛt]`**：九月 `septembre` 中的字母 **`p` 必须发音**，与数字 `sept`（`p` 静音）完全不同；3）**`coq [kɔk]`**：词末字母 **`q` 清晰发清音 `[k]`**（切勿吞音）；4）**`pays [pei]`**：`ay` 拆作 `[e-i]` 两音节，词末 `s` 静音；5）**嘘音 `h`（`*haut(e)`、`*Hollande`）vs 哑音 `h`（`histoire`）**：词汇表标 `*` 的单词严禁省音与联诵（`la haute couture [la ot kutyʁ]`、`la Hollande [la ɔlɑ̃d]`、`en Hollande [ɑ̃ ɔlɑ̃d]`），而 `histoire [istwaʁ]` 为哑音 `h`，须作 `son histoire [sɔ̃n‿istwaʁ]`；6）**其余核心音素**：`parapluie [paʁaplɥi]`（`ui=[ɥi]`）、`symbole [sɛ̃bɔl]`（`ym=[ɛ̃]`）、`baguette [baɡɛt]` / `guerre [ɡɛʁ]`（`gu` 在 `e` 前发硬音 `[ɡ]`）、`champagne [ʃɑ̃paɲ]`（`ch=[ʃ]`、`gn=[ɲ]`）、`croissant [kʁwasɑ̃]`（`oi=[wa]`，末 `t` 静音）、`présenter [pʁezɑ̃te]`（元音间单 `s=[z]`）、`célèbre [selɛbʁ]`（`é=[e]` vs `è=[ɛ]`）、`taxi [taksi]`（`x=[ks]`）、`club [klœb]`（末 `b` 发音）；7）**`tout` 联诵规则**：`on a tout arrêté [ɔ̃n‿a tut‿aʁete]`（`tout` 与 `arrêté` 联诵 `[t]`）vs `a tout fait [a tu fɛ]`（`tout` 末 `t` 静音）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "文化一瞥与视频 · P.164–165《Aperçu culturel · 法国的电影》与《VIDÉO · Dans les années 1950》",
+      "prompt": "Quelle affirmation sur l'histoire du cinéma français, ses festivals et ses chiffres est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le 28 décembre 1896, Georges Méliès projette La Sortie des usines au Grand Café, et les frères Lumière créent le premier studio en 1920 ; le Festival de Cannes a lieu chaque année en octobre dans le nord-ouest de la France pendant un mois.",
+        "La Nouvelle Vague naît dans les années 1920 autour de Louis Delluc ; le CNC installe la nouvelle Cinémathèque française à Cannes ; en 2011, les cinémas français enregistrent 21,6 millions d'entrées.",
+        "Catherine Deneuve, Sophie Marceau et Luc Besson sont présentés comme des personnalités politiques, et le reportage vidéo porte sur le TGV au XXIe siècle.",
+        "Le 28 décembre 1895, les frères Lumière projettent 10 courts métrages muets (dont La Sortie des usines Lumière) au Grand Café à Paris ; en 1896, Georges Méliès crée le premier studio de cinéma ; l'avant-garde (années 1920) et la Nouvelle Vague (fin des années 1950) marquent le cinéma français ; le Festival de Cannes a lieu en mai dans le sud-est pendant environ deux semaines ; le CNC installe la Cinémathèque à Bercy et les cinémas enregistrent environ 216 millions d'entrées en 2011 ; parmi les grands noms figurent Louis Delluc, François Truffaut, Jean-Luc Godard, Jean-Jacques Annaud, Luc Besson, Louis de Funès, Alain Delon, Gérard Depardieu, Catherine Deneuve, Isabelle Adjani, Sophie Marceau et Juliette Binoche ; le reportage vidéo s'intitule « Dans les années 1950 »."
+      ],
+      "answer": 3,
+      "explanation": "全面核对 P.164–165《文化一瞥 · 法国的电影》与《VIDÉO》板块全部史实数据：1）**电影诞生与早期开拓**：**1895 年 12 月 28 日**，卢米埃尔兄弟（`les frères Lumière`: Louis & Auguste Lumière）在巴黎卡普辛路 14 号（`le 14 boulevard des Capucines`）“大咖啡馆”（`le Grand Café`）公映《工厂大门》（`La Sortie des usines Lumière`）等 **10 部无声短片**；**1896 年**，乔治·梅里爱（`Georges Méliès`）创立世界第一个“摄影棚”（`le studio de cinéma`）；2）**电影运动与电影节**：20 世纪 20 年代“先锋派电影”（`la première avant-garde`）、50 年代末“新浪潮”运动（`la Nouvelle Vague`）；每年 **5 月**在法国**东南部**海滨小城戛纳（`Cannes`）举行约两周的**戛纳国际电影节**（`le Festival de Cannes`）；3）**产业振兴与数据**：面对电视与美国电影冲击，**法国国家电影中心 CNC** 投入重金在巴黎**贝尔西地区（`Bercy`）**建**法国电影资料馆（`la Cinémathèque française`）**新馆；自 20 世纪 90 年代起走出低谷，**2011 年**全法影院接待观众约 **2.16 亿人次**（45 年新高）；4）**影坛巨匠**：导演 `Louis Delluc`（无声电影）、`François Truffaut / Jean-Luc Godard`（新浪潮）、`Jean-Jacques Annaud / Luc Besson`（新生代）；演员 `Louis de Funès / Alain Delon / Gérard Depardieu / Catherine Deneuve / Isabelle Adjani / Sophie Marceau / Juliette Binoche`；5）**VIDÉO**：`Reportage > Dans les années 1950`（二十世纪五十年代）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 词汇表原声《haut, haute》嘘音 h 特性、词义及阴阳性词尾发音变化（Lecon 32 Vocabulaire.mp3）",
+      "prompt": "Écoutez les deux adjectifs. Quelle règle de prononciation et d'utilisation est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 32 Vocabulaire.mp3",
+        "start": 37.3,
+        "end": 39.7
+      },
+      "transcript": "haut, haute",
+      "options": [
+        "« haut / haute » : le « t » final se prononce au masculin comme au féminin.",
+        "« haut / haute » : le « h » est aspiré (on dit « la haute couture », sans élision ni liaison), le « t » est muet dans « haut » [o] et se prononce dans « haute » [ot].",
+        "« haut / haute » : le « h » est muet (on dit « l'haute couture ») et le « t » ne se prononce ni au masculin ni au féminin.",
+        "« chaud / chaude » : le « d » final est muet au masculin et se prononce au féminin."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “`haut, haute`” **`[o, ot]`**（高的；高等的）。本词涵盖两大核心语音与词法要点：1）**词末辅音 `t` 听辨**：阳性单数 `haut` `[o]` 中字母组合 `au` 发闭口音 `[o]`，词末字母 `t` **完全静音**（与“水” `eau [o]` 同音）；变为阴性 `haute` `[ot]` 时在词尾加 `-e`，原先静音的字母 `t` 必须**清晰发出清塞音 `[t]`**（如 `la haute couture [la ot kutyʁ]`）；2）**嘘音 `h`（`h aspiré`）铁律**：教材词汇表以星号标作 `*haut(e)`，明确提示其词首为嘘音 `h`，因此前面**禁止省音**（必须写 `la haute couture`，绝不可写作 `*l'haute`），也**禁止联诵**（如 `un haut...` 不联诵 `[n]`、`les hauts...` 不联诵 `[z]`）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 课文原声 1935—1939 年 2CV 设计构想、诞生与停产细节解码（Lecon 32.mp3）",
+      "prompt": "Écoutez l'extrait sur l'histoire de la 2CV. Quelle chronologie est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 32.mp3",
+        "start": 32.8,
+        "end": 66.25
+      },
+      "transcript": "Tout a commencé en 1935. Pierre Boulanger, le directeur de Citroën, voulait sortir une nouvelle voiture, petite et pas chère : il a alors demandé de fabriquer « quatre roues sous un parapluie »... Quatre ans plus tard, le 3 septembre 1939, la première 2CV est née... et, le 4 septembre, chez Citroën, on a tout arrêté ! C'était la guerre...",
+      "options": [
+        "En 1935, Pierre Boulanger voulait créer une grande voiture de luxe ; la première 2CV est née le 4 septembre 1939 mais la production s'est arrêtée une semaine plus tard à cause du coût.",
+        "En 1939, le directeur de Citroën a demandé deux roues sous un parapluie ; la première 2CV est née le 3 septembre 1935 et la production a continué normalement.",
+        "En 1935, Pierre Boulanger voulait une voiture petite et pas chère (« quatre roues sous un parapluie ») ; la première 2CV est née le 3 septembre 1939, mais le 4 septembre tout s'est arrêté à cause de la guerre.",
+        "La première 2CV est née le 3 septembre 1935 pendant la guerre, et Citroën a commencé le projet le 4 septembre 1939."
+      ],
+      "answer": 2,
+      "explanation": "录音逐句解码：1）**1935 年设计构想**：`Tout a commencé en 1935.`（一切始于 1935 年；注意 `Tout a` 联诵 `[tut‿a]`）；`Pierre Boulanger, le directeur de Citroën [sitʁɔɛn], voulait sortir une nouvelle voiture, petite et pas chère : il a alors demandé de fabriquer « quatre roues sous un parapluie ».`（雪铁龙总经理想要推出小而便宜的新车，于是下令制造“雨伞下的四个轮子”；注意 `chère [ʃɛʁ]` 与 `quatre roues [katʁ ʁu]`）；2）**1939 年 9 月 3 日诞生**：`Quatre ans plus tard [katʁ‿ɑ̃ ply taʁ], le 3 septembre [sɛptɑ̃bʁ] 1939, la première 2CV`（`2CV` 读作 `la deux-chevaux` `[la dø ʃəvo]`）`est née...`（四年后即 1939 年 9 月 3 日第一辆 2CV 诞生；注意 `septembre` 中 `p` 发音）；3）**1939 年 9 月 4 日停产**：`et, le 4 septembre, chez Citroën, on a tout arrêté` `[ɔ̃n‿a tut‿aʁete]`（其中 `tout arrêté` 发生联诵 `[t]`）`! C'était la guerre [ɡɛʁ]...`（9 月 4 日雪铁龙停止了一切生产，因为战争爆发了）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 课文原声 1948 年后“嘟嘟车”各种用途与知名度细节解码（Lecon 32.mp3）",
+      "prompt": "Écoutez la suite de l'histoire de la 2CV. Que dit-on sur son parcours et sa réputation ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 32.mp3",
+        "start": 84.2,
+        "end": 100.35
+      },
+      "transcript": "Et, à partir de là, la « deudeuche » a tout fait : elle a voyagé dans le monde, elle a travaillé pour la poste, elle a été taxi... et elle a fait du cinéma ! Célèbre. Elle était célèbre !",
+      "options": [
+        "Elle a voyagé dans le monde, travaillé pour la poste, servi de taxi, fait du cinéma et elle est devenue célèbre.",
+        "Elle a circulé uniquement en France, travaillé dans des gares et des restaurants, mais n'a jamais été taxi ni fait de cinéma.",
+        "Elle a travaillé seulement pour la poste et la police, mais elle n'est jamais devenue célèbre.",
+        "Elle a servi uniquement à transporter des spectateurs au cinéma, sans jamais voyager ni travailler pour la poste."
+      ],
+      "answer": 0,
+      "explanation": "录音逐句解码（重点辨听复合过去时列举的四大经历与核心语音）：1）**总述**：`Et, à partir de là, la « deudeuche »`（`deudeuche` 读 `[dødøʃ]`）`a tout fait` `[a tu fɛ]`（从此之后，“嘟嘟车”什么都干过；注意 `tout fait` 末 `t` 不发音）；2）**四大具体用途**：① `elle a voyagé dans le monde` `[ɛl a vwajaʒe dɑ̃ lə mɔ̃d]`（在世界各地旅行）；② `elle a travaillé pour la poste` `[ɛl a tʁavaje puʁ la pɔst]`（为邮局工作）；③ `elle a été taxi` `[ɛl a ete taksi]`（当过出租车，表职业身份不加冠词）；④ `et elle a fait du cinéma !` `[e ɛl a fɛ dy sinema]`（还拍了电影，部分冠词 `du` 表从事该行业活动）；3）**名声**：`Célèbre. Elle était célèbre !` `[selɛbʁ | ɛl etɛ selɛbʁ]`（非常著名，形容词 `célèbre` 男女同形，状态用未完成过去时 `était`）。"
+    }
+  ]
+}

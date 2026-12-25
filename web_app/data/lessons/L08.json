@@ -1,0 +1,689 @@
+{
+  "id": "L08",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 2 · Portraits",
+  "unit_zh": "画像",
+  "code": "Leçon 8",
+  "title_fr": "Le coin des artistes",
+  "title_zh": "艺术家之角",
+  "book_pages": [
+    50,
+    53
+  ],
+  "page_images": [
+    {
+      "book_page": 50,
+      "pdf_page": 58,
+      "label": "P.50"
+    },
+    {
+      "book_page": 51,
+      "pdf_page": 59,
+      "label": "P.51"
+    },
+    {
+      "book_page": 52,
+      "pdf_page": 60,
+      "label": "P.52"
+    },
+    {
+      "book_page": 53,
+      "pdf_page": 61,
+      "label": "P.53"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 50,
+      "pdf_page": 58,
+      "label": "P.50 · 剧照导读 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "La Môme (剧照 a-c)",
+          "audio_file": "Lecon 08.mp3",
+          "lines": [
+            {
+              "id": "L08_D1_1",
+              "fr": "La Môme, un film d'Olivier Dahan. Avec Marion Cotillard, Gérard Depardieu...",
+              "zh": "《小姑娘》一片由奥利维埃·达昂执导，玛丽昂·歌迪亚与杰拉尔·德帕迪约主演。",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L08_p050_1.jpg",
+              "caption": "电影《小姑娘》(La Môme) 海报"
+            },
+            {
+              "src": "/assets/crops/L08_p050_2.jpg",
+              "caption": "电影《小姑娘》剧照 a"
+            },
+            {
+              "src": "/assets/crops/L08_p050_3.jpg",
+              "caption": "电影《小姑娘》剧照 b"
+            },
+            {
+              "src": "/assets/crops/L08_p050_4.jpg",
+              "caption": "电影《小姑娘》剧照 c"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Olivier Dahan (1967- )",
+              "paragraphs": [
+                "奥利维埃·达昂，才华横溢的法国当代导演。2007年由其执导的影片《小姑娘》（La Môme，亦称作 La Vie en rose《玫瑰人生》）在国际上取得巨大成功。影片描述了20世纪上半叶法国知名女歌手Édith Piaf（伊迪丝·琵雅芙）坎坷而璀璨的一生。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "Marion Cotillard (1975- )",
+              "paragraphs": [
+                "玛丽昂·歌迪亚，法国电影明星，在《小姑娘》一片中扮演法国著名女歌手伊迪丝·琵雅芙，并因此荣获第33届法国电影恺撒奖的最佳女演员奖。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "Gérard Depardieu (1943- )",
+              "paragraphs": [
+                "杰拉尔·德帕迪约，法国国宝级演员，拍摄过百余部电影，曾荣获多个影帝称号，在《小姑娘》一片中饰演Louis Leplée（路易·勒布雷），伊迪丝·琵雅芙的伯乐。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "Henri Matisse (1869-1954)",
+              "paragraphs": [
+                "亨利·马蒂斯，法国画家，野兽派代表人物，二十世纪最出色的造型艺术家之一。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "5",
+              "title": "Camille Claudel (1864-1943)",
+              "paragraphs": [
+                "卡米耶·克洛岱尔，法国历史上才华横溢的女雕塑家，是作家与外交家保罗·克洛岱尔（Paul Claudel, 1868-1955）的姐姐，著名雕塑家奥古斯特·罗丹（Auguste Rodin, 1840-1917）的合作者。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "6",
+              "title": "Claude Debussy (1862-1918)",
+              "paragraphs": [
+                "克劳德·德彪西，法国作曲家。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "7",
+              "title": "Colette (1873-1954)",
+              "paragraphs": [
+                "科莱特，法国女作家。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "8",
+              "title": "Guillaume Apollinaire (1880-1918)",
+              "paragraphs": [
+                "纪尧姆·阿波利奈尔，法国诗人，超现实主义的先驱。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 51,
+      "pdf_page": 59,
+      "label": "P.51 · 正文 f / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "f",
+          "title": "Texte f (剧照 d-e / 正文 f)",
+          "audio_file": "Lecon 08.mp3",
+          "lines": [
+            {
+              "id": "L08_D2_1",
+              "fr": "Le poète est entre Henri Matisse et Camille Claudel.",
+              "zh": "诗人在亨利·马蒂斯和卡米耶·克洛岱尔之间。",
+              "start": 6.72,
+              "end": 11.02
+            },
+            {
+              "id": "L08_D2_2",
+              "fr": "Claude Debussy est à droite dans le tableau.",
+              "zh": "画中克劳德·德彪西居右。",
+              "start": 13.56,
+              "end": 16.88
+            },
+            {
+              "id": "L08_D2_3",
+              "fr": "Le sculpteur est une femme.",
+              "zh": "雕刻家是一位女子。",
+              "start": 19.61,
+              "end": 21.45
+            },
+            {
+              "id": "L08_D2_4",
+              "fr": "Colette est à gauche du peintre.",
+              "zh": "科莱特在画家的左侧。",
+              "start": 24.8,
+              "end": 27.24
+            },
+            {
+              "id": "L08_D2_5",
+              "fr": "Le poète est à gauche du sculpteur et à droite du peintre.",
+              "zh": "诗人在雕刻家的左侧、画家的右侧。",
+              "start": 29.8,
+              "end": 34.36
+            },
+            {
+              "id": "L08_D2_6",
+              "fr": "À côté de Claude Debussy, il y a le sculpteur.",
+              "zh": "克劳德·德彪西的旁边是雕刻家。",
+              "start": 37.69,
+              "end": 41.37
+            },
+            {
+              "id": "L08_D2_7",
+              "fr": "Le peintre est à côté de l'écrivain.",
+              "zh": "画家在作家的旁边。",
+              "start": 43.67,
+              "end": 46.31
+            },
+            {
+              "id": "L08_D2_8",
+              "fr": "L'écrivain est à gauche dans le tableau.",
+              "zh": "画中作家居左。",
+              "start": 47.47,
+              "end": 50.85
+            },
+            {
+              "id": "L08_D2_9",
+              "fr": "Guillaume Apollinaire n'est pas le musicien.",
+              "zh": "纪尧姆·阿波利奈尔不是音乐家。",
+              "start": 53.12,
+              "end": 56.26
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L08_p051_1.jpg",
+              "caption": "电影《小姑娘》剧照 d"
+            },
+            {
+              "src": "/assets/crops/L08_p051_2.jpg",
+              "caption": "Édith Piaf (1915-1963) 肖像"
+            },
+            {
+              "src": "/assets/crops/L08_p051_3.jpg",
+              "caption": "电影《小姑娘》剧照 e"
+            },
+            {
+              "src": "/assets/crops/L08_p051_4.jpg",
+              "caption": "Camille Claudel (1864-1943) 肖像"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "Portraits",
+          "title_zh": "人物肖像注释",
+          "audio_files": [],
+          "paragraphs": [
+            "Édith Piaf (1915-1963)",
+            "Camille Claudel (1864-1943)"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 08 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L08_V01",
+              "word": "artiste",
+              "speak": "artiste",
+              "pos": "n.",
+              "zh": "艺术家",
+              "start": 2.1,
+              "end": 4.04
+            },
+            {
+              "id": "L08_V02",
+              "word": "coin",
+              "speak": "coin",
+              "pos": "n.m.",
+              "zh": "角，角落；街角处",
+              "start": 3.8,
+              "end": 5.06
+            },
+            {
+              "id": "L08_V03",
+              "word": "des",
+              "speak": "des",
+              "pos": "art.contr.",
+              "zh": "[介词de 和定冠词les的缩合形式]",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L08_V04",
+              "word": "du",
+              "speak": "du",
+              "pos": "art.contr.",
+              "zh": "[介词de 和定冠词le的缩合形式]",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L08_V05",
+              "word": "écrivain",
+              "speak": "écrivain",
+              "pos": "n.m.",
+              "zh": "作家",
+              "start": 6.38,
+              "end": 7.16
+            },
+            {
+              "id": "L08_V06",
+              "word": "entre",
+              "speak": "entre",
+              "pos": "prép.",
+              "zh": "在……之间（常与et连用，表示时间或空间）",
+              "start": 8.3,
+              "end": 8.98
+            },
+            {
+              "id": "L08_V07",
+              "word": "film",
+              "speak": "film",
+              "pos": "n.m.",
+              "zh": "电影，影片",
+              "start": 10.1,
+              "end": 11.06
+            },
+            {
+              "id": "L08_V08",
+              "word": "môme",
+              "speak": "môme",
+              "pos": "n.",
+              "zh": "〈俗〉小孩，小家伙",
+              "start": 12.36,
+              "end": 13.18
+            },
+            {
+              "id": "L08_V09",
+              "word": "musicien(ne)",
+              "speak": "musicien, musicienne",
+              "pos": "n.",
+              "zh": "音乐家，作曲家，演奏家",
+              "start": 14.44,
+              "end": 16.64
+            },
+            {
+              "id": "L08_V10",
+              "word": "orange",
+              "speak": "orange",
+              "pos": "n.f.",
+              "zh": "柑，橘，橙",
+              "start": 16.4,
+              "end": 18.58
+            },
+            {
+              "id": "L08_V11",
+              "word": "peintre",
+              "speak": "peintre",
+              "pos": "n.",
+              "zh": "画家，画师",
+              "start": 19.2,
+              "end": 20.7
+            },
+            {
+              "id": "L08_V12",
+              "word": "poème",
+              "speak": "poème",
+              "pos": "n.m.",
+              "zh": "诗歌",
+              "start": 21.72,
+              "end": 22.62
+            },
+            {
+              "id": "L08_V13",
+              "word": "poète",
+              "speak": "poète",
+              "pos": "n.m.",
+              "zh": "诗人",
+              "start": 23.82,
+              "end": 24.68
+            },
+            {
+              "id": "L08_V14",
+              "word": "sculpteur(trice)",
+              "speak": "sculpteur, sculptrice",
+              "pos": "n.",
+              "zh": "雕刻家，雕塑家",
+              "start": 25.98,
+              "end": 28.42
+            },
+            {
+              "id": "L08_V15",
+              "word": "tableau¹",
+              "speak": "tableau",
+              "pos": "n.m.",
+              "zh": "画",
+              "start": 29.72,
+              "end": 30.5
+            },
+            {
+              "id": "L08_V16",
+              "word": "tableau²",
+              "speak": "tableau",
+              "pos": "n.m.",
+              "zh": "表，表格",
+              "start": 31.28,
+              "end": 32.38
+            },
+            {
+              "id": "L08_V17",
+              "word": "tapis",
+              "speak": "tapis",
+              "pos": "n.m.",
+              "zh": "地毯",
+              "start": null,
+              "end": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 52,
+      "pdf_page": 60,
+      "label": "P.52 · 初识 / 交际 / 文化一瞥",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "La vie en rose — Choisissez une photo du film La Môme et décrivez-la.",
+              "zh": "玫瑰人生 — 选择电影《小姑娘》中的一幅剧照进行描述。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Quelle photo ? — Associez chaque texte à une des photos a à e.",
+              "zh": "哪幅照片？ — 从 a 到 e 五幅剧照中选出与下列两段文字相对应的照片。",
+              "subitems": [
+                "1 La femme est au centre de la photo et l'homme est à côté d'elle, à gauche : il porte des vêtements noirs. Elle, elle porte un chapeau. Sur la table, il y a des verres et des fleurs. Une autre femme est à côté de la femme au chapeau. C'est la photo n°...",
+                "2 Il y a un homme et une femme. L'homme porte une chemise blanche. Il n'a pas de lunettes et il n'a pas de chapeau. La table est entre l'homme et la femme. Sur la table, il y a du café ou du thé. C'est la photo n°..."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Mais qui sont-ils ? — Lisez le texte f plusieurs fois et complétez le tableau.",
+              "zh": "那他们是谁呢？ — 反复阅读 f 的文字，补充表格。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L08_p052_1.jpg",
+              "caption": "雅克·普雷韦《Une orange sur la table》手写诗卡"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "3. Mais qui sont-ils ? 那他们是谁呢？",
+          "color": "purple",
+          "headers": [
+            "Nom",
+            "...",
+            "...",
+            "...",
+            "...",
+            "..."
+          ],
+          "rows": [
+            [
+              "Profession",
+              "...",
+              "...",
+              "...",
+              "sculpteur",
+              "..."
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Et encore ? — Connaissez-vous d'autres artistes français ? Quels artistes ?",
+              "zh": "还有呢？ — 你知道其他法国艺术家吗？有谁？",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Poème — Lisez ce poème. À la manière de Jacques Prévert, imaginez un poème à partir d'une des photos du film La Môme.",
+              "zh": "诗歌 — 请读这首诗。按照雅克·普雷韦的方式，就电影《小姑娘》的一幅剧照想象一首诗。",
+              "subitems": [
+                "Une orange sur la table / Ta robe sur le tapis / Et toi dans mon lit [...] — Jacques Prévert, « Alicante », Paroles, © Gallimard."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL · 法国的名牌奢侈品",
+          "title_zh": "文化一瞥 · 法国的名牌奢侈品",
+          "audio_files": [],
+          "paragraphs": [
+            "法国不仅拥有悠久灿烂的文化、秀丽多彩的风光、诱人垂涎的美食，还拥有众多享誉世界的知名品牌。巴黎有着悠久的时尚传统，各国消费者都向往到此购买最新的名品。正如一首法国歌曲所唱的那样：“香榭丽舍大街，香榭丽舍大街，无论晴雨，也不管正午还是午夜，在香榭丽舍大街上有你想要的所有东西。”（Aux Champs-Elysées /aux Champs-Elysées / au soleil / sous la pluie / à midi ou à minuit / il y a tout ce que vous voulez aux Champs-Elysées）",
+            "奢侈品（produits de luxe）在法国的起源要追溯到17世纪路易十四（Louis XIV）的统治时期。这位赫赫有名的“太阳王”（le Roi Soleil）不仅使法国成为欧洲数一数二的强国，还在文化艺术领域引领了一场深刻的变革。在他的影响下，弥漫于凡尔赛宫廷生活中的享乐主义和奢华之风，大大刺激了人们对奢侈品的向往和需求。随着工业文明的发展，19世纪末，纺织业、香水制造业和葡萄酒酿造技术在法国日渐成熟，一系列奢侈品品牌也相继出现，而1889年和1900年的巴黎世界博览会（Exposition universelle de Paris）更令法国奢侈品赢得了世人的青睐。20世纪80年代，法国经济全面复兴，法国消费者掀起抢购奢侈"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 53,
+      "pdf_page": 61,
+      "label": "P.53 · 文化一瞥（续） / 译文 / 视频报道",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL · 法国的名牌奢侈品（续）",
+          "title_zh": "文化一瞥 · 法国的名牌奢侈品（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "品的风潮，奢侈品的生产和销售也随之在法国达到鼎盛时期。",
+            "法国的名牌奢侈品，主要集中在香水（le parfum）、时装（la haute couture）、皮革制品（produits de maroquinerie）等时尚领域。爱玛仕（Hermès）、香奈儿（Chanel）、卡地亚（Cartier）、迪奥（Christian Dior）、皮尔·卡丹（Pierre Cardin）、伊夫·圣洛朗（Yves Saint Laurent）、纪梵希（Givenchy）、路易·威登（Louis Vuitton）等，都是驰名全球的奢侈品牌。",
+            "法国的酒文化历史悠久，底蕴深厚，不乏珍品：香槟类如酩悦香槟（Champagne Moët & Chandon）、库克香槟（Champagne Krug）、凯歌皇牌香槟（Champagne Veuve Clicquot），白兰地类如人头马（Cognac Rémy Martin）、轩尼诗（Cognac Hennessy X.O.），红葡萄酒类有解百纳（Cabernet）、苏维浓（Sauvignon）、皮诺（Pinot），白葡萄酒类有霞多丽（Chardonnay）、赛美蓉（Sémillon）、雷司令（Riesling）…… 无数琼浆玉液令饮者心醉神迷，回味无穷。",
+            "传统和历史赋予的机遇，造就了法国奢侈品工业。在漫长的发展过程中，卓越的品质、完美的工艺、传奇的历史、独特的设计，为法国奢侈品品牌添加了巨大的人文价值。经过数个世纪的发展，奢侈品文化已在法国根深蒂固，成为法国文化整体中不可分割的一部分。"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L08_p053_1.jpg",
+              "caption": "法国名牌香水展示图"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "VIDÉO · Reportage > Les fleurs",
+          "title_zh": "视频报道 · 鲜花",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "008.mp3",
+      "label": "008 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 08 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    },
+    {
+      "file": "Lecon 08.mp3",
+      "label": "本课课文原声",
+      "kind": "课文"
+    }
+  ],
+  "word_audio_map": {
+    "artiste": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 2.1,
+      "end": 4.04,
+      "source": "vocab"
+    },
+    "coin": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 3.8,
+      "end": 5.06,
+      "source": "vocab"
+    },
+    "écrivain": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 6.38,
+      "end": 7.16,
+      "source": "vocab"
+    },
+    "entre": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 8.3,
+      "end": 8.98,
+      "source": "vocab"
+    },
+    "film": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 10.1,
+      "end": 11.06,
+      "source": "vocab"
+    },
+    "môme": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 12.36,
+      "end": 13.18,
+      "source": "vocab"
+    },
+    "musicienne": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 14.44,
+      "end": 16.64,
+      "source": "vocab"
+    },
+    "musicien": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 14.44,
+      "end": 16.64,
+      "source": "vocab"
+    },
+    "orange": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 16.4,
+      "end": 18.58,
+      "source": "vocab"
+    },
+    "peintre": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 19.2,
+      "end": 20.7,
+      "source": "vocab"
+    },
+    "poème": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 21.72,
+      "end": 22.62,
+      "source": "vocab"
+    },
+    "poète": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 23.82,
+      "end": 24.68,
+      "source": "vocab"
+    },
+    "sculpteurtrice": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 25.98,
+      "end": 28.42,
+      "source": "vocab"
+    },
+    "sculpteur": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 25.98,
+      "end": 28.42,
+      "source": "vocab"
+    },
+    "sculptrice": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 25.98,
+      "end": 28.42,
+      "source": "vocab"
+    },
+    "tableau¹": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 29.72,
+      "end": 30.5,
+      "source": "vocab"
+    },
+    "tableau": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 31.28,
+      "end": 32.38,
+      "source": "vocab"
+    },
+    "tableau²": {
+      "track": "Lecon 08 Vocabulaire.mp3",
+      "start": 31.28,
+      "end": 32.38,
+      "source": "vocab"
+    }
+  }
+}

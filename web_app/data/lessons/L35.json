@@ -1,0 +1,785 @@
+{
+  "id": "L35",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 9 · On verra bien !",
+  "unit_zh": "走着瞧吧！",
+  "code": "Leçon 35",
+  "title_fr": "Envie de changement",
+  "title_zh": "作出改变的意愿",
+  "book_pages": [
+    176,
+    179
+  ],
+  "page_images": [
+    {
+      "book_page": 176,
+      "pdf_page": 184,
+      "label": "P.176"
+    },
+    {
+      "book_page": 177,
+      "pdf_page": 185,
+      "label": "P.177"
+    },
+    {
+      "book_page": 178,
+      "pdf_page": 186,
+      "label": "P.178"
+    },
+    {
+      "book_page": 179,
+      "pdf_page": 187,
+      "label": "P.179"
+    }
+  ],
+  "audio_refs": [
+    "111",
+    "112",
+    "113",
+    "114",
+    "115"
+  ],
+  "pages": [
+    {
+      "book_page": 176,
+      "pdf_page": 184,
+      "label": "P.176 · 对话 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "111.mp3",
+          "lines": [
+            {
+              "id": "L35_D1_1",
+              "fr": "– Alors, qu'est-ce que tu en penses ?",
+              "zh": "– 那么，你觉得怎么样？",
+              "start": 8.74,
+              "end": 10.82
+            },
+            {
+              "id": "L35_D1_2",
+              "fr": "– Ouais... J'aime bien. Il est grand, il est clair... et puis, il est calme ; ça, c'est bien ! Mais, si on l'achète, il faudra faire des travaux. Regarde, tu as vu la couleur des murs dans les chambres ?",
+              "zh": "– 嗯，我挺喜欢的，房子很高，很亮堂，而且还安静；这点很好！不过，如果咱们要买的话，还要做些翻修。瞧，你看到这几个卧室墙的颜色了吗？",
+              "start": 10.96,
+              "end": 23.14
+            },
+            {
+              "id": "L35_D1_3",
+              "fr": "– La couleur des murs, ce n'est pas un problème : un peu de peinture et puis c'est bon !",
+              "zh": "– 墙的颜色不是问题，粉刷一下就好了。",
+              "start": 23.4,
+              "end": 27.54
+            },
+            {
+              "id": "L35_D1_4",
+              "fr": "– Oui, d'accord, mais le salon et la salle à manger sont un peu petits, non ?",
+              "zh": "– 嗯，好吧。但是客厅和餐厅有点儿小啊，不是吗？",
+              "start": 27.52,
+              "end": 31.04
+            },
+            {
+              "id": "L35_D1_5",
+              "fr": "– Tu sais, si on supprime le mur entre ces deux pièces, ça fera un grand salon... On pourra facilement mettre tous nos meubles.",
+              "zh": "– 呃，如果把这两间屋子中间的墙拆掉，这就成了一个大客厅…… 我们很容易就可以把所有的家具都放进去。",
+              "start": 31.2,
+              "end": 37.18
+            },
+            {
+              "id": "L35_D1_6",
+              "fr": "– C'est vrai, tu as raison. Et quand on aura un peu d'argent, on pourra peut-être installer une cheminée, là dans le coin ?",
+              "zh": "– 是啊，你说得对。等我们宽裕的时候，也许可以装个壁炉，就在那边的角落里？",
+              "start": 37.06,
+              "end": 42.4
+            },
+            {
+              "id": "L35_D1_7",
+              "fr": "– Et pour la cuisine et la salle de bains ?",
+              "zh": "– 那厨房和浴室呢？",
+              "start": 43.3,
+              "end": 45.78
+            },
+            {
+              "id": "L35_D1_8",
+              "fr": "– Écoute, ça, on verra plus tard ! On changera peut-être la cuisine dans un an ou deux mais pas tout de suite ! Ça va faire beaucoup de dépenses.",
+              "zh": "– 听着，这些回头再说！或许一两年后咱们可以翻新厨房，但不是马上就弄！这样开销会很大。",
+              "start": 46.02,
+              "end": 55.16
+            },
+            {
+              "id": "L35_D1_9",
+              "fr": "– Bon, alors, qu'est-ce qu'on fait ? On l'achète ou pas ?",
+              "zh": "– 好吧。那咱们怎么办？买还是不买？",
+              "start": 55.36,
+              "end": 58.68
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L35_p176_1.jpg",
+              "caption": "课文情景照片：西装男子抬手示意"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "la salle à manger 餐厅",
+              "paragraphs": [
+                "介词à表示用途，后面接名词或动词不定式做宾语，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "une salle à manger",
+                  "zh": "一间饭厅",
+                  "mark": ""
+                },
+                {
+                  "fr": "une machine à laver",
+                  "zh": "一台洗衣机",
+                  "mark": ""
+                },
+                {
+                  "fr": "un service à thé",
+                  "zh": "一套茶具",
+                  "mark": ""
+                },
+                {
+                  "fr": "une boîte aux lettres",
+                  "zh": "一个信箱",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Tu sais, si on supprime le mur entre ces deux pièces, ça fera un grand salon... 呃，如果把这两间屋子中间的墙拆掉，这就成了一个大客厅……",
+              "paragraphs": [
+                "tu sais作为插入语，用来向对方强调说话人的主观意识、主张等。根据与对方的亲疏关系以及对方的身份，还可以使用vous savez。",
+                "faire表示“形成，组成，构成，造成”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Les petits ruisseaux font les grandes rivières.",
+                  "zh": "千百条小溪汇成大河。/ 积少成多。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "On changera peut-être la cuisine dans un an ou deux mais pas tout de suite ! 或许一两年后咱们可以翻新厨房，但不是马上就弄！",
+              "paragraphs": [
+                "changer la cuisine 是指装修厨房并更换全部厨具设施。",
+                "changer作为直接及物动词，宾语为带定冠词的名词，通常表示“更换，更新”。例如：changer l'ampoule（换灯泡），changer le draps（换床单），changer les meubles（换家具），changer les pneus（换轮胎）。",
+                "changer 作为间接及物动词，宾语需要由介词de引导，且宾语不能带限定词，即“changer+de+名词”。例如：changer d'appartement（换住房），changer de profession（换职业），changer de sujet（转换话题），changer d'idée（改变主意），changer de baby-sitter（换保姆）。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "Écoute, ça, on verra plus tard ! 听着，这些回头再说！",
+              "paragraphs": [
+                "Écoute！（或Écoutez！，根据与对话者的亲疏关系以及对方的身份）作为插入语，用来提请对方注意，引出拒绝或反对意见，可译作“听着！听好！注意听！”。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 177,
+      "pdf_page": 185,
+      "label": "P.177 · 词汇表 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 35 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L35_V01",
+              "word": "bouche",
+              "speak": "bouche",
+              "pos": "n.f.",
+              "zh": "嘴",
+              "start": 2.13,
+              "end": 3.37
+            },
+            {
+              "id": "L35_V02",
+              "word": "changement",
+              "speak": "changement",
+              "pos": "n.m.",
+              "zh": "变化",
+              "start": 4.13,
+              "end": 5.67
+            },
+            {
+              "id": "L35_V03",
+              "word": "changer",
+              "speak": "changer",
+              "pos": "v.t.dir.",
+              "zh": "改变，改动；更换",
+              "start": 6.13,
+              "end": 7.77
+            },
+            {
+              "id": "L35_V04",
+              "word": "cheminée",
+              "speak": "cheminée",
+              "pos": "n.f.",
+              "zh": "壁炉；烟囱",
+              "start": 8.13,
+              "end": 10.21
+            },
+            {
+              "id": "L35_V05",
+              "word": "dépense",
+              "speak": "dépense",
+              "pos": "n.f.",
+              "zh": "开销",
+              "start": 9.97,
+              "end": 12.63
+            },
+            {
+              "id": "L35_V06",
+              "word": "envie",
+              "speak": "envie",
+              "pos": "n.f.",
+              "zh": "欲望，强烈的愿望",
+              "start": 12.39,
+              "end": 14.77
+            },
+            {
+              "id": "L35_V07",
+              "word": "avoir envie de qch. / faire qch.",
+              "speak": "avoir envie de quelque chose, avoir envie de faire quelque chose",
+              "pos": "",
+              "zh": "想要……，意欲……",
+              "start": 14.53,
+              "end": 22.49
+            },
+            {
+              "id": "L35_V08",
+              "word": "facilement",
+              "speak": "facilement",
+              "pos": "adv.",
+              "zh": "容易地，轻易地",
+              "start": 23.65,
+              "end": 24.59
+            },
+            {
+              "id": "L35_V09",
+              "word": "installer",
+              "speak": "installer",
+              "pos": "v.t.",
+              "zh": "安置，放置",
+              "start": 25.05,
+              "end": 26.37
+            },
+            {
+              "id": "L35_V10",
+              "word": "mettre",
+              "speak": "mettre",
+              "pos": "v.t.",
+              "zh": "放置，摆放",
+              "start": 26.77,
+              "end": 28.37
+            },
+            {
+              "id": "L35_V11",
+              "word": "meuble",
+              "speak": "meuble",
+              "pos": "n.m.",
+              "zh": "家具",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L35_V12",
+              "word": "peinture",
+              "speak": "peinture",
+              "pos": "n.f.",
+              "zh": "油漆，涂料",
+              "start": 30.13,
+              "end": 31.67
+            },
+            {
+              "id": "L35_V13",
+              "word": "pièce",
+              "speak": "pièce",
+              "pos": "n.f.",
+              "zh": "房间",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L35_V14",
+              "word": "salon",
+              "speak": "salon",
+              "pos": "n.m.",
+              "zh": "客厅",
+              "start": 38.13,
+              "end": 39.17
+            },
+            {
+              "id": "L35_V15",
+              "word": "supprimer",
+              "speak": "supprimer",
+              "pos": "v.t.",
+              "zh": "除去，除掉",
+              "start": 40.13,
+              "end": 41.75
+            },
+            {
+              "id": "L35_V16",
+              "word": "travaux",
+              "speak": "travaux",
+              "pos": "n.m.pl.",
+              "zh": "工程",
+              "start": 42.13,
+              "end": 44.13
+            },
+            {
+              "id": "L35_V17",
+              "word": "faire des travaux",
+              "speak": "faire des travaux",
+              "pos": "",
+              "zh": "装修，翻修",
+              "start": 43.89,
+              "end": 46.65
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Que vont-ils faire ?",
+          "title_zh": "他们将要做什么？",
+          "audio_files": [
+            "111.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez les deux premières phrases du dialogue et répondez aux questions.",
+              "zh": "听对话前两句的录音并回答问题。",
+              "subitems": [
+                "a Qui parle ?",
+                "b Où se trouvent-ils ?",
+                "c Que font-ils ?",
+                "d Quel est le sujet de leur discussion ?"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Écoutez tout le dialogue et dites quels sont les travaux envisagés :",
+              "zh": "完整地听完对话录音。说说打算翻修的地方先后是什么。",
+              "subitems": [
+                "a en premier ;",
+                "b plus tard."
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L35_p177_1.jpg",
+              "caption": "课文情景照片：男女看房交谈"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1 Si",
+          "title_zh": "语法",
+          "audio_files": [],
+          "paragraphs": [
+            "连词si引导的句子（即从句）可以用来表示条件或假设，意思是“如果……，只要……”。",
+            "一般来说，si引导的从句使用直陈式现在时，主句动词可以使用直陈式现在时、简单将来时、最近将来时及命令式现在时中的任何一种。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "Si 从句与主句时态搭配",
+          "color": "orange",
+          "headers": [
+            "句式结构",
+            "例句与中文"
+          ],
+          "rows": [
+            [
+              "从句（直陈式现在时）+ 主句（直陈式现在时）",
+              "Si tu veux, on fait une promenade au bord du lac. 如果你愿意，我们去湖边散散步。"
+            ],
+            [
+              "从句（直陈式现在时）+ 主句（简单将来时）",
+              "Si on supprime le mur entre ces deux pièces, ça fera un grand salon. 如果我们把这两间屋子中间的墙拆掉，就成了一个大客厅。"
+            ],
+            [
+              "从句（直陈式现在时）+ 主句（最近将来时）",
+              "Si tu n'aimes pas la couleur des murs, je vais la changer. 如果你不喜欢墙的颜色，我就换一种。"
+            ],
+            [
+              "从句（直陈式现在时）+ 主句（命令式现在时）",
+              "Si tu es pressé, prends un taxi. 如果你时间紧，就坐出租车吧。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 178,
+      "pdf_page": 186,
+      "label": "P.178 · 语法 / 学会说 / 练习 / 交际",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2 Quand",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "连词quand表示“当……的时候”，用来引导时间状语从句。",
+            "Quand j'étais petite, on habitait à la campagne. 小时候，我家在乡下。",
+            "quand引导的从句使用简单将来时，可以表示条件。如：",
+            "Quand on aura un peu d'argent, on pourra peut-être installer une cheminée. 等我们钱多点儿的时候，也许可以装个壁炉。",
+            "Quand tu finiras ce travail, tu pourras prendre des vacances. 完成这项工作，你就可以去度假了。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 35 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Exprimer une condition",
+              "heading_zh": "提出条件",
+              "lines": [
+                {
+                  "fr": "Si on l'achète, il faudra faire des travaux.",
+                  "zh": "",
+                  "start": 7.82,
+                  "end": 11.18
+                }
+              ]
+            },
+            {
+              "heading_fr": "Parler de ses intentions et de ses projets",
+              "heading_zh": "谈论意向和计划",
+              "lines": [
+                {
+                  "fr": "Quand on aura un peu d'argent, on pourra peut-être installer une cheminée.",
+                  "zh": "",
+                  "start": 15.56,
+                  "end": 22.9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "D'accord, mais quand ? Imaginez la réponse. Exemple : Maman, je peux partir en vacances avec mes copains ? → Tu pourras partir en vacances avec tes copains quand tu seras grand.",
+              "zh": "可以啊，但是什么时候？想象如何回答下面的问题。",
+              "subitems": [
+                "1 Alors, on achète cette maison ?",
+                "2 Je peux commencer à manger ?",
+                "3 Tu ne vas plus au cinéma ?",
+                "4 Papa, on peut prendre ta voiture ?"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Et si... et si... Associez les phrases.",
+              "zh": "如果……，如果…… 找出两组中相对应的句子。",
+              "subitems": [
+                "1 Si vous supprimez ce mur,",
+                "2 Si, un jour, nous avons des enfants,",
+                "3 S'il achète cet appartement,",
+                "4 Si je pars en vacances,",
+                "a il faudra changer d'appartement.",
+                "b vous pourrez habiter chez moi en juillet.",
+                "c il changera la couleur des murs.",
+                "d cela fera une grande pièce."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Trouver des excuses Répondez négativement et trouvez une excuse, comme dans l'exemple. Exemple : Si tu achètes cet appartement, tu changeras la salle de bains ? → Non, je ne la changerai pas. Elle est très bien. / Ça va coûter trop cher. / Je changerai la cuisine.",
+              "zh": "找借口 依照示例，拒绝提议并找一个借口。",
+              "subitems": [
+                "1 Si elle vous invite, vous irez à la fête ?",
+                "2 S'il est là ce soir, il pourra téléphoner ?",
+                "3 Si on a le temps demain, on ira au cinéma ?",
+                "4 Si vous allez à Paris, vous emmènerez les enfants ?",
+                "5 S'il fait beau, nous ferons du vélo ?"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "112.mp3",
+            "113.mp3",
+            "114.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "À quelle condition ?",
+              "zh": "条件是什么？",
+              "subitems": [
+                "1 Écoutez et relevez les questions posées au début de chaque dialogue. 听录音，找出每段对话开头提出的问题。",
+                "2 Écoutez à nouveau et répondez. 再听一遍录音并回答下列问题。",
+                "a Dialogue 1 : Quand et à quelle condition iront-ils au cinéma ?",
+                "b Dialogue 2 : À quelle condition partiront-ils en vacances ?",
+                "c Dialogue 3 : À quelle condition iront-ils à la fête ?"
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "La maison de mes rêves Faites la description de la maison de vos rêves à votre voisin(e). → Si je peux, plus tard, j'achèterai une maison au bord de la mer, une maison avec une piscine...",
+              "zh": "我的梦想家园 向邻座同学描述你梦想中的家是什么样的。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 179,
+      "pdf_page": 187,
+      "label": "P.179 · 发音 / 课文译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Les voyelles arrondies",
+          "title_zh": "圆唇元音",
+          "audio_files": [
+            "115.mp3"
+          ],
+          "paragraphs": [
+            "Sept voyelles sont prononcées avec la bouche arrondie en français : [y], [u], [ø], [œ], [o], [ɔ] et [ə]. 法语中有七个圆唇元音：[y], [u], [ø], [œ], [o], [ɔ] 和 [ə]。",
+            "Prononcez puis écoutez. 读句子，然后听录音。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Tu es heureux ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "On peut se retrouver au port à deux heures.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Tout est bon chez eux.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Tu es venu au bureau pour me voir ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Il faut d'abord trouver un jour et une heure pour le rendez-vous.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom : AUDIO piste 51 / ACTIVITÉS 53 et 54"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "035.mp3",
+      "label": "035 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "111.mp3",
+      "label": "111 · 他们将要做什么？",
+      "kind": "numbered"
+    },
+    {
+      "file": "112.mp3",
+      "label": "112 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "113.mp3",
+      "label": "113 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "114.mp3",
+      "label": "114 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "115.mp3",
+      "label": "115 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 35 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 35 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 35 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "bouche": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 2.13,
+      "end": 3.37,
+      "source": "vocab"
+    },
+    "changement": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 4.13,
+      "end": 5.67,
+      "source": "vocab"
+    },
+    "changer": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 6.13,
+      "end": 7.77,
+      "source": "vocab"
+    },
+    "cheminée": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 8.13,
+      "end": 10.21,
+      "source": "vocab"
+    },
+    "dépense": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 9.97,
+      "end": 12.63,
+      "source": "vocab"
+    },
+    "envie": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 12.39,
+      "end": 14.77,
+      "source": "vocab"
+    },
+    "avoir envie de qch. / faire qch.": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 14.53,
+      "end": 22.49,
+      "source": "vocab"
+    },
+    "avoir envie de quelque chose": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 14.53,
+      "end": 22.49,
+      "source": "vocab"
+    },
+    "avoir envie de faire quelque chose": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 14.53,
+      "end": 22.49,
+      "source": "vocab"
+    },
+    "facilement": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 23.65,
+      "end": 24.59,
+      "source": "vocab"
+    },
+    "installer": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 25.05,
+      "end": 26.37,
+      "source": "vocab"
+    },
+    "mettre": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 26.77,
+      "end": 28.37,
+      "source": "vocab"
+    },
+    "peinture": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 30.13,
+      "end": 31.67,
+      "source": "vocab"
+    },
+    "salon": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 38.13,
+      "end": 39.17,
+      "source": "vocab"
+    },
+    "supprimer": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 40.13,
+      "end": 41.75,
+      "source": "vocab"
+    },
+    "travaux": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 42.13,
+      "end": 44.13,
+      "source": "vocab"
+    },
+    "faire des travaux": {
+      "track": "Lecon 35 Vocabulaire.mp3",
+      "start": 43.89,
+      "end": 46.65,
+      "source": "vocab"
+    }
+  }
+}

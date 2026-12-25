@@ -1,0 +1,147 @@
+{
+  "id": "SF6",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 6 · Vivre avec les autres",
+  "unit_zh": "与人相处",
+  "code": "Savoir-faire",
+  "title_fr": "Savoir-faire 6",
+  "title_zh": "学以致用",
+  "book_pages": [
+    128,
+    128
+  ],
+  "page_images": [
+    {
+      "book_page": 128,
+      "pdf_page": 136,
+      "label": "P.128"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 128,
+      "pdf_page": 136,
+      "label": "P.128 · Savoir-faire 学以致用",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "1. Règlement intérieur",
+          "title_zh": "内部规定",
+          "audio_files": [],
+          "paragraphs": [
+            "Votre école ou université veut proposer un nouveau règlement intérieur, écrit en collaboration avec les étudiants. Les étudiants font dix propositions écrites. Discutez avec votre voisin(e) du nouveau règlement intérieur. 你们学校要学生参与起草一项新的内部规定。学生们有十项提议。和邻座同学一起讨论新规定。",
+            "Puis faites une liste de dix propositions. 然后写出这十项提议。"
+          ],
+          "items": [
+            {
+              "num": "Liste de propositions",
+              "fr": "1. Il est interdit de fumer dans l'école.",
+              "zh": "",
+              "subitems": [
+                "2.",
+                "3.",
+                "4.",
+                "5.",
+                "6.",
+                "7.",
+                "8.",
+                "9.",
+                "10."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "2. Fête d'anniversaire",
+          "title_zh": "生日派对",
+          "audio_files": [],
+          "paragraphs": [
+            "Lisez l'e-mail de Théo et répondez-lui. 读泰奥的邮件并回复。",
+            "– Vous acceptez sa proposition. 你接受了他的提议。",
+            "– Vous demandez à Théo de préparer un plat et de téléphoner aux invités. 请泰奥准备一道菜，并打电话邀请朋友们来参加派对。",
+            "– Vous donnez des idées pour le cadeau. 就礼物提出几条建议。"
+          ],
+          "items": [
+            {
+              "num": "E-mail",
+              "fr": "De : theo.marchal@yahoo.fr\nÀ : reza.yas@hotmail.fr\nObjet : Anniversaire de Mathilde\n\nSalut Yasmine,\nC'est l'anniversaire de Mathilde samedi.\nEst-ce que tu peux faire une fête chez toi ?\nEt qu'est-ce qu'on lui offre ? Je n'ai pas d'idée.\nBises,\nThéo",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "3. Baby-sitter",
+          "title_zh": "钟点保姆",
+          "audio_files": [],
+          "paragraphs": [
+            "Avec votre voisin(e), choisissez un personnage (A ou B). 和邻座同学一起两人一组，分别饰演A和B两个角色中的一个。"
+          ],
+          "items": [
+            {
+              "num": "A",
+              "fr": "Vous cherchez un(e) baby-sitter pour votre fils, Hugo, et votre fille, Morgane.",
+              "zh": "你为你的儿子雨果和女儿莫甘娜找一个临时保姆。",
+              "subitems": []
+            },
+            {
+              "num": "B",
+              "fr": "Vous aimez beaucoup les bébés et vous voulez travailler le week-end comme baby-sitter.",
+              "zh": "你很喜欢小孩子，想在周末做临时保姆。",
+              "subitems": []
+            },
+            {
+              "num": "a",
+              "fr": "Préparez des questions à poser à l'autre personne.",
+              "zh": "准备好要向对方提出的问题。",
+              "subitems": []
+            },
+            {
+              "num": "b",
+              "fr": "Jouez la scène avec votre voisin(e).",
+              "zh": "和邻座同学一起表演该场景。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF6_p128_1.jpg",
+              "caption": "女士怀抱婴儿接听电话（保姆场景照片）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "4. Petit guide",
+          "title_zh": "小指南",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous êtes professeur de français. Sur le modèle de Comment réussir un entretien ? (p.124), écrivez le petit guide suivant. 你是法语老师。依照第124页“如何在面试中获得成功？”的例子，写一个有关法语学习的小指南。"
+          ],
+          "items": [
+            {
+              "num": "Comment progresser en français ?",
+              "fr": "Pendant les leçons\n...\nAprès les leçons\n...",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [],
+  "word_audio_map": {}
+}

@@ -1,0 +1,244 @@
+{
+  "lesson_id": "L02",
+  "lesson_code": "Leçon 2",
+  "title_fr": "Qui est-ce ?",
+  "title_zh": "这是谁？",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "注释 · 职业身份表达（省略与保留冠词）",
+      "prompt": "Pour présenter la profession d'une personne, l'usage de l'article varie entre « il/elle est » et « c'est ». Quelle paire de phrases est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Il est un professeur. / C'est un professeur.",
+        "Il est professeur. / C'est un professeur.",
+        "Il est professeur. / C'est professeur.",
+        "Il est un professeur. / C'est professeur."
+      ],
+      "answer": 1,
+      "explanation": "根据本课 Note 1 规则：1）职业或身份名词在 il / elle est 后直接作表语时，名词前不使用冠词（如 Il est professeur.、Elle est étudiante.）；2）以指示代词 ce 为主语构成判断句（C'est ... / Ce sont ...）时，必须保留冠词（如 C'est un professeur.、C'est une étudiante.、Ce sont des médecins.）。发音提醒：étudiante 读作 [etydjɑ̃t]，professeur 读作 [pʁɔfɛsœʁ]。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · 口语反问语气 non ?",
+      "prompt": "Dans le dialogue « – C'est Naoko, non ? – Oui, Naoko Yamada. », à quoi sert « non ? » à la fin de la question ?",
+      "prompt_zh": "",
+      "options": [
+        "À demander confirmation d'une supposition dont on n'est pas tout à fait sûr (« ..., n'est-ce pas ? »).",
+        "À exprimer une négation totale (« Ce n'est pas Naoko »).",
+        "À poser une question alternative (« ou »).",
+        "À formuler une demande polie (« s'il vous plaît »)."
+      ],
+      "answer": 0,
+      "explanation": "根据本课 Note 2：在口语陈述句末尾加上并带有升调的 non ?（如 C'est Naoko, non ?、Naoko est dans le cours de français, non ?），并不表示否定，而是一种反问，表示说话人对自己的猜测不太确定，意为“……，不是吗？”。发音提醒：non 读作鼻腔元音 [nɔ̃]。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 · 重读人称代词 lui 与 elle",
+      "prompt": "Complétez avec le pronom tonique qui convient pour insister sur le sujet : « Luigi, ___, il est italien. »",
+      "prompt_zh": "",
+      "options": [
+        "il",
+        "elle",
+        "lui",
+        "ce"
+      ],
+      "answer": 2,
+      "explanation": "根据对话 2 注释 *：elle 和 lui 分别是主语人称代词 elle 和 il 的重读形式（重读人称代词），常作主语同位语用以强调或对比（如 Elle, c'est Anna.、Et lui, qui est-ce ?、Luigi, lui, il est italien.）。注意 il 的重读形式是 lui [lɥi]（包含半元音 [ɥ]），不可用主语代词 il 本身充当重读同位语。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "语法 · 定冠词 le / la / l' 与省音",
+      "prompt": "Dans quelle série l'article défini singulier (le / la / l') est-il correctement employé partout ?",
+      "prompt_zh": "",
+      "options": [
+        "le cours / la femme / l'homme / l'assistante",
+        "le cours / la femme / le homme / la assistante",
+        "la cours / la femme / l'homme / l'étudiante",
+        "le cours / la femme / l'homme / la étudiante"
+      ],
+      "answer": 0,
+      "explanation": "单数定冠词分为阳性 le 和阴性 la（如 le cours 课程、la femme 女人）。但无论阳性还是阴性名词，只要以元音字母或哑音 h 开头，le 和 la 都必须省音为 l'（如 l'homme [lɔm]、l'assistante [lasistɑ̃t]、l'étudiante [letydjɑ̃t]、l'héroïne [leʁɔin]）。定冠词常用于前文提及、双方皆知、受其他成分限定（l'assistante de M. Devaux）、总体概念（le café）或独一无二的事物（la Terre）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 · 名词的阴性形式",
+      "prompt": "Dans quelle série la formation du féminin des noms de profession est-elle entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "le directeur → la directeuse / le professeur → la femme professeur",
+        "le secrétaire → la secrétaresse / le danseur → la danseuse",
+        "le directeur → la directrice / le professeur → la professeuse",
+        "le directeur → la directrice / le professeur → la femme professeur"
+      ],
+      "answer": 3,
+      "explanation": "本课名词阴性变化全规则：1）一般加 -e（étudiant → étudiante）；2）-teur 变 -trice（directeur → directrice [diʁɛktʁis]，而非 -euse）；3）-eur 变 -euse（danseur → danseuse）；4）-er 变 -ère（boulanger → boulangère）；5）-f 变 -ve（juif → juive）；6）-ien 变 -ienne（informaticien → informaticienne）；7）以 -e 结尾同形（le secrétaire → la secrétaire、le photographe → la photographe）；8）传统仅有阳性词形的职业名词前加 femme（le professeur → la femme professeur、le médecin → la femme médecin）；9）阴阳词形完全不同（un homme → une femme [fam]、un garçon → une fille [fij]）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法 · 名词阴性词尾 -er → -ère",
+      "prompt": "Paul est boulanger. Marie est ___. (féminin de « boulanger », sans article)",
+      "prompt_zh": "",
+      "placeholder": "例如：étudiante",
+      "acceptable_answers": [
+        "boulangère"
+      ],
+      "answer": "boulangère",
+      "explanation": "根据本课 Grammaire 2：以 -er 结尾的职业名词变为阴性时，词尾改为 -ère（注意字母 e 上方的开音符 è），故 boulanger [bulɑ̃ʒe] → boulangère [bulɑ̃ʒɛʁ]（女面包师）。同时注意在人名 + est 后直接作表语说明职业时，名词前不加冠词。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法与词汇 · 形容词的阴性形式（含不变形容词 sympa）",
+      "prompt": "Dans quelle série le passage du masculin au féminin de tous les adjectifs est-il correct ?",
+      "prompt_zh": "",
+      "options": [
+        "américain → américaienne / neuf → neuve / heureux → heureuse",
+        "américain → américaine / sympa → sympa / heureux → heureuse",
+        "facile → facile / cher → chère / neuf → neufe",
+        "sympa → sympae / familier → familière / heureux → heureuse"
+      ],
+      "answer": 1,
+      "explanation": "本课形容词阴性变化规则：1）一般加 -e（japonais → japonaise）；2）以 -e 结尾或不变形容词保持同形（facile → facile、belge → belge；特别注意本课词汇 sympa 为不变形容词 adj.inv.，阴性仍写作 sympa [sɛ̃pa]，如 Elle est sympa.，不可加 -e 写作 *sympae）；3）-ien 变 -ienne（italien → italienne），但 -ain 只加 -e 变 -aine（américain → américaine [ameʁikɛn]，不双写 n）；4）-ier / -er 变 -ière / -ère（familier → familière、cher → chère，注意开音符 è）；5）-f 变 -ve（neuf → neuve [nœv]）；6）-x 变 -se（heureux → heureuse [øʁøz]）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法与词汇 · 国籍形容词词形转换",
+      "prompt": "Clara est espagnole. Carlos est ___. (masculin de « espagnole »)",
+      "prompt_zh": "",
+      "placeholder": "例如：japonais",
+      "acceptable_answers": [
+        "espagnol"
+      ],
+      "answer": "espagnol",
+      "explanation": "形容词 espagnol（西班牙的）变为阴性时遵循一般规则在词尾加 -e（espagnole），反推阳性形式需去掉词尾的 -e，写作 espagnol。发音提醒：字母组合 gn 发硬腭鼻音 [ɲ]，因此 espagnol 读作 [ɛspaɲɔl]，作表语形容词时首字母小写。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "语法 · 介词 + 国名与城市特例",
+      "prompt": "Sachant que « la France » est féminin singulier, « l'Iran » masculin singulier commençant par une voyelle, « les États-Unis » pluriel et « le Caire » une ville avec article, quelle série est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "habiter en la France / habiter en Iran / habiter aux États-Unis / habiter au Caire",
+        "habiter en France / habiter au Iran / habiter en États-Unis / habiter au Caire",
+        "habiter en France / habiter en Iran / habiter aux États-Unis / habiter au Caire",
+        "habiter en France / habiter en Iran / habiter aux États-Unis / habiter à le Caire"
+      ],
+      "answer": 2,
+      "explanation": "介词 + 国名/城市名核心规则：1）阴性单数国名（en France, en Suisse, en Chine, en Belgique, en Espagne）及“以元音开头的阳性单数国名”（en Iran [ɑ̃niʁɑ̃]）均用 en，且必须省略国名前的冠词（不可说 *en la France）；2）以辅音开头的阳性单数国名用 au（au = à + le，如 au Japon, au Canada）；3）复数国名用 aux（aux = à + les，如 aux États-Unis [ozetazyni]）；4）普通城市名直接用 à（à Paris, à Genève），但自带定冠词的城市名如 le Caire（开罗）必须缩合为 au Caire（au = à + le）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "语法 · 辅音开头阳性国名缩合冠词 au",
+      "prompt": "Jun habite à Tokyo, ___ Japon. (préposition + pays masculin singulier)",
+      "prompt_zh": "",
+      "placeholder": "例如：en",
+      "acceptable_answers": [
+        "au"
+      ],
+      "answer": "au",
+      "explanation": "国名 Japon 是以辅音字母开头的阳性单数名词（le Japon），搭配介词 à 时，à 与定冠词 le 必须缩合为缩合冠词 au（au = à + le），即 au Japon [o ʒapɔ̃]。而前方的城市名 Tokyo 无冠词，直接用介词 à（à Tokyo）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "学会说与词汇 · 礼貌应答与常用表达",
+      "prompt": "Au bureau, un collègue vous demande : « Café ou thé ? ». Quelle réponse est la plus polie et adaptée ?",
+      "prompt_zh": "",
+      "options": [
+        "Café, s'il vous plaît.",
+        "Café, non ?",
+        "Café, sur rendez-vous.",
+        "Café, dans le cours."
+      ],
+      "answer": 0,
+      "explanation": "对话 2 中使用礼貌短语 s'il vous plaît [silvuplɛ]（请，请问）回应饮品选择：Café, s'il vous plaît.（请给我来杯咖啡）。其余选项语义或功能不符：non ? 表反问猜测（不是吗？）；sur rendez-vous 意为“按预约就诊”；dans le cours 意为“在课上/在班里”。发音提醒：thé 读作 [te]（字母 h 不发音），cours 词末 s 不发音读作 [kuʁ]。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音 · 音节划分与连音（Les syllabes）",
+      "prompt": "À l'oral, en tenant compte de l'enchaînement, comment découpe-t-on la phrase « Je suis Martine Amar. » en syllabes ?",
+      "prompt_zh": "",
+      "options": [
+        "Je / suis / Mar / tine / A / mar",
+        "Je / suis / Mar / ti / na / mar",
+        "Je / suis / Mar / ti / ne / A / mar",
+        "Je / su / is / Mar / ti / na / mar"
+      ],
+      "answer": 1,
+      "explanation": "法语语流中，前词词末发音的辅音要与后词词首元音拼成一个音节（连音 enchaînement）：Martine 词末 e 不发音，结尾辅音 [n] 与 Amar 词首元音 [a] 拼读成 [na]，故划分作 Je / suis / Mar / ti / na / mar [ʒə.sɥi.maʁ.ti.na.maʁ]（注意 suis 中的 ui 为半元音 [ɥ]+[i] 仅构成一个音节 [sɥi]）。同理，本课句型 Vous êtes étudiante. 慢速分音节朗读时按教材切分为 Vou / sêtes / é / tu / dian / te 共 6 拍（读出词尾轻音 [vu.zɛt.e.ty.djɑ̃.tə]）；正常语流中词尾 e 不发音，联诵 [z] 归入 [zɛ]、连音 [t] 归入 [te]，共 5 个语音音节 [vu.zɛ.te.ty.djɑ̃t]。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 对话国籍与居住地辨析",
+      "prompt": "Écoutez le dialogue. Quelle est la nationalité de Naoko et où habite-t-elle ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "015.mp3",
+        "start": 44.1,
+        "end": 55.8
+      },
+      "transcript": "– Oui. Elle est dans le cours de français, elle est japonaise. – Elle habite en France ou au Japon ? – Elle habite en Suisse, à Genève.",
+      "options": [
+        "Elle est japonaise et elle habite en France.",
+        "Elle est française et elle habite au Japon.",
+        "Elle est japonaise et elle habite en Suisse, à Genève.",
+        "Elle est suisse et elle habite en Suisse, à Genève."
+      ],
+      "answer": 2,
+      "explanation": "对话先说明她“在法语班上，是日本人”（Elle est dans le cours de français, elle est japonaise.），随后针对选择疑问“她住在法国还是日本？”（Elle habite en France ou au Japon ?），回答是“她住在瑞士日内瓦”（Elle habite en Suisse, à Genève.）。听力切忌听到 France 和 Japon 就误选居住地。发音提醒：Suisse 读作 [sɥis]，Genève 读作 [ʒənɛv]。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 职业名词阴阳性听辨",
+      "prompt": "Écoutez l'audio. La personne présentée est-elle un homme ou une femme ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "017.mp3",
+        "start": 27.2,
+        "end": 29.6
+      },
+      "transcript": "C'est l'assistante de M. Devaux.",
+      "options": [
+        "Un homme (masculin)",
+        "Une femme (féminin)"
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “C'est l'assistante de M. Devaux.”（这是德沃经理的女助理）。由于定冠词在元音前省音为 l'，从冠词无法分辨性别，且句末的 M. Devaux [məsjø dəvo] 只是老板的名字；决定性别的关键是词尾清晰发出了 [t] 音的阴性名词 l'assistante [lasistɑ̃t]（或 assistante [asistɑ̃t]；阳性 l'assistant 词尾 t 不发音，读作 [lasistɑ̃]），因此被介绍对象是女性。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 对话人物与职业对应",
+      "prompt": "Écoutez le dialogue. Quelle est la fonction de chaque personne mentionnée ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "016.mp3",
+        "start": 44.35,
+        "end": 53.0
+      },
+      "transcript": "– Ah ! c'est Émilie Constant, l'assistante de M. Devaux, le directeur. Et elle, c'est la secrétaire, Mme Moreno.",
+      "options": [
+        "Émilie Constant est secrétaire, M. Devaux est directeur et Mme Moreno est assistante.",
+        "Émilie Constant est assistante, M. Devaux est secrétaire et Mme Moreno est directrice.",
+        "Émilie Constant est directrice, M. Devaux est assistant et Mme Moreno est secrétaire.",
+        "Émilie Constant est l'assistante du directeur, M. Devaux est directeur et Mme Moreno est secrétaire."
+      ],
+      "answer": 3,
+      "explanation": "录音原文为 “Ah ! c'est Émilie Constant, l'assistante de M. Devaux, le directeur. Et elle, c'est la secrétaire, Mme Moreno.”：Émilie Constant 是德沃经理（M. Devaux, le directeur）的助理（l'assistante [lasistɑ̃t]），而莫雷诺夫人（Mme Moreno）是秘书（la secrétaire [la səkʁetɛʁ]）。注意句中用 l'assistante de ... 和 le directeur 构成同位语说明从属关系。"
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "id": "D16_u4_listening_dialogues",
+  "order": 16,
+  "category": "listening",
+  "unit": "Unité 4",
+  "title": "课外全新情景短对话 · TCF 盲听实战（Unité 4）",
+  "subtitle": "男女双人声自然对话 · 脱离课文死记硬背，专攻买票改签、约时间与作息习惯",
+  "description": "10 段全新编排的 Unité 4 男女双人日常情景对话（6 道盲听理解 + 4 道听音关键空填空），涵盖火车购票时刻、诊所预约改期、通勤日程、周日活动与体育休闲表达，交卷后展开完整双人文本。",
+  "lesson_ids": [
+    "L13",
+    "L14",
+    "L15",
+    "L16"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "课外对话盲听 · 火车购票时间、往返、舱位与票价",
+      "prompt": "Écoutez le dialogue. Quel billet de train la cliente achète-t-elle finalement ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q01.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Bonjour, monsieur. Je voudrais un billet pour Lyon, mercredi matin, s'il vous plaît."
+        ],
+        [
+          "M",
+          "Nous avons un TGV à 8 heures 15 et un autre à 9 heures 45. Le train de 8 heures 15 est complet."
+        ],
+        [
+          "F",
+          "D'accord, je prends le train de 9 heures 45. Un aller-retour en deuxième classe, s'il vous plaît."
+        ],
+        [
+          "M",
+          "Très bien, madame. Ça fait 92 euros, s'il vous plaît."
+        ]
+      ],
+      "transcript": "👩 – Bonjour, monsieur. Je voudrais un billet pour Lyon, mercredi matin, s'il vous plaît.\n👨 – Nous avons un TGV à 8 heures 15 et un autre à 9 heures 45. Le train de 8 heures 15 est complet.\n👩 – D'accord, je prends le train de 9 heures 45. Un aller-retour en deuxième classe, s'il vous plaît.\n👨 – Très bien, madame. Ça fait 92 euros, s'il vous plaît.",
+      "explanation": "女声原本想买周三上午去里昂（Lyon）的票，男声告知 8:15 的车已满员（Le train de 8 heures 15 est complet.），于是女声改选 9:45（9 heures 45），并明确购买往返二等座（Un aller-retour en deuxième classe），价格为 92 欧元（quatre-vingt-douze euros [katʁəvɛ̃duzøʁo]，注意勿与 82 quatre-vingt-deux 混淆）。",
+      "options": [
+        "Un aller simple pour Lyon mercredi à 8 h 15 en 2e classe, à 92 euros.",
+        "Un aller-retour pour Lyon mercredi à 9 h 45 en 2e classe, à 92 euros.",
+        "Un aller simple pour Lyon mercredi à 9 h 45 en 1re classe, à 92 euros.",
+        "Un aller-retour pour Lyon mercredi soir à 21 h 45 en 2e classe, à 82 euros."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q02",
+      "type": "listening",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "课外对话盲听 · 诊所预约时间协商与确认",
+      "prompt": "Écoutez le dialogue. Quand le patient a-t-il finalement rendez-vous avec le docteur Martin ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q02.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Bonjour, madame. Je voudrais un rendez-vous avec le docteur Martin, vendredi matin."
+        ],
+        [
+          "F",
+          "Je suis désolée, monsieur, vendredi matin tout est complet. Et vendredi après-midi, à 15 heures 30, c'est possible ?"
+        ],
+        [
+          "M",
+          "À 15 heures 30, je travaille. Vous avez un rendez-vous vers 17 heures 15 ?"
+        ],
+        [
+          "F",
+          "Oui, à 17 heures 15, il y a de la place. C'est parfait, monsieur !"
+        ]
+      ],
+      "transcript": "👨 – Bonjour, madame. Je voudrais un rendez-vous avec le docteur Martin, vendredi matin.\n👩 – Je suis désolée, monsieur, vendredi matin tout est complet. Et vendredi après-midi, à 15 heures 30, c'est possible ?\n👨 – À 15 heures 30, je travaille. Vous avez un rendez-vous vers 17 heures 15 ?\n👩 – Oui, à 17 heures 15, il y a de la place. C'est parfait, monsieur !",
+      "explanation": "周五上午已约满（complet），女声提议的周五下午 15:30 男士需要工作，于是男士询问 17:15（17 heures 15，即下午 5 点 15 分），女声确认有空档（il y a de la place. C'est parfait）。",
+      "options": [
+        "Vendredi matin à 10 h 30.",
+        "Vendredi après-midi à 15 h 30.",
+        "Vendredi après-midi à 17 h 15.",
+        "Samedi après-midi à 17 h 15."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q03",
+      "type": "listening",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "课外对话盲听 · 职业与每周办公日程",
+      "prompt": "Écoutez le dialogue. Quelle information sur le travail de Thomas est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q03.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Mais c'est Thomas ! Quelle surprise ! Qu'est-ce que tu fais dans la vie maintenant ?"
+        ],
+        [
+          "M",
+          "Salut Sophie ! Je suis informaticien dans une société à Paris."
+        ],
+        [
+          "F",
+          "Ah oui ? Tu travailles au bureau tous les jours ?"
+        ],
+        [
+          "M",
+          "Non, seulement du mardi au jeudi. Le lundi et le vendredi, je travaille à la maison."
+        ]
+      ],
+      "transcript": "👩 – Mais c'est Thomas ! Quelle surprise ! Qu'est-ce que tu fais dans la vie maintenant ?\n👨 – Salut Sophie ! Je suis informaticien dans une société à Paris.\n👩 – Ah oui ? Tu travailles au bureau tous les jours ?\n👨 – Non, seulement du mardi au jeudi. Le lundi et le vendredi, je travaille à la maison.",
+      "explanation": "Thomas 介绍自己职业为计算机工程师（Je suis informaticien [ɛ̃fɔʁmatisjɛ̃]），且每周只有周二到周四去办公室（seulement du mardi au jeudi），周一和周五在家办公（Le lundi et le vendredi, je travaille à la maison.）。",
+      "options": [
+        "Il est secrétaire dans une société à Paris et va au bureau tous les jours.",
+        "Il est informaticien, il va au bureau du mardi au jeudi et travaille à la maison le lundi et le vendredi.",
+        "Il est informaticien chez lui et ne va jamais au bureau à Paris.",
+        "Il va au bureau le lundi et le mercredi, et il est en vacances le reste du temps."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q04",
+      "type": "listening",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "课外对话盲听 · 周日作息时间与活动细节",
+      "prompt": "Écoutez le dialogue. Que fait Claire habituellement le dimanche ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q04.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "En général, qu'est-ce que tu fais le dimanche matin, Claire ?"
+        ],
+        [
+          "F",
+          "Moi, je dors tard ! Je me lève à 10 heures et demie et je prends mon petit déjeuner."
+        ],
+        [
+          "M",
+          "Tu fais du sport aussi le dimanche ?"
+        ],
+        [
+          "F",
+          "Non, le matin je lis le journal et l'après-midi je joue au tennis avec ma sœur."
+        ]
+      ],
+      "transcript": "👨 – En général, qu'est-ce que tu fais le dimanche matin, Claire ?\n👩 – Moi, je dors tard ! Je me lève à 10 heures et demie et je prends mon petit déjeuner.\n👨 – Tu fais du sport aussi le dimanche ?\n👩 – Non, le matin je lis le journal et l'après-midi je joue au tennis avec ma sœur.",
+      "explanation": "Claire 说周日自己睡得很晚，10 点半起床吃早餐（Je me lève à 10 heures et demie [dizœʁ e dəmi] et je prends mon petit déjeuner.）；注意虽然她先回答 Non（指上午不做运动），但随后补充了完整安排：上午看报纸（le matin je lis le journal），下午和妹妹/姐姐一起打网球（l'après-midi je joue au tennis avec ma sœur）。",
+      "options": [
+        "Elle se lève très tôt pour courir, fait le ménage le matin et se repose l'après-midi.",
+        "Elle se lève à 10 h 30 pour prendre son petit déjeuner, lit le journal le matin et joue au tennis avec sa sœur l'après-midi.",
+        "Elle se lève à 10 h 30 pour jouer tout de suite au tennis et lit le journal l'après-midi.",
+        "Elle dort toute la journée chez elle et ne fait aucun sport."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q05",
+      "type": "listening",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "课外对话盲听 · 体育运动与乐器休闲",
+      "prompt": "Écoutez le dialogue. Quels sports et loisirs Paul pratique-t-il ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q05.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Paul, quel sport est-ce que tu fais en général ?"
+        ],
+        [
+          "M",
+          "Je fais de la natation le mercredi matin et je joue au foot le samedi avec des amis."
+        ],
+        [
+          "F",
+          "Et pour te détendre le soir, tu écoutes de la musique ?"
+        ],
+        [
+          "M",
+          "Oui, et je joue aussi un peu de la guitare."
+        ]
+      ],
+      "transcript": "👩 – Paul, quel sport est-ce que tu fais en général ?\n👨 – Je fais de la natation le mercredi matin et je joue au foot le samedi avec des amis.\n👩 – Et pour te détendre le soir, tu écoutes de la musique ?\n👨 – Oui, et je joue aussi un peu de la guitare.",
+      "explanation": "Paul 周三上午游泳（Je fais de la natation le mercredi matin）、周六和朋友踢足球（je joue au foot le samedi avec des amis）；晚上放松时既听音乐，也弹一会儿吉他（je joue aussi un peu de la guitare）。",
+      "options": [
+        "Il joue au foot le mercredi matin, fait de la natation le samedi et joue du piano le soir.",
+        "Il fait de la natation le mercredi matin, joue au foot le samedi avec des amis, et le soir il écoute de la musique et joue un peu de la guitare.",
+        "Il joue au tennis le mercredi, fait du ski le samedi et regarde la télé le soir.",
+        "Il fait de la natation et du foot le samedi, mais la musique ne l'intéresse pas."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q06",
+      "type": "listening",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "课外对话盲听 · 口语钟点换算与少/不太 (peu)",
+      "prompt": "Écoutez le dialogue. Quelle description correspond à la journée habituelle de Camille ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q06.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Camille, à quelle heure est-ce que vous vous levez le matin ?"
+        ],
+        [
+          "F",
+          "Très tôt ! À 6 heures moins le quart. À 7 heures, je m'entraîne à la piscine."
+        ],
+        [
+          "M",
+          "Et le soir, qu'est-ce que vous faites pour vous détendre ?"
+        ],
+        [
+          "F",
+          "Je regarde peu la télé : je lis un livre et je me couche tôt, vers 21 heures 30."
+        ]
+      ],
+      "transcript": "👨 – Camille, à quelle heure est-ce que vous vous levez le matin ?\n👩 – Très tôt ! À 6 heures moins le quart. À 7 heures, je m'entraîne à la piscine.\n👨 – Et le soir, qu'est-ce que vous faites pour vous détendre ?\n👩 – Je regarde peu la télé : je lis un livre et je me couche tôt, vers 21 heures 30.",
+      "explanation": "关键钟点陷阱：Camille 说早上 “À 6 heures moins le quart”（6 点差一刻，即 5 点 45 分）起床，7 点在游泳池训练（je m'entraîne à la piscine）；晚上她说 “Je regarde peu la télé”（注意 peu 表“少、不太看电视”，而非很多），之后看书并于约 21:30（晚上 9 点半）上床睡觉。",
+      "options": [
+        "Elle se lève à 6 h 15, regarde beaucoup la télé le soir et se couche à 22 h 30.",
+        "Elle se lève à 5 h 45, s'entraîne à la piscine à 7 h, regarde peu la télé le soir et se couche vers 21 h 30.",
+        "Elle se lève à 6 h 30, regarde la télé et appelle ses amis le soir, puis se couche à 23 h.",
+        "Elle s'entraîne à la piscine à 5 h 45 et commence à regarder la télé à 21 h 30."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L13",
+      "lesson_code": "Leçon 13",
+      "knowledge_point": "课外对话听写 · 听辨车票词汇 (aller simple)",
+      "prompt": "– Bonjour, madame. Un aller Paris-Nantes pour mardi prochain, s'il vous plaît. – Un aller ___ ou un aller-retour, monsieur ? – Un aller-retour en première classe, s'il vous plaît.",
+      "prompt_zh": "听对话，填入女售票员询问“单程票”时在 aller 后使用的法语形容词",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q07.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Bonjour, madame. Un aller Paris-Nantes pour mardi prochain, s'il vous plaît."
+        ],
+        [
+          "F",
+          "Un aller simple ou un aller-retour, monsieur ?"
+        ],
+        [
+          "M",
+          "Un aller-retour en première classe, s'il vous plaît."
+        ]
+      ],
+      "transcript": "👨 – Bonjour, madame. Un aller Paris-Nantes pour mardi prochain, s'il vous plaît.\n👩 – Un aller simple ou un aller-retour, monsieur ?\n👨 – Un aller-retour en première classe, s'il vous plaît.",
+      "explanation": "女售票员询问 “Un aller simple [œ̃nale sɛ̃pl] ou un aller-retour, monsieur ?”（单程票还是往返票？），注意 aller simple 中 simple 拼作 simple（鼻化音 [ɛ̃] 写作 im）。",
+      "placeholder": "输入听到的法语形容词",
+      "acceptable_answers": [
+        "simple"
+      ],
+      "answer": "simple"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L14",
+      "lesson_code": "Leçon 14",
+      "knowledge_point": "课外对话听写 · 听辨复数名词 (en vacances)",
+      "prompt": "– Mais c'est Lucas ! Qu'est-ce que tu fais là ? Tu travailles à Londres ? – Non, je suis en ___ avec ma famille pour une semaine. – C'est parfait ! Bonne semaine alors !",
+      "prompt_zh": "听对话，填入男声回答中表示“假期”的法语名词（注意“度假”中该词永远为复数形式）",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q08.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Mais c'est Lucas ! Qu'est-ce que tu fais là ? Tu travailles à Londres ?"
+        ],
+        [
+          "M",
+          "Non, je suis en vacances avec ma famille pour une semaine."
+        ],
+        [
+          "F",
+          "C'est parfait ! Bonne semaine alors !"
+        ]
+      ],
+      "transcript": "👩 – Mais c'est Lucas ! Qu'est-ce que tu fais là ? Tu travailles à Londres ?\n👨 – Non, je suis en vacances avec ma famille pour une semaine.\n👩 – C'est parfait ! Bonne semaine alors !",
+      "explanation": "Lucas 回答 “Non, je suis en vacances avec ma famille pour une semaine.” [ɑ̃ vakɑ̃s]。表示“度假/假期”时，vacances 永远使用阴性复数形式（词尾必须带 -s）。",
+      "placeholder": "输入听到的复数名词",
+      "acceptable_answers": [
+        "vacances"
+      ],
+      "answer": "vacances"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L15",
+      "lesson_code": "Leçon 15",
+      "knowledge_point": "课外对话听写 · 听辨日常家务名词 (le ménage)",
+      "prompt": "– On joue au tennis dimanche matin, Sophie ? – Désolée, le dimanche matin je fais d'abord le ___, puis je fais les courses au marché. – D'accord, alors on joue à deux heures et demie !",
+      "prompt_zh": "听对话，填入女声回答中表示“家务/打扫屋子”的法语名词（注意字母 e 上方的闭音符 é）",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q09.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "On joue au tennis dimanche matin, Sophie ?"
+        ],
+        [
+          "F",
+          "Désolée, le dimanche matin je fais d'abord le ménage, puis je fais les courses au marché."
+        ],
+        [
+          "M",
+          "D'accord, alors on joue à deux heures et demie !"
+        ]
+      ],
+      "transcript": "👨 – On joue au tennis dimanche matin, Sophie ?\n👩 – Désolée, le dimanche matin je fais d'abord le ménage, puis je fais les courses au marché.\n👨 – D'accord, alors on joue à deux heures et demie !",
+      "explanation": "Sophie 回答 “je fais d'abord le ménage” [lə menaʒ]（我先打扫房间/做家务），注意 ménage 为阳性名词且第一个 e 带闭音符 é，g 在 e 前读作 [ʒ]。",
+      "placeholder": "输入听到的名词",
+      "acceptable_answers": [
+        "ménage"
+      ],
+      "answer": "ménage"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L16",
+      "lesson_code": "Leçon 16",
+      "knowledge_point": "课外对话听写 · 听辨代词式动词变位与重音符号 (je me promène)",
+      "prompt": "– Lucas, qu'est-ce que tu fais le samedi soir pour éviter le stress ? – D'abord, je me ___ au bord de la mer, puis je dîne avec des amis. – Tu rentres tard ? – Non, vers 22 heures.",
+      "prompt_zh": "听对话，填入男声回答中代词式动词 se promener（散步）的变位部分（注意字母 e 上方的开音符 è）",
+      "audio": {
+        "source": "drill",
+        "file": "D16_Q10.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Lucas, qu'est-ce que tu fais le samedi soir pour éviter le stress ?"
+        ],
+        [
+          "M",
+          "D'abord, je me promène au bord de la mer, puis je dîne avec des amis."
+        ],
+        [
+          "F",
+          "Tu rentres tard ?"
+        ],
+        [
+          "M",
+          "Non, vers 22 heures."
+        ]
+      ],
+      "transcript": "👩 – Lucas, qu'est-ce que tu fais le samedi soir pour éviter le stress ?\n👨 – D'abord, je me promène au bord de la mer, puis je dîne avec des amis.\n👩 – Tu rentres tard ?\n👨 – Non, vers 22 heures.",
+      "explanation": "Lucas 回答 “D'abord, je me promène au bord de la mer...” [ʒə mə pʁɔmɛn]。代词式动词 se promener 配合 je 须将倒数第二个 e 改为带抑音符的 è（读作 [ɛ]），写作 promène。",
+      "placeholder": "输入听到的动词变位",
+      "acceptable_answers": [
+        "promène"
+      ],
+      "answer": "promène"
+    }
+  ]
+}

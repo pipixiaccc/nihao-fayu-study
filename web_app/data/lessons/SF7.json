@@ -1,0 +1,213 @@
+{
+  "id": "SF7",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 7 · Un peu, beaucoup, passionnément...",
+  "unit_zh": "一点儿，非常，特别……",
+  "code": "Savoir-faire",
+  "title_fr": "Savoir-faire 7",
+  "title_zh": "学以致用",
+  "book_pages": [
+    148,
+    148
+  ],
+  "page_images": [
+    {
+      "book_page": 148,
+      "pdf_page": 156,
+      "label": "P.148"
+    }
+  ],
+  "audio_refs": [
+    "092",
+    "093"
+  ],
+  "pages": [
+    {
+      "book_page": 148,
+      "pdf_page": 156,
+      "label": "P.148 · Savoir-faire 学以致用",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "1. Enquête téléphonique",
+          "title_zh": "电话调查",
+          "audio_files": [
+            "092.mp3"
+          ],
+          "paragraphs": [
+            "Vous faites une enquête pour l'institut VBA et le magazine Télé 7. 你参加由VBA研究所和《电视周报》杂志组织的一项调查。",
+            "Écoutez le dialogue et complétez la fiche. 听录音，填表。",
+            "Institut VBA — Fiche réponse : Enquête vacances janvier 2009"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Sexe",
+              "zh": "",
+              "subitems": [
+                "☐ H",
+                "☐ F"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Âge",
+              "zh": "",
+              "subitems": [
+                "☐ 18/25",
+                "☐ 26/35",
+                "☐ 36/50",
+                "☐ 51 et +"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Il/Elle passe ses vacances :",
+              "zh": "",
+              "subitems": [
+                "a : ☐ en France / ☐ à l'étranger",
+                "b : ☐ à la mer / ☐ à la montagne / ☐ à la campagne / ☐ en ville"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Il/Elle part :",
+              "zh": "",
+              "subitems": [
+                "☐ seul(e)",
+                "☐ en couple",
+                "☐ avec des amis",
+                "☐ en famille"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Il/Elle voyage :",
+              "zh": "",
+              "subitems": [
+                "☐ en train",
+                "☐ en avion",
+                "☐ en voiture"
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "Il/Elle part :",
+              "zh": "",
+              "subitems": [
+                "☐ en juillet",
+                "☐ en août",
+                "☐ autre"
+              ]
+            },
+            {
+              "num": "7",
+              "fr": "Il/Elle dort :",
+              "zh": "",
+              "subitems": [
+                "☐ chez des amis ou dans sa famille",
+                "☐ à l'hôtel",
+                "☐ en location",
+                "☐ en camping",
+                "☐ autre"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF7_p148_1.jpg",
+              "caption": "VBA 电话调查问卷卡（Fiche réponse）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "2. Ça ne va pas !",
+          "title_zh": "这可不行！",
+          "audio_files": [],
+          "paragraphs": [
+            "En vacances à Cannes, vous avez loué un appartement pour votre famille et vous. Quand vous arrivez à l'appartement, il ne vous plaît pas du tout. Vous allez à l'agence et vous expliquez ce qui ne va pas. Vous demandez un autre appartement. 你们全家去戛纳旅行，你租了一个公寓。但当你们到达那里时，你发现这个公寓完全达不到你的要求。你到租房机构说明问题所在，并要求他们租给你一个新的。",
+            "Jouez la scène avec votre voisin(e). 和邻座同学一起表演该场景。"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF7_p148_2.jpg",
+              "caption": "租房不满情景照片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "3. Le temps des vacances",
+          "title_zh": "在假期里",
+          "audio_files": [],
+          "paragraphs": [
+            "Lisez l'e-mail d'Adriana et répondez-lui. 读阿德里亚娜的邮件并回复她。",
+            "De : adriana@wahoo.fr | À : salima_botero@beefree.com | Objet : Ah, les vacances !!!",
+            "Ma chère Salima,",
+            "Je suis en ce moment au bord de la mer, à Arcachon, avec Élisa et Pauline. Nous avons trouvé un petit hôtel très calme et très joli. Nous allons tous les jours à la plage à vélo et nous nous baignons souvent. Après la plage, on mange des glaces chez Ernest. Et, le soir, nous sortons au restaurant. Il fait chaud. On se repose. On adore ! 😊",
+            "Et toi, comment se passent tes vacances à Venise ? Est-ce qu'Angela est avec toi ? Est-ce que tu as trouvé un hôtel ? Qu'est-ce que tu fais tous les jours ? Tu vois, j'ai beaucoup de questions !",
+            "Je t'embrasse, ma Salima. À bientôt.",
+            "Adriana"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF7_p148_3.jpg",
+              "caption": "Adriana 的电子邮件界面截图"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "4. Conseillez-les.",
+          "title_zh": "给他们提个建议。",
+          "audio_files": [
+            "093.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez le message de Marc. Téléphonez-lui pour lui donner des conseils sur votre pays. 听马克的留言，给他打电话，给他一些关于你们国家的建议。",
+            "Jouez la scène avec votre voisin(e). 和邻座同学一起表演该场景。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "5. Les vacances dans votre pays",
+          "title_zh": "在你们国家度假",
+          "audio_files": [],
+          "paragraphs": [
+            "Un magazine français vous demande d'écrire un petit article sur les habitudes de vacances des gens dans votre pays. 一家法国杂志请你给他们写一篇文章，介绍你们国家国民的旅行习惯。",
+            "Sur le modèle de la page 146, écrivez un article de 100 mots environ. 参照第146页的短文，写一篇100个单词左右的文章。"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "092.mp3",
+      "label": "092 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "093.mp3",
+      "label": "093 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

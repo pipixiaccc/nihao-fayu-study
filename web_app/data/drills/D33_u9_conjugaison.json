@@ -1,0 +1,342 @@
+{
+  "id": "D33_u9_conjugaison",
+  "order": 33,
+  "category": "grammar",
+  "unit": "Unité 9",
+  "title": "动词变位闪击营 · 简单将来时 / croire & essayer & ouvrir & mettre / 条件句与 connaître",
+  "subtitle": "专治简单将来时不规则词干、双写 rr vs 单 r、现在时易混词干与 si/quand 时态配合",
+  "description": "打乱六大人称与时态，在 Unité 9 天气预报、未来计划、家居装修与法国面包文化短句中高频盲填简单将来时（规则三组及高频不规则词干）、croire / essayer / ouvrir / mettre 直陈式现在时、si 从句中的 acheter 变音及 connaître 将来时，提交后可一键听标准发音与联诵。",
+  "lesson_ids": [
+    "L33",
+    "L34",
+    "L35",
+    "L36"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 第一组规则动词 arriver (ils/elles)",
+      "prompt": "Demain après-midi, des nuages gris ___ par l'ouest de la France.",
+      "prompt_zh": "请用第 33 课第一组规则动词 arriver（到达）配合复数主语 des nuages gris（ils）的简单将来时填空",
+      "placeholder": "输入 arriver 的 ils/elles 简单将来时",
+      "acceptable_answers": [
+        "arriveront"
+      ],
+      "answer": "arriveront",
+      "speak_text": "Demain après-midi, des nuages gris arriveront par l'ouest de la France.",
+      "explanation": "第一组规则动词（以 -er 结尾）构成简单将来时时，保留完整不定式 arriver 直接加词尾 -ai, -as, -a, -ons, -ez, -ont。配合复数主语 des nuages gris（相当于 ils）写作 arriveront [aʁiv(ə)ʁɔ̃]（词干中的 e 不可省略，切勿误写作 *arrivrons）。语音提醒：l'ouest 读作 [lwɛst]，词末 st 清晰发音。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 第二组规则动词 finir (nous，不加 -iss-)",
+      "prompt": "Ne t'inquiète pas, nous ___ ce travail difficile avant ce soir.",
+      "prompt_zh": "请用第 33 课第二组规则动词 finir（完成）配合主语 nous 的简单将来时填空（切勿加 -iss-）",
+      "placeholder": "输入 finir 的 nous 简单将来时",
+      "acceptable_answers": [
+        "finirons"
+      ],
+      "answer": "finirons",
+      "speak_text": "Ne t'inquiète pas, nous finirons ce travail difficile avant ce soir.",
+      "explanation": "第二组规则动词 finir 的简单将来时直接以不定式 finir 为词干，加词尾 -ons 写作 finirons [finiʁɔ̃]。千万不要受现在时复数（nous finissons）或未完成过去时（nous finissions）影响而误插 -iss- 写作 *finisserons！另注意否定命令式 ne t'inquiète pas [nə tɛ̃kjɛt pa] 中 é 变为 è。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 第三组 -re 动词去 e (mettre, je)",
+      "prompt": "Demain matin, je ___ les nouveaux meubles dans le salon.",
+      "prompt_zh": "请用第三组以 -re 结尾的动词 mettre（放置，摆放）配合主语 je 的简单将来时填空（注意先去掉词尾 e）",
+      "placeholder": "输入 mettre 的 je 简单将来时",
+      "acceptable_answers": [
+        "mettrai"
+      ],
+      "answer": "mettrai",
+      "speak_text": "Demain matin, je mettrai les nouveaux meubles dans le salon.",
+      "explanation": "根据 Leçon 33 语法 1“请注意”：以 -re 结尾的第三组动词变简单将来时时，必须先去掉原形词尾字母 e，再加词尾 -ai, -as, -a, -ons, -ez, -ont。故 mettre → je mettrai [ʒə mɛtʁe]（切勿保留 e 误写为 *metterai；双写 tt 只发单个清音 [t]）。同类规律：prendre → je prendrai，croire → ils croiront。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 不规则动词 avoir (vous，强制联诵)",
+      "prompt": "Dans le sud du pays, vous ___ du soleil toute la journée demain.",
+      "prompt_zh": "请用不规则动词 avoir（有）配合主语 vous 的简单将来时填空",
+      "placeholder": "输入 avoir 的 vous 简单将来时",
+      "acceptable_answers": [
+        "aurez"
+      ],
+      "answer": "aurez",
+      "speak_text": "Dans le sud du pays, vous aurez du soleil toute la journée demain.",
+      "explanation": "avoir 的简单将来时不规则词干为 aur-，配合主语 vous 加 -ez 写作 aurez。必考强制联诵：vous aurez 必须联诵读作 [vuz‿oʁe]！全人称：j'aurai, tu auras, il/elle aura, nous aurons [nuz‿oʁɔ̃], vous aurez, ils/elles auront [ilz‿oʁɔ̃]。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 不规则动词 être (je，词干 ser-)",
+      "prompt": "À dix heures demain, je ___ devant la gare de Brest avec mon ami.",
+      "prompt_zh": "请用不规则动词 être（在/是）配合主语 je 的简单将来时填空（注意无长音符 ^）",
+      "placeholder": "输入 être 的 je 简单将来时",
+      "acceptable_answers": [
+        "serai"
+      ],
+      "answer": "serai",
+      "speak_text": "À dix heures demain, je serai devant la gare de Brest avec mon ami.",
+      "explanation": "être 的简单将来时不规则词干为 ser-（无任何重音符号），配合 je 写作 je serai [ʒə səʁe]。语音提醒：dix heures 强制联诵读作 [diz‿œʁ]；Brest 词末 st 发音读作 [bʁɛst]；mon ami 强制联诵读作 [mɔ̃nami]。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 天气无人称动词 faire (il fera)",
+      "prompt": "La météo annonce qu'il ___ vingt-trois degrés demain après-midi à Marseille.",
+      "prompt_zh": "请用天气无人称表达中的不规则动词 faire 配合中性主语 il 的简单将来时填空",
+      "placeholder": "输入 faire 的 il 简单将来时",
+      "acceptable_answers": [
+        "fera"
+      ],
+      "answer": "fera",
+      "speak_text": "La météo annonce qu'il fera vingt-trois degrés demain après-midi à Marseille.",
+      "explanation": "faire 的简单将来时不规则词干为 fer-（中间字母 e 读央元音 [ə]，切勿受现在时或英语影响误写作 *faira），配合第三人称单数 il 写作 il fera [il fəʁa]。法语表述气温固定用 il fera + 数字 + degrés [dəɡʁe]，不用 être 或 avoir。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 无人称动词 pleuvoir (il pleuvra)",
+      "prompt": "Prends ton parapluie : je crois qu'il ___ beaucoup demain à Lille.",
+      "prompt_zh": "请用无人称动词 pleuvoir（下雨）的简单将来时填空（注意词干拼写中不含字母 e）",
+      "placeholder": "输入 pleuvoir 的 il 简单将来时",
+      "acceptable_answers": [
+        "pleuvra"
+      ],
+      "answer": "pleuvra",
+      "speak_text": "Prends ton parapluie : je crois qu'il pleuvra beaucoup demain à Lille.",
+      "explanation": "pleuvoir 的简单将来时不规则词干为 pleuvr-（v 与 r 直接相连，中间无字母 e，切勿误写为 *pleuvera），配合中性主语 il 写作 il pleuvra [il pløvʁa]。另注意城市名 Lille 中的双写 ll 发舌边音 [l]，读作 [lil]。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 双写 rr 动词 pouvoir (tu pourras)",
+      "prompt": "Tu crois que tu ___ venir dîner chez nous samedi soir ?",
+      "prompt_zh": "请用不规则动词 pouvoir（能够）配合主语 tu 的简单将来时填空（注意双写 rr）",
+      "placeholder": "输入 pouvoir 的 tu 简单将来时",
+      "acceptable_answers": [
+        "pourras"
+      ],
+      "answer": "pourras",
+      "speak_text": "Tu crois que tu pourras venir dîner chez nous samedi soir ?",
+      "explanation": "pouvoir 的简单将来时不规则词干必须双写字母 r（pourr-），配合主语 tu 加词尾 -as 写作 tu pourras [ty puʁa]（切勿少写 r 错拼为 *pouras）。双写 rr 在现代法语中通常只发单个小舌音 [ʁ]。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 单 r 陷阱 savoir (je saurai)",
+      "prompt": "Demain matin, je ___ enfin quel temps il fera en Bretagne.",
+      "prompt_zh": "请用不规则动词 savoir（知道）配合主语 je 的简单将来时填空（注意只有单个字母 r）",
+      "placeholder": "输入 savoir 的 je 简单将来时",
+      "acceptable_answers": [
+        "saurai"
+      ],
+      "answer": "saurai",
+      "speak_text": "Demain matin, je saurai enfin quel temps il fera en Bretagne.",
+      "explanation": "savoir 的简单将来时不规则词干为 saur-（只有一个字母 r！切勿受 pouvoir / voir 影响误双写为 *saurrai，也不可误写作 *savoirai），读作 je saurai [ʒə soʁe]（字母组合 au 发 [o]）。同时复习第 33 课间接疑问句：quel temps il fera 不倒装。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "简单将来时 · 不规则动词 venir (ils/elles viendront)",
+      "prompt": "Mes parents ___ visiter notre nouvel appartement dimanche après-midi.",
+      "prompt_zh": "请用不规则动词 venir（来）配合复数主语 mes parents（ils）的简单将来时填空",
+      "placeholder": "输入 venir 的 ils/elles 简单将来时",
+      "acceptable_answers": [
+        "viendront"
+      ],
+      "answer": "viendront",
+      "speak_text": "Mes parents viendront visiter notre nouvel appartement dimanche après-midi.",
+      "explanation": "venir 的简单将来时不规则词干为 viendr-，配合第三人称复数加词尾 -ont 写作 viendront [vjɛ̃dʁɔ̃]（切勿误拼为 *veniront）。语音提醒：nouvel appartement 为元音开头阳性单数名词前的形容词变体，发生连音读作 [nuvɛl‿apaʁtəmɑ̃]。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "直陈式现在时 · croire (ils/elles，保留 i 加 -ent)",
+      "prompt": "Mes deux amis ___ qu'il fera très beau à La Rochelle ce week-end.",
+      "prompt_zh": "请结合第 33 课变位原声，用动词 croire（相信）配合复数主语 mes deux amis（ils）的直陈式现在时填空",
+      "placeholder": "输入 croire 的 ils/elles 现在时",
+      "acceptable_answers": [
+        "croient"
+      ],
+      "answer": "croient",
+      "speak_text": "Mes deux amis croient qu'il fera très beau à La Rochelle ce week-end.",
+      "explanation": "根据 Leçon 33 变位原声：croire [kʁwaʁ] 直陈式现在时全人称为 je crois, tu crois, il/elle croit, nous croyons [kʁwajɔ̃], vous croyez [kʁwaje], ils/elles croient [kʁwa]。只有 nous / vous 将 i 改为 y，第三人称复数仍保留 i 并加静音词尾 -ent，写作 croient（与单数 croit 同音；切勿误拼作 *croyent 或 *croivent）。另注意 deux amis 强制联诵 [døz‿ami]。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "简单将来时 · 不规则动词 aller (nous irons，强制联诵)",
+      "prompt": "D'abord, nous allons dîner dans une crêperie et, après, nous ___ au théâtre.",
+      "prompt_zh": "请仿照第 34 课练习 4 句型，用不规则动词 aller（去）配合主语 nous 的简单将来时填空（注意词干 ir-）",
+      "placeholder": "输入 aller 的 nous 简单将来时",
+      "acceptable_answers": [
+        "irons"
+      ],
+      "answer": "irons",
+      "speak_text": "D'abord, nous allons dîner dans une crêperie et, après, nous irons au théâtre.",
+      "explanation": "aller 的简单将来时不规则词干为 ir-，配合 nous 写作 irons（切勿误拼作 *allerons 或与前面最近将来时 nous allons 混淆）。必考强制联诵：nous irons 读作 [nuz‿iʁɔ̃]！注意第 34 课练习 4 经典衔接框架：d'abord 用最近将来时（nous allons dîner），et, après, 后接简单将来时（nous irons）。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "简单将来时 · 双写 rr 动词 voir (nous verrons，以后再说吧)",
+      "prompt": "Nous ne savons pas encore quel jour partir en Corse : nous ___ plus tard.",
+      "prompt_zh": "请用第 34 课注释 2 表示“以后再说吧/再细想”的动词 voir 配合主语 nous 的简单将来时填空（注意双写 rr）",
+      "placeholder": "输入 voir 的 nous 简单将来时",
+      "acceptable_answers": [
+        "verrons"
+      ],
+      "answer": "verrons",
+      "speak_text": "Nous ne savons pas encore quel jour partir en Corse : nous verrons plus tard.",
+      "explanation": "根据 Leçon 34 注释 2：On verra... 也可换用主语 nous 说 Nous verrons...（此处 voir 取义“细想，思考，考虑”）。voir 的简单将来时不规则词干必须双写 rr（verr-），配合 nous 写作 verrons [nu vɛʁɔ̃]（切勿少写 r 错拼为 *verons）。另注意 pas encore 联诵作 [paz‿ɑ̃kɔʁ]。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "直陈式现在时 · essayer (nous essayons，必须保留 y)",
+      "prompt": "Aujourd'hui, nous ___ de trouver un appartement plus clair près de la fac.",
+      "prompt_zh": "请结合第 34 课变位原声，用动词 essayer（力争，力图）配合主语 nous 的直陈式现在时填空（注意字母 y）",
+      "placeholder": "输入 essayer 的 nous 现在时",
+      "acceptable_answers": [
+        "essayons"
+      ],
+      "answer": "essayons",
+      "speak_text": "Aujourd'hui, nous essayons de trouver un appartement plus clair près de la fac.",
+      "explanation": "根据 Leçon 34 变位原声：j'essaie, tu essaies, il/elle essaie, nous essayons, vous essayez, ils/elles essaient。在词尾重读的 nous 与 vous 人称中，词干必须保留字母 y，绝不可误拼为 *essaions！必考强制联诵：nous essayons 读作 [nuz‿esɛjɔ̃]。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L34",
+      "lesson_code": "Leçon 34",
+      "knowledge_point": "直陈式现在时 · ouvrir (-ir 结尾按第一组规则变位)",
+      "prompt": "Tous les jours, ces deux petites boulangeries ___ à sept heures du matin.",
+      "prompt_zh": "请用第 34 课动词 ouvrir（开张，开门）配合复数主语 ces deux petites boulangeries 的直陈式现在时填空",
+      "placeholder": "输入 ouvrir 的 elles 现在时",
+      "acceptable_answers": [
+        "ouvrent"
+      ],
+      "answer": "ouvrent",
+      "speak_text": "Tous les jours, ces deux petites boulangeries ouvrent à sept heures du matin.",
+      "explanation": "ouvrir [uvʁiʁ] 虽以 -ir 结尾，但在直陈式现在时中按第一组 -er 动词规律变位：j'ouvre, tu ouvres, il/elle ouvre, nous ouvrons, vous ouvrez, ils/elles ouvrent [uvʁ]（词尾 -ent 静音，切勿受第二组动词影响误写为 *ouvrissent）。另注意 sept heures 中 p 不发音、t 连音读作 [sɛt‿œʁ]。"
+    },
+    {
+      "id": "Q16",
+      "type": "fill",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "直陈式现在时 · mettre (ils/elles mettent，双写 tt 读 [t])",
+      "prompt": "Après le dîner, les enfants ___ leurs livres et leurs verres sur la table de la cuisine.",
+      "prompt_zh": "请结合第 35 课变位原声，用动词 mettre（放置，摆放）配合复数主语 les enfants 的直陈式现在时填空",
+      "placeholder": "输入 mettre 的 ils/elles 现在时",
+      "acceptable_answers": [
+        "mettent"
+      ],
+      "answer": "mettent",
+      "speak_text": "Après le dîner, les enfants mettent leurs livres et leurs verres sur la table de la cuisine.",
+      "explanation": "根据 Leçon 35 变位原声：mettre 单数只写一个 t（je mets, tu mets, il/elle met，均读 [mɛ]，注意第三人称单数无 -s）；复数全部双写 tt（nous mettons [mɛtɔ̃], vous mettez [mɛte], ils/elles mettent [mɛt]）。第三人称复数词尾 -ent 不发音，使前面的 [t] 清晰读出，写作 mettent。另注意 les enfants 强制联诵读作 [lez‿ɑ̃fɑ̃]。"
+    },
+    {
+      "id": "Q17",
+      "type": "fill",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "条件从句与变音 · si + 现在时 (acheter，e 改 è)",
+      "prompt": "S'il ___ cette maison au bord de la mer, il changera d'abord la couleur des murs.",
+      "prompt_zh": "请根据第 35 课 si 条件从句的时态规则，用动词 acheter（买）配合主语 il 的正确直陈式变位填空（注意重音符号）",
+      "placeholder": "输入 acheter 的 il 对应变位",
+      "acceptable_answers": [
+        "achète"
+      ],
+      "answer": "achète",
+      "speak_text": "S'il achète cette maison au bord de la mer, il changera d'abord la couleur des murs.",
+      "explanation": "双重考点：① 根据 Leçon 35 语法 1，si 引导现实条件从句时必须使用直陈式现在时，绝对不能使用简单将来时（切勿误填 *achètera）；② acheter 在词尾静音人称（je, tu, il/elle, ils/elles）中必须将词干字母 e 改为开音符 è，写作 il achète [il aʃɛt]（S'il achète 连音读作 [sil aʃɛt]）。"
+    },
+    {
+      "id": "Q18",
+      "type": "fill",
+      "lesson_id": "L36",
+      "lesson_code": "Leçon 36",
+      "knowledge_point": "简单将来时 · connaître (ils/elles connaîtront，保留长音符 î)",
+      "prompt": "Si nous ne mangeons plus de pain, un jour nos enfants ne ___ pas le goût de la baguette.",
+      "prompt_zh": "请用第 36 课动词 connaître（知晓）配合复数主语 nos enfants（ils）的简单将来时填空（注意保留 î）",
+      "placeholder": "输入 connaître 的 ils 简单将来时",
+      "acceptable_answers": [
+        "connaîtront"
+      ],
+      "answer": "connaîtront",
+      "speak_text": "Si nous ne mangeons plus de pain, un jour nos enfants ne connaîtront pas le goût de la baguette.",
+      "explanation": "以 -re 结尾的第三组动词 connaître 变简单将来时须去掉词尾 e 再加词尾，配合第三人称复数 nos enfants（ils）加 -ont；在字母 t 前面须保留长音符 î，写作 connaîtront [kɔnɛtʁɔ̃]（切勿漏写 î 或保留 e 作 *connaîteront）。语音提醒：nos enfants 强制联诵 [noz‿ɑ̃fɑ̃]，goût [gu] 词末 t 不发音。"
+    },
+    {
+      "id": "Q19",
+      "type": "choice",
+      "lesson_id": "L33",
+      "lesson_code": "Leçon 33",
+      "knowledge_point": "易混辨析 · L33–L34 简单将来时不规则词干（falloir / devoir / vouloir / savoir / pouvoir）与现在时综合",
+      "prompt": "Quelle phrase conjugue correctement les verbes au futur simple et au présent ?",
+      "prompt_zh": "",
+      "options": [
+        "Il faudra faire des travaux, je devrai partir tôt, tu voudras venir, nous saurons la réponse, et commençons à dîner !",
+        "Il fallera faire des travaux, je devoirai partir tôt, tu vouleras venir, nous saurrons la réponse, et commencons à dîner !",
+        "Il faudra faire des travaux, je pourai t'aider, on se rappele demain, ces magasins ouvrissent à huit heures, et tu croives ça ?",
+        "Il faudra faire des travaux, j'essaierai de venir, nous essaions aussi, vous vous rappellez son nom, et ils croient tout."
+      ],
+      "answer": 0,
+      "speak_text": "Il faudra faire des travaux, je devrai partir tôt, tu voudras venir, nous saurons la réponse, et commençons à dîner !",
+      "explanation": "全面排查 L33–L34 动词变位高频陷阱：① falloir → il faudra [il fodʁa]（非 *fallera）；② devoir → je devrai [ʒə dəvʁe]（非 *devoirai）；③ vouloir → tu voudras [ty vudʁa]（非 *vouleras）；④ savoir → nous saurons [nu soʁɔ̃]（单个 r，非 *saurrons），区别于 pouvoir 双写 rr（je pourrai，非 *pourai）；⑤ commencer 在 o 前加软音符写作 commençons [kɔmɑ̃sɔ̃]（非 *commencons）；⑥ se rappeler 在词尾静音人称双写 ll（on se rappelle）、在 nous/vous 单写 l（vous vous rappelez，非 *rappellez）；⑦ ouvrir 按第一组变位（ouvrent，非 *ouvrissent）；⑧ croire 为 tu crois（非 *croives）；⑨ essayer 在 nous/vous 必留 y（nous essayons，非 *essaions）。"
+    },
+    {
+      "id": "Q20",
+      "type": "choice",
+      "lesson_id": "L35",
+      "lesson_code": "Leçon 35",
+      "knowledge_point": "易混辨析 · L35–L36 si vs quand 时态、mettre、manger 未完成过去时与命令式 + en",
+      "prompt": "Dans quelle option les temps après « si » et « quand », l'imparfait et l'impératif avec « en » sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Si on achètera cette maison, il faudra payer cher. Quand on a du temps, on ira à Marseille. En 1900, ils mangaient beaucoup de pain.",
+        "Si on achète cette maison, ça fera un grand salon. Quand tu finiras ce travail, nous irons en Corse. En 1900, ils mangeaient 328 kg de pain, mais aujourd'hui, mangez-en tous les jours !",
+        "Si tu es pressé, prendre un taxi. Il mets ses livres ici, et ses sœurs metent les fleurs là. Le pain, en mangez !",
+        "Quand il aura de l'argent, il achètera une maison. S'elle veut venir, elle mettra sa jolie robe. Vous ne connaîtrerez jamais ce goût, le savez-vous ?"
+      ],
+      "answer": 1,
+      "speak_text": "Si on achète cette maison, ça fera un grand salon. Quand tu finiras ce travail, nous irons en Corse. En 1900, ils mangeaient 328 kg de pain, mais aujourd'hui, mangez-en tous les jours !",
+      "explanation": "全面检验 L35–L36 时态与变位核心铁律：① si 引导条件从句必须用直陈式现在时（Si on achète，绝不可用将来时 *achètera），主句可用命令式（prends un taxi，非不定式 *prendre），且 si 在 elle 前不可省音（si elle，非 *s'elle）；② quand 引导未来时间/条件从句时必须用简单将来时（Quand tu finiras... nous irons，不可用现在时 *Quand on a... on ira）；③ -ger 动词 manger 在未完成过去时遇 a 必须保留不发音的 e，写作 mangeaient [mɑ̃ʒɛ]（非 *mangaient）；④ 肯定命令式带副代词 en 时置于动词后加连字符（mangez-en ! [mɑ̃ʒez‿ɑ̃]，非 *en mangez !）；⑤ mettre 现在时为 il met（无 -s）与 elles mettent（双写 tt）；⑥ connaître 简单将来时为 vous connaîtrez（非 *connaîtrerez）。"
+    }
+  ]
+}

@@ -1,0 +1,1181 @@
+{
+  "id": "L09",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 3 · Ça se trouve où ?",
+  "unit_zh": "在哪儿呢？",
+  "code": "Leçon 9",
+  "title_fr": "Appartement à louer",
+  "title_zh": "待租公寓",
+  "book_pages": [
+    56,
+    59
+  ],
+  "page_images": [
+    {
+      "book_page": 56,
+      "pdf_page": 64,
+      "label": "P.56"
+    },
+    {
+      "book_page": 57,
+      "pdf_page": 65,
+      "label": "P.57"
+    },
+    {
+      "book_page": 58,
+      "pdf_page": 66,
+      "label": "P.58"
+    },
+    {
+      "book_page": 59,
+      "pdf_page": 67,
+      "label": "P.59"
+    }
+  ],
+  "audio_refs": [
+    "039",
+    "040"
+  ],
+  "pages": [
+    {
+      "book_page": 56,
+      "pdf_page": 64,
+      "label": "P.56 · 课文 / 广告 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "E-mail · Loca-loisirs",
+          "audio_file": null,
+          "lines": [
+            {
+              "id": "L09_D1_1",
+              "fr": "De : loca-loisirs@club-internet.fr | À : rsoisson@wanadoo.fr",
+              "zh": "",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L09_D1_2",
+              "fr": "Monsieur,",
+              "zh": "先生：",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L09_D1_3",
+              "fr": "L'immeuble est au coin de la rue Victor-Hugo et de la rue Michelet. C'est un immeuble récent avec un parking. L'appartement est au troisième étage avec ascenseur.",
+              "zh": "大楼位于维克多·雨果路与米什莱路的拐角处。这是一栋新建筑，带有停车场。本公寓位于四层，有电梯。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L09_D1_4",
+              "fr": "La cuisine est à gauche de l'entrée.",
+              "zh": "进门后，左手边为厨房，",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L09_D1_5",
+              "fr": "En face de la cuisine, vous avez les toilettes et une salle de bains avec une douche. La chambre est au bout du couloir, à droite : il y a un lit et un bureau avec une chaise.",
+              "zh": "厨房对面是卫生间和浴室，浴室带淋浴。卧室位于走廊尽头右侧：内有一张床、一张书桌和一把椅子。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L09_D1_6",
+              "fr": "À gauche du couloir, il y a le salon. C'est calme. Vous avez deux placards dans l'appartement.",
+              "zh": "客厅位于走廊左侧，很安静。公寓里有两个壁橱。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L09_D1_7",
+              "fr": "Meilleures salutations.",
+              "zh": "致以真挚的敬意！",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L09_D1_8",
+              "fr": "Alain Dauger — Responsable de l'agence Loca-loisirs",
+              "zh": "“快乐租房”服务中心主任阿兰·多热",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L09_p056_1.jpg",
+              "caption": "房产中介待租公寓回复电子邮件界面"
+            },
+            {
+              "src": "/assets/crops/L09_p056_2.jpg",
+              "caption": "待租公寓分类广告卡片 a"
+            },
+            {
+              "src": "/assets/crops/L09_p056_3.jpg",
+              "caption": "待租公寓户型平面图 b"
+            },
+            {
+              "src": "/assets/crops/L09_p056_4.jpg",
+              "caption": "公寓客厅实景照片"
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "num": "a",
+          "title": "Document a · Petite annonce",
+          "audio_file": null,
+          "lines": [
+            {
+              "id": "L09_Da_1",
+              "fr": "TOURS, près du centre, 2 pièces, 68 m², 3ᵉ étg., salon, chbre, cuis., sdb, imm. récent, park. Clair, calme. 550 €/mois. Loca-loisirs, 28 rue Michelet – Tours – 02 47 08 60 70 – www.loca-loisirs@club-internet.fr",
+              "zh": "",
+              "start": null,
+              "end": null
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "appartement à louer 待租公寓",
+              "paragraphs": [
+                "“名词 + à + 动词不定式”这个结构中，介词à表示目的或者必须性，意为“要……的……，有待……的……”。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "un travail à refaire",
+                  "zh": "一项需要返工的工作",
+                  "mark": ""
+                },
+                {
+                  "fr": "une maison à vendre",
+                  "zh": "一栋待出售的房子",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "au coin de la rue 在街道拐角处",
+              "paragraphs": [],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "au troisième étage 在第四层",
+              "paragraphs": [
+                "■ 法国人表达楼层数与英国人相同，但区别于中国人和美国人：\nle rez-de-chaussée = the ground floor（英国）= the first floor（美国）= 一楼\nle deuxième étage = the second floor（英国）= the third floor（美国）= 三楼",
+                "■ 在表达“在第几层楼”时，要用介词à；au是à和定冠词le的缩合形式。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "en face de la cuisine 在厨房对面",
+              "paragraphs": [],
+              "examples": [
+                {
+                  "fr": "En face de ma maison, il y a un cinéma.",
+                  "zh": "我房子的对面有一家电影院。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "title": "au bout du couloir 在走廊的尽头",
+              "paragraphs": [
+                "au bout de表示“空间、场所的尽头，终点，界限”：",
+                "还表示长形物体的末端，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Il disparaît au bout du couloir.",
+                  "zh": "他消失在走廊的尽头。",
+                  "mark": ""
+                },
+                {
+                  "fr": "au bout du nez",
+                  "zh": "在鼻尖",
+                  "mark": ""
+                },
+                {
+                  "fr": "au bout de la table",
+                  "zh": "在桌子的末端",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "6",
+              "title": "Meilleures salutations. 致以真挚的敬意！",
+              "paragraphs": [
+                "这是一个固定的表达结构，多用在信函中，位于正文之后、署名之前，表示对对方的尊敬。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "7",
+              "title": "550€ / mois 月租金550欧元",
+              "paragraphs": [
+                "■ 550€ / mois 读作：cinq cent cinquante euros par mois。",
+                "■ “介词par + 表示时间单位的名词（不带冠词）”可以表示分配、反复、频率等意。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "trois fois par jour",
+                  "zh": "每日三次",
+                  "mark": ""
+                },
+                {
+                  "fr": "deux heures par semaine",
+                  "zh": "每周两小时",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 57,
+      "pdf_page": 65,
+      "label": "P.57 · 词汇表 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 09 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L09_V01",
+              "word": "agence",
+              "speak": "agence",
+              "pos": "n.f.",
+              "zh": "代理处，代办处",
+              "start": 1.7,
+              "end": 3.34
+            },
+            {
+              "id": "L09_V02",
+              "word": "agence immobilière",
+              "speak": "agence immobilière",
+              "pos": "",
+              "zh": "房产代理公司",
+              "start": 3.82,
+              "end": 6.78
+            },
+            {
+              "id": "L09_V03",
+              "word": "ancien(ne)",
+              "speak": "ancien, ancienne",
+              "pos": "adj.",
+              "zh": "旧的，先前的",
+              "start": 7.18,
+              "end": 10.4
+            },
+            {
+              "id": "L09_V04",
+              "word": "annonce",
+              "speak": "annonce",
+              "pos": "n.f.",
+              "zh": "启事，告示，布告，公告",
+              "start": 10.58,
+              "end": 12.64
+            },
+            {
+              "id": "L09_V05",
+              "word": "petite annonce",
+              "speak": "petite annonce",
+              "pos": "",
+              "zh": "（报纸上的）启事（栏），广告（栏）",
+              "start": 13.94,
+              "end": 15.32
+            },
+            {
+              "id": "L09_V06",
+              "word": "appartement",
+              "speak": "appartement",
+              "pos": "n.m.",
+              "zh": "公寓套房",
+              "start": 15.08,
+              "end": 17.94
+            },
+            {
+              "id": "L09_V07",
+              "word": "avenue",
+              "speak": "avenue",
+              "pos": "n.f.",
+              "zh": "（城市中通常栽有树木的）大街",
+              "start": 21.2,
+              "end": 22.6
+            },
+            {
+              "id": "L09_V08",
+              "word": "bout",
+              "speak": "bout",
+              "pos": "n.m.",
+              "zh": "末端，尽头",
+              "start": 24.12,
+              "end": 24.54
+            },
+            {
+              "id": "L09_V09",
+              "word": "bruyant(e)",
+              "speak": "bruyant, bruyante",
+              "pos": "adj.",
+              "zh": "吵闹的",
+              "start": 26.14,
+              "end": 28.46
+            },
+            {
+              "id": "L09_V10",
+              "word": "bureau",
+              "speak": "bureau",
+              "pos": "n.m.",
+              "zh": "办公桌，写字台；办公室",
+              "start": 29.9,
+              "end": 30.58
+            },
+            {
+              "id": "L09_V11",
+              "word": "chez",
+              "speak": "chez",
+              "pos": "prép.",
+              "zh": "在……家；在……那里",
+              "start": 32.42,
+              "end": 34.64
+            },
+            {
+              "id": "L09_V12",
+              "word": "clair(e)",
+              "speak": "clair, claire",
+              "pos": "adj.",
+              "zh": "明亮的；清晰的，清楚的",
+              "start": 35.22,
+              "end": 36.66
+            },
+            {
+              "id": "L09_V13",
+              "word": "couloir",
+              "speak": "couloir",
+              "pos": "n.m.",
+              "zh": "走廊",
+              "start": 38.74,
+              "end": 40.5
+            },
+            {
+              "id": "L09_V14",
+              "word": "cuisine",
+              "speak": "cuisine",
+              "pos": "n.f.",
+              "zh": "厨房；烹调，烹饪法；菜肴",
+              "start": 41.86,
+              "end": 42.46
+            },
+            {
+              "id": "L09_V15",
+              "word": "douche",
+              "speak": "douche",
+              "pos": "n.f.",
+              "zh": "淋浴；淋浴设备，莲蓬头",
+              "start": 44.12,
+              "end": 45.14
+            },
+            {
+              "id": "L09_V16",
+              "word": "entrée",
+              "speak": "entrée",
+              "pos": "n.f.",
+              "zh": "入口；门厅",
+              "start": 46.34,
+              "end": 47.34
+            },
+            {
+              "id": "L09_V17",
+              "word": "étage",
+              "speak": "étage",
+              "pos": "n.m.",
+              "zh": "楼层",
+              "start": 48.7,
+              "end": 49.72
+            },
+            {
+              "id": "L09_V18",
+              "word": "face",
+              "speak": "face",
+              "pos": "n.f.",
+              "zh": "（物体的）面",
+              "start": 51.14,
+              "end": 51.74
+            },
+            {
+              "id": "L09_V19",
+              "word": "immeuble",
+              "speak": "immeuble",
+              "pos": "n.m.",
+              "zh": "房屋，大楼",
+              "start": 53.08,
+              "end": 54.46
+            },
+            {
+              "id": "L09_V20",
+              "word": "immobilier(ère)",
+              "speak": "immobilier, immobilière",
+              "pos": "adj.",
+              "zh": "不动产的",
+              "start": 56.0,
+              "end": 56.94
+            },
+            {
+              "id": "L09_V21",
+              "word": "louer",
+              "speak": "louer",
+              "pos": "v.t.",
+              "zh": "出租；租用",
+              "start": 60.18,
+              "end": 61.82
+            },
+            {
+              "id": "L09_V22",
+              "word": "mètre",
+              "speak": "mètre",
+              "pos": "n.m.",
+              "zh": "米",
+              "start": 61.58,
+              "end": 63.22
+            },
+            {
+              "id": "L09_V23",
+              "word": "mètre carré",
+              "speak": "mètre carré",
+              "pos": "",
+              "zh": "平方米",
+              "start": 64.4,
+              "end": 65.26
+            },
+            {
+              "id": "L09_V24",
+              "word": "mois",
+              "speak": "mois",
+              "pos": "n.m.",
+              "zh": "月，月份",
+              "start": 66.42,
+              "end": 67.88
+            },
+            {
+              "id": "L09_V25",
+              "word": "où",
+              "speak": "où",
+              "pos": "adv.interr.",
+              "zh": "在哪儿，去哪里",
+              "start": 68.94,
+              "end": 69.88
+            },
+            {
+              "id": "L09_V26",
+              "word": "parking",
+              "speak": "parking",
+              "pos": "n.m.",
+              "zh": "停车场",
+              "start": 71.16,
+              "end": 71.96
+            },
+            {
+              "id": "L09_V27",
+              "word": "placard",
+              "speak": "placard",
+              "pos": "n.m.",
+              "zh": "壁橱",
+              "start": 73.2,
+              "end": 74.76
+            },
+            {
+              "id": "L09_V28",
+              "word": "plan",
+              "speak": "plan",
+              "pos": "n.m.",
+              "zh": "平面图",
+              "start": 75.64,
+              "end": 76.66
+            },
+            {
+              "id": "L09_V29",
+              "word": "premier(ère)",
+              "speak": "premier, première",
+              "pos": "adj.",
+              "zh": "第一的",
+              "start": 77.98,
+              "end": 80.36
+            },
+            {
+              "id": "L09_V30",
+              "word": "récent(e)",
+              "speak": "récent, récente",
+              "pos": "adj.",
+              "zh": "最近的，新近的",
+              "start": 80.12,
+              "end": 82.82
+            },
+            {
+              "id": "L09_V31",
+              "word": "responsable",
+              "speak": "responsable",
+              "pos": "n.",
+              "zh": "负责人",
+              "start": 84.7,
+              "end": 86.78
+            },
+            {
+              "id": "L09_V32",
+              "word": "rez-de-chaussée",
+              "speak": "rez-de-chaussée",
+              "pos": "n.m.",
+              "zh": "（建筑物的）底层，一楼",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L09_V33",
+              "word": "salle",
+              "speak": "salle",
+              "pos": "n.f.",
+              "zh": "房间，室",
+              "start": 90.54,
+              "end": 91.64
+            },
+            {
+              "id": "L09_V34",
+              "word": "salle de bains",
+              "speak": "salle de bains",
+              "pos": "",
+              "zh": "浴室",
+              "start": 92.96,
+              "end": 93.78
+            },
+            {
+              "id": "L09_V35",
+              "word": "sombre",
+              "speak": "sombre",
+              "pos": "adj.",
+              "zh": "昏暗的，阴暗的",
+              "start": 97.64,
+              "end": 99.14
+            },
+            {
+              "id": "L09_V36",
+              "word": "toilettes",
+              "speak": "toilettes",
+              "pos": "n.f.pl.",
+              "zh": "卫生间，厕所",
+              "start": 100.48,
+              "end": 101.4
+            },
+            {
+              "id": "L09_V37",
+              "word": "troisième",
+              "speak": "troisième",
+              "pos": "adj.num.ord.",
+              "zh": "第三的",
+              "start": null,
+              "end": null
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Petite annonce",
+          "title_zh": "广告",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Lisez le document a.",
+              "zh": "阅读材料 a。",
+              "subitems": [
+                "a C'est : 1 un e-mail. / 2 une petite annonce. / 3 une carte postale.",
+                "b Indiquez : 1 l'adresse de l'agence. / 2 son numéro de téléphone. / 3 le prix."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Lisez l'e-mail de Loca-loisirs. Que signifient les mots suivants dans le document a ?",
+              "zh": "阅读“快乐租房”发来的邮件。找出材料 a 中下列词语的含义。",
+              "subitems": [
+                "a étg.  b chbre  c cuis.  d sdb  e imm.  f park."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Associez les dessins et les expressions.",
+              "zh": "找出与下列表达方式相对应的图。",
+              "subitems": [
+                "a en face de  b au coin de  c au bout de  d près de",
+                "（对应图 1、2、3、4）"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L09_p057_1.jpg",
+              "caption": "方位介词配对示意图（1-4）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "2. Où sont les pièces ?",
+          "title_zh": "房间都在哪儿呢？",
+          "audio_files": [
+            "039.mp3"
+          ],
+          "paragraphs": [
+            "Relisez l'e-mail et écoutez le dialogue. Retrouvez le nom de chaque pièce sur le plan b.",
+            "再读一遍邮件，听录音。把每一个房间的名称标在图 b 上。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1. Le pronom tonique (2)",
+          "title_zh": "重读人称代词（2）",
+          "audio_files": [],
+          "paragraphs": [
+            "在第6课中，我们学习了单数人称的重读人称代词 moi, toi, lui/elle, vous（您），本课将介绍复数人称的重读人称代词。",
+            "Ma mère habite avec nous. 我母亲和我们一起住。",
+            "Vous travaillez chez vous ? 你们在家里工作吗？",
+            "Eux, ils adorent le football ; et elles, elles adorent la musique. 他们嘛，他们酷爱足球；而她们呢，她们喜欢音乐。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "复数重读人称代词",
+          "color": "orange",
+          "headers": [
+            "人称",
+            "重读人称代词"
+          ],
+          "rows": [
+            [
+              "我们",
+              "nous"
+            ],
+            [
+              "你们",
+              "vous"
+            ],
+            [
+              "他们/她们",
+              "eux/elles"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 58,
+      "pdf_page": 66,
+      "label": "P.58 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2. La préposition",
+          "title_zh": "介词",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 从构成方式上看，介词包括简单形式和复合形式两大类：",
+            "■ 简单形式的介词即单个的介词，常用的介词有：à, de, avant, après, avec, chez, dans, contre, devant, derrière, sous, depuis, en, entre, pour, jusque 等；",
+            "■ 复合形式的介词也就是通常所说的介词短语，由介词 à, de, en, par, près 等与名词构成，可以表示时间（avant de 等），地点（en face de, au bout de, au coin de, près de, au bord de, à côté de, au dessous de, au-dessus de 等），原因（à cause de, grâce à, en raison de 等），目的（de façon à, de manière à 等）等。",
+            "■ 介词 pour 多用来表示对象或目的。",
+            "■ 介词 avec 可表示伴同关系，“和……一起”，如：\nTu viens avec moi ? 你和我一起来吗？\nIl y a un bureau avec une chaise ici. 这儿有一张办公桌和一把椅子。\n可表示“带有，具有”，如：\nC'est un immeuble récent avec un parking 这是一栋新建筑，带停车场。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "pour + 名词 / 重读人称代词",
+              "zh": "表示对象（就对象提问用 pour qui）",
+              "subitems": [
+                "– Cette robe, c'est pour qui ? 这条裙子是给谁的？",
+                "– C'est pour Alice. 是给爱丽丝的。/ C'est pour elle. 是给她的。"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "pour + 事物名词 / 代词 / 不定式",
+              "zh": "表示目的（就目的提问用 pour quoi）",
+              "subitems": [
+                "– Vous venez pour quoi ? 您为何而来？",
+                "– Pour un rendez-vous. 为了一个约会。/ Pour ça. 为了这个。/ Pour parler avec vous. 为了和您谈谈。"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "3. L'interrogatif où",
+          "title_zh": "疑问副词 où",
+          "audio_files": [],
+          "paragraphs": [
+            "où 用来提问地点状语：“在哪儿，去哪里”。例如：",
+            "– Où sont les placards ? 壁橱在哪儿？",
+            "– Dans la chambre. 在卧室里。",
+            "– C'est où, le cinéma ? 电影院在哪儿？",
+            "– C'est par là. 从那儿过去。",
+            "– Ça se trouve où, le restaurant japonais ? 日本餐馆在哪儿？",
+            "– À côté de chez moi. 在我家旁边。",
+            "– Tu vas où maintenant ? 你现在去哪儿？",
+            "– À la bibliothèque. 去图书馆。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 09 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Situer un lieu sur un plan",
+              "heading_zh": "在平面图上定位",
+              "lines": [
+                {
+                  "fr": "– La salle de bains est en face de la cuisine.",
+                  "zh": "",
+                  "start": 7.77,
+                  "end": 11.43
+                },
+                {
+                  "fr": "– La chambre est au bout du couloir, à droite.",
+                  "zh": "",
+                  "start": 12.81,
+                  "end": 16.85
+                },
+                {
+                  "fr": "– L'immeuble est au coin de la rue.",
+                  "zh": "",
+                  "start": 18.11,
+                  "end": 20.89
+                }
+              ]
+            },
+            {
+              "heading_fr": "S'informer sur un lieu",
+              "heading_zh": "询问某一地点的信息",
+              "lines": [
+                {
+                  "fr": "– Où est l'appartement ?",
+                  "zh": "",
+                  "start": 25.87,
+                  "end": 27.59
+                },
+                {
+                  "fr": "– Il y a une fenêtre dans la salle de bains ?",
+                  "zh": "",
+                  "start": 29.29,
+                  "end": 31.69
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Du premier au dernier étage — Continuez.",
+              "zh": "从第一层到最高层 — 按以下模式继续对话。",
+              "subitems": [
+                "– Quel étage, s'il vous plaît ?",
+                "– Au rez-de-chaussée.",
+                "– Au premier.",
+                "– Au deuxième.",
+                "– Au troisième.",
+                "– Au quatrième.",
+                "– Au ..., au ..., au ... et au dernier étage !"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Les contraires — Trouvez le contraire de chaque adjectif.",
+              "zh": "反义词 — 找出下列每一个形容词的反义词。",
+              "subitems": [
+                "1 petit(e) / a ancien(ne)",
+                "2 calme / b bruyant(e)",
+                "3 récent(e) / c grand(e)",
+                "4 clair(e) / d sombre"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Comparaisons — Répondez comme dans l'exemple. Attention à l'accord de l'adjectif.",
+              "zh": "比一比 — 仿照例句改写句子，注意形容词的配合。",
+              "subitems": [
+                "Exemple : Chez nous, le salon est clair. (M. et Mme Vidal) -> Chez eux, le salon est sombre.",
+                "1 Près de chez lui, il y a une rue calme. (vous)",
+                "2 Chez moi, l'ascenseur est ancien. (elles)",
+                "3 Chez vous, la cuisine est très grande. (moi)",
+                "4 Au-dessus de chez moi, le voisin est bruyant. (nous)",
+                "5 Chez eux, la chambre et le salon sont sombres. (moi)"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 59,
+      "pdf_page": 67,
+      "label": "P.59 · 交际 / 发音",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "6. À vous !",
+          "title_zh": "到你了！",
+          "audio_files": [],
+          "paragraphs": [
+            "Vous êtes dans une agence immobilière et vous cherchez un appartement à louer. À l'aide de l'annonce et du plan de l'appartement, jouez la scène avec votre voisin(e).",
+            "你来到一家房产中介，想要租一间公寓。根据以下租房广告和房屋平面图，与邻座同学一起表演该场景。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "➔ – Bonjour, je cherche un appartement à louer. — – Où ?...",
+              "zh": "",
+              "subitems": [
+                "[L'immo] Locations : Tours centre, 3 P. 50m², salon, cuisine, 2 chambres, sdb, wc, 6ᵉ étg., ascenseur, clair, calme. Imm. ancien. 350 €/mois",
+                "平面图房间标注：salon, WC, chambre 1, cuisine, sdb, chambre 2"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L09_p059_1.jpg",
+              "caption": "租房广告与房屋平面图"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Articulation tirée, articulation arrondie",
+          "title_zh": "扁唇元音和圆唇元音",
+          "audio_files": [
+            "040.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et répétez. 听录音并复述。"
+          ],
+          "items": [],
+          "tips": [
+            "DVD-Rom : ▶ AUDIO pistes 24 et 25 | ▶ ACTIVITÉS 13 et 14"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "009.mp3",
+      "label": "009 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "039.mp3",
+      "label": "039 · 房间都在哪儿呢？",
+      "kind": "numbered"
+    },
+    {
+      "file": "040.mp3",
+      "label": "040 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 09 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 09 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "agence": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 1.7,
+      "end": 3.34,
+      "source": "vocab"
+    },
+    "agence immobilière": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 3.82,
+      "end": 6.78,
+      "source": "vocab"
+    },
+    "ancien": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 7.18,
+      "end": 10.4,
+      "source": "vocab"
+    },
+    "ancienne": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 7.18,
+      "end": 10.4,
+      "source": "vocab"
+    },
+    "annonce": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 10.58,
+      "end": 12.64,
+      "source": "vocab"
+    },
+    "petite annonce": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 13.94,
+      "end": 15.32,
+      "source": "vocab"
+    },
+    "appartement": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 15.08,
+      "end": 17.94,
+      "source": "vocab"
+    },
+    "avenue": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 21.2,
+      "end": 22.6,
+      "source": "vocab"
+    },
+    "bout": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 24.12,
+      "end": 24.54,
+      "source": "vocab"
+    },
+    "bruyante": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 26.14,
+      "end": 28.46,
+      "source": "vocab"
+    },
+    "bruyant": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 26.14,
+      "end": 28.46,
+      "source": "vocab"
+    },
+    "bureau": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 29.9,
+      "end": 30.58,
+      "source": "vocab"
+    },
+    "chez": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 32.42,
+      "end": 34.64,
+      "source": "vocab"
+    },
+    "claire": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 35.22,
+      "end": 36.66,
+      "source": "vocab"
+    },
+    "clair": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 35.22,
+      "end": 36.66,
+      "source": "vocab"
+    },
+    "couloir": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 38.74,
+      "end": 40.5,
+      "source": "vocab"
+    },
+    "cuisine": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 41.86,
+      "end": 42.46,
+      "source": "vocab"
+    },
+    "douche": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 44.12,
+      "end": 45.14,
+      "source": "vocab"
+    },
+    "entrée": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 46.34,
+      "end": 47.34,
+      "source": "vocab"
+    },
+    "étage": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 48.7,
+      "end": 49.72,
+      "source": "vocab"
+    },
+    "face": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 51.14,
+      "end": 51.74,
+      "source": "vocab"
+    },
+    "immeuble": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 53.08,
+      "end": 54.46,
+      "source": "vocab"
+    },
+    "immobilière": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 56.0,
+      "end": 56.94,
+      "source": "vocab"
+    },
+    "immobilier": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 56.0,
+      "end": 56.94,
+      "source": "vocab"
+    },
+    "louer": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 60.18,
+      "end": 61.82,
+      "source": "vocab"
+    },
+    "mètre": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 61.58,
+      "end": 63.22,
+      "source": "vocab"
+    },
+    "mètre carré": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 64.4,
+      "end": 65.26,
+      "source": "vocab"
+    },
+    "mois": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 66.42,
+      "end": 67.88,
+      "source": "vocab"
+    },
+    "où": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 68.94,
+      "end": 69.88,
+      "source": "vocab"
+    },
+    "parking": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 71.16,
+      "end": 71.96,
+      "source": "vocab"
+    },
+    "placard": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 73.2,
+      "end": 74.76,
+      "source": "vocab"
+    },
+    "plan": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 75.64,
+      "end": 76.66,
+      "source": "vocab"
+    },
+    "première": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 77.98,
+      "end": 80.36,
+      "source": "vocab"
+    },
+    "premier": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 77.98,
+      "end": 80.36,
+      "source": "vocab"
+    },
+    "récente": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 80.12,
+      "end": 82.82,
+      "source": "vocab"
+    },
+    "récent": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 80.12,
+      "end": 82.82,
+      "source": "vocab"
+    },
+    "responsable": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 84.7,
+      "end": 86.78,
+      "source": "vocab"
+    },
+    "salle": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 90.54,
+      "end": 91.64,
+      "source": "vocab"
+    },
+    "salle de bains": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 92.96,
+      "end": 93.78,
+      "source": "vocab"
+    },
+    "sombre": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 97.64,
+      "end": 99.14,
+      "source": "vocab"
+    },
+    "toilettes": {
+      "track": "Lecon 09 Vocabulaire.mp3",
+      "start": 100.48,
+      "end": 101.4,
+      "source": "vocab"
+    }
+  }
+}

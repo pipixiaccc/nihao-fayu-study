@@ -1,0 +1,379 @@
+{
+  "id": "D08_u2_listening_dialogues",
+  "order": 8,
+  "category": "listening",
+  "unit": "Unité 2",
+  "title": "课外全新情景短对话 · TCF 盲听实战（Unité 2）",
+  "subtitle": "男女双人声自然对话 · 脱离课文死记硬背，专治方位、外貌与价格听辨",
+  "description": "10 段全新编排的 Unité 2 男女双人日常情景对话（6 道盲听理解 + 4 道听音关键空填空），聚焦空间方位纠正、人物衣着辨析、70–200 价格数字与艺术家职业，交卷后展开完整双人文本。",
+  "lesson_ids": [
+    "L05",
+    "L06",
+    "L07",
+    "L08"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "课外对话盲听 · 房间物品与方位自我纠正",
+      "prompt": "Écoutez le dialogue. Où le jeune homme trouve-t-il finalement son sac noir ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q01.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Salut, Julie ! Où est mon sac noir ?"
+        ],
+        [
+          "F",
+          "Dans ma chambre, sur la chaise, à gauche de la fenêtre."
+        ],
+        [
+          "M",
+          "À gauche ? Non, il n'y a pas de sac sur la chaise... Ah ! Il est sous le lit, à côté de tes baskets !"
+        ]
+      ],
+      "transcript": "👨 – Salut, Julie ! Où est mon sac noir ?\n👩 – Dans ma chambre, sur la chaise, à gauche de la fenêtre.\n👨 – À gauche ? Non, il n'y a pas de sac sur la chaise... Ah ! Il est sous le lit, à côté de tes baskets !",
+      "explanation": "女声先猜测在椅子上（sur la chaise, à gauche de la fenêtre），男声否定并自己找到：“Il est sous le lit, à côté de tes baskets !”（在床底下，你的运动鞋旁边）。",
+      "options": [
+        "Sur la chaise, à gauche de la fenêtre.",
+        "Sous le lit, à côté des baskets.",
+        "Sur la table, à côté des livres.",
+        "Sur le lit, sous le blouson."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q02",
+      "type": "listening",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "课外对话盲听 · 人物外貌与衣着特征",
+      "prompt": "Écoutez le dialogue. Comment est le nouveau professeur de français ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q02.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Qui est le nouveau professeur de français ?"
+        ],
+        [
+          "M",
+          "C'est l'homme grand et brun, à côté de madame Lebon."
+        ],
+        [
+          "F",
+          "Il porte des lunettes et un pull bleu ?"
+        ],
+        [
+          "M",
+          "Non, il n'a pas de lunettes. Il porte une chemise blanche et un pantalon gris."
+        ]
+      ],
+      "transcript": "👩 – Qui est le nouveau professeur de français ?\n👨 – C'est l'homme grand et brun, à côté de madame Lebon.\n👩 – Il porte des lunettes et un pull bleu ?\n👨 – Non, il n'a pas de lunettes. Il porte une chemise blanche et un pantalon gris.",
+      "explanation": "男声先说 “C'est l'homme grand et brun”（高个子、棕发），再否定女声关于眼镜和蓝套衫的猜测：“Non, il n'a pas de lunettes. Il porte une chemise blanche [ʃəmiz blɑ̃ʃ] et un pantalon gris [pɑ̃talɔ̃ ɡʁi].”（不戴眼镜，穿白衬衫和灰长裤）。",
+      "options": [
+        "Il est grand et brun, il porte des lunettes et un pull bleu.",
+        "Il est grand et brun, sans lunettes, avec une chemise blanche et un pantalon gris.",
+        "Il est petit et blond, sans lunettes, avec une chemise blanche et un pantalon noir.",
+        "Il est grand et blond, il porte des lunettes, un tee-shirt blanc et un pantalon gris."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q03",
+      "type": "listening",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "课外对话盲听 · 服装店询价与购买取舍",
+      "prompt": "Écoutez le dialogue. Qu'achète finalement la cliente et combien paie-t-elle ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q03.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Bonjour, monsieur. Vous avez ce blouson vert en taille 40 ?"
+        ],
+        [
+          "M",
+          "Oui, madame. Il coûte 75 euros. Et nous avons aussi ce chapeau noir à 18 euros."
+        ],
+        [
+          "F",
+          "Le chapeau, non merci. Le blouson vert est très joli !"
+        ],
+        [
+          "M",
+          "D'accord, alors ça fait 75 euros, madame."
+        ]
+      ],
+      "transcript": "👩 – Bonjour, monsieur. Vous avez ce blouson vert en taille 40 ?\n👨 – Oui, madame. Il coûte 75 euros. Et nous avons aussi ce chapeau noir à 18 euros.\n👩 – Le chapeau, non merci. Le blouson vert est très joli !\n👨 – D'accord, alors ça fait 75 euros, madame.",
+      "explanation": "店员虽额外推荐了 18 欧元的黑帽子，但女顾客明确拒绝（Le chapeau, non merci.），只买绿色夹克衫，最终总价为 75 欧元（soixante-quinze euros [swasɑ̃tkɛ̃zøʁo]，注意勿与 65 soixante-cinq 混淆）。",
+      "options": [
+        "Seulement le blouson vert, pour 75 euros.",
+        "Le blouson vert et le chapeau noir, pour 93 euros.",
+        "Seulement le chapeau noir, pour 18 euros.",
+        "Seulement le blouson vert, pour 65 euros."
+      ],
+      "answer": 0
+    },
+    {
+      "id": "Q04",
+      "type": "listening",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "课外对话盲听 · 喜好表达与价格自我纠正",
+      "prompt": "Écoutez le dialogue. Quelle affirmation correspond à l'avis de Claire et au vrai prix ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q04.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Tu aimes cette robe rouge, Claire ?"
+        ],
+        [
+          "F",
+          "Oh, non ! Pas du tout ! Elle n'est pas jolie et elle coûte très cher : 180 euros !"
+        ],
+        [
+          "M",
+          "180 euros ? Ah non, c'est 170 euros. Et le pull gris, tu aimes ?"
+        ],
+        [
+          "F",
+          "Oui, le pull gris, j'aime bien !"
+        ]
+      ],
+      "transcript": "👨 – Tu aimes cette robe rouge, Claire ?\n👩 – Oh, non ! Pas du tout ! Elle n'est pas jolie et elle coûte très cher : 180 euros !\n👨 – 180 euros ? Ah non, c'est 170 euros. Et le pull gris, tu aimes ?\n👩 – Oui, le pull gris, j'aime bien !",
+      "explanation": "男声问 “Tu aimes cette robe rouge, Claire ?”，Claire 回答 “Oh, non ! Pas du tout !”（一点也不喜欢），并嫌它不好看又贵；男声随后纠正价格为 170 欧元（cent soixante-dix euros [sɑ̃ swasɑ̃tdizøʁo]，注意 dix 在元音前浊化联诵读 [z]，而非 180 cent quatre-vingts）；对于灰色套衫（le pull gris），Claire 回答 “j'aime bien !”。",
+      "options": [
+        "Claire aime beaucoup la robe rouge, qui coûte 180 euros.",
+        "Claire n'aime pas du tout la robe rouge (170 euros), mais elle aime bien le pull gris.",
+        "Claire aime la robe rouge, mais elle n'aime pas le pull gris.",
+        "La robe rouge coûte 180 euros et Claire ne la trouve pas chère."
+      ],
+      "answer": 1
+    },
+    {
+      "id": "Q05",
+      "type": "listening",
+      "lesson_id": "L08",
+      "lesson_code": "Leçon 8",
+      "knowledge_point": "课外对话盲听 · 职业名称与空间方位推理",
+      "prompt": "Écoutez le dialogue. Quelle est la profession de l'homme entre l'écrivain et la sculptrice ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q05.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Dans ce tableau, Lucas, qui est à gauche de l'écrivain ?"
+        ],
+        [
+          "M",
+          "À gauche de l'écrivain, c'est Camille. Elle est musicienne."
+        ],
+        [
+          "F",
+          "Et l'homme entre l'écrivain et la sculptrice, c'est un poète ?"
+        ],
+        [
+          "M",
+          "Non, c'est un peintre très sympa !"
+        ]
+      ],
+      "transcript": "👩 – Dans ce tableau, Lucas, qui est à gauche de l'écrivain ?\n👨 – À gauche de l'écrivain, c'est Camille. Elle est musicienne.\n👩 – Et l'homme entre l'écrivain et la sculptrice, c'est un poète ?\n👨 – Non, c'est un peintre très sympa !",
+      "explanation": "女声询问作家与女雕塑家中间的男士是否为诗人（c'est un poète ?），男声明确否定并指明职业：“Non, c'est un peintre [pɛ̃tʁ] très sympa !”（是一位画家）。注意不要被前一句的 musicienne（Camille）干扰。",
+      "options": [
+        "Musicien",
+        "Poète",
+        "Peintre",
+        "Écrivain"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q06",
+      "type": "listening",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "课外对话盲听 · 物品归属与重读人称代词",
+      "prompt": "Écoutez le dialogue. À qui sont les lunettes noires sur le fauteuil ?",
+      "prompt_zh": "",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q06.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "À qui sont ces lunettes noires sur le fauteuil ? Elles sont à toi, Alice ?"
+        ],
+        [
+          "F",
+          "Non, elles ne sont pas à moi. Mes lunettes sont blanches."
+        ],
+        [
+          "M",
+          "Alors, elles sont à Paul ou à Marion ?"
+        ],
+        [
+          "F",
+          "Marion n'a pas de lunettes. Elles sont à lui, à Paul !"
+        ]
+      ],
+      "transcript": "👨 – À qui sont ces lunettes noires sur le fauteuil ? Elles sont à toi, Alice ?\n👩 – Non, elles ne sont pas à moi. Mes lunettes sont blanches.\n👨 – Alors, elles sont à Paul ou à Marion ?\n👩 – Marion n'a pas de lunettes. Elles sont à lui, à Paul !",
+      "explanation": "Alice 先排除自己（Mes lunettes sont blanches.），再排除 Marion（Marion n'a pas de lunettes.），最后用重读人称代词 lui 确认归属：“Elles sont à lui, à Paul !”（是保罗的）。",
+      "options": [
+        "À Alice.",
+        "À Marion.",
+        "À Paul.",
+        "À l'homme qui parle."
+      ],
+      "answer": 2
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L06",
+      "lesson_code": "Leçon 6",
+      "knowledge_point": "课外对话听写 · 听辨重读人称代词 (elle)",
+      "prompt": "– À qui est ce pull jaune sur la chaise ? À Sophie ? – Oui, il est à ___. C'est son pull.",
+      "prompt_zh": "听对话，填入女声答句中指代 Sophie 的重读人称代词",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q07.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "À qui est ce pull jaune sur la chaise ? À Sophie ?"
+        ],
+        [
+          "F",
+          "Oui, il est à elle. C'est son pull."
+        ]
+      ],
+      "transcript": "👨 – À qui est ce pull jaune sur la chaise ? À Sophie ?\n👩 – Oui, il est à elle. C'est son pull.",
+      "explanation": "女声回答 “Oui, il est à elle. C'est son pull.” [il ɛ a ɛl]。介词 à 后指代女性 Sophie 须用重读人称代词 elle（注意与男性的 lui 区分）。",
+      "placeholder": "输入听到的重读代词",
+      "acceptable_answers": [
+        "elle"
+      ],
+      "answer": "elle"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L07",
+      "lesson_code": "Leçon 7",
+      "knowledge_point": "课外对话听写 · 听辨购物价格数字 (quatre-vingt-dix)",
+      "prompt": "– S'il vous plaît, monsieur, quel est le prix de ce grand sac noir ? – Ce sac coûte ___ euros, madame.",
+      "prompt_zh": "听对话，填入听到的价格数字（输入阿拉伯数字或带连字符的法语拼写均可）",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q08.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "S'il vous plaît, monsieur, quel est le prix de ce grand sac noir ?"
+        ],
+        [
+          "M",
+          "Ce sac coûte quatre-vingt-dix euros, madame."
+        ]
+      ],
+      "transcript": "👩 – S'il vous plaît, monsieur, quel est le prix de ce grand sac noir ?\n👨 – Ce sac coûte quatre-vingt-dix euros, madame.",
+      "explanation": "男声回答 “Ce sac coûte quatre-vingt-dix euros, madame.” [katʁəvɛ̃dizøʁo]（90 欧元，quatre-vingt-dix 词末 x 在元音开头的 euros 前浊化联诵读 [z]）。",
+      "placeholder": "输入数字（如 80）或法语拼写",
+      "acceptable_answers": [
+        "quatre-vingt-dix",
+        "90"
+      ],
+      "answer": "quatre-vingt-dix"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L05",
+      "lesson_code": "Leçon 5",
+      "knowledge_point": "课外对话听写 · 听辨方位介词 (derrière)",
+      "prompt": "– Où est ma voiture bleue ? Elle est devant l'hôtel ? – Non, elle n'est pas devant l'hôtel. Elle est ___ le cinéma !",
+      "prompt_zh": "听对话，填入女声回答中表示方位的法语介词（注意重音符号 è）",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q09.mp3"
+      },
+      "tts_turns": [
+        [
+          "M",
+          "Où est ma voiture bleue ? Elle est devant l'hôtel ?"
+        ],
+        [
+          "F",
+          "Non, elle n'est pas devant l'hôtel. Elle est derrière le cinéma !"
+        ]
+      ],
+      "transcript": "👨 – Où est ma voiture bleue ? Elle est devant l'hôtel ?\n👩 – Non, elle n'est pas devant l'hôtel. Elle est derrière le cinéma !",
+      "explanation": "女声回答 “Elle est derrière le cinéma !” [dɛʁjɛʁ]（在电影院后面，注意区分 devant [dəvɑ̃]“在前面”与 derrière [dɛʁjɛʁ]“在后面”）。",
+      "placeholder": "输入听到的方位介词",
+      "acceptable_answers": [
+        "derrière"
+      ],
+      "answer": "derrière"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L08",
+      "lesson_code": "Leçon 8",
+      "knowledge_point": "课外对话听写 · 听辨艺术家职业阴性名词 (musicienne)",
+      "prompt": "– Voici ma voisine Sophie, à droite sur la photo ! – Ah oui ! Elle est peintre ? – Non, elle est ___. Elle aime beaucoup la musique classique.",
+      "prompt_zh": "听对话，填入女声介绍 Sophie 职业的法语阴性名词（注意双写 n）",
+      "audio": {
+        "source": "drill",
+        "file": "D08_Q10.mp3"
+      },
+      "tts_turns": [
+        [
+          "F",
+          "Voici ma voisine Sophie, à droite sur la photo !"
+        ],
+        [
+          "M",
+          "Ah oui ! Elle est peintre ?"
+        ],
+        [
+          "F",
+          "Non, elle est musicienne. Elle aime beaucoup la musique classique."
+        ]
+      ],
+      "transcript": "👩 – Voici ma voisine Sophie, à droite sur la photo !\n👨 – Ah oui ! Elle est peintre ?\n👩 – Non, elle est musicienne. Elle aime beaucoup la musique classique.",
+      "explanation": "女声回答 “Non, elle est musicienne.” [myzisjɛn]（她是音乐家）。阳性为 musicien [myzisjɛ̃]，阴性须双写 n 加 e（-ien → -ienne），鼻化元音 [ɛ̃] 变为清晰的 [ɛn]。",
+      "placeholder": "输入听到的职业名词",
+      "acceptable_answers": [
+        "musicienne"
+      ],
+      "answer": "musicienne"
+    }
+  ]
+}

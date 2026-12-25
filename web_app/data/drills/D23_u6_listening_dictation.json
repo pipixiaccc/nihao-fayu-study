@@ -1,0 +1,270 @@
+{
+  "id": "D23_u6_listening_dictation",
+  "order": 23,
+  "category": "listening",
+  "unit": "Unité 6",
+  "title": "课外精听微听写 · 情态复数尾音 / 阴阳性对比与代词联诵",
+  "subtitle": "100% 课文外全新法语句 · 盲听抓关键词填空，打通耳脑拼写",
+  "description": "12 句完全脱离课本原句的全新法语音频（男女双声线交替），专练 peuvent / veulent / savent 复数尾音辨听、interdite / étrangère 阴性发音、vous dites 特殊变位、connaît vs connaissent 清音 [s]、je les achète 联诵 [z]、vendent 尾音 [d] 以及 les yeux 强制联诵。",
+  "lesson_ids": [
+    "L21",
+    "L22",
+    "L23",
+    "L24"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening_fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "课外精听 · pouvoir 第三人称复数尾音 [v] 辨听 (peuvent)",
+      "tts_voice": "F",
+      "prompt": "Mes amis ___ prendre le train de 18 heures pour aller à Nice.",
+      "prompt_zh": "听录音，填入你听到的动词 pouvoir（能，可以）的复数变位（注意听出词末的 [v] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q01.mp3"
+      },
+      "transcript": "Mes amis peuvent prendre le train de 18 heures pour aller à Nice.",
+      "acceptable_answers": [
+        "peuvent"
+      ],
+      "answer": "peuvent",
+      "explanation": "录音为 “Mes amis peuvent prendre le train de 18 heures pour aller à Nice.”。听到元音开化且末尾带浊擦音 [v] 的 [pœv]，对应 pouvoir 第三人称复数 peuvent（区别于单数 il peut [il pø]）。同时注意 mes‿amis [mez‿ami] 的强制联诵，以及 18 heures 读作 [dizɥit‿œʁ]（连音）。"
+    },
+    {
+      "id": "Q02",
+      "type": "listening_fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "课外精听 · interdit vs interdite 阴性词尾 [t] 辨听",
+      "tts_voice": "M",
+      "prompt": "La promenade avec un chien est ___ dans ce parc.",
+      "prompt_zh": "听录音，填入形容词 interdit（被禁止的）的正确形式（注意听出词尾的 [t] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q02.mp3"
+      },
+      "transcript": "La promenade avec un chien est interdite dans ce parc.",
+      "acceptable_answers": [
+        "interdite"
+      ],
+      "answer": "interdite",
+      "explanation": "录音为 “La promenade avec un chien est interdite dans ce parc.”。阳性 interdit [ɛ̃tɛʁdi] 词末 t 不发音，而此处配合阴性主语 la promenade，清晰读出了阴性词尾 [t]，写作 interdite [ɛ̃tɛʁdit]。"
+    },
+    {
+      "id": "Q03",
+      "type": "listening_fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "课外精听 · 复数 COI 代词 leur 听写（区分 lui 与 les）",
+      "tts_voice": "F",
+      "prompt": "C'est le mariage de nos amis, nous ___ offrons un joli tableau.",
+      "prompt_zh": "听录音，填入指代“à nos amis（给他们）”的间接宾语人称代词（注意不加 -s）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q03.mp3"
+      },
+      "transcript": "C'est le mariage de nos amis, nous leur offrons un joli tableau.",
+      "acceptable_answers": [
+        "leur"
+      ],
+      "answer": "leur",
+      "explanation": "录音为 “C'est le mariage de nos amis, nous leur offrons un joli tableau.”。听到 [lœʁ]，结合动词 offrir à quelqu'un 与复数对象 nos amis，须拼作间接宾语代词 leur（永不加 -s）。"
+    },
+    {
+      "id": "Q04",
+      "type": "listening_fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "课外精听 · vouloir 第三人称复数尾音 [l] 辨听 (veulent)",
+      "tts_voice": "M",
+      "prompt": "Les étudiants ___ apprendre une deuxième langue étrangère cette année.",
+      "prompt_zh": "听录音，填入动词 vouloir（想要）的复数变位（注意听出词末的 [l] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q04.mp3"
+      },
+      "transcript": "Les étudiants veulent apprendre une deuxième langue étrangère cette année.",
+      "acceptable_answers": [
+        "veulent"
+      ],
+      "answer": "veulent",
+      "explanation": "录音为 “Les étudiants veulent apprendre une deuxième langue étrangère cette année.”。听到开元音加边音 [l] 的 [vœl]，对应 vouloir 的复数变位 veulent（区别于单数 il veut [il vø]）。注意 les‿étudiants [lez‿etydjɑ̃] 的强制联诵。"
+    },
+    {
+      "id": "Q05",
+      "type": "listening_fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "课外精听 · savoir 第三人称复数尾音 [v] 辨听 (savent)",
+      "tts_voice": "F",
+      "prompt": "Mes deux filles ___ déjà lire et écrire un peu en français.",
+      "prompt_zh": "听录音，填入动词 savoir（会，知道）的复数变位（注意听出词末的 [v] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q05.mp3"
+      },
+      "transcript": "Mes deux filles savent déjà lire et écrire un peu en français.",
+      "acceptable_answers": [
+        "savent"
+      ],
+      "answer": "savent",
+      "explanation": "录音为 “Mes deux filles savent déjà lire et écrire un peu en français.”。听到 [sav] 清晰的词尾辅音 [v]，对应 savoir 第三人称复数 savent（以此区别于单数 elle sait [ɛl sɛ]）。"
+    },
+    {
+      "id": "Q06",
+      "type": "listening_fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "课外精听 · dire 特殊第二人称复数听写 (vous dites)",
+      "tts_voice": "M",
+      "prompt": "Excusez-moi, madame, qu'est-ce que vous ___ sur ce problème ?",
+      "prompt_zh": "听录音，填入动词 dire（说）配合 vous 的直陈式现在时变位（注意特殊词尾）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q06.mp3"
+      },
+      "transcript": "Excusez-moi, madame, qu'est-ce que vous dites sur ce problème ?",
+      "acceptable_answers": [
+        "dites"
+      ],
+      "answer": "dites",
+      "explanation": "录音为 “Excusez-moi, madame, qu'est-ce que vous dites sur ce problème ?”。听到 [vu dit]，正是第 22 课重点不规则变位 dites（切忌误听或误拼成 *disez）。"
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "课外精听 · étranger vs étrangère 阴性词尾 [ʁ] 与 è 听写",
+      "tts_voice": "F",
+      "prompt": "Pour travailler dans cet hôtel à Nice, une langue ___ est indispensable.",
+      "prompt_zh": "听录音，填入修饰阴性名词 langue 的形容词（注意抑音符 è 与词尾发音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q07.mp3"
+      },
+      "transcript": "Pour travailler dans cet hôtel à Nice, une langue étrangère est indispensable.",
+      "acceptable_answers": [
+        "étrangère"
+      ],
+      "answer": "étrangère",
+      "explanation": "录音为 “Pour travailler dans cet hôtel à Nice, une langue étrangère est indispensable.”。阳性 étranger [etʁɑ̃ʒe] 词末 r 不发音，配合阴性名词 langue 须改写为 étrangère [etʁɑ̃ʒɛʁ]，清晰读出词尾小舌音 [ʁ] 与开元音 [ɛ]。"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "课外精听 · connaître 第三人称单数听写 (connaît，长音符 î)",
+      "tts_voice": "M",
+      "prompt": "Mon collègue ___ très bien le directeur de cette société.",
+      "prompt_zh": "听录音，填入动词 connaître（认识，了解）的第三人称单数变位（注意字母 i 上的长音符 ^）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q08.mp3"
+      },
+      "transcript": "Mon collègue connaît très bien le directeur de cette société.",
+      "acceptable_answers": [
+        "connaît"
+      ],
+      "answer": "connaît",
+      "explanation": "录音为 “Mon collègue connaît très bien le directeur de cette société.”。听到结尾停在开元音 [ɛ] 的 [kɔnɛ]（无词尾 [s]），结合单数主语 mon collègue，拼作 connaît（保留长音符 î，词末 t 不发音）。"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "课外精听 · connaître 第三人称复数清音 [s] 辨听 (connaissent)",
+      "tts_voice": "F",
+      "prompt": "Mes voisins ___ ce petit restaurant italien près de la gare.",
+      "prompt_zh": "听录音，填入动词 connaître 的第三人称复数变位（注意听出词尾的清音 [s] 并双写 s）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q09.mp3"
+      },
+      "transcript": "Mes voisins connaissent ce petit restaurant italien près de la gare.",
+      "acceptable_answers": [
+        "connaissent"
+      ],
+      "answer": "connaissent",
+      "explanation": "录音为 “Mes voisins connaissent ce petit restaurant italien près de la gare.”。第三人称复数词干扩展 -ss- 并清晰发出清擦音 [s]，读作 [kɔnɛs]（对比单数 connaît [kɔnɛ]）。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "课外精听 · 复数 COD 代词 les 与强制联诵 [z] (je les achète)",
+      "tts_voice": "M",
+      "prompt": "J'aime beaucoup ces fleurs rouges, je ___ achète pour ma mère.",
+      "prompt_zh": "听录音，填入指代“ces fleurs rouges”的直接宾语人称代词（注意听出联诵音 [z]）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q10.mp3"
+      },
+      "transcript": "J'aime beaucoup ces fleurs rouges, je les achète pour ma mère.",
+      "acceptable_answers": [
+        "les"
+      ],
+      "answer": "les",
+      "explanation": "录音为 “J'aime beaucoup ces fleurs rouges, je les achète pour ma mère.”。听到 [ʒə lez‿aʃɛt]：中间的 [z] 正是复数直接宾语代词 les 与元音开头动词 achète 之间的强制联诵。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening_fill",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "课外精听 · vendre 第三人称复数尾音 [d] 辨听 (vendent)",
+      "tts_voice": "F",
+      "prompt": "Ces deux magasins ___ des gâteaux et du chocolat chaud.",
+      "prompt_zh": "听录音，填入动词 vendre（销售，卖）的第三人称复数变位（注意听出词尾的 [d] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q11.mp3"
+      },
+      "transcript": "Ces deux magasins vendent des gâteaux et du chocolat chaud.",
+      "acceptable_answers": [
+        "vendent"
+      ],
+      "answer": "vendent",
+      "explanation": "录音为 “Ces deux magasins vendent des gâteaux et du chocolat chaud.”。第三人称单数 il vend 词末 d 不发音（读 [vɑ̃]），而复数 ils vendent 清晰发出浊塞音 [d]（读 [vɑ̃d]，词尾 -ent 不发音）。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening_fill",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "课外精听 · œil 不规则复数 yeux 与强制联诵 [lez‿jø]",
+      "tts_voice": "M",
+      "prompt": "Ma sœur a les ___ bleus et les cheveux blonds.",
+      "prompt_zh": "听录音，填入你听到的表示“眼睛”的复数名词（注意不规则拼写）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D23_Q12.mp3"
+      },
+      "transcript": "Ma sœur a les yeux bleus et les cheveux blonds.",
+      "acceptable_answers": [
+        "yeux"
+      ],
+      "answer": "yeux",
+      "explanation": "录音为 “Ma sœur a les yeux bleus et les cheveux blonds.”。听到 [lez‿jø]，正是名词 œil [œj] 的不规则复数形式 yeux [jø]，且在 les 后必须强制联诵读出 [z]。"
+    }
+  ]
+}

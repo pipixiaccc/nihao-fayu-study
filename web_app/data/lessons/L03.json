@@ -1,0 +1,1397 @@
+{
+  "id": "L03",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 1 · Rencontres",
+  "unit_zh": "相遇",
+  "code": "Leçon 3",
+  "title_fr": "Ça va bien ?",
+  "title_zh": "你好吗？",
+  "book_pages": [
+    28,
+    31
+  ],
+  "page_images": [
+    {
+      "book_page": 28,
+      "pdf_page": 36,
+      "label": "P.28"
+    },
+    {
+      "book_page": 29,
+      "pdf_page": 37,
+      "label": "P.29"
+    },
+    {
+      "book_page": 30,
+      "pdf_page": 38,
+      "label": "P.30"
+    },
+    {
+      "book_page": 31,
+      "pdf_page": 39,
+      "label": "P.31"
+    }
+  ],
+  "audio_refs": [
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "pages": [
+    {
+      "book_page": 28,
+      "pdf_page": 36,
+      "label": "P.28 · 对话 1 / 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue 1",
+          "audio_file": "021.mp3",
+          "lines": [
+            {
+              "id": "L03_D1_1",
+              "fr": "– Salut, Céline, tu vas bien ?",
+              "zh": "– 你好，塞琳娜。你好吗？",
+              "start": 12.89,
+              "end": 14.89
+            },
+            {
+              "id": "L03_D1_2",
+              "fr": "– Oui, ça va bien. Et toi ?",
+              "zh": "– 是的，我很好。你呢？",
+              "start": 15.45,
+              "end": 17.91
+            },
+            {
+              "id": "L03_D1_3",
+              "fr": "– Je vais bien, merci... J'habite à Montréal, maintenant, avec ma femme.",
+              "zh": "– 很好，谢谢。现在，我和妻子住在蒙特利尔。",
+              "start": 18.11,
+              "end": 22.79
+            },
+            {
+              "id": "L03_D1_4",
+              "fr": "– Au Canada ?",
+              "zh": "– 在加拿大？",
+              "start": 22.95,
+              "end": 23.61
+            },
+            {
+              "id": "L03_D1_5",
+              "fr": "– Oui, oui, au Canada.",
+              "zh": "– 对，对，在加拿大。",
+              "start": 23.93,
+              "end": 25.23
+            },
+            {
+              "id": "L03_D1_6",
+              "fr": "– Ah ! C'est bien. Et quelle est ton adresse ?",
+              "zh": "– 啊！真好！那你的地址是什么？",
+              "start": 25.71,
+              "end": 28.11
+            },
+            {
+              "id": "L03_D1_7",
+              "fr": "– Mon adresse ? Alors, c'est : David Delage... 35, rue Notre-Dame, à Montréal.",
+              "zh": "– 我的地址？嗯，是蒙特利尔圣母院街35号，大卫·德拉热收。",
+              "start": 28.41,
+              "end": 35.61
+            },
+            {
+              "id": "L03_D1_8",
+              "fr": "– Et tu as une adresse e-mail ?",
+              "zh": "– 你有电子邮箱吗？",
+              "start": 36.09,
+              "end": 37.75
+            },
+            {
+              "id": "L03_D1_9",
+              "fr": "– Oui, c'est : ddelage@hotmail.com.",
+              "zh": "– 有，是ddelage@hotmail.com。",
+              "start": 38.11,
+              "end": 40.57
+            },
+            {
+              "id": "L03_D1_10",
+              "fr": "– Comment va ton ami espagnol ?",
+              "zh": "– 你的西班牙朋友好吗？",
+              "start": 43.19,
+              "end": 45.39
+            },
+            {
+              "id": "L03_D1_11",
+              "fr": "– Luis ? Il va bien. Il est à Paris avec son fils. Il parle français maintenant.",
+              "zh": "– 路易斯？他很好。他和他儿子在巴黎。他现在会说法语了。",
+              "start": 46.59,
+              "end": 51.15
+            },
+            {
+              "id": "L03_D1_12",
+              "fr": "– Tu as son adresse ?",
+              "zh": "– 你有他的地址吗？",
+              "start": 51.29,
+              "end": 52.41
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L03_p028_1.jpg",
+              "caption": "蒙特利尔城市风光照片"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "salut  你好！",
+              "paragraphs": [
+                "表示“你好”或“再见”；在熟悉的朋友、同学、同事之间或年轻人当中使用，因此后面不能加“先生、夫人、小姐”等称谓，而应直呼其名。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "tu vas bien?  你好吗？",
+              "paragraphs": [
+                "aller bien 因主语的不同，其含义也有所变化：",
+                "■ 如果主语指人，则通常表示其健康状况良好。例如：",
+                "■ 如果主语指物，则多表示事情进展顺利。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "– Tu vas bien ?",
+                  "zh": "你身体好吗？",
+                  "mark": ""
+                },
+                {
+                  "fr": "– Oui, je vais très bien.",
+                  "zh": "是的，我身体很好。",
+                  "mark": ""
+                },
+                {
+                  "fr": "– Ça va bien ?",
+                  "zh": "你好吗？（比较口语化）",
+                  "mark": "或："
+                },
+                {
+                  "fr": "Tout va bien.",
+                  "zh": "一切顺利。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Les affaires vont bien.",
+                  "zh": "现在生意很好。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "@读作arobase [arɔbaz]，也称le a commercial；.com读作 point com [pwɛ̃ kɔm]",
+              "paragraphs": [],
+              "examples": []
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 03 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L03_V01",
+              "word": "adresse",
+              "speak": "adresse",
+              "pos": "n.f.",
+              "zh": "地址，住址",
+              "start": 2.02,
+              "end": 3.32
+            },
+            {
+              "id": "L03_V02",
+              "word": "âge",
+              "speak": "âge",
+              "pos": "n.m.",
+              "zh": "年龄，年纪",
+              "start": 4.14,
+              "end": 5.64
+            },
+            {
+              "id": "L03_V03",
+              "word": "aller",
+              "speak": "aller",
+              "pos": "v.i.",
+              "zh": "去，走；处于……的健康状况；运转，进行，进展",
+              "start": 7.06,
+              "end": 7.58
+            },
+            {
+              "id": "L03_V04",
+              "word": "alors",
+              "speak": "alors",
+              "pos": "adv.",
+              "zh": "那么，在这种情况下",
+              "start": 8.42,
+              "end": 9.64
+            },
+            {
+              "id": "L03_V05",
+              "word": "ami(e)",
+              "speak": "ami, amie",
+              "pos": "n.",
+              "zh": "朋友",
+              "start": 10.56,
+              "end": 13.44
+            },
+            {
+              "id": "L03_V06",
+              "word": "avec",
+              "speak": "avec",
+              "pos": "prép.",
+              "zh": "和……一起",
+              "start": 18.1,
+              "end": 18.82
+            },
+            {
+              "id": "L03_V07",
+              "word": "avoir",
+              "speak": "avoir",
+              "pos": "v.t.",
+              "zh": "有，拥有，具有，享有，带有",
+              "start": 20.28,
+              "end": 21.2
+            },
+            {
+              "id": "L03_V08",
+              "word": "bébé",
+              "speak": "bébé",
+              "pos": "n.m.",
+              "zh": "婴儿；孩子，宝宝",
+              "start": 23.04,
+              "end": 23.7
+            },
+            {
+              "id": "L03_V09",
+              "word": "bien",
+              "speak": "bien",
+              "pos": "adv.",
+              "zh": "好",
+              "start": 23.46,
+              "end": 25.76
+            },
+            {
+              "id": "L03_V10",
+              "word": "ça",
+              "speak": "ça",
+              "pos": "pron.dém.",
+              "zh": "〈俗〉这个，那个",
+              "start": 29.28,
+              "end": 31.24
+            },
+            {
+              "id": "L03_V11",
+              "word": "Canada",
+              "speak": "Canada",
+              "pos": "n.m.",
+              "zh": "加拿大",
+              "start": 32.54,
+              "end": 33.38
+            },
+            {
+              "id": "L03_V12",
+              "word": "comment",
+              "speak": "comment",
+              "pos": "adv.interr.",
+              "zh": "如何，怎么，怎样",
+              "start": 34.44,
+              "end": 35.5
+            },
+            {
+              "id": "L03_V13",
+              "word": "e-mail",
+              "speak": "e-mail",
+              "pos": "n.m.",
+              "zh": "电子邮件",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L03_V14",
+              "word": "fille",
+              "speak": "fille",
+              "pos": "n.f.",
+              "zh": "女孩，姑娘；女儿",
+              "start": 38.58,
+              "end": 39.92
+            },
+            {
+              "id": "L03_V15",
+              "word": "fils [fis]",
+              "speak": "fils",
+              "pos": "n.m.",
+              "zh": "儿子",
+              "start": 41.22,
+              "end": 42.02
+            },
+            {
+              "id": "L03_V16",
+              "word": "garçon",
+              "speak": "garçon",
+              "pos": "n.m.",
+              "zh": "男孩；小伙子",
+              "start": 43.72,
+              "end": 44.72
+            },
+            {
+              "id": "L03_V17",
+              "word": "journée",
+              "speak": "journée",
+              "pos": "n.f.",
+              "zh": "一天，一昼夜；白天，白昼",
+              "start": 48.38,
+              "end": 49.18
+            },
+            {
+              "id": "L03_V18",
+              "word": "maintenant",
+              "speak": "maintenant",
+              "pos": "adv.",
+              "zh": "现在，目前",
+              "start": 51.3,
+              "end": 53.34
+            },
+            {
+              "id": "L03_V19",
+              "word": "merci",
+              "speak": "merci",
+              "pos": "interj.",
+              "zh": "谢谢！",
+              "start": 54.26,
+              "end": 55.84
+            },
+            {
+              "id": "L03_V20",
+              "word": "Montréal [mɔ̃real]",
+              "speak": "Montréal",
+              "pos": "",
+              "zh": "蒙特利尔（加拿大）",
+              "start": 57.02,
+              "end": 58.34
+            },
+            {
+              "id": "L03_V21",
+              "word": "Notre-Dame",
+              "speak": "Notre-Dame",
+              "pos": "n.f.inv.",
+              "zh": "圣母院",
+              "start": 59.76,
+              "end": 61.06
+            },
+            {
+              "id": "L03_V22",
+              "word": "Paris",
+              "speak": "Paris",
+              "pos": "",
+              "zh": "巴黎（法国）",
+              "start": 67.1,
+              "end": 69.38
+            },
+            {
+              "id": "L03_V23",
+              "word": "parler",
+              "speak": "parler",
+              "pos": "v.i. / v.t.dir.",
+              "zh": "v.i. 说话，讲话；交谈；v.t.dir. 讲（某种语言）",
+              "start": 69.9,
+              "end": 71.54
+            },
+            {
+              "id": "L03_V24",
+              "word": "quel(le)",
+              "speak": "quel, quelle",
+              "pos": "adj.interr.",
+              "zh": "什么样的，哪一类的",
+              "start": 75.18,
+              "end": 75.86
+            },
+            {
+              "id": "L03_V25",
+              "word": "rue",
+              "speak": "rue",
+              "pos": "n.f.",
+              "zh": "街，街道，马路",
+              "start": 76.92,
+              "end": 79.34
+            },
+            {
+              "id": "L03_V26",
+              "word": "salut",
+              "speak": "salut",
+              "pos": "interj.",
+              "zh": "〈俗〉（上前与朋友交谈或离开他们时）你好；再见",
+              "start": 80.7,
+              "end": 81.58
+            },
+            {
+              "id": "L03_V27",
+              "word": "son",
+              "speak": "son",
+              "pos": "adj.poss.",
+              "zh": "他的，她的，它的（后接单数阳性名词）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L03_V28",
+              "word": "toi",
+              "speak": "toi",
+              "pos": "pron. pers.",
+              "zh": "你（用作主语或宾语的同位语，表示加强语气）",
+              "start": 83.18,
+              "end": 83.7
+            },
+            {
+              "id": "L03_V29",
+              "word": "ton",
+              "speak": "ton",
+              "pos": "adj.poss.",
+              "zh": "你的（后接单数阳性名词）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L03_V30",
+              "word": "un(e)",
+              "speak": "un, une",
+              "pos": "art.indéf.",
+              "zh": "（不确指的）一……，某一……",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L03_V31",
+              "word": "votre",
+              "speak": "votre",
+              "pos": "adj.poss.",
+              "zh": "你们的，您的（后接单数名词）",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L03_V32",
+              "word": "vous",
+              "speak": "vous",
+              "pos": "pron.pers.",
+              "zh": "您；你们（用作主语或宾语的同位语，表示加强语气）",
+              "start": 85.22,
+              "end": 85.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 29,
+      "pdf_page": 37,
+      "label": "P.29 · 初识 / 语法",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Qui a la parole ?",
+          "title_zh": "谁在说？",
+          "audio_files": [
+            "021.mp3",
+            "022.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez les deux dialogues et répondez. ▶ 21-22",
+              "zh": "听两段对话的录音并回答问题。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "À qui dites-vous...",
+              "zh": "你对谁说……",
+              "subitems": [
+                "a bonjour/vous/votre... — 1 à un(e) ami(e) / 2 à un professeur / 3 à votre directeur/directrice / 4 à votre mari/femme / 5 à un bébé",
+                "b bonjour/salut/tu/ton... — 1 à un(e) ami(e) / 2 à un professeur / 3 à votre directeur/directrice / 4 à votre mari/femme / 5 à un bébé"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Lisez et transformez le dialogue entre David et Céline. Utilisez le vous de politesse. Jouez avec votre voisin(e). Changez les noms.",
+              "zh": "读大卫与塞琳娜的对话，使用表示礼貌的vous对其进行改写。然后变换当中的人名，和邻座同学表演对话。",
+              "subitems": [
+                "→ – Bonjour, madame Barraud, vous allez bien ?"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L03_p029_1.jpg",
+              "caption": "蒙特利尔城市风光照片"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "1.1 Qui dit... / C'est... / À qui ?",
+          "color": "purple",
+          "headers": [
+            "Qui dit...",
+            "C'est...",
+            "À qui ?"
+          ],
+          "rows": [
+            [
+              "Bonjour.",
+              "Mme Lebon",
+              "à M. Legrand"
+            ],
+            [
+              "Salut.",
+              "David",
+              "à Céline"
+            ],
+            [
+              "Comment allez-vous ?",
+              "...",
+              "..."
+            ],
+            [
+              "Tu vas bien ?",
+              "...",
+              "..."
+            ],
+            [
+              "Et vous ?",
+              "...",
+              "..."
+            ],
+            [
+              "Et toi ?",
+              "...",
+              "..."
+            ],
+            [
+              "Et votre bébé ?",
+              "...",
+              "..."
+            ],
+            [
+              "Comment va ton ami ?",
+              "...",
+              "..."
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE",
+          "title_zh": "语法",
+          "audio_files": [
+            "Lecon 03 Conjugaison.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Les verbes aller et avoir au présent",
+              "zh": "动词 aller 与 avoir 的现在时变位",
+              "subitems": [
+                "*此栏标注的是人称顺序。"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "L'adjectif possessif (1)",
+              "zh": "主有形容词（1）：主有形容词表示领属关系。",
+              "subitems": [
+                "→ 复数人称对应的主有形容词见第6课语法⑤。",
+                "请注意：",
+                "■ 在以元音或哑音h开头的单数阴性名词前，依然使用mon, ton, son，这是为了方便发音。例如：mon école 我的学校  ton amie 你的朋友  son histoire 他（她）的故事",
+                "■ votre 意为“您的”，后面接单数名词，阳性或阴性均可；如果遇到复数名词用vos。",
+                "■ 法语的主有形容词与所限定的名词（即被所有的对象）保持性、数一致，而与所有者的性数形式无关，这与英语的物主形容词恰好相反。见下页表格："
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "aller 现在时变位",
+          "color": "purple",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re*",
+              "je vais",
+              "nous allons"
+            ],
+            [
+              "2e",
+              "tu vas",
+              "vous allez"
+            ],
+            [
+              "3e",
+              "il/elle va",
+              "ils/elles vont"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "avoir 现在时变位",
+          "color": "orange",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re",
+              "j'ai",
+              "nous avons"
+            ],
+            [
+              "2e",
+              "tu as",
+              "vous avez"
+            ],
+            [
+              "3e",
+              "il/elle a",
+              "ils/elles ont"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "L'adjectif possessif (1) 主有形容词（1）",
+          "color": "purple",
+          "headers": [
+            "",
+            "Singulier 单数 · Masculin 阳性",
+            "Singulier 单数 · Féminin 阴性",
+            "Pluriel 复数"
+          ],
+          "rows": [
+            [
+              "我的",
+              "mon professeur",
+              "ma fille / mon école",
+              "mes professeurs / mes filles"
+            ],
+            [
+              "你的",
+              "ton voisin",
+              "ta voisine / ton amie",
+              "tes voisins / tes voisines"
+            ],
+            [
+              "他（她、它）的",
+              "son fils",
+              "sa femme / son histoire",
+              "ses fils / ses filles"
+            ],
+            [
+              "您的",
+              "votre ami",
+              "votre amie",
+              "vos amis / vos amies"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 30,
+      "pdf_page": 38,
+      "label": "P.30 · 语法（续） / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "主有形容词（法语与英语对比）",
+          "color": "orange",
+          "headers": [
+            "中文",
+            "法语",
+            "英语"
+          ],
+          "rows": [
+            [
+              "他的母亲",
+              "sa mère",
+              "his mother"
+            ],
+            [
+              "她的母亲",
+              "sa mère",
+              "her mother"
+            ],
+            [
+              "他的父亲",
+              "son père",
+              "his father"
+            ],
+            [
+              "她的父亲",
+              "son père",
+              "her father"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "GRAMMAIRE (suite)",
+          "title_zh": "语法（续）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "L'article indéfini (1)",
+              "zh": "不定冠词（1）",
+              "subitems": [
+                "不定冠词un/une表示众多同类的人或事物中的一个，用在不确指的或初次提到的名词前。例如：",
+                "C'est un livre. 这是一本书",
+                "C'est un professeur. 这是一位老师。",
+                "→ 复数形式的不定冠词见第5课语法②。"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "L'interrogatif quel",
+              "zh": "疑问形容词 quel（作为形容词，quel有阴阳性和单复数的变化）",
+              "subitems": [
+                "■ 在疑问句中做表语，例如：– Quel est votre nom ? 您贵姓？ / – Bricourt. 布里库尔。",
+                "– Quelle est ton adresse ? 你的地址是什么？ / – 1, rue du Four. 富尔街1号。",
+                "■ 在疑问句中修饰名词，例如：– Quel professeur tu préfères ? 你更喜欢哪个老师？ / – Mme Dupont. 杜邦夫人。",
+                "– Quelle voiture tu cherches ? 你想买什么车？ / – Une Renault. 雷诺车。",
+                "→ quel的复数形式见第7课语法①。"
+              ]
+            }
+          ],
+          "tips": [
+            "quel做表语时，要与主语的性数形式相配合；修饰名词时则与相关的名词相配合。"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L03_p030_1.jpg",
+              "caption": "Bingo数字宾果卡"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "L'article indéfini (1) 不定冠词（1）",
+          "color": "purple",
+          "headers": [
+            "Masculin 阳性",
+            "Féminin 阴性"
+          ],
+          "rows": [
+            [
+              "un",
+              "une"
+            ],
+            [
+              "un garçon",
+              "une fille"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "L'interrogatif quel 疑问形容词 quel",
+          "color": "orange",
+          "headers": [
+            "",
+            "Masculin 阳性",
+            "Féminin 阴性"
+          ],
+          "rows": [
+            [
+              "Singulier 单数",
+              "quel / quel professeur",
+              "quelle / quelle amie"
+            ],
+            [
+              "Pluriel 复数",
+              "quels / quels livres",
+              "quelles / quelles filles"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 03 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Demander des nouvelles",
+              "heading_zh": "询问近况",
+              "lines": [
+                {
+                  "fr": "– Comment allez-vous ?",
+                  "zh": "",
+                  "start": 6.74,
+                  "end": 8.54
+                },
+                {
+                  "fr": "– Ça va, merci. Et vous ?",
+                  "zh": "",
+                  "start": 9.3,
+                  "end": 12.44
+                },
+                {
+                  "fr": "– Tu vas bien ?",
+                  "zh": "",
+                  "start": 14.04,
+                  "end": 15.1
+                },
+                {
+                  "fr": "– Ça va. Et toi ?",
+                  "zh": "",
+                  "start": 16.68,
+                  "end": 18.36
+                }
+              ]
+            },
+            {
+              "heading_fr": "Demander l'âge, l'adresse, le numéro de téléphone",
+              "heading_zh": "询问年龄、地址、电话号码",
+              "lines": [
+                {
+                  "fr": "– Il a quel âge maintenant ?",
+                  "zh": "",
+                  "start": 25.94,
+                  "end": 28.06
+                },
+                {
+                  "fr": "– Quelle est ton adresse ?",
+                  "zh": "",
+                  "start": 30.08,
+                  "end": 31.12
+                },
+                {
+                  "fr": "– Quel est son numéro de téléphone/adresse e-mail ?",
+                  "zh": "",
+                  "start": 32.78,
+                  "end": 37.56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "Entraînez-vous",
+          "title_zh": "练习",
+          "audio_files": [
+            "023.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Présentations\nComplétez les questions avec quel ou quelle puis associez les phrases.",
+              "zh": "介绍\n用quel或quelle补充下列问句，然后找出与问句相对应的回答。",
+              "subitems": [
+                "1 ... est votre nom ?",
+                "2 ... est votre âge ?",
+                "3 ... est votre adresse ?",
+                "4 ... est votre numéro de téléphone ?",
+                "a J'habite 20, rue de Bourgogne, à Paris.",
+                "b C'est le 01 26 32 41 60.",
+                "c Je m'appelle Thurame.",
+                "d J'ai 25 ans."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Paroles\nComplétez avec un ou une.",
+              "zh": "交谈\n用un或 une 补充下列句子。",
+              "subitems": [
+                "1 – C'est ... photographe. Il est sympa. / – Ah oui ?",
+                "2 – Vous avez ... adresse à Paris ? / – Non.",
+                "3 – Qui est-ce ? / – C'est ... étudiante.",
+                "4 – Jean a ... ami. / – Oui, et il parle espagnol.",
+                "5 – Annie a ... amie. / – C'est ... Italienne."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Bingo ! ▶ 23",
+              "zh": "全中！",
+              "subitems": [
+                "1 Écoutez et répétez les nombres de 21 à 62. 听录音并重复从21到62的数字。",
+                "2 Écoutez et dites si le nombre est sur la grille ou non. 听录音，说说听到的数字是否出现在表格里。"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "4.2 Bingo ! 数字表格",
+          "color": "purple",
+          "headers": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "rows": [
+            [
+              "9",
+              "18",
+              "26",
+              "32",
+              "48",
+              "53",
+              "68"
+            ],
+            [
+              "",
+              "14",
+              "21",
+              "35",
+              "41",
+              "",
+              "60"
+            ],
+            [
+              "2",
+              "10",
+              "29",
+              "",
+              "43",
+              "57",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 31,
+      "pdf_page": 39,
+      "label": "P.31 · 交际 / 发音 / 对话 2 / 译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [
+            "024.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "5",
+              "fr": "Ma clé, s'il vous plaît.\nÉcoutez le dialogue. Notez le numéro de la chambre et le numéro de téléphone de l'hôtel. ▶ 24",
+              "zh": "请给我房间钥匙。\n听对话录音，记下房间号和旅馆的电话号码。",
+              "subitems": []
+            },
+            {
+              "num": "6",
+              "fr": "À vous !\nDemandez à votre voisin(e) son âge, sa profession, son adresse et son numéro de téléphone. Demandez comment il/elle va. Choisissez tu ou vous.",
+              "zh": "到你了！\n询问邻座同学的年龄、职业、地址和电话号码。问他（她）是否顺利。选择tu或vous。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ",
+          "title_zh": "发音",
+          "audio_files": [
+            "025.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "L'accent tonique ▶ 25\nIl est sur la dernière syllabe des groupes de mots. Écoutez les phrases et répétez.",
+              "zh": "重音\n法语的重音落在同一个节奏组的最后一个音节上。听录音并跟读句子。",
+              "subitems": [
+                "Exemple : Paul Dufaut // a une adresse e-mail."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "dialogue",
+          "num": "2",
+          "title": "Dialogue 2",
+          "audio_file": "022.mp3",
+          "lines": [
+            {
+              "id": "L03_D2_1",
+              "fr": "– Ah ! bonjour, monsieur Legrand. Comment allez-vous ?",
+              "zh": "– 啊！您好，勒格兰先生。您身体好吗？",
+              "start": 8.48,
+              "end": 11.28
+            },
+            {
+              "id": "L03_D2_2",
+              "fr": "– Ça va, ça va, merci. Et vous, madame Lebon ?",
+              "zh": "– 还行，还行。谢谢。您呢，勒邦夫人？",
+              "start": 11.34,
+              "end": 13.32
+            },
+            {
+              "id": "L03_D2_3",
+              "fr": "– Oh ! oui, moi, je vais bien.",
+              "zh": "– 哦！我呀，我身体挺好的。",
+              "start": 14.42,
+              "end": 15.9
+            },
+            {
+              "id": "L03_D2_4",
+              "fr": "– Et votre bébé* ? Il va bien ?",
+              "zh": "– 您的宝宝呢？好吗？",
+              "start": 15.9,
+              "end": 17.72
+            },
+            {
+              "id": "L03_D2_5",
+              "fr": "– Ça va, ça va.",
+              "zh": "– 挺好，挺好。",
+              "start": 17.9,
+              "end": 19.18
+            },
+            {
+              "id": "L03_D2_6",
+              "fr": "– C'est un garçon ou une fille ?",
+              "zh": "– 是男孩儿还是女孩儿？",
+              "start": 19.38,
+              "end": 20.92
+            },
+            {
+              "id": "L03_D2_7",
+              "fr": "– Ah ! un garçon.",
+              "zh": "– 哦，是男孩儿。",
+              "start": 21.18,
+              "end": 22.78
+            },
+            {
+              "id": "L03_D2_8",
+              "fr": "– Et il a quel âge maintenant ?",
+              "zh": "– 他现在多大了？",
+              "start": 23.04,
+              "end": 24.28
+            },
+            {
+              "id": "L03_D2_9",
+              "fr": "– Il a un an...",
+              "zh": "– 他一岁了……",
+              "start": 24.62,
+              "end": 25.7
+            },
+            {
+              "id": "L03_D2_10",
+              "fr": "– Eh bien, bonne journée, madame Lebon.",
+              "zh": "– 那么，祝您一天心情愉快，勒邦夫人。",
+              "start": 26.02,
+              "end": 26.92
+            },
+            {
+              "id": "L03_D2_11",
+              "fr": "– Vous aussi, monsieur Legrand, au revoir**.",
+              "zh": "– 您也是，勒格兰先生。再见。",
+              "start": 27.72,
+              "end": 29.84
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "对话 2 注释",
+          "items": [
+            {
+              "num": "*",
+              "title": "bébé",
+              "paragraphs": [
+                "* 无论婴儿的性别是男还是女，bébé这个词只有阳性属性。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "**",
+              "title": "au revoir / bonne journée / bonne soirée",
+              "paragraphs": [
+                "** au revoir（再见）用于道别，但在实际生活中，还会和其他一些祝愿性的说法连用，例如白天道别时，法国人常常再加一句bonne journée（祝一天心情愉快），若是晚上，则会说bonne soirée（祝晚上好心情）。听到这样的句子时应表示感谢，同时也以相同的方式回祝对方。"
+              ],
+              "examples": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "003.mp3",
+      "label": "003 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "021.mp3",
+      "label": "021 · 谁在说？",
+      "kind": "numbered"
+    },
+    {
+      "file": "022.mp3",
+      "label": "022 · 对话 2",
+      "kind": "numbered"
+    },
+    {
+      "file": "023.mp3",
+      "label": "023 · 练习",
+      "kind": "numbered"
+    },
+    {
+      "file": "024.mp3",
+      "label": "024 · 交际",
+      "kind": "numbered"
+    },
+    {
+      "file": "025.mp3",
+      "label": "025 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 03 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 03 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 03 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "adresse": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 2.02,
+      "end": 3.32,
+      "source": "vocab"
+    },
+    "âge": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 4.14,
+      "end": 5.64,
+      "source": "vocab"
+    },
+    "aller": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 7.06,
+      "end": 7.58,
+      "source": "vocab"
+    },
+    "alors": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 8.42,
+      "end": 9.64,
+      "source": "vocab"
+    },
+    "amie": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 10.56,
+      "end": 13.44,
+      "source": "vocab"
+    },
+    "ami": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 10.56,
+      "end": 13.44,
+      "source": "vocab"
+    },
+    "avec": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 18.1,
+      "end": 18.82,
+      "source": "vocab"
+    },
+    "avoir": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 20.28,
+      "end": 21.2,
+      "source": "vocab"
+    },
+    "bébé": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 23.04,
+      "end": 23.7,
+      "source": "vocab"
+    },
+    "bien": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 23.46,
+      "end": 25.76,
+      "source": "vocab"
+    },
+    "ça": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 29.28,
+      "end": 31.24,
+      "source": "vocab"
+    },
+    "canada": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 32.54,
+      "end": 33.38,
+      "source": "vocab"
+    },
+    "comment": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 34.44,
+      "end": 35.5,
+      "source": "vocab"
+    },
+    "fille": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 38.58,
+      "end": 39.92,
+      "source": "vocab"
+    },
+    "fils [fis]": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 41.22,
+      "end": 42.02,
+      "source": "vocab"
+    },
+    "fils": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 41.22,
+      "end": 42.02,
+      "source": "vocab"
+    },
+    "garçon": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 43.72,
+      "end": 44.72,
+      "source": "vocab"
+    },
+    "journée": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 48.38,
+      "end": 49.18,
+      "source": "vocab"
+    },
+    "maintenant": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 51.3,
+      "end": 53.34,
+      "source": "vocab"
+    },
+    "merci": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 54.26,
+      "end": 55.84,
+      "source": "vocab"
+    },
+    "montréal": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 57.02,
+      "end": 58.34,
+      "source": "vocab"
+    },
+    "montréal [mɔ̃real]": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 57.02,
+      "end": 58.34,
+      "source": "vocab"
+    },
+    "notre-dame": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 59.76,
+      "end": 61.06,
+      "source": "vocab"
+    },
+    "paris": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 67.1,
+      "end": 69.38,
+      "source": "vocab"
+    },
+    "parler": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 69.9,
+      "end": 71.54,
+      "source": "vocab"
+    },
+    "quel": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 75.18,
+      "end": 75.86,
+      "source": "vocab"
+    },
+    "quelle": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 75.18,
+      "end": 75.86,
+      "source": "vocab"
+    },
+    "rue": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 76.92,
+      "end": 79.34,
+      "source": "vocab"
+    },
+    "salut": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 80.7,
+      "end": 81.58,
+      "source": "vocab"
+    },
+    "toi": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 83.18,
+      "end": 83.7,
+      "source": "vocab"
+    },
+    "vous": {
+      "track": "Lecon 03 Vocabulaire.mp3",
+      "start": 85.22,
+      "end": 85.94,
+      "source": "vocab"
+    }
+  }
+}

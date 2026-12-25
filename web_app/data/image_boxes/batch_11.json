@@ -1,0 +1,66 @@
+[
+  {
+    "lesson_id": "SF4",
+    "book_page": 92,
+    "pdf_page": 100,
+    "anchor": "Quel film choisir ?",
+    "caption": "电影清单便签（Julia 与多部电影片名）",
+    "box": {"ymin": 193, "xmin": 310, "ymax": 348, "xmax": 495}
+  },
+  {
+    "lesson_id": "SF4",
+    "book_page": 92,
+    "pdf_page": 100,
+    "anchor": "Invitation",
+    "caption": "Paul 的手写邀请便条卡片",
+    "box": {"ymin": 236, "xmin": 552, "ymax": 368, "xmax": 942}
+  },
+  {
+    "lesson_id": "SF4",
+    "book_page": 92,
+    "pdf_page": 100,
+    "anchor": "Demande d'informations",
+    "caption": "健身俱乐部网站页面截图（monclubdesport.com）",
+    "box": {"ymin": 522, "xmin": 500, "ymax": 792, "xmax": 982}
+  },
+  {
+    "lesson_id": "L17",
+    "book_page": 94,
+    "pdf_page": 102,
+    "anchor": "On fait des crêpes ?",
+    "caption": "厨房煎可丽饼对话场景插图",
+    "box": {"ymin": 178, "xmin": 376, "ymax": 460, "xmax": 998}
+  },
+  {
+    "lesson_id": "L17",
+    "book_page": 95,
+    "pdf_page": 103,
+    "anchor": "La liste de courses",
+    "caption": "手写购物清单便签（farine, pain, oeufs...）",
+    "box": {"ymin": 698, "xmin": 160, "ymax": 832, "xmax": 430}
+  },
+  {
+    "lesson_id": "L17",
+    "book_page": 96,
+    "pdf_page": 104,
+    "anchor": "Les habitudes",
+    "caption": "常见食物与饮品插图（9种食材）",
+    "box": {"ymin": 572, "xmin": 510, "ymax": 842, "xmax": 958}
+  },
+  {
+    "lesson_id": "L18",
+    "book_page": 98,
+    "pdf_page": 106,
+    "anchor": "Il est comment ?",
+    "caption": "试穿滑雪靴与夜晚餐厅聚餐双拼实景照片",
+    "box": {"ymin": 178, "xmin": 404, "ymax": 468, "xmax": 998}
+  },
+  {
+    "lesson_id": "L18",
+    "book_page": 99,
+    "pdf_page": 107,
+    "anchor": "Message",
+    "caption": "手机短信界面插图（Fabien 发给 Clara 的短信）",
+    "box": {"ymin": 382, "xmin": 262, "ymax": 592, "xmax": 490}
+  }
+]

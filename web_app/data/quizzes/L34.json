@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L34",
+  "lesson_code": "Leçon 34",
+  "title_fr": "Projets d'avenir",
+  "title_zh": "未来计划",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.172–174《Dialogue》情景脉络与《Découvrez 1》话题及朱斯蒂娜的计划",
+      "prompt": "À propos de l'appel téléphonique entre Justine et Sophie, quelle affirmation est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Justine appelle chez Sophie, elles se félicitent pour leur bac et parlent de leurs projets pour l'été et de leurs études ; sans argent, Justine ne part pas tout de suite en vacances, commence la semaine prochaine à donner des cours de tennis au club Océan, sera à la maison en septembre et entrera à la fac en octobre.",
+        "Sophie appelle la mère de Justine, mais seule Sophie a réussi le bac ; elles parlent surtout de leur vie dans dix ans et de leurs dernières vacances ; Justine partira travailler au Maroc en octobre.",
+        "Justine et Sophie parlent uniquement de leurs dernières vacances ; même sans argent, Justine part la semaine prochaine en Corse pour deux semaines et cherchera du travail l'année prochaine.",
+        "Justine a trouvé un emploi stable pour toute l'année, ne sera pas chez elle en septembre et ne veut pas entrer à la fac ; Sophie donnera des cours de tennis au club Océan tout l'été."
+      ],
+      "answer": 0,
+      "explanation": "全面核对 P.172–174 课文对话与《Découvrez 1》要点：1）**通话情景**：朱斯蒂娜致电苏菲家（`c'est Justine. Est-ce que Sophie est là ?`），苏菲母亲应答并叫苏菲来接听；两人都已通过会考（`Bravo pour ton bac ! – Merci. Toi aussi, félicitations !`）；2）**《Découvrez 1.1》两大谈论话题**：**`a. De leurs projets pour l'été`**（暑期计划）与 **`c. De leurs études`**（学业：刚通过 `bac`，十月进大学 `j'entre à la fac`）；3）**朱斯蒂娜的安排**：因没钱暂不度假（`je n'ai pas d'argent, donc je ne prends pas de vacances ! Enfin, pas tout de suite, quoi !`），但找到暑期零工（`un boulot pour l'été`），下周开始工作（`la semaine prochaine`），将在海洋俱乐部教网球（`donner des cours de tennis au club Océan`），九月在家（`Je serai à la maison`）希望能见面（`on pourra peut-être se voir en septembre ?`），十月进大学（`en octobre, j'entre à la fac`）；结尾约定互通电话（`On s'appelle / On se rappelle bientôt !`）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 1, 2, 6 · P.172《Notes 1, 2, 6》电话自报身份、`On verra...` 及亲友告别礼仪",
+      "prompt": "Quelle proposition sur les formules utilisées au téléphone et entre proches est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Au téléphone, il faut dire « je suis + prénom » (*Bonjour madame, je suis Justine.) ; pour demander à parler à une femme, on emploie « la » (*Je peux la parler ?).",
+        "« On verra... » signifie « nous nous sommes déjà vus » et ne peut pas se dire « Nous verrons » ; « Je t'embrasse. » s'utilise avec des inconnus.",
+        "Au téléphone, on se présente avec « c'est + prénom » (Bonjour madame, c'est Justine.) et on demande « Je peux lui parler ? » ; « On verra... » (ou « Nous verrons ») signifie « on décidera plus tard » ; « Je t'embrasse. » s'emploie entre proches pour dire au revoir.",
+        "« Je t'embrasse. » est la formule standard pour tout le monde au téléphone, même pour un inconnu ; « On verra... » doit s'écrire *On a verra."
+      ],
+      "answer": 2,
+      "explanation": "逐条落实 P.172 Notes 1, 2, 6 三大核心交际规则：1）**电话表明身份（Note 1）**：在法语电话交际中，自报家门不用 `*Je suis...`，而用 **`c'est + 姓名`**（`Bonjour madame, c'est Justine.` `[bɔ̃ʒuʁ madam sɛ ʒystin]`）；因 `parler à qn`（与某人说话）后接间接宾语，故替代“苏菲”须用间接宾语代词 **`lui`**（`Je peux lui parler ?` `[ʒə pø lɥi paʁle]`，不可用直宾 `*la`）；2）**`On verra...`（Note 2）**：固定表达“以后再说吧 / 再说吧”（`[ɔ̃ vɛʁa]`），也可替换为主语 `nous` 写作 **`nous verrons`** `[nu vɛʁɔ̃]`（此处 `voir` 取本课新义“细想，思考，考虑”）；3）**`Je t'embrasse.`（Note 6）**：`[ʒə tɑ̃bʁas]`，意为“亲亲你 / 拥抱你”，是法国人**亲友之间**在告别、打电话、写信时的常用表达（切勿用于陌生人或正式公务场合）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 3 · P.172《Notes 3》否定句直接宾语前冠词被 de / d' 替代规则",
+      "prompt": "Choisissez la série où les articles à la forme négative sont tous corrects.",
+      "prompt_zh": "",
+      "options": [
+        "Je n'ai pas de l'argent, donc je ne prends pas des vacances ! / Il ne mange pas du pain.",
+        "Je n'ai pas d'argent, donc je ne prends pas de vacances ! / Il ne mange pas de pain.",
+        "Je n'ai pas du argent, donc je ne prends pas de la vacances ! / Il ne mange pas de le pain.",
+        "Je n'ai pas de argent, donc je ne prends pas des vacances ! / Il ne mange pas des pain."
+      ],
+      "answer": 1,
+      "explanation": "全面掌握 P.172 Note 3 核心否定冠词规则：在 **`ne ... pas`** 构成的否定句中，当名词充当谓语动词（如 `avoir`、`prendre`、`manger` 等）的**直接宾语**时，原先肯定句中的部分冠词（`du, de la, de l'`）以及不定冠词（`un, une, des`）通常必须被**介词 `de`（在元音或哑音 h 开头词前省音为 `d'`）**替代。对照如下：`j'ai de l'argent` → **`je n'ai pas d'argent`** `[ʒə ne pa daʁʒɑ̃]`（不可不省音写作 `*de argent` 或保留 `*de l'argent`）；`je prends des vacances` → **`je ne prends pas de vacances`** `[ʒə nə pʁɑ̃ pa də vakɑ̃s]`（不可保留 `*des vacances`）；`il mange du pain` → **`il ne mange pas de pain`** `[il nə mɑ̃ʒ pa də pɛ̃]`（不可保留 `*du pain`）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "注释 4 与 5 · P.172《Notes 4–5》commencer à / essayer de 不定式搭配与 donner des cours de... à...",
+      "prompt": "Choisissez la série où les prépositions, l'orthographe et les articles sont tous corrects.",
+      "prompt_zh": "",
+      "options": [
+        "Je commence de travailler la semaine prochaine. / Commencons à manger. / Il donne des cours aux étudiants de la première année. / Je vais donner des cours du tennis.",
+        "Je commence à travailler la semaine prochaine. / Commençons à manger. / J'essaierai à trouver un travail. / Il donne des cours à les étudiants de la première année.",
+        "La nuit commence de tomber. / J'essaierai trouver un travail. / Elle suit des cours de la musique et des cours du français.",
+        "Je commence à travailler la semaine prochaine. / Commençons à manger. / J'essaierai de trouver un travail. / Il donne des cours aux étudiants de la première année. / Je vais donner des cours de tennis, de français et de musique."
+      ],
+      "answer": 3,
+      "explanation": "逐一落实 P.172 Notes 4–5 与 P.173《词汇表》两大高频句型与易错陷阱：1）**`commencer à + 动词不定式`（Note 4）**：固定接介词 **`à`**（不可误作 `*de`），意为“开始、着手做某事”，如 `Je commence à travailler la semaine prochaine.`、`La nuit commence à tomber.`；在 `-cer` 动词 `commencer` 的 `nous` 命令式/现在时中，为保持软音 `[s]` 必须在字母 `c` 下加软音符 **`ç`**，写作 **`Commençons à manger.`** `[kɔmɑ̃sɔ̃ a mɑ̃ʒe]`（绝不可漏写写作 `*Commencons`）；2）**`essayer de + 动词不定式`（Vocabulaire）**：固定接介词 **`de`**（不可误用 `*à` 或省略介词），如 **`J'essaierai de trouver un travail.`**；3）**`donner des cours à...` 与 `cours de + 无冠词名词`（Note 5）**：给某人上课用介词 `à` 并注意缩合（`à + les = aux`，即 **`Il donne des cours aux étudiants de la première année.`**，不拆写 `*à les`）；表示“……课”时，`cours de` 后面**直接接无冠词名词**（**`cours de tennis`**、`cours de français`、`cours de musique`，绝不可加定冠词或部分冠词作 `*cours du tennis / *de la musique`）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 · P.174《Grammaire · L'expression du futur》表达“将来”的三种时态及其规范用法",
+      "prompt": "Quelle proposition décrit correctement les trois façons d'exprimer le futur en français ?",
+      "prompt_zh": "",
+      "options": [
+        "On ne peut parler du futur qu'avec le futur simple ou le futur proche ; le présent avec un indicateur de temps (*Elle arrive demain à Paris.) est incorrect.",
+        "On peut utiliser le présent pour le futur uniquement sans indicateur de temps ; le futur proche se forme avec « être » au présent + infinitif (*Demain, elle est visiter le musée du Louvre.).",
+        "On peut exprimer le futur de trois façons : 1) le présent avec un indicateur de temps (Elle arrive demain à Paris. / Tu vas à la bibliothèque ce soir ?) ; 2) le futur proche avec « aller » au présent + infinitif (Je vais suivre le cours d'espagnol. / Demain, elle va visiter le musée du Louvre.) ; 3) le futur simple (Après, j'essaierai de trouver un travail. / Nous partirons en Italie la semaine prochaine.).",
+        "Au futur proche, le deuxième verbe doit aussi être conjugué (*Je vais suis le cours d'espagnol. / *Demain, elle va visitera le musée du Louvre.) ; « partir » au futur simple s'écrit *Nous parterons."
+      ],
+      "answer": 2,
+      "explanation": "系统掌握 P.174《Grammaire · L'expression du futur》三大核心表达法：1）**直陈式现在时（`le présent`）**：可表示不久之后甚至较远将来确定发生或已安排的动作，**一般带有时间状语**，在法语口语中极为普遍，如教材例句 `Elle arrive demain à Paris.`、`Tu vas à la bibliothèque ce soir ?` 以及对话中的 `Je pars demain en vacances au Maroc.`、`Mon frère ouvre une crêperie dans un ou deux mois.`、`Je commence à travailler la semaine prochaine.`；2）**最近将来时（`le futur proche`）**：由 **`aller` 的直陈式现在时 + 动词不定式（原形）**构成（切勿改用 `être` 助动词，也不可把后面的不定式再变位），如 `Je vais suivre le cours d'espagnol.`、`Demain, elle va visiter le musée du Louvre.`；3）**简单将来时（`le futur simple`）**：在动词将来时词干后加 `-ai, -as, -a, -ons, -ez, -ont`，如 `Après, j'essaierai de trouver un travail.`、`Nous partirons en Italie la semaine prochaine.` `[nu paʁtiʁɔ̃ ɑ̃n‿itali]`（`partir` 词干为 `partir-`，绝非 `*parterons`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法与练习 4 主动产出 · P.174《Entraînez-vous 4》最近将来时与简单将来时衔接（aller 简单将来时）",
+      "prompt": "Mettez le verbe au futur simple : Nous allons d'abord dîner dans une crêperie et, après, nous ___ au cinéma. (aller)",
+      "prompt_zh": "",
+      "placeholder": "例如：partirons",
+      "acceptable_answers": [
+        "irons"
+      ],
+      "answer": "irons",
+      "explanation": "本题出自 P.174《练习 4》第 1 题：`Dîner dans une crêperie – aller au cinéma.`，标准答案句为：`Nous allons d'abord dîner dans une crêperie et, après, nous irons au cinéma.`。两大核心考点：1）**`d'abord`（最近将来时）与 `et, après,`（简单将来时）的搭配框架**：先用 `aller` 现在时 + 不定式（`Nous allons d'abord dîner...`）说明第一步紧接着要做的事，再用 `et, après,` 引出简单将来时说明随后的打算；2）**不规则动词 `aller` 的简单将来时**：`aller` 的简单将来时不规则词干为 **`ir-`**，配合主语 `nous` 加词尾 **`-ons`**，写作 **`irons`**（`nous irons [nuz‿iʁɔ̃]`，注意 `nous` 与元音开头的 `irons` 之间必须**强制联诵 `[z]`**；切勿受原形影响误拼为 `*allerons` 或现在时 `*allons`）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "学会说与练习 3 · P.174《Savoir dire》时间定位功能句与时间短语搭配规范",
+      "prompt": "Choisissez la série où toutes les expressions de temps sont grammaticalement correctes.",
+      "prompt_zh": "",
+      "options": [
+        "On peut dîner ensemble ce midi ou ce soir ? / Elle n'a pas fini d'écrire son nouveau livre ; il sortira seulement l'année prochaine. / Mon frère ouvre une crêperie dans un ou deux mois. / On pourra peut-être se voir en septembre ? / Je commence à travailler la semaine prochaine.",
+        "Elle n'a pas fini d'écrire son nouveau livre ; il sortira seulement l'année prochain. / Je commence à travailler la semaine prochain. / En octobre, j'entre à la fac, et on pourra se voir au septembre.",
+        "Mon frère ouvre une crêperie dans demain. / On peut dîner ensemble en ce soir ? / Il sortira seulement dans l'année prochaine. / Elle n'est pas là aujourd'hui, mais elle sera là dans hier.",
+        "Nous allons rester deux ou trois jours chez mes parents mais, en une semaine, nous serons à la maison. / On pourra peut-être se voir en le septembre ? / Je commence à travailler dans la semaine prochaine."
+      ],
+      "answer": 0,
+      "explanation": "全面梳理 P.174《Savoir dire》与《Entraînez-vous 3》时间定位铁律：1）**阴性名词配合 `prochaine`**：`semaine`（周）与 `année`（年）均为**阴性名词（`n.f.`）**，故“下周”写作 **`la semaine prochaine`** `[la səmɛn pʁɔʃɛn]`，“明年”写作 **`l'année prochaine`** `[lane pʁɔʃɛn]`（绝不可漏写阴性词尾 `-e` 作 `*prochain`，且直接作时间状语，前面**不加 `dans`**）；2）**`dans + 未来时间段`**：以说话时为起点表示“在……时间之后”，如 **`dans un ou deux mois`** `[dɑ̃z‿œ̃ u dø mwa]`、`dans une semaine`（不可用 `*en une semaine` 替代表示未来“一周后”，也不可与 `demain` 连用作 `*dans demain`）；3）**`en + 月份`**：“在几月”固定用介词 **`en`** 且**不加冠词**，如 **`en septembre`** `[ɑ̃ sɛptɑ̃bʁ]`、`en octobre` `[ɑ̃n‿ɔktɔbʁ]`（绝不可用 `*au septembre` 或 `*en le septembre`）；4）**不加介词的指代性时间副词/短语**：`aujourd'hui`、`demain`、`ce midi`、`ce soir`（不加 `en`）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "核心短语主动产出 · P.172–174 对话、学会说与练习 3 高频副词短语 tout de suite",
+      "prompt": "Complétez avec l'expression qui signifie « immédiatement » (3 mots) : – Est-ce que Sophie est là ? – Oui, bien sûr ! Elle arrive ___ !",
+      "prompt_zh": "",
+      "placeholder": "例如：à bientôt",
+      "acceptable_answers": [
+        "tout de suite"
+      ],
+      "answer": "tout de suite",
+      "explanation": "本题出自 P.172 课文对话与 P.174《Savoir dire》原句：`Elle arrive tout de suite !`（她马上就来！）。核心要点：1）**拼写铁律**：表示“立即，马上”的固定副词短语（`loc.adv.`）为 **`tout de suite`**（其中 `tout` 永远保持阳性单数不变形，切勿受 `suite` 为阴性或 `elle` 影响误写作 `*toute de suite`）；2）**发音提醒**：规范读作 `[tud(ə) sɥit]` 或 `[tut sɥit]`——注意 `suite` 中的字母组合 `ui` 发 `[ɥi]`，词末加 `-e` 使前面的字母 `t` 必须清晰发出 **`[t]`** 音；3）**对话延伸**：在对话下半部分，朱斯蒂娜也使用了否定结构 **`pas tout de suite`**（“不马上 / 暂不立刻”：`je ne prends pas de vacances ! Enfin, pas tout de suite, quoi !`）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "动词变位 · P.172–173 本课核心动词（ouvrir / appeler / rappeler / commencer）及 essayer 第三人称变位规则",
+      "prompt": "Quelle proposition présente correctement la conjugaison au présent des verbes « ouvrir », « s'appeler / se rappeler », « commencer » et « essayer » ?",
+      "prompt_zh": "",
+      "options": [
+        "« ouvrir » se conjugue comme « finir » (*Mon frère ouvrit une crêperie.) ; « on s'appelle » et « on se rappelle » prennent un seul « l » (*on se rappele) ; on écrit *tu essaie sans « s ».",
+        "« ouvrir » se conjugue au présent comme un verbe en -er (j'ouvre, tu ouvres, il ouvre, nous ouvrons, vous ouvrez, ils ouvrent : Mon frère ouvre une crêperie.) ; « s'appeler » et « se rappeler » doublent le « l » devant un « e » muet (On s'appelle, On se rappelle), mais gardent un seul « l » avec nous/vous (nous rappelons, vous rappelez) ; « commencer » donne « commençons » ; « essayer » change généralement « y » en « i » devant un « e » muet (j'essaie, tu essaies, il essaie, ils essaient [ilz‿esɛ], ou j'essaye).",
+        "« ouvrir » prend un « s » avec « je » (*j'ouvres) ; « appeler » et « rappeler » doublent le « l » à toutes les personnes (*nous appellons, *vous rappellez) ; « essayer » s'écrit *il essaies et *ils essaie.",
+        "« ouvrir » prend -iss- au pluriel (*nous ouvrissons, *ils ouvrissent) ; « appeler » prend un accent grave (*on s'appèle) ; on écrit *je essaie sans élision."
+      ],
+      "answer": 1,
+      "explanation": "全面攻克本课四大核心动词直陈式现在时难点：1）**`ouvrir [uvʁiʁ]`（开，打开；开办）**：虽以 `-ir` 结尾，但与第 23 课 `offrir` 一样在直陈式现在时按第一组 `-er` 规则变位：`j'ouvre [ʒuvʁ], tu ouvres [ty uvʁ], il/elle ouvre [il/ɛl uvʁ], nous ouvrons [nuz‿uvʁɔ̃], vous ouvrez [vuz‿uvʁe], ils/elles ouvrent [ilz‿uvʁ]`（复数主语后强制联诵 `[z]`；绝不可按 `-ir` 规则误写作 `*il ouvrit` 或 `*ils ouvrissent`）；2）**`appeler / s'appeler` 与 `rappeler / se rappeler`**：在词尾静音人称（`je / tu / il / elle / on / ils / elles`）中双写 **`ll`**（`on s'appelle [ɔ̃ sapɛl]`、`on se rappelle [ɔ̃ sə ʁapɛl]`，注意中间有辅音 `s'` 故 `on` 后不联诵 `[n]`；绝不改用 `è` 写作 `*s'appèle`）；而在词尾重读的 `nous / vous` 人称中只写**单 `l`**（`nous rappelons, vous rappelez`）；3）**`commencer`**：在 `o / a` 前加软音符 **`ç`** 保持 `[s]` 音（`nous commençons / Commençons`）；4）**`essayer`（`Lecon 34 Conjugaison.mp3`）**：动词以元音开头，故 `j'` 必须省音（`j'essaie [ʒesɛ]`）；在 `-e/-es/-ent` 静音人称中，`-ayer` 类动词通常将 `y` 改为 **`i`**（`j'essaie, tu essaies, il/elle essaie, ils/elles essaient [ilz‿esɛ]`，也可保留 `y` 写作 `j'essaye / ils essayent`；同理本课对话、语法及 Savoir dire 教材原文均作 `j'essaierai / J'essaierai`，但按 -ayer 动词拼写规范，简单将来时亦可保留 `y` 写作 `j'essayerai`，两者皆对）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "动词变位主动产出 · 动词 essayer 配合复数第一人称的现在时变位（Lecon 34 Conjugaison.mp3）",
+      "prompt": "Mettez le verbe au présent : Nous ___ de trouver un travail pour l'été. (essayer)",
+      "prompt_zh": "",
+      "placeholder": "例如：commençons",
+      "acceptable_answers": [
+        "essayons"
+      ],
+      "answer": "essayons",
+      "explanation": "本题紧扣配套变位原声《Lecon 34 Conjugaison.mp3》的核心规则：`Essayer : j'essaie [ʒesɛ], tu essaies [ty esɛ], il essaie [il esɛ], elle essaie [ɛl esɛ], nous essayons [nuz‿esɛjɔ̃], vous essayez [vuz‿esɛje], ils essaient [ilz‿esɛ], elles essaient [ɛlz‿esɛ].`。1）**`nous / vous` 必留 `y` 铁律**：虽然以 `-ayer` 结尾的动词在词尾静音人称中可以将 `y` 变为 `i`（或保留 `y`），但在词尾重读的 **`nous` 和 `vous`** 人称中**必须保留字母 `y`**，分别写作 **`nous essayons`** 与 `vous essayez`（绝不可误拼为 `*essaions` 或 `*essaiez`）；2）**强制联诵与搭配**：`Nous essayons` 必须联诵 `[z]` 读作 `[nuz‿esɛjɔ̃]`，且后面表示“力争做某事”固定接介词 **`de`** + 不定式（`essayer de faire qch.`）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与词法 · P.173《Vocabulaire》核心词性、阴阳性、词义辨析及地名介词搭配（au Maroc vs en Corse）",
+      "prompt": "Quelle proposition indique correctement le genre, le sens et les prépositions géographiques de ces mots ?",
+      "prompt_zh": "",
+      "options": [
+        "« boulot » et « projet » sont féminins (*une boulot, *une projet) ; on dit *en Maroc et *au Corse.",
+        "« crêperie » et « félicitations » sont masculins (*le crêperie, *un félicitation) ; le féminin de « facile » est *facille.",
+        "« boulot » est très soutenu alors que « travail » est familier ; « On verra... » signifie toujours « on se verra » ; « s'appeler » ne peut pas signifier « se téléphoner ».",
+        "Sont masculins : avenir, bac (baccalauréat), boulot (familier = travail), projet, océan, Maroc (au Maroc) ; sont féminins : crêperie, félicitations (f.pl.), Corse (en Corse) ; « facile » est invariable en genre ; « s'appeler / se rappeler » peuvent signifier « se téléphoner » et « voir » peut signifier « réfléchir / décider » (On verra...)."
+      ],
+      "answer": 3,
+      "explanation": "全面核对 P.173《Vocabulaire》全部重点词条与考点：1）**易错阳性名词（`n.m.`）**：`avenir [avniʁ]`（注意 `projets d'avenir` 中不加冠词）、`bac [bak]`（`baccalauréat [bakalɔʁea]` 的简称）、`boulot [bulo]`（〈俗〉工作，活儿，口语中替代 `travail`）、`projet [pʁɔʒɛ]`、`océan [ɔseɑ̃]`；2）**国名与岛屿介词对比（本课高频对比）**：**`Maroc [maʁɔk]`** 不以 `-e` 结尾，是**阳性**国名（`le Maroc`），故“去/在摩洛哥”必须用缩合冠词 **`au Maroc`** `[o maʁɔk]`（绝不可用 `*en Maroc`）；而 **`Corse [kɔʁs]`** 为**阴性**（`la Corse`），故“去/在科西嘉”用 **`en Corse`** `[ɑ̃ kɔʁs]`（同理课文 `en Autriche`、`en Italie` 亦用 `en`）；3）**阴性名词与形容词**：`crêperie [kʁɛp(ə)ʁi]`（`n.f.` 薄饼店）、`félicitations [felisitasjɔ̃]`（`n.f.pl.` 常复数使用，祝词/贺词）；`facile [fasil]` 以 `-e` 结尾，男女同形（绝非 `*facille`）；4）**动词多义与代词式用法**：`appeler qn`（给某人打电话）/ `s'appeler`（互相通电话）；`rappeler qn`（再打电话给某人）/ `se rappeler`（再次互通电话）；`voir` 在本课新增义项为**“细想，思考，考虑”**（`On verra...` 意为“再说吧”，而“见面”则是代词式 `se voir`）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音与拼读 · P.175《Prononcez》辅音群 Consonne + [r]（[pr]/[br]、[fr]/[vr]）与本课高频词 IPA 及联诵",
+      "prompt": "Quelle proposition présente correctement les groupes de consonnes [pr]/[br], [fr]/[vr], la prononciation et les liaisons ?",
+      "prompt_zh": "",
+      "options": [
+        "« célèbre », « nombre », « membre » et « brun » contiennent [pr], tandis que « prendre », « prix », « préférer » et « pratique » contiennent [br] ; le « x » final de « prix » se prononce (*[pʁis]).",
+        "« prendre » [pʁɑ̃dʁ], « prix » [pʁi], « préférer » [pʁefeʁe] et « pratique » [pʁatik] contiennent [pr], tandis que « célèbre » [selɛbʁ], « nombre » [nɔ̃bʁ], « membre » [mɑ̃bʁ] et « brun » [bʁœ̃] contiennent [br] ; « France », « frais », « fromage » et « fragile » contiennent [fr], tandis que « vrai », « ouvrir », « livre » et « vraiment » contiennent [vr] ; « longtemps » [lɔ̃tɑ̃], « projet » [pʁɔʒɛ], « boulot » [bulo], « félicitations » [felisitasjɔ̃] ; pas de liaison dans « on s'appelle » [ɔ̃ sapɛl], mais liaison [z] obligatoire dans « vous essayez » [vuz‿esɛje] et « ils essaient » [ilz‿esɛ].",
+        "Dans « longtemps », on prononce les consonnes finales (*[lɔ̃tɑ̃ps] ou *[lɔ̃ɡtɑ̃]) ; le « t » final de « projet » et « boulot » se prononce (*[pʁɔʒɛt], *[bulot]).",
+        "On fait une liaison [n] dans « on s'appelle » (*[ɔ̃n‿sapɛl]) ; dans « ils essaient », « -ent » se prononce [t] sans liaison (*[il esɛt]) ; « fromage » contient [vr]."
+      ],
+      "answer": 1,
+      "explanation": "系统掌握 P.175《Prononcez》与本课高频语音铁律：1）**辅音群 `Consonne + [r]`（`110.mp3`）**：① **清塞音 `[p]` vs 浊塞音 `[b]` + `[ʁ]`**：`[pr]`（声带不振动）：`prendre [pʁɑ̃dʁ], prix [pʁi], préférer [pʁefeʁe], pratique [pʁatik]`（另有本课词 `projet, prochaine, après`）；`[br]`（声带振动）：`célèbre [selɛbʁ], nombre [nɔ̃bʁ], membre [mɑ̃bʁ], brun [bʁœ̃]`（另有本课词 `bravo, octobre, septembre`）；② **清擦音 `[f]` vs 浊擦音 `[v]` + `[ʁ]`**：`[fr]`：`France [fʁɑ̃s], frais [fʁɛ], fromage [fʁɔmaʒ], fragile [fʁaʒil]`；`[vr]`：`vrai [vʁɛ], ouvrir [uvʁiʁ], livre [livʁ], vraiment [vʁɛmɑ̃]`；2）**本课高频词静音字母陷阱**：`longtemps [lɔ̃tɑ̃]`（词中 `g` 与词末 `ps` **全部不发音**）；`prix [pʁi]`（末 `x` 静音）；`projet [pʁɔʒɛ]`、`boulot [bulo]`、`bientôt [bjɛ̃to]`、`vraiment [vʁɛmɑ̃]`、`frais [fʁɛ]` 词末辅音均静音；`crêperie [kʁɛp(ə)ʁi]` 中 `ê` 发 `[ɛ]`，中间弱读 `e` 常脱落；`félicitations [felisitasjɔ̃]` 中 `-tion` 发 `[sjɔ̃]`、末 `s` 静音；3）**联诵对比**：`on s'appelle [ɔ̃ sapɛl]` 因自反代词 `s'` 以辅音 `[s]` 开头，**禁止**在 `on` 后联诵 `[n]`；而 `nous essayons [nuz‿esɛjɔ̃]`、`vous essayez [vuz‿esɛje]`、`ils essaient [ilz‿esɛ]` 均遇元音开头，须**强制联诵 `[z]`**，且第三人称复数 `-ent` 静音。本课配套拓展见 `DVD-Rom ▶ AUDIO piste 50 ▶ ACTIVITÉ 52`。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.175《Prononcez》辅音群 [vr] 与 [fr] 听辨及词义（110.mp3 · ouvrir）",
+      "prompt": "Écoutez le mot. Quel mot entendez-vous et quel groupe de consonnes contient-il ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "110.mp3",
+        "start": 62.48,
+        "end": 64.75
+      },
+      "transcript": "ouvrir",
+      "options": [
+        "« ouvrir » : contient le groupe [vr] et se prononce [uvʁiʁ].",
+        "« offrir » : contient le groupe [fr] et se prononce [ɔfʁiʁ].",
+        "« livre » : contient le groupe [vr] et se prononce [livʁ].",
+        "« frais » : contient le groupe [fr] et se prononce [fʁɛ]."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.175《Prononcez》第 2 题 c 项：**`ouvrir`** **`[uvʁiʁ]`**（开，打开；开办，创立）。核心听辨与拼读要点：1）**`[vr]` vs `[fr]` 辨听**：词首元音组合 `ou` 发圆唇后高元音 `[u]`，紧接着发出浊唇齿擦音 `[v]`（声带振动）与小舌音 `[ʁ]` 组成的辅音群 **`[vr]`**（切勿听混为清擦音 `[fr]` 的 `offrir [ɔfʁiʁ]` 或 `frais [fʁɛ]`）；2）**词末 `r` 发音**：`ouvrir` 属于以 `-ir` 结尾的动词不定式，词末字母 **`r` 必须清晰发出 `[ʁ]`**；3）**变位联动提醒**：本课对话 `Mon frère ouvre une crêperie` 中，动词 `ouvrir` 现在时按第一组动词规律变位为 `il ouvre [il uvʁ]`。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.172《Dialogue》苏菲的度假与工作计划细节解码（108.mp3）",
+      "prompt": "Écoutez le dialogue. Quels sont les projets de Sophie ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "108.mp3",
+        "start": 36.15,
+        "end": 61.1
+      },
+      "transcript": "– Ah ! oui, bien sûr... Je vais d'abord me reposer ! Je pars demain en vacances au Maroc... Deux semaines. – Au Maroc ! Ben, ce n'est pas comme ici ! Là, tu es sûre qu'il fera beau !... Et après ? – Après ? Ben, j'essaierai de trouver un travail. Ce n'est pas facile ! Peut-être en Corse pour commencer. Mon frère ouvre une crêperie dans un ou deux mois... Enfin, je ne sais pas. On verra...",
+      "options": [
+        "Elle part demain deux mois en Corse et ne veut pas chercher de travail ni travailler avec son frère.",
+        "Elle ne prend pas de vacances faute d'argent et part demain ouvrir une crêperie au Maroc.",
+        "Elle part demain deux semaines en vacances au Maroc pour se reposer, puis cherchera un travail, peut-être en Corse où son frère ouvre une crêperie dans un ou deux mois, mais elle n'a pas encore décidé.",
+        "Elle revient du Maroc et commence la semaine prochaine à donner des cours de tennis dans un club en Corse."
+      ],
+      "answer": 2,
+      "explanation": "逐句精听解码（`108.mp3` 苏菲的近期与后续计划）：1）**近期度假**：`Je vais d'abord me reposer !` `[ʒə vɛ dabɔʁ mə ʁəpoze]`（最近将来时：先休息一下），`Je pars demain en vacances au Maroc... Deux semaines.` `[ʒə paʁ dəmɛ̃ ɑ̃ vakɑ̃s o maʁɔk | dø smɛn]`（现在时表将来：明天去摩洛哥度假两周）；朋友感叹那儿肯定晴天：`Là, tu es sûre qu'il fera beau !` `[la | ty ɛ syʁ kil fəʁa bo]`（简单将来时 `il fera beau`）；2）**之后找工作**：`Après ? Ben, j'essaierai de trouver un travail.` `[ʒesɛʁe də tʁuve œ̃ tʁavaj]`（简单将来时 `j'essaierai`：之后会试着找工作），`Peut-être en Corse pour commencer.` `[pøtɛtʁ ɑ̃ kɔʁs]`（也许先去科西嘉岛），`Mon frère ouvre une crêperie dans un ou deux mois...` `[mɔ̃ fʁɛʁ uvʁ yn kʁɛpʁi dɑ̃z‿œ̃ u dø mwa]`（现在时表将来：我哥哥一两个月后开一家薄饼店），`Enfin, je ne sais pas. On verra...` `[ɔ̃ vɛʁa]`（再说吧）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.174《Communiquez 5 · Tu seras là ?》行程冲突与约定见面日期解码（109.mp3）",
+      "prompt": "Écoutez le dialogue entre Pierre et Philippe. Pourquoi Philippe refuse-t-il l'invitation et quand se verront-ils ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "109.mp3",
+        "start": 12.95,
+        "end": 47.3
+      },
+      "transcript": "– Ah ! dis-moi, Philippe… On dîne ensemble la semaine prochaine ? – Désolé, mais ce n'est pas possible : je pars à Paris dans une semaine. – Et tu y restes longtemps ? – Oh ! je vais rester là-bas quatre ou cinq jours. – Bon… après alors ? – Non, après, je serai en vacances. Je pars dix jours en Autriche. – Mais tu es toujours parti ! Quand est-ce qu'on peut se voir ? – Eh bien, dans un mois ? Dans un mois… mardi 15… le mardi 15 septembre ? Ça va ? – Le 15 ? Pas de problème ! Tu es sûr que tu pourras ? – Et oui, je te dis, je serai là.",
+      "options": [
+        "Philippe part la semaine prochaine quatre ou cinq jours en Autriche, puis dix jours à Paris ; ils se verront le 15 octobre.",
+        "Philippe part dans une semaine à Paris pour quatre ou cinq jours, puis dix jours en vacances en Autriche ; ils se donnent rendez-vous dans un mois, le mardi 15 septembre.",
+        "Philippe part ce week-end ouvrir une crêperie à Paris pendant dix jours ; ils dîneront ensemble mardi prochain.",
+        "Philippe accepte de dîner la semaine prochaine, mais il ne sait pas s'il sera rentré le 15 septembre."
+      ],
+      "answer": 1,
+      "explanation": "逐句精听解码 P.174《Communiquez 5》（`109.mp3`）：1）**拒绝下周聚餐的原因**：皮埃尔提议 `On dîne ensemble la semaine prochaine ?`（下周一起吃晚饭吗？），菲利普解释行程：**`je pars à Paris dans une semaine`** `[ʒə paʁ a paʁi dɑ̃z‿yn səmɛn]`（一周后出发去巴黎）并在那里待 **`quatre ou cinq jours`**（4 到 5 天，`je vais rester là-bas quatre ou cinq jours`）；之后 **`je serai en vacances`**（我将去度假）且 **`Je pars dix jours en Autriche`** `[ʒə paʁ di ʒuʁ ɑ̃n‿otʁiʃ]`（去奥地利待 10 天；注意 `dix` 在辅音前读 `[di]`，`en Autriche` 强制联诵 `[n]`）；2）**最终约定时间**：菲利普提议 **`dans un mois`** `[dɑ̃z‿œ̃ mwa]`（一个月后），具体日期为 **`le mardi 15 septembre`** `[lə maʁdi kɛ̃z sɛptɑ̃bʁ]`（9 月 15 日星期二，注意 `septembre` 中的 `p` 清晰发音）；皮埃尔追问 `Tu es sûr que tu pourras ?`（`pouvoir` 简单将来时 `pourras [puʁa]`），菲利普肯定回答 `Et oui, je te dis, je serai là.`（`être` 简单将来时 `serai [səʁe]`）。"
+    }
+  ]
+}

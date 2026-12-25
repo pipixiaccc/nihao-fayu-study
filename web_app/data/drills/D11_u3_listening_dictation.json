@@ -1,0 +1,272 @@
+{
+  "id": "D11_u3_listening_dictation",
+  "order": 11,
+  "category": "listening",
+  "unit": "Unité 3",
+  "title": "课外精听微听写 · 问路指路 / 交通方式 / 方位与变位辨音",
+  "subtitle": "100% 课文外全新法语句 · 盲听抓关键词填空，打通耳脑拼写",
+  "description": "12 句完全脱离课本原句的全新法语音频（男女双声线交替），专攻 prendre vs prennent、part vs partent、est [ɛst] vs nord [nɔʁ]、y 联诵与免费/吵闹形容词词尾辨听。",
+  "lesson_ids": [
+    "L09",
+    "L10",
+    "L11",
+    "L12"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening_fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "课外精听 · 复数重读代词联诵 (chez eux)",
+      "tts_voice": "F",
+      "prompt": "Le salon et la cuisine sont très calmes chez ___.",
+      "prompt_zh": "听录音，填入你听到的复数重读人称代词（注意 chez 后的联诵音 [z]）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q01.mp3"
+      },
+      "transcript": "Le salon et la cuisine sont très calmes chez eux.",
+      "acceptable_answers": [
+        "eux"
+      ],
+      "answer": "eux",
+      "explanation": "录音为 “Le salon et la cuisine sont très calmes chez eux.”。听到 [ʃezø] 时，[z] 是 chez 词尾 z 与 eux [ø] 之间的必考联诵，因此空白处拼作 eux。"
+    },
+    {
+      "id": "Q02",
+      "type": "listening_fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "课外精听 · 形容词阴性词尾读音 (bruyante)",
+      "tts_voice": "M",
+      "prompt": "La petite avenue devant l'immeuble est un peu ___.",
+      "prompt_zh": "听录音，填入你听到的形容词（注意阴性词尾清晰读出的 [t] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q02.mp3"
+      },
+      "transcript": "La petite avenue devant l'immeuble est un peu bruyante.",
+      "acceptable_answers": [
+        "bruyante"
+      ],
+      "answer": "bruyante",
+      "explanation": "录音为 “La petite avenue devant l'immeuble est un peu bruyante.”。主语 la petite avenue 为阴性单数，形容词 bruyant [bʁɥijɑ̃] 变为阴性后发出清晰的词尾 [t] 音，读作 bruyante [bʁɥijɑ̃t]（吵闹的）。"
+    },
+    {
+      "id": "Q03",
+      "type": "listening_fill",
+      "lesson_id": "L09",
+      "lesson_code": "Leçon 9",
+      "knowledge_point": "课外精听 · 公寓空间名词听写 (couloir)",
+      "tts_voice": "F",
+      "prompt": "Le grand placard bleu est au bout du ___.",
+      "prompt_zh": "听录音，填入你听到的居室空间名词（意为“走廊”）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q03.mp3"
+      },
+      "transcript": "Le grand placard bleu est au bout du couloir.",
+      "acceptable_answers": [
+        "couloir"
+      ],
+      "answer": "couloir",
+      "explanation": "录音为 “Le grand placard bleu est au bout du couloir.”。couloir 读作 [kulwaʁ]（ou 发 [u]，oi 发 [wa]），为阳性名词，故与 au bout de 搭配写作 au bout du couloir（在走廊尽头）。"
+    },
+    {
+      "id": "Q04",
+      "type": "listening_fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "课外精听 · prendre 单复数辨音 (prennent)",
+      "tts_voice": "M",
+      "prompt": "Mes deux frères ___ le métro pour aller au lycée.",
+      "prompt_zh": "听录音，填入你听到的动词 prendre 的变位形式（区分 prennent [pʁɛn] 与 prend [pʁɑ̃]）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q04.mp3"
+      },
+      "transcript": "Mes deux frères prennent le métro pour aller au lycée.",
+      "acceptable_answers": [
+        "prennent"
+      ],
+      "answer": "prennent",
+      "explanation": "录音为 “Mes deux frères prennent le métro pour aller au lycée.”。听到清晰的 [pʁɛn]（有明显 [n] 音，而非单数鼻音 [pʁɑ̃]），对应第三人称复数 prennent（必须双写 n 并加 -ent）。"
+    },
+    {
+      "id": "Q05",
+      "type": "listening_fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "课外精听 · 肯定命令式与副代词联诵 (allez-y)",
+      "tts_voice": "F",
+      "prompt": "Le cinéma est juste devant vous : ___-y à pied !",
+      "prompt_zh": "听录音，填入与 -y 连用的命令式动词（只需填连字符前面的动词）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q05.mp3"
+      },
+      "transcript": "Le cinéma est juste devant vous : allez-y à pied !",
+      "acceptable_answers": [
+        "allez",
+        "Allez"
+      ],
+      "answer": "allez",
+      "explanation": "录音为 “Le cinéma est juste devant vous : allez-y à pied !”。听到 [alezi] 时，[z] 是 allez 词尾 z 与副代词 y 之间的联诵，动词部分拼作 allez（y 与后面的 à 之间直接分开读，不省音）。"
+    },
+    {
+      "id": "Q06",
+      "type": "listening_fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "课外精听 · 指路命令式动词听写 (Traversez)",
+      "tts_voice": "M",
+      "prompt": "___ ce grand boulevard et tournez à droite devant la poste.",
+      "prompt_zh": "听录音，在句首填入你听到的命令式动词（注意大小写与 -ez 词尾）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q06.mp3"
+      },
+      "transcript": "Traversez ce grand boulevard et tournez à droite devant la poste.",
+      "acceptable_answers": [
+        "Traversez",
+        "traversez"
+      ],
+      "answer": "Traversez",
+      "explanation": "录音为 “Traversez ce grand boulevard et tournez à droite devant la poste.”。听到词尾读 [e]，对应 vous 命令式 Traversez [tʁavɛʁse]（穿过）。"
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L10",
+      "lesson_code": "Leçon 10",
+      "knowledge_point": "课外精听 · 介词缩合与省音听写 (jusqu'au)",
+      "tts_voice": "F",
+      "prompt": "Continue tout droit ___ pont devant le jardin.",
+      "prompt_zh": "听录音，填入表示“直到（桥）”的介词缩合词（1 个带撇号的词）",
+      "placeholder": "听录音后输入法语词组",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q07.mp3"
+      },
+      "transcript": "Continue tout droit jusqu'au pont devant le jardin.",
+      "acceptable_answers": [
+        "jusqu'au"
+      ],
+      "answer": "jusqu'au",
+      "explanation": "录音为 “Continue tout droit jusqu'au pont devant le jardin.”。听到 [ʒysko pɔ̃]，是由 jusque + à + le 缩合而成的 jusqu'au（pont 为阳性名词，词末 t 不发音）。"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "课外精听 · partir 单复数尾音辨听 (partent)",
+      "tts_voice": "M",
+      "prompt": "Sophie et Paul ___ en bateau ce week-end.",
+      "prompt_zh": "听录音，填入你听到的动词 partir 的复数变位（注意听出恢复的 [t] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q08.mp3"
+      },
+      "transcript": "Sophie et Paul partent en bateau ce week-end.",
+      "acceptable_answers": [
+        "partent"
+      ],
+      "answer": "partent",
+      "explanation": "录音为 “Sophie et Paul partent en bateau ce week-end.”。单数 il part [paʁ] 词末 t 不发音，而复数 ils partent [paʁt] 恢复词干 t 并发出清晰的 [t] 音，写作 partent。"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "课外精听 · 方位词读音辨听 (à l'est)",
+      "tts_voice": "F",
+      "prompt": "Ce petit hôtel calme se trouve à l'___ de la ville.",
+      "prompt_zh": "听录音，填入你听到的方位名词（注意区别其读音与动词 est）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q09.mp3"
+      },
+      "transcript": "Ce petit hôtel calme se trouve à l'est de la ville.",
+      "acceptable_answers": [
+        "est"
+      ],
+      "answer": "est",
+      "explanation": "录音为 “Ce petit hôtel calme se trouve à l'est de la ville.”。方位词 est（东）必须把词尾 s 和 t 全部读出，读作 [ɛst]（à l'est [a lɛst]），从而与不发音的动词 est [ɛ] 区分开。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L11",
+      "lesson_code": "Leçon 11",
+      "knowledge_point": "课外精听 · 酒店设施词汇听写 (piscine)",
+      "tts_voice": "M",
+      "prompt": "Dans ce grand hôtel, il y a une belle ___ devant la plage.",
+      "prompt_zh": "听录音，填入你听到的酒店设施名词（注意字母组合 sc 的读音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q10.mp3"
+      },
+      "transcript": "Dans ce grand hôtel, il y a une belle piscine devant la plage.",
+      "acceptable_answers": [
+        "piscine"
+      ],
+      "answer": "piscine",
+      "explanation": "录音为 “Dans ce grand hôtel, il y a une belle piscine devant la plage.”。piscine [pisin]（游泳池）为阴性名词，其中字母组合 sc 在元音 i 前仅发清擦音 [s]。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening_fill",
+      "lesson_id": "L12",
+      "lesson_code": "Leçon 12",
+      "knowledge_point": "课外精听 · 形容词阴性词尾辨听 (gratuite)",
+      "tts_voice": "F",
+      "prompt": "L'entrée de ce vieux musée est ___ pour les étudiants.",
+      "prompt_zh": "听录音，填入你听到的形容词（注意听清阴性词尾的 [t] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q11.mp3"
+      },
+      "transcript": "L'entrée de ce vieux musée est gratuite pour les étudiants.",
+      "acceptable_answers": [
+        "gratuite"
+      ],
+      "answer": "gratuite",
+      "explanation": "录音为 “L'entrée de ce vieux musée est gratuite pour les étudiants.”。主语 l'entrée 为阴性单数，形容词 gratuit [ɡʁatɥi] 变为阴性时读出清晰词尾 [t]，拼作 gratuite [ɡʁatɥit]。同时注意 les étudiants 须联诵读作 [lezetydjɑ̃]。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening_fill",
+      "lesson_id": "L12",
+      "lesson_code": "Leçon 12",
+      "knowledge_point": "课外精听 · 交通票务名词听写 (billet)",
+      "tts_voice": "M",
+      "prompt": "J'ai un ___ de TGV pour aller à Lyon ce week-end.",
+      "prompt_zh": "听录音，填入你听到的表示“票”的阳性名词（注意 -ill- 发音与词末静音 t）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D11_Q12.mp3"
+      },
+      "transcript": "J'ai un billet de TGV pour aller à Lyon ce week-end.",
+      "acceptable_answers": [
+        "billet"
+      ],
+      "answer": "billet",
+      "explanation": "录音为 “J'ai un billet de TGV pour aller à Lyon ce week-end.”。billet [bijɛ]（票）中 -ill- 发半元音 [j]，词末字母 t 不发音。"
+    }
+  ]
+}

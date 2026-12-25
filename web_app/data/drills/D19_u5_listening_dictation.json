@@ -1,0 +1,270 @@
+{
+  "id": "D19_u5_listening_dictation",
+  "order": 19,
+  "category": "listening",
+  "unit": "Unité 5",
+  "title": "课外精听微听写 · 饮食动词 / 过去分词与性别配合",
+  "subtitle": "100% 课文外全新法语句 · 盲听抓关键词填空，打通耳脑拼写",
+  "description": "12 句完全脱离课本原句的全新法语音频（男女双声线交替），专攻 boivent / buvons 辨音、six œufs [siz‿ø] 联诵变音、achète / mangeons 拼写、eu [y] / vécu / bel / viennent 听写以及 allées / dernière 阴性形式。",
+  "lesson_ids": [
+    "L17",
+    "L18",
+    "L19",
+    "L20"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening_fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "课外精听 · boire 复数尾音 [v] 辨听 (boivent)",
+      "tts_voice": "F",
+      "prompt": "Le matin, mes parents ___ du café au lait avec du pain.",
+      "prompt_zh": "听录音，填入你听到的动词 boire（喝）的复数变位（注意听出词末的 [v] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q01.mp3"
+      },
+      "transcript": "Le matin, mes parents boivent du café au lait avec du pain.",
+      "acceptable_answers": [
+        "boivent"
+      ],
+      "answer": "boivent",
+      "explanation": "录音为 “Le matin, mes parents boivent du café au lait avec du pain.”。第三人称复数 ils / elles boivent 读作 [bwav]（必须清晰听出浊擦音 [v]，以此区别于单数 il boit [bwa]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "listening_fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "课外精听 · boire 的 nous 变位词干听写 (buvons)",
+      "tts_voice": "M",
+      "prompt": "Pour le dîner, nous ___ de l'eau minérale et du jus de pomme.",
+      "prompt_zh": "听录音，填入动词 boire（喝）配合 nous 的直陈式现在时变位",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q02.mp3"
+      },
+      "transcript": "Pour le dîner, nous buvons de l'eau minérale et du jus de pomme.",
+      "acceptable_answers": [
+        "buvons"
+      ],
+      "answer": "buvons",
+      "explanation": "录音为 “Pour le dîner, nous buvons de l'eau minérale et du jus de pomme.”。boire 配合 nous 时词干变为 buv-，写作 buvons [byvɔ̃]（绝非 *boivons）。"
+    },
+    {
+      "id": "Q03",
+      "type": "listening_fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "课外精听 · œufs 复数变音 [ø] 与联诵 [siz‿ø]",
+      "tts_voice": "F",
+      "prompt": "Pour le grand gâteau de dimanche, il faut six ___ et du sucre.",
+      "prompt_zh": "听录音，填入你听到的食物复数名词（可点击下方 œ 按钮输入，注意复数拼写）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q03.mp3"
+      },
+      "transcript": "Pour le grand gâteau de dimanche, il faut six œufs et du sucre.",
+      "acceptable_answers": [
+        "œufs"
+      ],
+      "answer": "œufs",
+      "explanation": "录音为 “Pour le grand gâteau de dimanche, il faut six œufs et du sucre.”。单数 œuf 读 [œf]，而复数 œufs 词末的 f 与 s 均不发音，整词读作 [ø]；在 six 后必须联诵读作 [siz‿ø]。"
+    },
+    {
+      "id": "Q04",
+      "type": "listening_fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "课外精听 · acheter 变音符 è 拼写 (j'achète)",
+      "tts_voice": "M",
+      "prompt": "Tous les samedis, j'___ du beurre et de la confiture au marché.",
+      "prompt_zh": "听录音，填入动词 acheter（买）配合 j' 的变位（注意字母 e 上方的开音符 è）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q04.mp3"
+      },
+      "transcript": "Tous les samedis, j'achète du beurre et de la confiture au marché.",
+      "acceptable_answers": [
+        "achète"
+      ],
+      "answer": "achète",
+      "explanation": "录音为 “Tous les samedis, j'achète du beurre et de la confiture au marché.”。听到 [ʒaʃɛt] 中间的开元音 [ɛ]，说明动词 acheter 配合 je 时词干须改写为带抑音符的 è，写作 achète。"
+    },
+    {
+      "id": "Q05",
+      "type": "listening_fill",
+      "lesson_id": "L17",
+      "lesson_code": "Leçon 17",
+      "knowledge_point": "课外精听 · manger 的 nous 变位听写 (mangeons)",
+      "tts_voice": "F",
+      "prompt": "Le vendredi soir, nous ___ souvent du poisson et de la salade.",
+      "prompt_zh": "听录音，填入动词 manger（吃）配合 nous 的现在时变位（注意保留不发音的字母 e）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q05.mp3"
+      },
+      "transcript": "Le vendredi soir, nous mangeons souvent du poisson et de la salade.",
+      "acceptable_answers": [
+        "mangeons"
+      ],
+      "answer": "mangeons",
+      "explanation": "录音为 “Le vendredi soir, nous mangeons souvent du poisson et de la salade.”。听到 [mɑ̃ʒɔ̃]，manger 配合 nous 时必须在 g 和 -ons 之间保留不发音的 e，写作 mangeons。"
+    },
+    {
+      "id": "Q06",
+      "type": "listening_fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "课外精听 · avoir 不规则过去分词 eu [y] 听写",
+      "tts_voice": "M",
+      "prompt": "Hier matin, mon frère a ___ un beau cadeau pour son mariage.",
+      "prompt_zh": "听录音，填入听到的过去分词（提示：发音为 [y]，原形动词是 avoir）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q06.mp3"
+      },
+      "transcript": "Hier matin, mon frère a eu un beau cadeau pour son mariage.",
+      "acceptable_answers": [
+        "eu"
+      ],
+      "answer": "eu",
+      "explanation": "录音为 “Hier matin, mon frère a eu un beau cadeau pour son mariage.”。听到 [a y]（有/收到），其中 [y] 正是 avoir 的特殊过去分词 eu（切忌拼成 *u）。"
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "课外精听 · beau 遇元音开头阳性单数名词变体 (bel)",
+      "tts_voice": "F",
+      "prompt": "Mes amis ont choisi un ___ appartement près du parc.",
+      "prompt_zh": "听录音，填入修饰阳性单数名词 appartement 的形容词 beau 的正确形式",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q07.mp3"
+      },
+      "transcript": "Mes amis ont choisi un bel appartement près du parc.",
+      "acceptable_answers": [
+        "bel"
+      ],
+      "answer": "bel",
+      "explanation": "录音为 “Mes amis ont choisi un bel appartement près du parc.”。虽然听起来是 [bɛl]（与阴性 belle 同音），但后面的 appartement 是以元音开头的阳性单数名词，因此必须拼作 bel，构成连音 [œ̃ bɛl‿apaʁtəmɑ̃]。"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L18",
+      "lesson_code": "Leçon 18",
+      "knowledge_point": "课外精听 · vivre 不规则过去分词听写 (vécu)",
+      "tts_voice": "M",
+      "prompt": "Mon voisin a ___ cinq ans à Marseille avec sa famille.",
+      "prompt_zh": "听录音，填入动词 vivre（生活，居住）的过去分词（注意闭音符 é）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q08.mp3"
+      },
+      "transcript": "Mon voisin a vécu cinq ans à Marseille avec sa famille.",
+      "acceptable_answers": [
+        "vécu"
+      ],
+      "answer": "vécu",
+      "explanation": "录音为 “Mon voisin a vécu cinq ans à Marseille avec sa famille.”。听到 [veky]，对应动词 vivre 的不规则过去分词 vécu（注意保留闭音符 é）；同时注意 cinq ans 须连音读作 [sɛ̃k‿ɑ̃]。"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "课外精听 · venir 第三人称复数去鼻化辨听 (viennent)",
+      "tts_voice": "F",
+      "prompt": "Ce soir, mes deux copines ___ dîner à la maison.",
+      "prompt_zh": "听录音，填入动词 venir（来）的复数变位（注意听出词尾的 [n] 音并双写 n）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q09.mp3"
+      },
+      "transcript": "Ce soir, mes deux copines viennent dîner à la maison.",
+      "acceptable_answers": [
+        "viennent"
+      ],
+      "answer": "viennent",
+      "explanation": "录音为 “Ce soir, mes deux copines viennent dîner à la maison.”。听到去鼻化的开音 [vjɛn]（而非单数鼻音 [vjɛ̃]），对应 venir 的第三人称复数 viennent。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "课外精听 · être 复合过去时联诵与阴性复数配合 (allées)",
+      "tts_voice": "M",
+      "prompt": "Samedi après-midi, Claire et Léa sont ___ au cinéma.",
+      "prompt_zh": "听录音，填入动词 aller 的过去分词（注意结合主语 Claire et Léa 做出阴性复数配合）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q10.mp3"
+      },
+      "transcript": "Samedi après-midi, Claire et Léa sont allées au cinéma.",
+      "acceptable_answers": [
+        "allées"
+      ],
+      "answer": "allées",
+      "explanation": "录音为 “Samedi après-midi, Claire et Léa sont allées au cinéma.”。在仔细朗读时 sont 与 allées 之间常联诵读出 [t]（[sɔ̃t‿ale]，属可选联诵）；听辨出过去分词部分为 [ale] 后，须结合主语 Claire et Léa 为纯女性复数，将 aller 的过去分词配合阴性复数写作 allées。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening_fill",
+      "lesson_id": "L19",
+      "lesson_code": "Leçon 19",
+      "knowledge_point": "课外精听 · 时间介词 dans 联诵辨听 (dans une semaine)",
+      "tts_voice": "F",
+      "prompt": "Mes parents sont partis à Vienne, ils rentrent ___ une semaine.",
+      "prompt_zh": "听录音，填入表示“一周以后（从现在起算）”的介词（区分 dans 与 pour）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q11.mp3"
+      },
+      "transcript": "Mes parents sont partis à Vienne, ils rentrent dans une semaine.",
+      "acceptable_answers": [
+        "dans"
+      ],
+      "answer": "dans",
+      "explanation": "录音为 “Mes parents sont partis à Vienne, ils rentrent dans une semaine.”。听到清晰的鼻元音与联诵 [dɑ̃z‿yn səmɛn]（dans 词末 s 在 une 前联诵读作 [z]），表示以现在为起点“一周之后回来”。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening_fill",
+      "lesson_id": "L20",
+      "lesson_code": "Leçon 20",
+      "knowledge_point": "课外精听 · dernier vs dernière 尾音 [ʁ] 辨听 (l'année dernière)",
+      "tts_voice": "M",
+      "prompt": "L'année ___, nous avons fêté Noël chez ma sœur à Lyon.",
+      "prompt_zh": "听录音，填入修饰阴性名词 année 的形容词（注意听出词尾小舌音 [ʁ] 与重音符 è）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D19_Q12.mp3"
+      },
+      "transcript": "L'année dernière, nous avons fêté Noël chez ma sœur à Lyon.",
+      "acceptable_answers": [
+        "dernière"
+      ],
+      "answer": "dernière",
+      "explanation": "录音为 “L'année dernière, nous avons fêté Noël chez ma sœur à Lyon.”。阳性 dernier [dɛʁnje] 词末 r 不发音，而阴性 dernière [dɛʁnjɛʁ] 改写为 è 并清晰读出词尾 [ʁ]，辨音对比极为鲜明。"
+    }
+  ]
+}

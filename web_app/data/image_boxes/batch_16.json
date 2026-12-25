@@ -1,0 +1,26 @@
+[
+  {
+    "lesson_id": "L26",
+    "book_page": 136,
+    "pdf_page": 144,
+    "anchor": "Quitter Paris",
+    "caption": "乡村小镇风景照片（阿尔比附近）",
+    "box": {"ymin": 110, "xmin": 380, "ymax": 400, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L27",
+    "book_page": 140,
+    "pdf_page": 148,
+    "anchor": "Vivement les vacances !",
+    "caption": "海滨港口与船只风景照片（右半部分）",
+    "box": {"ymin": 130, "xmin": 534, "ymax": 446, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L27",
+    "book_page": 141,
+    "pdf_page": 149,
+    "anchor": "Vivement les vacances !",
+    "caption": "海滨小镇与港口风景照片（左半部分）",
+    "box": {"ymin": 112, "xmin": 0, "ymax": 432, "xmax": 430}
+  }
+]

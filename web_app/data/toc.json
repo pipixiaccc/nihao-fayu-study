@@ -1,0 +1,3094 @@
+{
+  "book_title": "你好！法语 1（学生用书）",
+  "book_subtitle": "Le Nouveau Taxi! 1 · A1",
+  "total_pdf_pages": 239,
+  "pdf_offset": 8,
+  "default_lesson_id": "L01",
+  "units": [
+    {
+      "id": "U0",
+      "title_fr": "Unité 0 · Phonétique",
+      "title_zh": "语音",
+      "cover_page": 5,
+      "items": [
+        {
+          "id": "L0-1",
+          "code": "Leçon 0-1",
+          "title_fr": "Alphabet & Notions",
+          "title_zh": "字母表与语音入门",
+          "book_pages": [
+            6,
+            9
+          ],
+          "pages": [
+            {
+              "book_page": 6,
+              "pdf_page": 14
+            },
+            {
+              "book_page": 7,
+              "pdf_page": 15
+            },
+            {
+              "book_page": 8,
+              "pdf_page": 16
+            },
+            {
+              "book_page": 9,
+              "pdf_page": 17
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "001.mp3",
+              "label": "001 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "002.mp3",
+              "label": "002 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L0-2",
+          "code": "Leçon 0-2",
+          "title_fr": "Phonétique 0-2",
+          "title_zh": "语音 0-2",
+          "book_pages": [
+            10,
+            12
+          ],
+          "pages": [
+            {
+              "book_page": 10,
+              "pdf_page": 18
+            },
+            {
+              "book_page": 11,
+              "pdf_page": 19
+            },
+            {
+              "book_page": 12,
+              "pdf_page": 20
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "003.mp3",
+              "label": "003 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "004.mp3",
+              "label": "004 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L0-3",
+          "code": "Leçon 0-3",
+          "title_fr": "Phonétique 0-3",
+          "title_zh": "语音 0-3",
+          "book_pages": [
+            13,
+            15
+          ],
+          "pages": [
+            {
+              "book_page": 13,
+              "pdf_page": 21
+            },
+            {
+              "book_page": 14,
+              "pdf_page": 22
+            },
+            {
+              "book_page": 15,
+              "pdf_page": 23
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "005.mp3",
+              "label": "005 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "006.mp3",
+              "label": "006 · 发音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L0-4",
+          "code": "Leçon 0-4",
+          "title_fr": "Phonétique 0-4",
+          "title_zh": "语音 0-4",
+          "book_pages": [
+            16,
+            18
+          ],
+          "pages": [
+            {
+              "book_page": 16,
+              "pdf_page": 24
+            },
+            {
+              "book_page": 17,
+              "pdf_page": 25
+            },
+            {
+              "book_page": 18,
+              "pdf_page": 26
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "007.mp3",
+              "label": "007 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "008.mp3",
+              "label": "008 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "U1",
+      "title_fr": "Unité 1 · Rencontres",
+      "title_zh": "相遇",
+      "cover_page": 19,
+      "items": [
+        {
+          "id": "L01",
+          "code": "Leçon 1",
+          "title_fr": "Bienvenue !",
+          "title_zh": "欢迎！",
+          "book_pages": [
+            20,
+            23
+          ],
+          "pages": [
+            {
+              "book_page": 20,
+              "pdf_page": 28
+            },
+            {
+              "book_page": 21,
+              "pdf_page": 29
+            },
+            {
+              "book_page": 22,
+              "pdf_page": 30
+            },
+            {
+              "book_page": 23,
+              "pdf_page": 31
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "001.mp3",
+              "label": "001 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "009.mp3",
+              "label": "009 · 海洋俱乐部",
+              "kind": "numbered"
+            },
+            {
+              "file": "010.mp3",
+              "label": "010 · 海洋俱乐部",
+              "kind": "numbered"
+            },
+            {
+              "file": "011.mp3",
+              "label": "011 · 海洋俱乐部",
+              "kind": "numbered"
+            },
+            {
+              "file": "012.mp3",
+              "label": "012 · 海洋俱乐部",
+              "kind": "numbered"
+            },
+            {
+              "file": "013.mp3",
+              "label": "013 · 练习",
+              "kind": "numbered"
+            },
+            {
+              "file": "014.mp3",
+              "label": "014 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 01 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 01 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L02",
+          "code": "Leçon 2",
+          "title_fr": "Qui est-ce ?",
+          "title_zh": "这是谁？",
+          "book_pages": [
+            24,
+            27
+          ],
+          "pages": [
+            {
+              "book_page": 24,
+              "pdf_page": 32
+            },
+            {
+              "book_page": 25,
+              "pdf_page": 33
+            },
+            {
+              "book_page": 26,
+              "pdf_page": 34
+            },
+            {
+              "book_page": 27,
+              "pdf_page": 35
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "002.mp3",
+              "label": "002 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "015.mp3",
+              "label": "015 · 在学院",
+              "kind": "numbered"
+            },
+            {
+              "file": "016.mp3",
+              "label": "016 · 听力文本",
+              "kind": "numbered"
+            },
+            {
+              "file": "017.mp3",
+              "label": "017 · 是男还是女？",
+              "kind": "numbered"
+            },
+            {
+              "file": "018.mp3",
+              "label": "018 · 名片 / 国家与国籍",
+              "kind": "numbered"
+            },
+            {
+              "file": "019.mp3",
+              "label": "019 · 打电话 / 到你了！",
+              "kind": "numbered"
+            },
+            {
+              "file": "020.mp3",
+              "label": "020 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 02 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 02 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L03",
+          "code": "Leçon 3",
+          "title_fr": "Ça va bien ?",
+          "title_zh": "你好吗？",
+          "book_pages": [
+            28,
+            31
+          ],
+          "pages": [
+            {
+              "book_page": 28,
+              "pdf_page": 36
+            },
+            {
+              "book_page": 29,
+              "pdf_page": 37
+            },
+            {
+              "book_page": 30,
+              "pdf_page": 38
+            },
+            {
+              "book_page": 31,
+              "pdf_page": 39
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "003.mp3",
+              "label": "003 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "021.mp3",
+              "label": "021 · 谁在说？",
+              "kind": "numbered"
+            },
+            {
+              "file": "022.mp3",
+              "label": "022 · 对话 2",
+              "kind": "numbered"
+            },
+            {
+              "file": "023.mp3",
+              "label": "023 · 练习",
+              "kind": "numbered"
+            },
+            {
+              "file": "024.mp3",
+              "label": "024 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "025.mp3",
+              "label": "025 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 03 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 03 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 03 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L04",
+          "code": "Leçon 4",
+          "title_fr": "Correspondants",
+          "title_zh": "寻找笔友",
+          "book_pages": [
+            32,
+            35
+          ],
+          "pages": [
+            {
+              "book_page": 32,
+              "pdf_page": 40
+            },
+            {
+              "book_page": 33,
+              "pdf_page": 41
+            },
+            {
+              "book_page": 34,
+              "pdf_page": 42
+            },
+            {
+              "book_page": 35,
+              "pdf_page": 43
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "004.mp3",
+              "label": "004 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 04 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            },
+            {
+              "file": "Lecon 04.mp3",
+              "label": "本课课文原声",
+              "kind": "课文"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "SF1",
+          "code": "Savoir-faire",
+          "title_fr": "Savoir-faire 1",
+          "title_zh": "学以致用",
+          "book_pages": [
+            36,
+            36
+          ],
+          "pages": [
+            {
+              "book_page": 36,
+              "pdf_page": 44
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "026.mp3",
+              "label": "026 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "U2",
+      "title_fr": "Unité 2 · Portraits",
+      "title_zh": "画像",
+      "cover_page": 37,
+      "items": [
+        {
+          "id": "L05",
+          "code": "Leçon 5",
+          "title_fr": "Trouvez l'objet",
+          "title_zh": "找出物品",
+          "book_pages": [
+            38,
+            41
+          ],
+          "pages": [
+            {
+              "book_page": 38,
+              "pdf_page": 46
+            },
+            {
+              "book_page": 39,
+              "pdf_page": 47
+            },
+            {
+              "book_page": 40,
+              "pdf_page": 48
+            },
+            {
+              "book_page": 41,
+              "pdf_page": 49
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "005.mp3",
+              "label": "005 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "027.mp3",
+              "label": "027 · 在左边？在右边？",
+              "kind": "numbered"
+            },
+            {
+              "file": "028.mp3",
+              "label": "028 · 在餐馆",
+              "kind": "numbered"
+            },
+            {
+              "file": "029.mp3",
+              "label": "029 · 在餐馆",
+              "kind": "numbered"
+            },
+            {
+              "file": "030.mp3",
+              "label": "030 · 在餐馆",
+              "kind": "numbered"
+            },
+            {
+              "file": "031.mp3",
+              "label": "031 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 05 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 05 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L06",
+          "code": "Leçon 6",
+          "title_fr": "Portrait-robot",
+          "title_zh": "模拟画像",
+          "book_pages": [
+            42,
+            45
+          ],
+          "pages": [
+            {
+              "book_page": 42,
+              "pdf_page": 50
+            },
+            {
+              "book_page": 43,
+              "pdf_page": 51
+            },
+            {
+              "book_page": 44,
+              "pdf_page": 52
+            },
+            {
+              "book_page": 45,
+              "pdf_page": 53
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "006.mp3",
+              "label": "006 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "032.mp3",
+              "label": "032 · 他们是高个子还是矮个子？",
+              "kind": "numbered"
+            },
+            {
+              "file": "033.mp3",
+              "label": "033 · 他们是高个子还是矮个子？",
+              "kind": "numbered"
+            },
+            {
+              "file": "034.mp3",
+              "label": "034 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 06 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 06 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L07",
+          "code": "Leçon 7",
+          "title_fr": "Shopping",
+          "title_zh": "购物",
+          "book_pages": [
+            46,
+            49
+          ],
+          "pages": [
+            {
+              "book_page": 46,
+              "pdf_page": 54
+            },
+            {
+              "book_page": 47,
+              "pdf_page": 55
+            },
+            {
+              "book_page": 48,
+              "pdf_page": 56
+            },
+            {
+              "book_page": 49,
+              "pdf_page": 57
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "007.mp3",
+              "label": "007 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "035.mp3",
+              "label": "035 · 初识 · 她们在找什么？",
+              "kind": "numbered"
+            },
+            {
+              "file": "036.mp3",
+              "label": "036 · 练习",
+              "kind": "numbered"
+            },
+            {
+              "file": "037.mp3",
+              "label": "037 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "038.mp3",
+              "label": "038 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 07 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 07 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L08",
+          "code": "Leçon 8",
+          "title_fr": "Le coin des artistes",
+          "title_zh": "艺术家之角",
+          "book_pages": [
+            50,
+            53
+          ],
+          "pages": [
+            {
+              "book_page": 50,
+              "pdf_page": 58
+            },
+            {
+              "book_page": 51,
+              "pdf_page": 59
+            },
+            {
+              "book_page": 52,
+              "pdf_page": 60
+            },
+            {
+              "book_page": 53,
+              "pdf_page": 61
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "008.mp3",
+              "label": "008 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 08 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            },
+            {
+              "file": "Lecon 08.mp3",
+              "label": "本课课文原声",
+              "kind": "课文"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "SF2",
+          "code": "Savoir-faire",
+          "title_fr": "Savoir-faire 2",
+          "title_zh": "学以致用",
+          "book_pages": [
+            54,
+            54
+          ],
+          "pages": [
+            {
+              "book_page": 54,
+              "pdf_page": 62
+            }
+          ],
+          "audio_tracks": [],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "U3",
+      "title_fr": "Unité 3 · Ça se trouve où ?",
+      "title_zh": "在哪儿呢？",
+      "cover_page": 55,
+      "items": [
+        {
+          "id": "L09",
+          "code": "Leçon 9",
+          "title_fr": "Appartement à louer",
+          "title_zh": "待租公寓",
+          "book_pages": [
+            56,
+            59
+          ],
+          "pages": [
+            {
+              "book_page": 56,
+              "pdf_page": 64
+            },
+            {
+              "book_page": 57,
+              "pdf_page": 65
+            },
+            {
+              "book_page": 58,
+              "pdf_page": 66
+            },
+            {
+              "book_page": 59,
+              "pdf_page": 67
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "009.mp3",
+              "label": "009 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "039.mp3",
+              "label": "039 · 房间都在哪儿呢？",
+              "kind": "numbered"
+            },
+            {
+              "file": "040.mp3",
+              "label": "040 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 09 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 09 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L10",
+          "code": "Leçon 10",
+          "title_fr": "C'est par où ?",
+          "title_zh": "从哪儿走？",
+          "book_pages": [
+            60,
+            63
+          ],
+          "pages": [
+            {
+              "book_page": 60,
+              "pdf_page": 68
+            },
+            {
+              "book_page": 61,
+              "pdf_page": 69
+            },
+            {
+              "book_page": 62,
+              "pdf_page": 70
+            },
+            {
+              "book_page": 63,
+              "pdf_page": 71
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "010.mp3",
+              "label": "010 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "041.mp3",
+              "label": "041 · 从哪边走呢？",
+              "kind": "numbered"
+            },
+            {
+              "file": "042.mp3",
+              "label": "042 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "043.mp3",
+              "label": "043 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "044.mp3",
+              "label": "044 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "045.mp3",
+              "label": "045 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 10 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 10 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 10 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L11",
+          "code": "Leçon 11",
+          "title_fr": "Bon voyage !",
+          "title_zh": "旅途愉快！",
+          "book_pages": [
+            64,
+            67
+          ],
+          "pages": [
+            {
+              "book_page": 64,
+              "pdf_page": 72
+            },
+            {
+              "book_page": 65,
+              "pdf_page": 73
+            },
+            {
+              "book_page": 66,
+              "pdf_page": 74
+            },
+            {
+              "book_page": 67,
+              "pdf_page": 75
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "011.mp3",
+              "label": "011 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "046.mp3",
+              "label": "046 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "047.mp3",
+              "label": "047 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "048.mp3",
+              "label": "048 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 11 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 11 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 11 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L12",
+          "code": "Leçon 12",
+          "title_fr": "Marseille",
+          "title_zh": "马赛",
+          "book_pages": [
+            68,
+            71
+          ],
+          "pages": [
+            {
+              "book_page": 68,
+              "pdf_page": 76
+            },
+            {
+              "book_page": 69,
+              "pdf_page": 77
+            },
+            {
+              "book_page": 70,
+              "pdf_page": 78
+            },
+            {
+              "book_page": 71,
+              "pdf_page": 79
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "012.mp3",
+              "label": "012 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "049.mp3",
+              "label": "049 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 12 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "SF3",
+          "code": "Savoir-faire",
+          "title_fr": "Savoir-faire 3",
+          "title_zh": "学以致用",
+          "book_pages": [
+            72,
+            72
+          ],
+          "pages": [
+            {
+              "book_page": 72,
+              "pdf_page": 80
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "050.mp3",
+              "label": "050 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "EV1",
+          "code": "Évaluation 1",
+          "title_fr": "DILF A1.1 / DELF A1",
+          "title_zh": "仿真模拟 1",
+          "book_pages": [
+            73,
+            74
+          ],
+          "pages": [
+            {
+              "book_page": 73,
+              "pdf_page": 81
+            },
+            {
+              "book_page": 74,
+              "pdf_page": 82
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "051.mp3",
+              "label": "051 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "U4",
+      "title_fr": "Unité 4 · Au rythme du temps",
+      "title_zh": "跟随时间的节奏",
+      "cover_page": 75,
+      "items": [
+        {
+          "id": "L13",
+          "code": "Leçon 13",
+          "title_fr": "Un aller simple",
+          "title_zh": "单程车票",
+          "book_pages": [
+            76,
+            79
+          ],
+          "pages": [
+            {
+              "book_page": 76,
+              "pdf_page": 84
+            },
+            {
+              "book_page": 77,
+              "pdf_page": 85
+            },
+            {
+              "book_page": 78,
+              "pdf_page": 86
+            },
+            {
+              "book_page": 79,
+              "pdf_page": 87
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "013.mp3",
+              "label": "013 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "052.mp3",
+              "label": "052 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "053.mp3",
+              "label": "053 · 练习",
+              "kind": "numbered"
+            },
+            {
+              "file": "054.mp3",
+              "label": "054 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "055.mp3",
+              "label": "055 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "056.mp3",
+              "label": "056 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 13 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 13 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L14",
+          "code": "Leçon 14",
+          "title_fr": "À Londres",
+          "title_zh": "在伦敦",
+          "book_pages": [
+            80,
+            83
+          ],
+          "pages": [
+            {
+              "book_page": 80,
+              "pdf_page": 88
+            },
+            {
+              "book_page": 81,
+              "pdf_page": 89
+            },
+            {
+              "book_page": 82,
+              "pdf_page": 90
+            },
+            {
+              "book_page": 83,
+              "pdf_page": 91
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "014.mp3",
+              "label": "014 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "057.mp3",
+              "label": "057 · 偶遇……",
+              "kind": "numbered"
+            },
+            {
+              "file": "058.mp3",
+              "label": "058 · 几点见？",
+              "kind": "numbered"
+            },
+            {
+              "file": "059.mp3",
+              "label": "059 · 几点见？",
+              "kind": "numbered"
+            },
+            {
+              "file": "060.mp3",
+              "label": "060 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 14 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 14 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 14 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L15",
+          "code": "Leçon 15",
+          "title_fr": "Le dimanche matin",
+          "title_zh": "周日的上午",
+          "book_pages": [
+            84,
+            87
+          ],
+          "pages": [
+            {
+              "book_page": 84,
+              "pdf_page": 92
+            },
+            {
+              "book_page": 85,
+              "pdf_page": 93
+            },
+            {
+              "book_page": 86,
+              "pdf_page": 94
+            },
+            {
+              "book_page": 87,
+              "pdf_page": 95
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "015.mp3",
+              "label": "015 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "061.mp3",
+              "label": "061 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "062.mp3",
+              "label": "062 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 15 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 15 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 15 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L16",
+          "code": "Leçon 16",
+          "title_fr": "Une journée avec Laure Manaudou",
+          "title_zh": "和洛儿·马纳多共度的一天",
+          "book_pages": [
+            88,
+            91
+          ],
+          "pages": [
+            {
+              "book_page": 88,
+              "pdf_page": 96
+            },
+            {
+              "book_page": 89,
+              "pdf_page": 97
+            },
+            {
+              "book_page": 90,
+              "pdf_page": 98
+            },
+            {
+              "book_page": 91,
+              "pdf_page": 99
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "016.mp3",
+              "label": "016 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 16 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 16 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            },
+            {
+              "file": "Lecon 16.mp3",
+              "label": "本课课文原声",
+              "kind": "课文"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "SF4",
+          "code": "Savoir-faire",
+          "title_fr": "Savoir-faire 4",
+          "title_zh": "学以致用",
+          "book_pages": [
+            92,
+            92
+          ],
+          "pages": [
+            {
+              "book_page": 92,
+              "pdf_page": 100
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "063.mp3",
+              "label": "063 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "U5",
+      "title_fr": "Unité 5 · La vie de tous les jours",
+      "title_zh": "日常生活",
+      "cover_page": 93,
+      "items": [
+        {
+          "id": "L17",
+          "code": "Leçon 17",
+          "title_fr": "On fait des crêpes ?",
+          "title_zh": "咱们做可丽饼吧？",
+          "book_pages": [
+            94,
+            97
+          ],
+          "pages": [
+            {
+              "book_page": 94,
+              "pdf_page": 102
+            },
+            {
+              "book_page": 95,
+              "pdf_page": 103
+            },
+            {
+              "book_page": 96,
+              "pdf_page": 104
+            },
+            {
+              "book_page": 97,
+              "pdf_page": 105
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "017.mp3",
+              "label": "017 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "064.mp3",
+              "label": "064 · 购物清单",
+              "kind": "numbered"
+            },
+            {
+              "file": "065.mp3",
+              "label": "065 · 我们吃什么？",
+              "kind": "numbered"
+            },
+            {
+              "file": "066.mp3",
+              "label": "066 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 17 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 17 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 17 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L18",
+          "code": "Leçon 18",
+          "title_fr": "Il est comment ?",
+          "title_zh": "它是什么样的？",
+          "book_pages": [
+            98,
+            101
+          ],
+          "pages": [
+            {
+              "book_page": 98,
+              "pdf_page": 106
+            },
+            {
+              "book_page": 99,
+              "pdf_page": 107
+            },
+            {
+              "book_page": 100,
+              "pdf_page": 108
+            },
+            {
+              "book_page": 101,
+              "pdf_page": 109
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "018.mp3",
+              "label": "018 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "067.mp3",
+              "label": "067 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "068.mp3",
+              "label": "068 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "069.mp3",
+              "label": "069 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 18 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 18 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L19",
+          "code": "Leçon 19",
+          "title_fr": "Chère Léa...",
+          "title_zh": "亲爱的蕾娅……",
+          "book_pages": [
+            102,
+            105
+          ],
+          "pages": [
+            {
+              "book_page": 102,
+              "pdf_page": 110
+            },
+            {
+              "book_page": 103,
+              "pdf_page": 111
+            },
+            {
+              "book_page": 104,
+              "pdf_page": 112
+            },
+            {
+              "book_page": 105,
+              "pdf_page": 113
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "019.mp3",
+              "label": "019 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "070.mp3",
+              "label": "070 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "071.mp3",
+              "label": "071 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 19 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 19 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 19 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L20",
+          "code": "Leçon 20",
+          "title_fr": "Les fêtes",
+          "title_zh": "节日",
+          "book_pages": [
+            106,
+            109
+          ],
+          "pages": [
+            {
+              "book_page": 106,
+              "pdf_page": 114
+            },
+            {
+              "book_page": 107,
+              "pdf_page": 115
+            },
+            {
+              "book_page": 108,
+              "pdf_page": 116
+            },
+            {
+              "book_page": 109,
+              "pdf_page": 117
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "020.mp3",
+              "label": "020 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 20 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            },
+            {
+              "file": "Lecon 20.mp3",
+              "label": "本课课文原声",
+              "kind": "课文"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "SF5",
+          "code": "Savoir-faire",
+          "title_fr": "Savoir-faire 5",
+          "title_zh": "学以致用",
+          "book_pages": [
+            110,
+            110
+          ],
+          "pages": [
+            {
+              "book_page": 110,
+              "pdf_page": 118
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "072.mp3",
+              "label": "072 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "U6",
+      "title_fr": "Unité 6 · Vivre avec les autres",
+      "title_zh": "与人相处",
+      "cover_page": 111,
+      "items": [
+        {
+          "id": "L21",
+          "code": "Leçon 21",
+          "title_fr": "C'est interdit !",
+          "title_zh": "这里被禁止的！",
+          "book_pages": [
+            112,
+            115
+          ],
+          "pages": [
+            {
+              "book_page": 112,
+              "pdf_page": 120
+            },
+            {
+              "book_page": 113,
+              "pdf_page": 121
+            },
+            {
+              "book_page": 114,
+              "pdf_page": 122
+            },
+            {
+              "book_page": 115,
+              "pdf_page": 123
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "021.mp3",
+              "label": "021 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "073.mp3",
+              "label": "073 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "074.mp3",
+              "label": "074 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "075.mp3",
+              "label": "075 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "076.mp3",
+              "label": "076 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 21 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 21 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 21 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L22",
+          "code": "Leçon 22",
+          "title_fr": "Petites annonces",
+          "title_zh": "启事",
+          "book_pages": [
+            116,
+            119
+          ],
+          "pages": [
+            {
+              "book_page": 116,
+              "pdf_page": 124
+            },
+            {
+              "book_page": 117,
+              "pdf_page": 125
+            },
+            {
+              "book_page": 118,
+              "pdf_page": 126
+            },
+            {
+              "book_page": 119,
+              "pdf_page": 127
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "022.mp3",
+              "label": "022 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "077.mp3",
+              "label": "077 · 听力文本",
+              "kind": "numbered"
+            },
+            {
+              "file": "078.mp3",
+              "label": "078 · 请家教",
+              "kind": "numbered"
+            },
+            {
+              "file": "079.mp3",
+              "label": "079 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 22 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 22 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 22 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L23",
+          "code": "Leçon 23",
+          "title_fr": "Qu'est-ce qu'on lui offre ?",
+          "title_zh": "我们送她什么呢？",
+          "book_pages": [
+            120,
+            123
+          ],
+          "pages": [
+            {
+              "book_page": 120,
+              "pdf_page": 128
+            },
+            {
+              "book_page": 121,
+              "pdf_page": 129
+            },
+            {
+              "book_page": 122,
+              "pdf_page": 130
+            },
+            {
+              "book_page": 123,
+              "pdf_page": 131
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "023.mp3",
+              "label": "023 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "080.mp3",
+              "label": "080 · 选什么礼物呢？",
+              "kind": "numbered"
+            },
+            {
+              "file": "081.mp3",
+              "label": "081 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 23 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 23 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 23 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L24",
+          "code": "Leçon 24",
+          "title_fr": "Le candidat idéal...",
+          "title_zh": "理想的应聘者",
+          "book_pages": [
+            124,
+            127
+          ],
+          "pages": [
+            {
+              "book_page": 124,
+              "pdf_page": 132
+            },
+            {
+              "book_page": 125,
+              "pdf_page": 133
+            },
+            {
+              "book_page": 126,
+              "pdf_page": 134
+            },
+            {
+              "book_page": 127,
+              "pdf_page": 135
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "024.mp3",
+              "label": "024 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "082.mp3",
+              "label": "082 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 24 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            },
+            {
+              "file": "Lecon 24.mp3",
+              "label": "本课课文原声",
+              "kind": "课文"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "SF6",
+          "code": "Savoir-faire",
+          "title_fr": "Savoir-faire 6",
+          "title_zh": "学以致用",
+          "book_pages": [
+            128,
+            128
+          ],
+          "pages": [
+            {
+              "book_page": 128,
+              "pdf_page": 136
+            }
+          ],
+          "audio_tracks": [],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "EV2",
+          "code": "Évaluation 2",
+          "title_fr": "DELF A1",
+          "title_zh": "仿真模拟 2",
+          "book_pages": [
+            129,
+            130
+          ],
+          "pages": [
+            {
+              "book_page": 129,
+              "pdf_page": 137
+            },
+            {
+              "book_page": 130,
+              "pdf_page": 138
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "083.mp3",
+              "label": "083 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "084.mp3",
+              "label": "084 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "U7",
+      "title_fr": "Unité 7 · Un peu, beaucoup, passionnément...",
+      "title_zh": "一点儿，非常，特别……",
+      "cover_page": 131,
+      "items": [
+        {
+          "id": "L25",
+          "code": "Leçon 25",
+          "title_fr": "Enquête",
+          "title_zh": "街头调查",
+          "book_pages": [
+            132,
+            135
+          ],
+          "pages": [
+            {
+              "book_page": 132,
+              "pdf_page": 140
+            },
+            {
+              "book_page": 133,
+              "pdf_page": 141
+            },
+            {
+              "book_page": 134,
+              "pdf_page": 142
+            },
+            {
+              "book_page": 135,
+              "pdf_page": 143
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "025.mp3",
+              "label": "025 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "085.mp3",
+              "label": "085 · 法国人的闲暇活动",
+              "kind": "numbered"
+            },
+            {
+              "file": "086.mp3",
+              "label": "086 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 25 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 25 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 25 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L26",
+          "code": "Leçon 26",
+          "title_fr": "Quitter Paris",
+          "title_zh": "离开巴黎",
+          "book_pages": [
+            136,
+            139
+          ],
+          "pages": [
+            {
+              "book_page": 136,
+              "pdf_page": 144
+            },
+            {
+              "book_page": 137,
+              "pdf_page": 145
+            },
+            {
+              "book_page": 138,
+              "pdf_page": 146
+            },
+            {
+              "book_page": 139,
+              "pdf_page": 147
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "026.mp3",
+              "label": "026 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "087.mp3",
+              "label": "087 · 支持还是反对（续）",
+              "kind": "numbered"
+            },
+            {
+              "file": "088.mp3",
+              "label": "088 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 26 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 26 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 26 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L27",
+          "code": "Leçon 27",
+          "title_fr": "Vivement les vacances !",
+          "title_zh": "假期快来吧！",
+          "book_pages": [
+            140,
+            143
+          ],
+          "pages": [
+            {
+              "book_page": 140,
+              "pdf_page": 148
+            },
+            {
+              "book_page": 141,
+              "pdf_page": 149
+            },
+            {
+              "book_page": 142,
+              "pdf_page": 150
+            },
+            {
+              "book_page": 143,
+              "pdf_page": 151
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "027.mp3",
+              "label": "027 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "089.mp3",
+              "label": "089 · 假期快来吧！",
+              "kind": "numbered"
+            },
+            {
+              "file": "090.mp3",
+              "label": "090 · 这个假期怎么样？",
+              "kind": "numbered"
+            },
+            {
+              "file": "091.mp3",
+              "label": "091 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 27 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 27 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 27 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L28",
+          "code": "Leçon 28",
+          "title_fr": "Les Français en vacances",
+          "title_zh": "法国人过假期",
+          "book_pages": [
+            144,
+            147
+          ],
+          "pages": [
+            {
+              "book_page": 144,
+              "pdf_page": 152
+            },
+            {
+              "book_page": 145,
+              "pdf_page": 153
+            },
+            {
+              "book_page": 146,
+              "pdf_page": 154
+            },
+            {
+              "book_page": 147,
+              "pdf_page": 155
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "028.mp3",
+              "label": "028 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 28 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "SF7",
+          "code": "Savoir-faire",
+          "title_fr": "Savoir-faire 7",
+          "title_zh": "学以致用",
+          "book_pages": [
+            148,
+            148
+          ],
+          "pages": [
+            {
+              "book_page": 148,
+              "pdf_page": 156
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "092.mp3",
+              "label": "092 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "093.mp3",
+              "label": "093 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "U8",
+      "title_fr": "Unité 8 · Tout le monde en parle...",
+      "title_zh": "大家都在说这事儿",
+      "cover_page": 149,
+      "items": [
+        {
+          "id": "L29",
+          "code": "Leçon 29",
+          "title_fr": "Enfant de la ville",
+          "title_zh": "城里的孩子",
+          "book_pages": [
+            150,
+            153
+          ],
+          "pages": [
+            {
+              "book_page": 150,
+              "pdf_page": 158
+            },
+            {
+              "book_page": 151,
+              "pdf_page": 159
+            },
+            {
+              "book_page": 152,
+              "pdf_page": 160
+            },
+            {
+              "book_page": 153,
+              "pdf_page": 161
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "029.mp3",
+              "label": "029 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "094.mp3",
+              "label": "094 · 访谈",
+              "kind": "numbered"
+            },
+            {
+              "file": "095.mp3",
+              "label": "095 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "096.mp3",
+              "label": "096 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 29 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 29 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L30",
+          "code": "Leçon 30",
+          "title_fr": "Fait divers",
+          "title_zh": "社会杂闻",
+          "book_pages": [
+            154,
+            157
+          ],
+          "pages": [
+            {
+              "book_page": 154,
+              "pdf_page": 162
+            },
+            {
+              "book_page": 155,
+              "pdf_page": 163
+            },
+            {
+              "book_page": 156,
+              "pdf_page": 164
+            },
+            {
+              "book_page": 157,
+              "pdf_page": 165
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "030.mp3",
+              "label": "030 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "097.mp3",
+              "label": "097 · 发生了什么？",
+              "kind": "numbered"
+            },
+            {
+              "file": "098.mp3",
+              "label": "098 · 他们的话不一致！",
+              "kind": "numbered"
+            },
+            {
+              "file": "099.mp3",
+              "label": "099 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "100.mp3",
+              "label": "100 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 30 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 30 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 30 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L31",
+          "code": "Leçon 31",
+          "title_fr": "Ma première histoire d'amour",
+          "title_zh": "我的初恋故事",
+          "book_pages": [
+            158,
+            161
+          ],
+          "pages": [
+            {
+              "book_page": 158,
+              "pdf_page": 166
+            },
+            {
+              "book_page": 159,
+              "pdf_page": 167
+            },
+            {
+              "book_page": 160,
+              "pdf_page": 168
+            },
+            {
+              "book_page": 161,
+              "pdf_page": 169
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "031.mp3",
+              "label": "031 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "101.mp3",
+              "label": "101 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "102.mp3",
+              "label": "102 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "103.mp3",
+              "label": "103 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 31 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 31 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L32",
+          "code": "Leçon 32",
+          "title_fr": "La 2CV",
+          "title_zh": "两马力车",
+          "book_pages": [
+            162,
+            165
+          ],
+          "pages": [
+            {
+              "book_page": 162,
+              "pdf_page": 170
+            },
+            {
+              "book_page": 163,
+              "pdf_page": 171
+            },
+            {
+              "book_page": 164,
+              "pdf_page": 172
+            },
+            {
+              "book_page": 165,
+              "pdf_page": 173
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "032.mp3",
+              "label": "032 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 32 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            },
+            {
+              "file": "Lecon 32.mp3",
+              "label": "本课课文原声",
+              "kind": "课文"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "SF8",
+          "code": "Savoir-faire",
+          "title_fr": "Savoir-faire 8",
+          "title_zh": "学以致用",
+          "book_pages": [
+            166,
+            166
+          ],
+          "pages": [
+            {
+              "book_page": 166,
+              "pdf_page": 174
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "104.mp3",
+              "label": "104 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "U9",
+      "title_fr": "Unité 9 · On verra bien !",
+      "title_zh": "走着瞧吧！",
+      "cover_page": 167,
+      "items": [
+        {
+          "id": "L33",
+          "code": "Leçon 33",
+          "title_fr": "Beau fixe",
+          "title_zh": "持续晴天",
+          "book_pages": [
+            168,
+            171
+          ],
+          "pages": [
+            {
+              "book_page": 168,
+              "pdf_page": 176
+            },
+            {
+              "book_page": 169,
+              "pdf_page": 177
+            },
+            {
+              "book_page": 170,
+              "pdf_page": 178
+            },
+            {
+              "book_page": 171,
+              "pdf_page": 179
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "033.mp3",
+              "label": "033 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "105.mp3",
+              "label": "105 · 初识",
+              "kind": "numbered"
+            },
+            {
+              "file": "106.mp3",
+              "label": "106 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "107.mp3",
+              "label": "107 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "108.mp3",
+              "label": "108 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "109.mp3",
+              "label": "109 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "110.mp3",
+              "label": "110 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 33 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 33 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 33 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L34",
+          "code": "Leçon 34",
+          "title_fr": "Projets d'avenir",
+          "title_zh": "未来计划",
+          "book_pages": [
+            172,
+            175
+          ],
+          "pages": [
+            {
+              "book_page": 172,
+              "pdf_page": 180
+            },
+            {
+              "book_page": 173,
+              "pdf_page": 181
+            },
+            {
+              "book_page": 174,
+              "pdf_page": 182
+            },
+            {
+              "book_page": 175,
+              "pdf_page": 183
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "108.mp3",
+              "label": "108 · 课文对话",
+              "kind": "dialogue"
+            },
+            {
+              "file": "109.mp3",
+              "label": "109 · 交际 5",
+              "kind": "exercise"
+            },
+            {
+              "file": "110.mp3",
+              "label": "110 · 发音",
+              "kind": "prononcez"
+            },
+            {
+              "file": "Lecon 34 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 34 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 34 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": false,
+          "badge": null
+        },
+        {
+          "id": "L35",
+          "code": "Leçon 35",
+          "title_fr": "Envie de changement",
+          "title_zh": "作出改变的意愿",
+          "book_pages": [
+            176,
+            179
+          ],
+          "pages": [
+            {
+              "book_page": 176,
+              "pdf_page": 184
+            },
+            {
+              "book_page": 177,
+              "pdf_page": 185
+            },
+            {
+              "book_page": 178,
+              "pdf_page": 186
+            },
+            {
+              "book_page": 179,
+              "pdf_page": 187
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "035.mp3",
+              "label": "035 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "111.mp3",
+              "label": "111 · 他们将要做什么？",
+              "kind": "numbered"
+            },
+            {
+              "file": "112.mp3",
+              "label": "112 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "113.mp3",
+              "label": "113 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "114.mp3",
+              "label": "114 · 交际",
+              "kind": "numbered"
+            },
+            {
+              "file": "115.mp3",
+              "label": "115 · 发音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 35 Conjugaison.mp3",
+              "label": "动词变位原声",
+              "kind": "conjugaison"
+            },
+            {
+              "file": "Lecon 35 Savoir dire.mp3",
+              "label": "学会说原声",
+              "kind": "savoir_dire"
+            },
+            {
+              "file": "Lecon 35 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "L36",
+          "code": "Leçon 36",
+          "title_fr": "Le pain, mangez-en !",
+          "title_zh": "面包，吃吧！",
+          "book_pages": [
+            180,
+            183
+          ],
+          "pages": [
+            {
+              "book_page": 180,
+              "pdf_page": 188
+            },
+            {
+              "book_page": 181,
+              "pdf_page": 189
+            },
+            {
+              "book_page": 182,
+              "pdf_page": 190
+            },
+            {
+              "book_page": 183,
+              "pdf_page": 191
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "036.mp3",
+              "label": "036 · 教材录音",
+              "kind": "numbered"
+            },
+            {
+              "file": "Lecon 36 Vocabulaire.mp3",
+              "label": "词汇表原声",
+              "kind": "vocabulaire"
+            },
+            {
+              "file": "Lecon 36.mp3",
+              "label": "本课课文原声",
+              "kind": "课文"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "SF9",
+          "code": "Savoir-faire",
+          "title_fr": "Savoir-faire 9",
+          "title_zh": "学以致用",
+          "book_pages": [
+            184,
+            184
+          ],
+          "pages": [
+            {
+              "book_page": 184,
+              "pdf_page": 192
+            }
+          ],
+          "audio_tracks": [],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "EV3",
+          "code": "Évaluation 3",
+          "title_fr": "DELF A1",
+          "title_zh": "仿真模拟 3",
+          "book_pages": [
+            185,
+            186
+          ],
+          "pages": [
+            {
+              "book_page": 185,
+              "pdf_page": 193
+            },
+            {
+              "book_page": 186,
+              "pdf_page": 194
+            }
+          ],
+          "audio_tracks": [
+            {
+              "file": "116.mp3",
+              "label": "116 · 教材录音",
+              "kind": "numbered"
+            }
+          ],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    },
+    {
+      "id": "AX",
+      "title_fr": "Annexes",
+      "title_zh": "附录",
+      "cover_page": 187,
+      "items": [
+        {
+          "id": "AX1",
+          "code": "Vocabulaire thématique",
+          "title_fr": "Vocabulaire thématique",
+          "title_zh": "主题词汇表",
+          "book_pages": [
+            187,
+            191
+          ],
+          "pages": [
+            {
+              "book_page": 187,
+              "pdf_page": 195
+            },
+            {
+              "book_page": 188,
+              "pdf_page": 196
+            },
+            {
+              "book_page": 189,
+              "pdf_page": 197
+            },
+            {
+              "book_page": 190,
+              "pdf_page": 198
+            },
+            {
+              "book_page": 191,
+              "pdf_page": 199
+            }
+          ],
+          "audio_tracks": [],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "AX2",
+          "code": "Transcriptions",
+          "title_fr": "Transcriptions",
+          "title_zh": "听力文本",
+          "book_pages": [
+            192,
+            198
+          ],
+          "pages": [
+            {
+              "book_page": 192,
+              "pdf_page": 200
+            },
+            {
+              "book_page": 193,
+              "pdf_page": 201
+            },
+            {
+              "book_page": 194,
+              "pdf_page": 202
+            },
+            {
+              "book_page": 195,
+              "pdf_page": 203
+            },
+            {
+              "book_page": 196,
+              "pdf_page": 204
+            },
+            {
+              "book_page": 197,
+              "pdf_page": 205
+            },
+            {
+              "book_page": 198,
+              "pdf_page": 206
+            }
+          ],
+          "audio_tracks": [],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "AX3",
+          "code": "Mémento grammatical",
+          "title_fr": "Mémento grammatical",
+          "title_zh": "语法概要",
+          "book_pages": [
+            199,
+            209
+          ],
+          "pages": [
+            {
+              "book_page": 199,
+              "pdf_page": 207
+            },
+            {
+              "book_page": 200,
+              "pdf_page": 208
+            },
+            {
+              "book_page": 201,
+              "pdf_page": 209
+            },
+            {
+              "book_page": 202,
+              "pdf_page": 210
+            },
+            {
+              "book_page": 203,
+              "pdf_page": 211
+            },
+            {
+              "book_page": 204,
+              "pdf_page": 212
+            },
+            {
+              "book_page": 205,
+              "pdf_page": 213
+            },
+            {
+              "book_page": 206,
+              "pdf_page": 214
+            },
+            {
+              "book_page": 207,
+              "pdf_page": 215
+            },
+            {
+              "book_page": 208,
+              "pdf_page": 216
+            },
+            {
+              "book_page": 209,
+              "pdf_page": 217
+            }
+          ],
+          "audio_tracks": [],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "AX4",
+          "code": "Tableau de conjugaison",
+          "title_fr": "Tableau de conjugaison",
+          "title_zh": "动词变位表",
+          "book_pages": [
+            210,
+            212
+          ],
+          "pages": [
+            {
+              "book_page": 210,
+              "pdf_page": 218
+            },
+            {
+              "book_page": 211,
+              "pdf_page": 219
+            },
+            {
+              "book_page": 212,
+              "pdf_page": 220
+            }
+          ],
+          "audio_tracks": [],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "AX5",
+          "code": "Lexique trilingue",
+          "title_fr": "Lexique trilingue",
+          "title_zh": "总词汇表",
+          "book_pages": [
+            213,
+            224
+          ],
+          "pages": [
+            {
+              "book_page": 213,
+              "pdf_page": 221
+            },
+            {
+              "book_page": 214,
+              "pdf_page": 222
+            },
+            {
+              "book_page": 215,
+              "pdf_page": 223
+            },
+            {
+              "book_page": 216,
+              "pdf_page": 224
+            },
+            {
+              "book_page": 217,
+              "pdf_page": 225
+            },
+            {
+              "book_page": 218,
+              "pdf_page": 226
+            },
+            {
+              "book_page": 219,
+              "pdf_page": 227
+            },
+            {
+              "book_page": 220,
+              "pdf_page": 228
+            },
+            {
+              "book_page": 221,
+              "pdf_page": 229
+            },
+            {
+              "book_page": 222,
+              "pdf_page": 230
+            },
+            {
+              "book_page": 223,
+              "pdf_page": 231
+            },
+            {
+              "book_page": 224,
+              "pdf_page": 232
+            }
+          ],
+          "audio_tracks": [],
+          "reflowed": true,
+          "badge": null
+        },
+        {
+          "id": "AX6",
+          "code": "Tableau des contenus",
+          "title_fr": "Tableau des contenus",
+          "title_zh": "学习内容提要",
+          "book_pages": [
+            225,
+            231
+          ],
+          "pages": [
+            {
+              "book_page": 225,
+              "pdf_page": 233
+            },
+            {
+              "book_page": 226,
+              "pdf_page": 234
+            },
+            {
+              "book_page": 227,
+              "pdf_page": 235
+            },
+            {
+              "book_page": 228,
+              "pdf_page": 236
+            },
+            {
+              "book_page": 229,
+              "pdf_page": 237
+            },
+            {
+              "book_page": 230,
+              "pdf_page": 238
+            },
+            {
+              "book_page": 231,
+              "pdf_page": 239
+            }
+          ],
+          "audio_tracks": [],
+          "reflowed": true,
+          "badge": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1410 @@
+{
+  "id": "L17",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 5 · La vie de tous les jours",
+  "unit_zh": "日常生活",
+  "code": "Leçon 17",
+  "title_fr": "On fait des crêpes ?",
+  "title_zh": "咱们做可丽饼吧？",
+  "book_pages": [
+    94,
+    97
+  ],
+  "page_images": [
+    {
+      "book_page": 94,
+      "pdf_page": 102,
+      "label": "P.94"
+    },
+    {
+      "book_page": 95,
+      "pdf_page": 103,
+      "label": "P.95"
+    },
+    {
+      "book_page": 96,
+      "pdf_page": 104,
+      "label": "P.96"
+    },
+    {
+      "book_page": 97,
+      "pdf_page": 105,
+      "label": "P.97"
+    }
+  ],
+  "audio_refs": [
+    "064",
+    "065",
+    "066"
+  ],
+  "pages": [
+    {
+      "book_page": 94,
+      "pdf_page": 102,
+      "label": "P.94 · 对话 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "On fait des crêpes ?",
+          "audio_file": null,
+          "lines": [
+            {
+              "id": "L17_D1_1",
+              "fr": "– C'est la Chandeleur. On fait des crêpes, ce soir ?",
+              "zh": "– 圣蜡节到了。咱们今晚做可丽饼吧？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_2",
+              "fr": "– D'accord, mais tu fais les courses.",
+              "zh": "– 好啊，不过你得去买东西。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_3",
+              "fr": "– Et toi, tu fais les crêpes, alors.",
+              "zh": "– 那你就负责做饼喽。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_4",
+              "fr": "– Oui, bien sûr. On invite Max et Sarah ?",
+              "zh": "– 当然了。咱们请马克斯和萨拉来吧？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_5",
+              "fr": "– Ah, oui ! Bon. Il faut de la farine et des œufs, c'est ça ?",
+              "zh": "– 啊，对呀！好。需要面粉和鸡蛋，对吧？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_6",
+              "fr": "– Hum, hum.",
+              "zh": "– 嗯，嗯。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_7",
+              "fr": "– Combien de kilos de farine ?",
+              "zh": "– 几公斤的面粉？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_8",
+              "fr": "– Un kilo de farine et six œufs. Achète aussi un litre de lait et 250 grammes de beurre.",
+              "zh": "– 1公斤面粉，鸡蛋要6个。再买1升牛奶和250克黄油。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_9",
+              "fr": "– C'est tout ?",
+              "zh": "– 就这些？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_10",
+              "fr": "– Non, prends du sucre et de la confiture. Et du cidre.",
+              "zh": "– 不，还要糖和果酱。还有苹果酒。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_11",
+              "fr": "– Deux bouteilles, c'est assez ?",
+              "zh": "– 买两瓶，够吗？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_12",
+              "fr": "– Oui, ça va. Et achète aussi de l'eau minérale, du Coca et des céréales...",
+              "zh": "– 嗯，够了。还得买矿泉水、可乐和谷物片儿……",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_13",
+              "fr": "– Des céréales ? Pour faire des crêpes !",
+              "zh": "– 谷物片儿？做饼用？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_14",
+              "fr": "– Non, pour le petit déjeuner.",
+              "zh": "– 不是啦，早饭吃的。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_15",
+              "fr": "– Ah ! Tu téléphones à Max et Sarah ?",
+              "zh": "– 噢。你给马克斯和萨拉打电话？",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_16",
+              "fr": "– D'accord.",
+              "zh": "– 行。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_D1_17",
+              "fr": "– Bon. J'y vais.",
+              "zh": "– 好吧，我去了。",
+              "start": null,
+              "end": null
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L17_p094_1.jpg",
+              "caption": "厨房煎可丽饼对话场景插图"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "la Chandeleur 圣蜡节",
+              "paragraphs": [
+                "圣蜡节是圣母马利亚行洁净礼的日子，也是初生的耶稣被带到主堂瞻礼的节日。这一天教堂里点燃所有的蜡烛，象征耶稣使光明重返人间。这一天也是圣诞节传统活动结束的日子，人们要等到这一天才收起为纪念耶稣诞生而摆放的马槽。",
+                "法国圣蜡节独特的美食是可丽饼，即用鸡蛋、牛奶和面粉做的薄摊饼。这一天家人朋友都喜欢聚在一起品尝自己动手做的可丽饼。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "Il faut de la farine et des œufs, c'est ça ? 需要面粉和鸡蛋，对吧？",
+              "paragraphs": [
+                "il faut 是个无人称句式，后面可以接名词，详见第22课语法②。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "Combien de kilos de farine ? 几公斤的面粉？",
+              "paragraphs": [
+                "■ 这是一个省略问句，完整句式为 Combien de kilos de farine faut-il ?",
+                "■ 如果提问“多少的……”，使用疑问词组 combien de，介词 de 后面接不含冠词的名词。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "– Combien de filles a-t-il dans votre classe ?",
+                  "zh": "你们班上有几个女孩？",
+                  "mark": ""
+                },
+                {
+                  "fr": "– Il y a 5 filles.",
+                  "zh": "有五个。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "title": "C'est tout ? 就这些？",
+              "paragraphs": [
+                "tout 在这里是个泛指代词，指“这一切的东西”。",
+                "C'est tout ? 表示“这就是所有要买的东西，没别的了吗？”"
+              ],
+              "examples": []
+            },
+            {
+              "num": "5",
+              "title": "Bon. J'y vais. 好吧，我去了。",
+              "paragraphs": [
+                "该句中，bon 是感叹词，表示赞成或确认，如："
+              ],
+              "examples": [
+                {
+                  "fr": "Bon ! Passons à autre chose.",
+                  "zh": "好吧！咱们说别的事儿。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 95,
+      "pdf_page": 103,
+      "label": "P.95 · 词汇表 / 初识 / 语法",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 17 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L17_V01",
+              "word": "acheter",
+              "speak": "acheter",
+              "pos": "v.t.",
+              "zh": "买",
+              "start": 1.96,
+              "end": 3.46
+            },
+            {
+              "id": "L17_V02",
+              "word": "assez",
+              "speak": "assez",
+              "pos": "adv.",
+              "zh": "足够地",
+              "start": 4.92,
+              "end": 5.62
+            },
+            {
+              "id": "L17_V03",
+              "word": "beurre",
+              "speak": "beurre",
+              "pos": "n.m.",
+              "zh": "黄油",
+              "start": 7.1,
+              "end": 8.18
+            },
+            {
+              "id": "L17_V04",
+              "word": "boire",
+              "speak": "boire",
+              "pos": "v.t.",
+              "zh": "喝",
+              "start": 9.08,
+              "end": 10.1
+            },
+            {
+              "id": "L17_V05",
+              "word": "bouteille",
+              "speak": "bouteille",
+              "pos": "n.f.",
+              "zh": "瓶子",
+              "start": 11.7,
+              "end": 12.5
+            },
+            {
+              "id": "L17_V06",
+              "word": "Chandeleur",
+              "speak": "Chandeleur",
+              "pos": "n.f.",
+              "zh": "圣蜡节（天主教节日）",
+              "start": 13.78,
+              "end": 14.94
+            },
+            {
+              "id": "L17_V07",
+              "word": "cidre",
+              "speak": "cidre",
+              "pos": "n.m.",
+              "zh": "苹果酒",
+              "start": 16.14,
+              "end": 17.18
+            },
+            {
+              "id": "L17_V08",
+              "word": "coca",
+              "speak": "coca",
+              "pos": "n.m.",
+              "zh": "可乐",
+              "start": 18.54,
+              "end": 19.24
+            },
+            {
+              "id": "L17_V09",
+              "word": "confiture",
+              "speak": "confiture",
+              "pos": "n.f.",
+              "zh": "果酱",
+              "start": 20.44,
+              "end": 21.64
+            },
+            {
+              "id": "L17_V10",
+              "word": "crêpe",
+              "speak": "crêpe",
+              "pos": "n.f.",
+              "zh": "可丽饼（一种以鸡蛋、面粉为原料的油煎薄饼）",
+              "start": 24.32,
+              "end": 25.96
+            },
+            {
+              "id": "L17_V11",
+              "word": "dîner",
+              "speak": "dîner",
+              "pos": "n.m.",
+              "zh": "晚餐",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_V12",
+              "word": "dîner",
+              "speak": "dîner",
+              "pos": "v.i.",
+              "zh": "吃晚餐",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L17_V13",
+              "word": "eau",
+              "speak": "eau",
+              "pos": "n.f.",
+              "zh": "水",
+              "start": 25.72,
+              "end": 27.36
+            },
+            {
+              "id": "L17_V14",
+              "word": "il faut",
+              "speak": "il faut",
+              "pos": "v.impers.",
+              "zh": "需要；必须，应该，应当（原形动词为falloir）",
+              "start": 27.34,
+              "end": 28.12
+            },
+            {
+              "id": "L17_V15",
+              "word": "farine",
+              "speak": "farine",
+              "pos": "n.f.",
+              "zh": "面粉",
+              "start": 30.8,
+              "end": 31.82
+            },
+            {
+              "id": "L17_V16",
+              "word": "fromage",
+              "speak": "fromage",
+              "pos": "n.m.",
+              "zh": "奶酪",
+              "start": 33.12,
+              "end": 34.32
+            },
+            {
+              "id": "L17_V17",
+              "word": "gramme",
+              "speak": "gramme",
+              "pos": "n.m.",
+              "zh": "克",
+              "start": 35.48,
+              "end": 37.26
+            },
+            {
+              "id": "L17_V18",
+              "word": "inviter",
+              "speak": "inviter",
+              "pos": "v.t.",
+              "zh": "邀请",
+              "start": 37.86,
+              "end": 38.7
+            },
+            {
+              "id": "L17_V19",
+              "word": "kilo",
+              "speak": "kilo",
+              "pos": "n.m.",
+              "zh": "公斤，千克（kilogramme的缩写）",
+              "start": 40.16,
+              "end": 40.7
+            },
+            {
+              "id": "L17_V20",
+              "word": "lait",
+              "speak": "lait",
+              "pos": "n.m.",
+              "zh": "牛奶",
+              "start": 43.9,
+              "end": 44.46
+            },
+            {
+              "id": "L17_V21",
+              "word": "légumes",
+              "speak": "légumes",
+              "pos": "n.m.pl.",
+              "zh": "蔬菜",
+              "start": 45.22,
+              "end": 46.64
+            },
+            {
+              "id": "L17_V22",
+              "word": "liste",
+              "speak": "liste",
+              "pos": "n.f.",
+              "zh": "单子，清单",
+              "start": 47.08,
+              "end": 49.52
+            },
+            {
+              "id": "L17_V23",
+              "word": "livre",
+              "speak": "livre",
+              "pos": "n.f.",
+              "zh": "半公斤；磅",
+              "start": 49.92,
+              "end": 51.1
+            },
+            {
+              "id": "L17_V24",
+              "word": "litre",
+              "speak": "litre",
+              "pos": "n.m.",
+              "zh": "升",
+              "start": 52.52,
+              "end": 53.54
+            },
+            {
+              "id": "L17_V25",
+              "word": "minéral(e)",
+              "speak": "minéral, minérale",
+              "pos": "adj.",
+              "zh": "矿物质的；含矿物质的",
+              "start": 54.24,
+              "end": 55.78
+            },
+            {
+              "id": "L17_V26",
+              "word": "eau minérale",
+              "speak": "eau minérale",
+              "pos": "",
+              "zh": "矿泉水",
+              "start": 58.2,
+              "end": 59.14
+            },
+            {
+              "id": "L17_V27",
+              "word": "œuf [œf] (pl. œufs [ø])",
+              "speak": "œuf",
+              "pos": "n.m.",
+              "zh": "鸡蛋",
+              "start": 60.6,
+              "end": 62.06
+            },
+            {
+              "id": "L17_V28",
+              "word": "pain",
+              "speak": "pain",
+              "pos": "n.m.",
+              "zh": "面包",
+              "start": 63.5,
+              "end": 64.66
+            },
+            {
+              "id": "L17_V29",
+              "word": "poisson",
+              "speak": "poisson",
+              "pos": "n.m.",
+              "zh": "鱼",
+              "start": 65.86,
+              "end": 66.8
+            },
+            {
+              "id": "L17_V30",
+              "word": "pomme",
+              "speak": "pomme",
+              "pos": "n.f.",
+              "zh": "苹果",
+              "start": 67.56,
+              "end": 68.6
+            },
+            {
+              "id": "L17_V31",
+              "word": "pomme de terre",
+              "speak": "pomme de terre",
+              "pos": "",
+              "zh": "土豆",
+              "start": 68.36,
+              "end": 69.24
+            },
+            {
+              "id": "L17_V32",
+              "word": "repas",
+              "speak": "repas",
+              "pos": "n.m.",
+              "zh": "餐；进餐",
+              "start": 69.62,
+              "end": 71.38
+            },
+            {
+              "id": "L17_V33",
+              "word": "riz",
+              "speak": "riz",
+              "pos": "n.m.",
+              "zh": "大米",
+              "start": 72.5,
+              "end": 73.24
+            },
+            {
+              "id": "L17_V34",
+              "word": "salade",
+              "speak": "salade",
+              "pos": "n.f.",
+              "zh": "凉拌生菜；生菜；沙拉",
+              "start": 74.48,
+              "end": 75.54
+            },
+            {
+              "id": "L17_V35",
+              "word": "sucre",
+              "speak": "sucre",
+              "pos": "n.m.",
+              "zh": "糖",
+              "start": 76.66,
+              "end": 77.76
+            },
+            {
+              "id": "L17_V36",
+              "word": "supermarché",
+              "speak": "supermarché",
+              "pos": "n.m.",
+              "zh": "超市",
+              "start": 79.12,
+              "end": 80.28
+            },
+            {
+              "id": "L17_V37",
+              "word": "téléphoner",
+              "speak": "téléphoner",
+              "pos": "v.i.",
+              "zh": "打电话",
+              "start": 81.64,
+              "end": 82.56
+            },
+            {
+              "id": "L17_V38",
+              "word": "téléphoner à qn",
+              "speak": "téléphoner à quelqu'un",
+              "pos": "",
+              "zh": "给某人打电话",
+              "start": 82.82,
+              "end": 85.92
+            },
+            {
+              "id": "L17_V39",
+              "word": "tout",
+              "speak": "tout",
+              "pos": "n.m.sing.",
+              "zh": "全部，一切，整体，全体",
+              "start": 85.68,
+              "end": 87.34
+            },
+            {
+              "id": "L17_V40",
+              "word": "viande",
+              "speak": "viande",
+              "pos": "n.f.",
+              "zh": "肉",
+              "start": 88.28,
+              "end": 89.54
+            },
+            {
+              "id": "L17_V41",
+              "word": "vin",
+              "speak": "vin",
+              "pos": "n.m.",
+              "zh": "葡萄酒",
+              "start": 91.18,
+              "end": 91.6
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. La liste de courses",
+          "title_zh": "购物清单",
+          "audio_files": [
+            "064.mp3"
+          ],
+          "paragraphs": [
+            "Liste : farine, pain, œufs, beurre, confiture, légumes"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez et relevez sur la liste les courses que vous entendez.",
+              "zh": "听录音，在清单上找出你听到的物品。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Complétez la liste et indiquez les quantités.",
+              "zh": "把购物单补充完整，记下要买的东西的数量。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L17_p095_1.jpg",
+              "caption": "手写购物清单便签（farine, pain, oeufs...）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1 L'article partitif",
+          "title_zh": "部分冠词",
+          "audio_files": [],
+          "paragraphs": [
+            "部分冠词用在不可数名词前面，表示整体中的一部分，而且其数量是不确定或无法计算的。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "L'article partitif 部分冠词",
+          "color": "orange",
+          "headers": [
+            "部分冠词",
+            "用法"
+          ],
+          "rows": [
+            [
+              "du (de l')",
+              "限定单数阳性名词"
+            ],
+            [
+              "de la (de l')",
+              "限定单数阴性名词"
+            ],
+            [
+              "des",
+              "限定多种不可数事物"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "L'article partitif (suite)",
+          "title_zh": "部分冠词用法说明",
+          "audio_files": [],
+          "paragraphs": [
+            "* 实际上，部分冠词就是由表示部分意义的介词 de 和定冠词 le, la, les 合在一起构成的。",
+            "Achète de l'eau, du sucre, de la farine et des légumes. 买矿泉水、糖、面粉和蔬菜。",
+            "On mange de la viande avec du vin rouge. 吃肉时喝红酒。",
+            "请注意：",
+            "■ 下列否定句中，de 代替了相应的部分冠词 du, de la 或 des，这是因为不可数名词做直接宾语，表示“零数量”：",
+            "Je bois du café, je ne bois pas de thé. 我喝咖啡，不喝茶。",
+            "Il ne prend pas de fromage le matin. 他早晨不吃奶酪。",
+            "■ 表示不可数物质的名词并不总是用部分冠词进行限定，如果表示总体概念、分类列举或确指时，可以用定冠词、不定冠词、主有形容词或指示形容词来限定该名词。例如：",
+            "Elle aime bien le café. 她非常喜欢咖啡。",
+            "Le bordeaux est un vin excellent. 波尔多酒是（接下页）"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 96,
+      "pdf_page": 104,
+      "label": "P.96 · 语法 / 动词变位 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1 L'article partitif (suite)",
+          "title_zh": "部分冠词（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "（接上页）Le bordeaux est un vin excellent. 波尔多酒是一种很好的葡萄酒。",
+            "Je prends mon petit-déjeuner à 7 heures du matin. 我早晨七点吃早餐。",
+            "– Voulez-vous du pain ? 您要面包吗？",
+            "– Oui, mais je ne veux pas ce pain-là ! 要，但我不要这种面包！"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2 Les verbes boire, acheter et manger au présent",
+          "title_zh": "动词 boire, acheter 和 manger 的现在时变位",
+          "audio_files": [
+            "Lecon 17 Conjugaison.mp3"
+          ],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "boire",
+          "color": "purple",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re",
+              "je bois",
+              "nous buvons"
+            ],
+            [
+              "2e",
+              "tu bois",
+              "Vous buvez"
+            ],
+            [
+              "3e",
+              "il/elle boit",
+              "ils/elles boivent"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "acheter",
+          "color": "orange",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re",
+              "J'achète",
+              "nous achetons"
+            ],
+            [
+              "2e",
+              "tu achètes",
+              "vous achetez"
+            ],
+            [
+              "3e",
+              "il/elle achète",
+              "ils/elles achètent"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "manger",
+          "color": "purple",
+          "headers": [
+            "人称",
+            "单数",
+            "复数"
+          ],
+          "rows": [
+            [
+              "1re",
+              "je mange",
+              "nous mangeons"
+            ],
+            [
+              "2e",
+              "tu manges",
+              "vous mangez"
+            ],
+            [
+              "3e",
+              "il/elle mange",
+              "ils/elles mangent"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 17 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Demander et exprimer des besoins",
+              "heading_zh": "询问和表述需求",
+              "lines": [
+                {
+                  "fr": "– Qu'est-ce qu'il faut ?",
+                  "zh": "",
+                  "start": 7.88,
+                  "end": 9.44
+                },
+                {
+                  "fr": "– Il faut de la confiture.",
+                  "zh": "",
+                  "start": 11.06,
+                  "end": 13.08
+                }
+              ]
+            },
+            {
+              "heading_fr": "S'informer sur des habitudes",
+              "heading_zh": "询问他人的习惯",
+              "lines": [
+                {
+                  "fr": "– Qu'est-ce que tu prends au petit déjeuner ?",
+                  "zh": "",
+                  "start": 18.7,
+                  "end": 21.54
+                },
+                {
+                  "fr": "– Je prends du café au lait.",
+                  "zh": "",
+                  "start": 23.24,
+                  "end": 26.82
+                },
+                {
+                  "fr": "– Qu'est-ce que tu bois ?",
+                  "zh": "",
+                  "start": 26.6,
+                  "end": 28.22
+                },
+                {
+                  "fr": "– De l'eau, s'il te plaît.",
+                  "zh": "",
+                  "start": 29.86,
+                  "end": 31.56
+                }
+              ]
+            },
+            {
+              "heading_fr": "Indiquer des quantités",
+              "heading_zh": "表述数量",
+              "lines": [
+                {
+                  "fr": "– Combien de kilos de farine ?",
+                  "zh": "",
+                  "start": 36.76,
+                  "end": 39.14
+                },
+                {
+                  "fr": "– Un kilo.",
+                  "zh": "",
+                  "start": 40.91,
+                  "end": 41.79
+                },
+                {
+                  "fr": "– Prends une bouteille d'eau minérale et un litre de lait.",
+                  "zh": "",
+                  "start": 43.37,
+                  "end": 47.01
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "2. Au supermarché",
+          "title_zh": "在超市里",
+          "audio_files": [],
+          "paragraphs": [
+            "Complétez avec un des trois mots proposés. 从给出的三个词中选择适当的那个，把句子补充完整。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Prends du...",
+              "zh": "",
+              "subitems": [
+                "a viande.",
+                "b poisson.",
+                "c pommes de terre."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Achète de la...",
+              "zh": "",
+              "subitems": [
+                "a riz.",
+                "b confiture.",
+                "c légumes."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Prends aussi de l'...",
+              "zh": "",
+              "subitems": [
+                "a pain.",
+                "b fromage.",
+                "c eau."
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Donnez-moi des...",
+              "zh": "",
+              "subitems": [
+                "a céréales.",
+                "b salade.",
+                "c vin."
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Tu bois du...",
+              "zh": "",
+              "subitems": [
+                "a beurre.",
+                "b lait.",
+                "c pain."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "3. Les habitudes",
+          "title_zh": "饮食习惯",
+          "audio_files": [],
+          "paragraphs": [
+            "Répondez aux questions. 回答问题。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "– Qu'est-ce que vous mangez au petit déjeuner ? – Nous...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "– Qu'est-ce que vous buvez le matin, du thé ou du café ? – Nous...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "– Qu'est-ce que vous prenez au déjeuner ? – Nous...",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "– Qu'est-ce que vous prenez au dîner ? – Nous...",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "Illustrations : le riz, les légumes, le vin, les pommes de terre, la salade, le fromage, le poisson, le pain, la viande",
+            "Poids : un gramme · une livre (500 grammes) · un kilo (1 000 grammes)"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L17_p096_1.jpg",
+              "caption": "常见食物与饮品插图（9种食材）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 97,
+      "pdf_page": 105,
+      "label": "P.97 · 练习 / 交际 / 发音 / 译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "4. Non...",
+          "title_zh": "不……",
+          "audio_files": [],
+          "paragraphs": [
+            "Transformez comme dans l'exemple. 按照示例回答问题。",
+            "Exemple : Tu bois du Coca au déjeuner ? → Non, je ne bois pas de Coca, je bois de l'eau."
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Il y a de la salade avec la viande ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Tu bois du thé au petit déjeuner ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Vous mangez des légumes le soir ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Vous buvez du vin avec le poisson ?",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "Tu prends du fromage le matin ?",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "5. Qu'est-ce qu'on mange ?",
+          "title_zh": "我们吃什么？",
+          "audio_files": [
+            "065.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et faites la liste des courses. 听录音，写购物清单。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "6. Qu'est-ce que vous prenez aux repas ?",
+          "title_zh": "你们三餐都吃什么？",
+          "audio_files": [],
+          "paragraphs": [
+            "Posez des questions à votre voisin(e). Demandez quelles sont ses heures de repas et ce qu'il/elle prend en général. 向邻座同学提问。问他（她）三餐通常什么时候吃，吃什么。",
+            "→ À quelle heure est-ce qu'on prend le petit déjeuner chez vous ?",
+            "Qu'est-ce qu'on mange au petit déjeuner ?..."
+          ],
+          "items": [],
+          "tips": [
+            "En général, en France, on prend : le petit déjeuner entre 7 et 9 heures ; le déjeuner entre midi et deux heures ; le dîner entre 7 heures et 9 heures du soir."
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Opposer les voyelles : [œ-ɔ] / [œ-ø]",
+          "title_zh": "两组元音的对比：[œ-ɔ] / [œ-ø]",
+          "audio_files": [
+            "066.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et répétez. 听录音并重复。"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "017.mp3",
+      "label": "017 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "064.mp3",
+      "label": "064 · 购物清单",
+      "kind": "numbered"
+    },
+    {
+      "file": "065.mp3",
+      "label": "065 · 我们吃什么？",
+      "kind": "numbered"
+    },
+    {
+      "file": "066.mp3",
+      "label": "066 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 17 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 17 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 17 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "acheter": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 1.96,
+      "end": 3.46,
+      "source": "vocab"
+    },
+    "assez": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 4.92,
+      "end": 5.62,
+      "source": "vocab"
+    },
+    "beurre": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 7.1,
+      "end": 8.18,
+      "source": "vocab"
+    },
+    "boire": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 9.08,
+      "end": 10.1,
+      "source": "vocab"
+    },
+    "bouteille": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 11.7,
+      "end": 12.5,
+      "source": "vocab"
+    },
+    "chandeleur": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 13.78,
+      "end": 14.94,
+      "source": "vocab"
+    },
+    "cidre": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 16.14,
+      "end": 17.18,
+      "source": "vocab"
+    },
+    "coca": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 18.54,
+      "end": 19.24,
+      "source": "vocab"
+    },
+    "confiture": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 20.44,
+      "end": 21.64,
+      "source": "vocab"
+    },
+    "crêpe": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 24.32,
+      "end": 25.96,
+      "source": "vocab"
+    },
+    "eau": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 25.72,
+      "end": 27.36,
+      "source": "vocab"
+    },
+    "il faut": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 27.34,
+      "end": 28.12,
+      "source": "vocab"
+    },
+    "farine": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 30.8,
+      "end": 31.82,
+      "source": "vocab"
+    },
+    "fromage": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 33.12,
+      "end": 34.32,
+      "source": "vocab"
+    },
+    "gramme": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 35.48,
+      "end": 37.26,
+      "source": "vocab"
+    },
+    "inviter": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 37.86,
+      "end": 38.7,
+      "source": "vocab"
+    },
+    "kilo": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 40.16,
+      "end": 40.7,
+      "source": "vocab"
+    },
+    "lait": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 43.9,
+      "end": 44.46,
+      "source": "vocab"
+    },
+    "légumes": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 45.22,
+      "end": 46.64,
+      "source": "vocab"
+    },
+    "liste": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 47.08,
+      "end": 49.52,
+      "source": "vocab"
+    },
+    "livre": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 49.92,
+      "end": 51.1,
+      "source": "vocab"
+    },
+    "litre": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 52.52,
+      "end": 53.54,
+      "source": "vocab"
+    },
+    "minéral": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 54.24,
+      "end": 55.78,
+      "source": "vocab"
+    },
+    "minérale": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 54.24,
+      "end": 55.78,
+      "source": "vocab"
+    },
+    "eau minérale": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 58.2,
+      "end": 59.14,
+      "source": "vocab"
+    },
+    "œuf": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 60.6,
+      "end": 62.06,
+      "source": "vocab"
+    },
+    "œuf [œf]": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 60.6,
+      "end": 62.06,
+      "source": "vocab"
+    },
+    "pain": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 63.5,
+      "end": 64.66,
+      "source": "vocab"
+    },
+    "poisson": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 65.86,
+      "end": 66.8,
+      "source": "vocab"
+    },
+    "pomme": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 67.56,
+      "end": 68.6,
+      "source": "vocab"
+    },
+    "pomme de terre": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 68.36,
+      "end": 69.24,
+      "source": "vocab"
+    },
+    "repas": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 69.62,
+      "end": 71.38,
+      "source": "vocab"
+    },
+    "riz": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 72.5,
+      "end": 73.24,
+      "source": "vocab"
+    },
+    "salade": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 74.48,
+      "end": 75.54,
+      "source": "vocab"
+    },
+    "sucre": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 76.66,
+      "end": 77.76,
+      "source": "vocab"
+    },
+    "supermarché": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 79.12,
+      "end": 80.28,
+      "source": "vocab"
+    },
+    "téléphoner": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 81.64,
+      "end": 82.56,
+      "source": "vocab"
+    },
+    "téléphoner à qn": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 82.82,
+      "end": 85.92,
+      "source": "vocab"
+    },
+    "téléphoner à quelqu'un": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 82.82,
+      "end": 85.92,
+      "source": "vocab"
+    },
+    "tout": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 85.68,
+      "end": 87.34,
+      "source": "vocab"
+    },
+    "viande": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 88.28,
+      "end": 89.54,
+      "source": "vocab"
+    },
+    "vin": {
+      "track": "Lecon 17 Vocabulaire.mp3",
+      "start": 91.18,
+      "end": 91.6,
+      "source": "vocab"
+    }
+  }
+}

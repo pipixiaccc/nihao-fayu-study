@@ -1,0 +1,1311 @@
+{
+  "id": "L05",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 2 · Portraits",
+  "unit_zh": "画像",
+  "code": "Leçon 5",
+  "title_fr": "Trouvez l'objet",
+  "title_zh": "找出物品",
+  "book_pages": [
+    38,
+    41
+  ],
+  "page_images": [
+    {
+      "book_page": 38,
+      "pdf_page": 46,
+      "label": "P.38"
+    },
+    {
+      "book_page": 39,
+      "pdf_page": 47,
+      "label": "P.39"
+    },
+    {
+      "book_page": 40,
+      "pdf_page": 48,
+      "label": "P.40"
+    },
+    {
+      "book_page": 41,
+      "pdf_page": 49,
+      "label": "P.41"
+    }
+  ],
+  "audio_refs": [
+    "027",
+    "028",
+    "029",
+    "030",
+    "031"
+  ],
+  "pages": [
+    {
+      "book_page": 38,
+      "pdf_page": 46,
+      "label": "P.38 · 对话 / 注释 / 初识",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue",
+          "audio_file": "027.mp3",
+          "lines": [
+            {
+              "id": "L05_D1_1",
+              "fr": "– Son chapeau et son blouson, c'est ça ?",
+              "zh": "– （要）她的帽子和夹克衫，是（这样吧）？",
+              "start": 13.47,
+              "end": 15.77
+            },
+            {
+              "id": "L05_D1_2",
+              "fr": "– Oui, son chapeau et son blouson. Ils sont dans la chambre de Mélanie, sous l'étagère à côté de la fenêtre.",
+              "zh": "– 是的，帽子和夹克衫。在梅拉妮的房间里，在窗户旁边的架子底下。",
+              "start": 15.85,
+              "end": 21.99
+            },
+            {
+              "id": "L05_D1_3",
+              "fr": "– L'étagère avec des livres, à gauche de la fenêtre ?",
+              "zh": "– 窗户左边放书的架子吗？",
+              "start": 22.17,
+              "end": 24.67
+            },
+            {
+              "id": "L05_D1_4",
+              "fr": "– Non ! L'étagère contre le mur, à droite de la fenêtre... sous les affiches ! Oh ! là, là !",
+              "zh": "– 不！窗户右边靠墙的架子……海报下面！哎呀呀！",
+              "start": 24.65,
+              "end": 29.87
+            },
+            {
+              "id": "L05_D1_5",
+              "fr": "– À droite de... Ah oui ! Sur la chaise, il y a un blouson et un chapeau.",
+              "zh": "– 在右边……啊，是的！椅子上有一件夹克衫和一顶帽子。",
+              "start": 30.19,
+              "end": 35.55
+            },
+            {
+              "id": "L05_D1_6",
+              "fr": "– Voilà ! C'est ça !",
+              "zh": "– 对了！就是这些！",
+              "start": 35.39,
+              "end": 36.73
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L05_p038_1.jpg",
+              "caption": "梅拉妮房间物品词汇插图与电话对话漫画"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "Son chapeau et son blouson, c'est ça ? （要）她的帽子和夹克衫，是（这样）吧？",
+              "paragraphs": [
+                "ça 在口语中用得较多，意为“这，这个，这样”，可以指代一物、一事、一状态。在这句话里ça指前面“要找帽子和夹克衫”这件事。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "2",
+              "title": "Sous l'étagère à côté de la fenêtre 在窗户旁边的架子底下",
+              "paragraphs": [
+                "■ à côté 在旁边",
+                "■ à côté de 在……的旁边",
+                "■ à gauche 在左边；朝左，向左",
+                "■ à gauche de 在……的左边",
+                "■ à droite 在右边；朝右，向右",
+                "■ à droite de 在……的右边"
+              ],
+              "examples": [
+                {
+                  "fr": "Il habite à côté.",
+                  "zh": "他住在旁边。",
+                  "mark": "à côté"
+                },
+                {
+                  "fr": "À côté de la table, il y a une chaise.",
+                  "zh": "桌子的旁边有一把椅子。",
+                  "mark": "à côté de"
+                },
+                {
+                  "fr": "En Angleterre, les voitures roulent à gauche.",
+                  "zh": "在英国，车辆靠左行驶。",
+                  "mark": "à gauche"
+                },
+                {
+                  "fr": "Anne est assise à gauche de Sophie.",
+                  "zh": "安娜坐在索菲的左边。",
+                  "mark": "à gauche de"
+                },
+                {
+                  "fr": "tourner à droite",
+                  "zh": "向右转",
+                  "mark": "à droite"
+                },
+                {
+                  "fr": "La cafétéria est à droite du cinéma.",
+                  "zh": "咖啡馆在电影院右侧。",
+                  "mark": "à droite de"
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "Oh ! là ! là ! 哎呀呀！",
+              "paragraphs": [
+                "这里表示不耐烦，暗含的意思是“怎么这么笨，找这点儿东西都这么费劲！”"
+              ],
+              "examples": []
+            },
+            {
+              "num": "4",
+              "title": "Sur la chaise, il y a un blouson et un chapeau. 椅子上有一件夹克衫和一顶帽子。",
+              "paragraphs": [
+                "见本课语法 4。"
+              ],
+              "examples": []
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. À gauche ? À droite ?",
+          "title_zh": "在左边？在右边？",
+          "audio_files": [
+            "027.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Regardez le dessin ci-dessus et écoutez le dialogue.",
+              "zh": "看上面的图，听对话录音。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Associez les mots et les dessins ci-contre.",
+              "zh": "将下面的词（或短语）和右边的图对应起来。",
+              "subitems": [
+                "a contre",
+                "b sous",
+                "c sur",
+                "d dans",
+                "e à droite (de)",
+                "f à gauche (de)",
+                "g à côté (de)"
+              ]
+            }
+          ],
+          "tips": [
+            "图中物品标注：un mur, une étagère, une photo, une fenêtre, un lit, un livre, une fleur, une assiette, un fauteuil, un chat, un verre, une table, un téléphone, un ordinateur, un vase, une affiche, un sac, une chaise, un blouson, un chapeau。"
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L05_p038_2.jpg",
+              "caption": "方位介词配对示意图（7组位置关系）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 39,
+      "pdf_page": 47,
+      "label": "P.39 · 词汇表 / 语法 1–4",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 05 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L05_V01",
+              "word": "affiche",
+              "speak": "affiche",
+              "pos": "n.f.",
+              "zh": "海报，广告",
+              "start": 2.08,
+              "end": 4.0
+            },
+            {
+              "id": "L05_V02",
+              "word": "assiette",
+              "speak": "assiette",
+              "pos": "n.f.",
+              "zh": "盘子",
+              "start": 5.46,
+              "end": 7.02
+            },
+            {
+              "id": "L05_V03",
+              "word": "au-dessous",
+              "speak": "au-dessous",
+              "pos": "loc.adv.",
+              "zh": "在下面",
+              "start": 7.84,
+              "end": 8.7
+            },
+            {
+              "id": "L05_V04",
+              "word": "au-dessus",
+              "speak": "au-dessus",
+              "pos": "loc.adv.",
+              "zh": "在上面，……以上",
+              "start": 10.0,
+              "end": 10.9
+            },
+            {
+              "id": "L05_V05",
+              "word": "avec",
+              "speak": "avec",
+              "pos": "prép.",
+              "zh": "具有，带有",
+              "start": 11.54,
+              "end": 12.96
+            },
+            {
+              "id": "L05_V06",
+              "word": "blouson",
+              "speak": "blouson",
+              "pos": "n.m.",
+              "zh": "夹克衫",
+              "start": 14.44,
+              "end": 15.56
+            },
+            {
+              "id": "L05_V07",
+              "word": "chaise",
+              "speak": "chaise",
+              "pos": "n.f.",
+              "zh": "椅子",
+              "start": 16.78,
+              "end": 17.86
+            },
+            {
+              "id": "L05_V08",
+              "word": "chambre",
+              "speak": "chambre",
+              "pos": "n.f.",
+              "zh": "房间，卧室",
+              "start": 19.08,
+              "end": 20.1
+            },
+            {
+              "id": "L05_V09",
+              "word": "chapeau",
+              "speak": "chapeau",
+              "pos": "n.m.",
+              "zh": "帽子",
+              "start": 19.86,
+              "end": 22.6
+            },
+            {
+              "id": "L05_V10",
+              "word": "chat(te)",
+              "speak": "chat, chatte",
+              "pos": "n.",
+              "zh": "猫",
+              "start": 22.76,
+              "end": 24.6
+            },
+            {
+              "id": "L05_V11",
+              "word": "contre",
+              "speak": "contre",
+              "pos": "prép.",
+              "zh": "靠，挨",
+              "start": 26.06,
+              "end": 28.02
+            },
+            {
+              "id": "L05_V12",
+              "word": "côté",
+              "speak": "côté",
+              "pos": "n.m.",
+              "zh": "旁，侧",
+              "start": 29.08,
+              "end": 30.12
+            },
+            {
+              "id": "L05_V13",
+              "word": "à côté (de)",
+              "speak": "à côté de",
+              "pos": "",
+              "zh": "在（……的）旁边",
+              "start": 33.04,
+              "end": 34.34
+            },
+            {
+              "id": "L05_V14",
+              "word": "de",
+              "speak": "de",
+              "pos": "prép.",
+              "zh": "[表示所属、所有]",
+              "start": 37.96,
+              "end": 38.5
+            },
+            {
+              "id": "L05_V15",
+              "word": "devant",
+              "speak": "devant",
+              "pos": "prép.",
+              "zh": "在……前面",
+              "start": 39.14,
+              "end": 40.7
+            },
+            {
+              "id": "L05_V16",
+              "word": "droite",
+              "speak": "droite",
+              "pos": "n.f.",
+              "zh": "右面，右边，右方",
+              "start": 41.46,
+              "end": 42.72
+            },
+            {
+              "id": "L05_V17",
+              "word": "à droite (de)",
+              "speak": "à droite de",
+              "pos": "",
+              "zh": "在（……的）右边",
+              "start": 45.28,
+              "end": 47.18
+            },
+            {
+              "id": "L05_V18",
+              "word": "étagère",
+              "speak": "étagère",
+              "pos": "n.f.",
+              "zh": "（固定在墙上的）格，隔板，架子；多层架子",
+              "start": 47.28,
+              "end": 49.58
+            },
+            {
+              "id": "L05_V19",
+              "word": "fauteuil",
+              "speak": "fauteuil",
+              "pos": "n.m.",
+              "zh": "扶手椅",
+              "start": 50.56,
+              "end": 51.98
+            },
+            {
+              "id": "L05_V20",
+              "word": "fenêtre",
+              "speak": "fenêtre",
+              "pos": "n.f.",
+              "zh": "窗，窗子，窗户，玻璃窗",
+              "start": 53.3,
+              "end": 54.46
+            },
+            {
+              "id": "L05_V21",
+              "word": "gauche",
+              "speak": "gauche",
+              "pos": "n.f.",
+              "zh": "左，左边，左面",
+              "start": 57.72,
+              "end": 58.74
+            },
+            {
+              "id": "L05_V22",
+              "word": "à gauche (de)",
+              "speak": "à gauche de",
+              "pos": "",
+              "zh": "在（……的）左边",
+              "start": 61.74,
+              "end": 63.08
+            },
+            {
+              "id": "L05_V23",
+              "word": "il y a",
+              "speak": "il y a",
+              "pos": "",
+              "zh": "有……",
+              "start": 63.38,
+              "end": 65.3
+            },
+            {
+              "id": "L05_V24",
+              "word": "là",
+              "speak": "là",
+              "pos": "interj.",
+              "zh": "得啦，好啦，哟；瞧",
+              "start": 66.6,
+              "end": 67.22
+            },
+            {
+              "id": "L05_V25",
+              "word": "lit",
+              "speak": "lit",
+              "pos": "n.m.",
+              "zh": "床",
+              "start": 68.54,
+              "end": 69.28
+            },
+            {
+              "id": "L05_V26",
+              "word": "livre",
+              "speak": "livre",
+              "pos": "n.m.",
+              "zh": "书，书本，书籍",
+              "start": 70.66,
+              "end": 71.56
+            },
+            {
+              "id": "L05_V27",
+              "word": "mur",
+              "speak": "mur",
+              "pos": "n.m.",
+              "zh": "墙，壁",
+              "start": 75.58,
+              "end": 76.3
+            },
+            {
+              "id": "L05_V28",
+              "word": "objet",
+              "speak": "objet",
+              "pos": "n.m.",
+              "zh": "物，物体；物品，东西",
+              "start": 79.1,
+              "end": 81.02
+            },
+            {
+              "id": "L05_V29",
+              "word": "oh",
+              "speak": "oh",
+              "pos": "interj.",
+              "zh": "啊！哦！呦！哎呀！",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L05_V30",
+              "word": "ordinateur",
+              "speak": "ordinateur",
+              "pos": "n.m.",
+              "zh": "电脑",
+              "start": 84.7,
+              "end": 85.96
+            },
+            {
+              "id": "L05_V31",
+              "word": "que",
+              "speak": "que",
+              "pos": "pron.interr.",
+              "zh": "什么",
+              "start": 93.04,
+              "end": 93.96
+            },
+            {
+              "id": "L05_V32",
+              "word": "sac",
+              "speak": "sac",
+              "pos": "n.m.",
+              "zh": "包",
+              "start": 95.42,
+              "end": 96.1
+            },
+            {
+              "id": "L05_V33",
+              "word": "sous",
+              "speak": "sous",
+              "pos": "prép.",
+              "zh": "在……下面",
+              "start": 97.64,
+              "end": 98.48
+            },
+            {
+              "id": "L05_V34",
+              "word": "sur",
+              "speak": "sur",
+              "pos": "prép.",
+              "zh": "在……上面",
+              "start": 99.94,
+              "end": 100.72
+            },
+            {
+              "id": "L05_V35",
+              "word": "table",
+              "speak": "table",
+              "pos": "n.f.",
+              "zh": "桌子",
+              "start": 102.08,
+              "end": 102.94
+            },
+            {
+              "id": "L05_V36",
+              "word": "trouver",
+              "speak": "trouver",
+              "pos": "v.t.",
+              "zh": "找到，发现",
+              "start": 106.22,
+              "end": 107.16
+            },
+            {
+              "id": "L05_V37",
+              "word": "verre",
+              "speak": "verre",
+              "pos": "n.m.",
+              "zh": "玻璃杯",
+              "start": 110.38,
+              "end": 111.88
+            },
+            {
+              "id": "L05_V38",
+              "word": "voilà",
+              "speak": "voilà",
+              "pos": "prép.",
+              "zh": "那就是，这就是",
+              "start": 112.76,
+              "end": 113.4
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1. L'article défini (2)",
+          "title_zh": "定冠词（2）",
+          "audio_files": [],
+          "paragraphs": [
+            "Ce sont les étudiants de la première année. 这些是一年级的大学生。",
+            "➔ 单数形式的定冠词见第2课语法 1。"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L05_p039_1.jpg",
+              "caption": "房间物品词汇插图（续：海报、包、夹克衫、帽子）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "L'article défini (2) 定冠词（2）",
+          "color": "purple",
+          "headers": [
+            "Singulier 单数",
+            "Pluriel 复数"
+          ],
+          "rows": [
+            [
+              "le voisin",
+              "les voisins"
+            ],
+            [
+              "la voisine",
+              "les voisines"
+            ],
+            [
+              "l'étudiant(e)",
+              "les étudiant(e)s"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2. L'article indéfini (2)",
+          "title_zh": "不定冠词（2）",
+          "audio_files": [],
+          "paragraphs": [
+            "Ce sont des étudiants. 这些是大学生。",
+            "➔ 单数形式的不定冠词见第3课语法 3。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "L'article indéfini (2) 不定冠词（2）",
+          "color": "red",
+          "headers": [
+            "Singulier 单数",
+            "Pluriel 复数"
+          ],
+          "rows": [
+            [
+              "un voisin",
+              "des voisins"
+            ],
+            [
+              "une voisine",
+              "des voisines"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "3. Le pluriel des noms",
+          "title_zh": "名词的复数形式",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": [
+            "在法语中，词末字母s和x一般不发音，所以名词的单复数一般无法从听觉上分辨出来，但名词所带的冠词可以表明该名词是单数还是复数。"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Le pluriel des noms 名词的复数形式",
+          "color": "purple",
+          "headers": [
+            "类别",
+            "规则",
+            "Singulier 单数",
+            "Pluriel 复数"
+          ],
+          "rows": [
+            [
+              "Cas général 基本规则",
+              "+ s",
+              "homme / livre",
+              "hommes / livres"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "以-s, -x和-z结尾的名词单复数同形",
+              "Chinois / fils / nez",
+              "Chinois / fils / nez"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "-au, -eau, -eu ➔ -aux, -eaux, -eux",
+              "noyau / chapeau / feu",
+              "noyaux / chapeaux / feux"
+            ],
+            [
+              "Cas particulier 特殊规则",
+              "al ➔ aux",
+              "cheval",
+              "chevaux"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "4. Il y a",
+          "title_zh": "",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 表示“有，存在”，后面接存在的人或者事物，通常还会有表示地点的状语出现在前后。",
+            "■ 这是一个无人称结构，因此无论存在物的数量是多少，il y a的形式保持不变，这和英语的there be结构恰好相反。例如："
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Il y a un livre sur la chaise.",
+              "zh": "椅子上有一本书。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Il y a des livres sur la chaise.",
+              "zh": "椅子上有一些书。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 40,
+      "pdf_page": 48,
+      "label": "P.40 · 语法 5 / 学会说 / 练习 2–3",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "5. L'interrogatif que et qu'est-ce que",
+          "title_zh": "疑问词que和疑问句式qu'est-ce que",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 疑问词que就其本质而言是个代词，对做表语或宾语的事物进行提问：“什么东西，什么事儿”。",
+            "■ 第1课里已经讲过，est-ce que是一个用来表示疑问的结构。",
+            "■ 所以，qu'est-ce que = que，只不过qu'est-ce que的后面为“主语+谓语”的陈述句语序，que后面则多需要主谓倒装。见下表：",
+            "➔ 关于est-ce que 在疑问句中的用法详见第14课语法 2。"
+          ],
+          "items": [],
+          "tips": [
+            "quoi是疑问代词que的重读形式，在疑问句中多位于谓语后面，这种提问方式在口语中比较常见。",
+            "y a-t-il 中，字母t是为了方便发音，不具有任何意义。在疑问句的主谓倒装结构中，如果动词以元音字母结尾，而后面的主语人称代词为il或者elle，那么出于发音的考虑，动词和人称代词之间添加一个字母t。例如：Comment s'appelle-t-il? Aime-t-elle cette robe?"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "疑问句式对比（1）：这是什么？",
+          "color": "red",
+          "headers": [
+            "句式",
+            "这是什么？"
+          ],
+          "rows": [
+            [
+              "que/quoi",
+              "C'est quoi ?"
+            ],
+            [
+              "qu'est-ce que",
+              "Qu'est-ce que c'est ?"
+            ],
+            [
+              "回答",
+              "– C'est un roman de Victor Hugo. 这是一本维克多·雨果的小说。"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "疑问句式对比（2）：您是做什么工作的？",
+          "color": "red",
+          "headers": [
+            "句式",
+            "您是做什么工作的？"
+          ],
+          "rows": [
+            [
+              "que/quoi",
+              "Que faites-vous dans la vie ? / Vous faites quoi dans la vie?"
+            ],
+            [
+              "qu'est-ce que",
+              "Qu'est-ce que vous faites dans la vie ?"
+            ],
+            [
+              "回答",
+              "– Je suis médecin. 我是医生。"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "疑问句式对比（3）：房间里有什么？",
+          "color": "red",
+          "headers": [
+            "句式",
+            "房间里有什么？"
+          ],
+          "rows": [
+            [
+              "que/quoi",
+              "Qu'y a-t-il dans la chambre ? / Il y a quoi dans la chambre ?"
+            ],
+            [
+              "qu'est-ce que",
+              "Qu'est-ce qu'il y a dans la chambre ?"
+            ],
+            [
+              "回答",
+              "– Il y a un lit, une table et deux chaises. 有一张床，一个桌子和两把椅子。"
+            ]
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 05 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Nommer des objets",
+              "heading_zh": "说出物品的名称",
+              "lines": [
+                {
+                  "fr": "– Qu'est-ce que c'est ?",
+                  "zh": "",
+                  "start": 7.46,
+                  "end": 10.16
+                },
+                {
+                  "fr": "– C'est une photo.",
+                  "zh": "",
+                  "start": 10.82,
+                  "end": 12.1
+                },
+                {
+                  "fr": "– Ce sont des photos.",
+                  "zh": "",
+                  "start": 13.32,
+                  "end": 15.78
+                }
+              ]
+            },
+            {
+              "heading_fr": "Montrer et situer des objets",
+              "heading_zh": "指出物品，确定其位置",
+              "lines": [
+                {
+                  "fr": "– Les livres sont sur l'étagère.",
+                  "zh": "",
+                  "start": 21.48,
+                  "end": 24.48
+                },
+                {
+                  "fr": "– Ils sont dans la chambre, sous l'étagère à côté de la fenêtre.",
+                  "zh": "",
+                  "start": 25.54,
+                  "end": 30.68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "2. Qu'est-ce que c'est ?",
+          "title_zh": "这是什么？",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "À l'aide du dessin (pp.38-39), trouvez l'objet. Répondez avec un, une, des. Exemple : C'est sous la table, sur la chaise. -> C'est un téléphone.",
+              "zh": "借助第38-39页的图，找到物品。用un, une, des回答问题。",
+              "subitems": [
+                "a C'est à gauche de la fenêtre, au-dessus des fleurs. Ce sont...",
+                "b C'est sur la table. Ce sont...",
+                "c C'est à droite du lit, contre le mur. C'est...",
+                "d C'est entre le fauteuil et la table. C'est..."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Continuez le jeu avec votre voisin(e).",
+              "zh": "与邻座同学继续这个游戏。",
+              "subitems": [
+                "devant",
+                "derrière",
+                "entre",
+                "au-dessous",
+                "au-dessus"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L05_p040_1.jpg",
+              "caption": "方位副词立体方块示意图（前后、中间、上下）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "3. Questions",
+          "title_zh": "问题",
+          "audio_files": [],
+          "paragraphs": [
+            "Complétez avec un, une, des, le, la, l', les. 用un, une, des, le, la, l', les补充下列句子。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "– Qu'est-ce qu'il y a contre ... mur ? / – Il y a ... chapeau. C'est ... chapeau de Martine.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "– Qu'est-ce qu'il y a sur ... étagère ? / – Ce sont ... livres. Ce sont ... livres de Pierre.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "– Qu'est-ce qu'il y a sur ... fauteuil ? / – ... chat. C'est ... chat de Michel.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "– Qu'est-ce que c'est ? ... photos ? / – Non, ce sont ... affiches.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "– Qu'est-ce qu'il y a dans ... pièce ? / – Il y a ... assiette, ... chaises, ... téléphone de Marie.",
+              "zh": "",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 41,
+      "pdf_page": 49,
+      "label": "P.41 · 交际 / 发音 / 对话译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "4. Au restaurant",
+          "title_zh": "在餐馆",
+          "audio_files": [
+            "028.mp3",
+            "029.mp3",
+            "030.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez et dites où sont les personnes dans le restaurant. 听录音，说出客人坐在什么位置。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "5. À vous !",
+          "title_zh": "到你了！",
+          "audio_files": [],
+          "paragraphs": [
+            "Dessinez une pièce avec des meubles et des objets. Décrivez la pièce à votre voisin(e). Il/Elle dessine la pièce. Puis comparez les deux dessins. 画一个有家具和物品的房间。向邻座同学描述这个房间。由他/她根据你的描述来画图。然后对比两张图。"
+          ],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "Singulier ou pluriel ?",
+          "title_zh": "单数还是复数？",
+          "audio_files": [
+            "031.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Écoutez et dites si vous entendez un singulier ou un pluriel.",
+              "zh": "听录音，说出你听到的名词和形容词是单数还是复数。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Transformez les phrases au pluriel. Qu'est-ce qui change dans la prononciation ? Qu'est-ce qui indique le pluriel ?",
+              "zh": "把句子中单数形式的词变成复数形式。发音有了什么变化？哪些发音表明这是复数词形？",
+              "subitems": [
+                "a Il y a une affiche au-dessus du fauteuil.",
+                "b Le fauteuil est contre le mur.",
+                "c Le livre est sur l'étagère.",
+                "d La photo est sur le mur."
+              ]
+            }
+          ],
+          "tips": [
+            "DVD-Rom ▶ AUDIO pistes 18 et 19 ▶ ACTIVITÉ 7"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "005.mp3",
+      "label": "005 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "027.mp3",
+      "label": "027 · 在左边？在右边？",
+      "kind": "numbered"
+    },
+    {
+      "file": "028.mp3",
+      "label": "028 · 在餐馆",
+      "kind": "numbered"
+    },
+    {
+      "file": "029.mp3",
+      "label": "029 · 在餐馆",
+      "kind": "numbered"
+    },
+    {
+      "file": "030.mp3",
+      "label": "030 · 在餐馆",
+      "kind": "numbered"
+    },
+    {
+      "file": "031.mp3",
+      "label": "031 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 05 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 05 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "affiche": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 2.08,
+      "end": 4.0,
+      "source": "vocab"
+    },
+    "assiette": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 5.46,
+      "end": 7.02,
+      "source": "vocab"
+    },
+    "au-dessous": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 7.84,
+      "end": 8.7,
+      "source": "vocab"
+    },
+    "au-dessus": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 10.0,
+      "end": 10.9,
+      "source": "vocab"
+    },
+    "avec": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 11.54,
+      "end": 12.96,
+      "source": "vocab"
+    },
+    "blouson": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 14.44,
+      "end": 15.56,
+      "source": "vocab"
+    },
+    "chaise": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 16.78,
+      "end": 17.86,
+      "source": "vocab"
+    },
+    "chambre": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 19.08,
+      "end": 20.1,
+      "source": "vocab"
+    },
+    "chapeau": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 19.86,
+      "end": 22.6,
+      "source": "vocab"
+    },
+    "chatte": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 22.76,
+      "end": 24.6,
+      "source": "vocab"
+    },
+    "chat": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 22.76,
+      "end": 24.6,
+      "source": "vocab"
+    },
+    "contre": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 26.06,
+      "end": 28.02,
+      "source": "vocab"
+    },
+    "côté": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 29.08,
+      "end": 30.12,
+      "source": "vocab"
+    },
+    "à côté de": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 33.04,
+      "end": 34.34,
+      "source": "vocab"
+    },
+    "à côté": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 33.04,
+      "end": 34.34,
+      "source": "vocab"
+    },
+    "de": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 37.96,
+      "end": 38.5,
+      "source": "vocab"
+    },
+    "devant": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 39.14,
+      "end": 40.7,
+      "source": "vocab"
+    },
+    "droite": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 41.46,
+      "end": 42.72,
+      "source": "vocab"
+    },
+    "à droite": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 45.28,
+      "end": 47.18,
+      "source": "vocab"
+    },
+    "à droite de": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 45.28,
+      "end": 47.18,
+      "source": "vocab"
+    },
+    "étagère": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 47.28,
+      "end": 49.58,
+      "source": "vocab"
+    },
+    "fauteuil": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 50.56,
+      "end": 51.98,
+      "source": "vocab"
+    },
+    "fenêtre": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 53.3,
+      "end": 54.46,
+      "source": "vocab"
+    },
+    "gauche": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 57.72,
+      "end": 58.74,
+      "source": "vocab"
+    },
+    "à gauche de": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 61.74,
+      "end": 63.08,
+      "source": "vocab"
+    },
+    "à gauche": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 61.74,
+      "end": 63.08,
+      "source": "vocab"
+    },
+    "il y a": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 63.38,
+      "end": 65.3,
+      "source": "vocab"
+    },
+    "là": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 66.6,
+      "end": 67.22,
+      "source": "vocab"
+    },
+    "lit": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 68.54,
+      "end": 69.28,
+      "source": "vocab"
+    },
+    "livre": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 70.66,
+      "end": 71.56,
+      "source": "vocab"
+    },
+    "mur": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 75.58,
+      "end": 76.3,
+      "source": "vocab"
+    },
+    "objet": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 79.1,
+      "end": 81.02,
+      "source": "vocab"
+    },
+    "ordinateur": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 84.7,
+      "end": 85.96,
+      "source": "vocab"
+    },
+    "que": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 93.04,
+      "end": 93.96,
+      "source": "vocab"
+    },
+    "sac": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 95.42,
+      "end": 96.1,
+      "source": "vocab"
+    },
+    "sous": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 97.64,
+      "end": 98.48,
+      "source": "vocab"
+    },
+    "sur": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 99.94,
+      "end": 100.72,
+      "source": "vocab"
+    },
+    "table": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 102.08,
+      "end": 102.94,
+      "source": "vocab"
+    },
+    "trouver": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 106.22,
+      "end": 107.16,
+      "source": "vocab"
+    },
+    "verre": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 110.38,
+      "end": 111.88,
+      "source": "vocab"
+    },
+    "voilà": {
+      "track": "Lecon 05 Vocabulaire.mp3",
+      "start": 112.76,
+      "end": 113.4,
+      "source": "vocab"
+    }
+  }
+}

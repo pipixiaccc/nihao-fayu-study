@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L13",
+  "lesson_code": "Leçon 13",
+  "title_fr": "Un aller simple",
+  "title_zh": "单程车票",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · 购票对话、周程表与 SNCF 车票三处纠错（Dialogue, Agenda & Découvrez 1）",
+      "prompt": "D'après le dialogue à la gare, l'agenda et le billet SNCF (17/05/2009 | Paris gare de Lyon -> Marseille Saint-Charles | TGV 6109 | 07:18 | Classe : 2e | Tarif : 55 euros), quelle proposition décrit correctement le programme du voyageur et les trois erreurs du billet ?",
+      "prompt_zh": "",
+      "options": [
+        "Le voyageur achète le train direct de 7 h 18 ; les trois erreurs du billet sont la gare de départ, la ville d'arrivée et la classe (il voyage en première classe, pas en deuxième).",
+        "Lundi 14, il va à la banque ; mardi 15, il part à Marseille ; dimanche 20, il visite un appartement. Le trajet et la 2e classe sont exacts, mais trois informations sont fausses : la date (15, pas 17), l'heure (8 h 46, car 7 h 18 est complet) et le tarif (80,10 euros, pas 55).",
+        "D'après son agenda, il part à Marseille lundi 14, va à la banque mardi 15 et rentre à Paris dimanche 20 ; la seule erreur du billet est d'indiquer un aller simple au lieu d'un aller-retour.",
+        "L'heure de départ (7 h 18) et le tarif (55 euros) correspondent au dialogue ; la seule erreur du billet est la date, qui devrait être le mercredi 16."
+      ],
+      "answer": 1,
+      "explanation": "逐项核对 P.76 对话、周程表与 P.77 车票纠错（Trouvez les trois erreurs）：1）周程表：lundi 14（aller à la banque 去银行）、mardi 15（départ [depaʁ] 出发）、dimanche 20（visiter appartement 参观公寓）；2）车票与对话核对：路线 Paris–Marseille 与舱位 Classe 2e（en deuxième classe）正确；三处错误为：① 日期 17/05/2009 误写（对话为 mardi prochain, le 15）；② 发车时间 07:18 误写（7 h 18 已满员 complet [kɔ̃plɛ]，改买了 8 h 46 有座的列车）；③ 票价 55 euros 误写（录音末尾及 P.79 译文显示实际票价为 80,10 €，即 Quatre-vingts euros dix [katʁəvɛ̃zøʁo dis]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · 礼貌请求 je voudrais、票种表达与火车/飞机舱位等级（Notes 1 & 5）",
+      "prompt": "Concernant la formule de politesse « je voudrais », les types de billets et les classes de voyage, quelle affirmation est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Je voudrais » est trop familier au guichet ; on dit « prendre une aller simple pour Paris » et « voyager à deuxième classe ».",
+        "En avion comme en train, il n'existe que la première et la deuxième classe, et on utilise toujours la préposition « dans » (ex. : dans deuxième classe).",
+        "« Je voudrais » exprime une demande polie ; « un aller simple » et « un aller-retour » sont masculins ; en train on distingue la première et la deuxième (ou seconde) classe, en avion la première, la classe Affaires et la classe économique, et on utilise la préposition « en » (en deuxième classe).",
+        "« Un aller Paris-Marseille » désigne un aller-retour, « un aller simple » désigne un billet de première classe, et « je voudrais » ne s'emploie qu'avec des amis."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.76 Notes 1 & 5：1）Note 1：je voudrais [ʒə vudʁɛ]（我想要……）为礼貌提出请求的高频句型；aller（去程票）与 aller-retour（往返票）均为阳性名词（n.m.），故写作 un aller simple [œ̃nale sɛ̃pl]（注意 un‿aller 须联诵 [n]）、prendre un aller simple pour Paris、un aller-retour [œ̃naleʁ(ə)tuʁ]；2）Note 5：表示乘坐某等级舱位固定用介词 en [ɑ̃]（如 en deuxième classe [ɑ̃ døzjɛm klas]）。火车与客轮分为头等座（première classe [pʁəmjɛʁ klas]）和二等座（deuxième / seconde [səɡɔ̃d] classe）；飞机从高到低分为头等舱（première classe）、商务舱（classe Affaires [afɛʁ]）、经济舱（classe économique [ekɔnɔmik]）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释与学会说 · prochain 星期推算及日期表达（Notes 2–3 & Savoir dire）",
+      "prompt": "Concernant l'emploi de « prochain » avec les jours de la semaine et l'expression de la date en français, quelle affirmation est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Quel que soit le jour où l'on parle, « mardi prochain » désigne toujours le mardi de la semaine suivante, et le premier jour du mois se dit « le un ».",
+        "Si on parle un mardi, « mardi prochain » signifie « aujourd'hui » ; pour la date, on dit « Nous sommes à 15 » et « le unième » pour le 1er du mois.",
+        "Pour le 1er du mois, on doit dire « le un » (et non « le premier ») ; si on parle un vendredi, « vendredi prochain » désigne aujourd'hui.",
+        "Dit un lundi, « mardi prochain » désigne le mardi de cette semaine (et celui de la semaine suivante du mardi au dimanche) ; de même, « vendredi prochain » désigne ce vendredi du lundi au jeudi, et le vendredi suivant du vendredi au dimanche. On dit « Nous sommes le samedi 15 » et « le premier » (1er) pour le 1er du mois."
+      ],
+      "answer": 3,
+      "explanation": "逐条核对 P.76 Notes 2–3 与 P.78《Savoir dire》：1）Note 2：prochain(e) [pʁɔʃɛ̃ / pʁɔʃɛn] 表示“下一个的，即将到来的”。说话当天在周一，mardi prochain 指“本周二”；说话当天在周二到周日，则指“下周二”。同理回答课本思考题“vendredi prochain 指的是哪一天”：若在周一至周四说话，指即将到来的“本周五”；若在周五至周日说话，则指“下周五”；2）Note 3 & Savoir dire：表达日期“几号”用“le + 数字”（如 le 15 / Nous sommes le samedi 15.），唯有每月一号例外，固定用序数词 le premier [lə pʁəmje]（写作 1er），不可写作 *le un。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "注释 · 日期表达“每月一号” le premier（Note 3）",
+      "prompt": "– Vous partez le 15 ? – Non, je pars le ___ (écrivez « 1er » en toutes lettres).",
+      "prompt_zh": "",
+      "placeholder": "例如：deuxième",
+      "acceptable_answers": [
+        "premier"
+      ],
+      "answer": "premier",
+      "explanation": "法语表达日期“几号”通常使用“le + 基数词”（如 le 15 [lə kɛ̃z]），但每月一号例外，必须使用序数词 le premier [lə pʁəmje]（缩写为 1er），不可写作 *le un。发音提醒：premier 词尾字母 r 不发音，读作 [pʁəmje]。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法与学会说 · 询问时间（Quelle heure / l'heure）、介词搭配与 quand 对比（Grammaire 1 & Savoir dire）",
+      "prompt": "Quelle série de phrases pour demander ou indiquer l'heure et la date est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Quelle heure est-il ? / Vous avez l'heure, s'il vous plaît ? / Le train part à quelle heure ? / Tu as cours de quelle heure à quelle heure ? / Vous partez quand ? – Mardi prochain, le 15. / Il est huit heures.",
+        "Quel heure est-il ? / Vous avez l'heure, s'il vous plaît ? / Le train part quelle heure ? / Ils sont huit heures.",
+        "Quelle heure est-il ? / Tu as l'heure ? – Oui, il est deux heure. / Le train part en quelle heure ? / Tu as cours à quelle heure à quelle heure ?",
+        "Quelle heure il est-il ? / Vous êtes l'heure, s'il vous plaît ? / Vous partez à quelle heure ? – En deuxième classe. / Il est huit heure."
+      ],
+      "answer": 0,
+      "explanation": "逐条核对 P.77 语法 1 铁律：1）问“几点了？”固定用无人称句式 Quelle heure est-il ? [kɛl œʁ ɛtil]（heure 为阴性，必须用 Quelle，且 est 与 il 之间联诵读出 [t]）或 Vous avez / Tu as l'heure (s'il vous plaît) ?（不可误用 *Vous êtes l'heure）；2）“在几点”须加介词 à：Le train part à quelle heure ?；“从几点到几点”用 de ... à ...：Tu as cours de quelle heure à quelle heure ?；3）quand [kɑ̃] 用来就日期等更宽泛的时间提问（“什么时候”）：Vous partez quand ?；4）报时用无人称句式 Il est + 数字 + heure(s)（永远用单数 Il est，绝不可用 *Ils sont），1 点用单数 une heure，2 点及以上须加 -s（deux heures、huit heures [ɥitœʁ]）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 · 官方时间（24 小时制）、口语时间（12 小时制）与正午/午夜特殊表达（Grammaire 1 对照表）",
+      "prompt": "Quelle série de correspondances entre l'heure officielle (24 h) et l'heure courante (12 h) est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "15 h 45 -> quinze heures quarante-cinq / trois heures moins le quart de l'après-midi ; 18 h 30 -> dix-huit heures trente / six heures et demi de l'après-midi ; 21 h 10 -> vingt et un heures dix / neuf heures dix du soir.",
+        "10 h 15 -> dix heures quinze / dix heures et le quart du matin ; 12 h 00 -> douze heures de l'après-midi / midi ; 24 h 00 -> vingt-quatre heures du soir / minuit.",
+        "12 h 00 -> douze heures / midi (12 h 15 : midi et quart) ; 24 h 00 -> vingt-quatre heures / minuit ; 15 h 45 -> quinze heures quarante-cinq / quatre heures moins le quart de l'après-midi ; 18 h 30 -> dix-huit heures trente / six heures et demie de l'après-midi ; 21 h 10 -> vingt et une heures dix / neuf heures dix du soir.",
+        "03 h 45 -> trois heures quarante-cinq / quatre heures moins quart du matin ; 13 h 50 -> treize heures cinquante / deux heures moins le dix de l'après-midi ; 22 h 15 -> vingt-deux heures quinze / dix heures et quart de l'après-midi."
+      ],
+      "answer": 2,
+      "explanation": "本课 P.77 语法 1 与 P.78《时间表示法对照表》核心规则汇总：1）正午与午夜特殊表达（含练习 2a）：正午 12 点官方写作 douze heures / midi [midi]，口语直接用 midi（如 Il est midi et quart. 表示 12:15），不可说 *douze heures du matin / de l'après-midi；午夜 24 点官方写作 vingt-quatre heures / minuit [minɥi]，口语直接用 minuit，不可说 *vingt-quatre heures du soir（官方 24 小时制均不加时段限定词）；2）15:45（差一刻到 4 点）口语须进位至下一小时并带冠词 le：quatre heures moins le quart de l'après-midi [katʁœʁ mwɛ̃ lə kaʁ]（不可写 *trois heures moins le quart 或 *moins quart）；3）18:30 搭配阴性名词 heure(s) 时“半”须加 -e 作 et demie：six heures et demie de l'après-midi [sizœʁ e dəmi]；4）“一刻”用 et quart（无 le，不可写 *et le quart），“差十分”用 moins dix（无 le，不可写 *moins le dix）；5）21:10 官方时间“21”须配合阴性 heures 写作 vingt et une heures dix [vɛ̃t e ynœʁ dis]（不可写 *vingt et un heures），晚间时刻口语用 du soir [dy swaʁ]；6）书面语时刻简写法（P.77 语法 1）：在各类预报、时刻表和营业表中，时间常简写为 6h、11h30、14h15、16h58。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "语法与练习 · 口语时间“差一刻” moins le quart（Grammaire 1 & 练习 2–3）",
+      "prompt": "– Vous avez l'heure, s'il vous plaît ? (15 h 45) – Oui, il est quatre heures ___ de l'après-midi.",
+      "prompt_zh": "",
+      "placeholder": "例如：et quart",
+      "acceptable_answers": [
+        "moins le quart"
+      ],
+      "answer": "moins le quart",
+      "explanation": "15 h 45（距离 4 点差 15 分钟）在法语口语中进位说成 quatre heures moins le quart de l'après-midi [katʁœʁ mwɛ̃ lə kaʁ də lapʁɛmidi]。“整点一刻”用 et quart（无冠词 le），而“差一刻”必须加定冠词 le，固定写作 moins le quart（对比“差 10 分 / 差 20 分”不加 le，如 cinq heures moins dix、deux heures moins vingt）。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "变位 · 动词 partir 直陈式现在时全变位与读音辨析（Grammaire 2 · Conjugaison）",
+      "prompt": "Quelle proposition présente correctement la conjugaison au présent et la prononciation du verbe « partir » ?",
+      "prompt_zh": "",
+      "options": [
+        "Je part à 7 h 18. / Tu pars quand ? / Il pars à 8 h 46. / Nous partons mardi. / Ils parent ce matin.",
+        "Je parts ce matin. / Elle part à 7 h 18. / Vous partez quand ? / Elles partent à 9 h 22. — Le « t » de « elles partent » est muet ([paʁ]).",
+        "Je pars de Paris. / Le train parte à 7 h 18. / Nous partons ce matin. / Vous parez quand ?",
+        "Je pars mardi prochain. / Tu pars en deuxième classe ? / Le train part à quelle heure ? / Nous partons à 8 h 46. / Vous partez quand ? / Mes amis partent le 15. — Au singulier on perd le « t » du radical ([paʁ]), au pluriel on le garde et on prononce clairement [t] dans « ils/elles partent » ([paʁt])."
+      ],
+      "answer": 3,
+      "explanation": "动词 partir [paʁtiʁ]（出发，离开）直陈式现在时全变位：je pars [paʁ]、tu pars [paʁ]、il/elle part [paʁ]、nous partons [paʁtɔ̃]、vous partez [paʁte]、ils/elles partent [paʁt]。核心规律：1）单数人称去掉词干中的 t，按 -s, -s, -t 变化，词末字母 s / t 不发音，均读作 [paʁ]（不可写 *je part、*je parts、*il pars、*il parte）；2）复数人称恢复词干中的 t（part-），绝不可漏写 t 误作 *nous parons、*vous parez、*ils parent；3）第三人称复数 ils/elles partent 虽然词尾 -ent 不发音，但字母 t 必须清晰读出 [t]（[paʁt]），这是听力中分辨“他/她出发 [il paʁ]”与“他们/她们出发 [il paʁt]”的唯一语音标志。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "变位 · 动词 partir 第三人称单数现在时变位（Grammaire 2）",
+      "prompt": "Le TGV pour Nantes ___ (partir) de Paris-Montparnasse à sept heures.",
+      "prompt_zh": "",
+      "placeholder": "例如：pars",
+      "acceptable_answers": [
+        "part"
+      ],
+      "answer": "part",
+      "explanation": "主语 Le TGV pour Nantes 为第三人称单数（相当于 il），动词 partir [paʁtiʁ] 在单数人称变位时须去掉词干末尾的 t 并按 -s, -s, -t 变化，故第三人称单数形式为 part [paʁ]（词末 t 不发音，不可误写作 *parts 或 *parte）。若主语为复数（如 les trains），则须恢复词干 t 写作 partent [paʁt]。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "词汇与词性 · 本课核心名词阴阳性、不变词形、形容词变化与拼读（Vocabulaire）",
+      "prompt": "Concernant le genre des noms, l'accord des adjectifs et la prononciation, quelle proposition est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Un horaire » (h muet -> l'horaire), « un aller simple », « un départ » et les jours de la semaine sont masculins ; « une voie » [vwa] est féminin ; « après-midi » est invariable ; le féminin de « complet » est « complète » [kɔ̃plɛt] ; le « x » de « deuxième » se prononce [z] ([døzjɛm]).",
+        "« Une horaire », « une aller simple » et « la lundi » sont féminins ; le féminin de « complet » double le « t » (*complette).",
+        "« Un gare », « un heure » et « une tarif » sont corrects ; le « x » de « deuxième » se prononce [ks] (*[døksjɛm]).",
+        "« Un renseignement », « une matin » et « un place » sont corrects ; le « d » final de « quand » isolé se prononce toujours [d] (*[kɑ̃d])."
+      ],
+      "answer": 0,
+      "explanation": "本课 P.77《词汇表》高频考点汇总：1）易错词性：horaire [ɔʁɛʁ]（时刻表，以 -e 结尾仍为阳性 n.m.，哑音 h 省音作 l'horaire）、aller [ale]、aller-retour、départ [depaʁ]、matin [matɛ̃]、tarif [taʁif]、renseignement [ʁɑ̃sɛɲmɑ̃] 及周一至周日（lundi [lœ̃di]、mardi [maʁdi]、mercredi [mɛʁkʁədi]、jeudi [ʒødi]、vendredi [vɑ̃dʁədi]、samedi [samdi]、dimanche [dimɑ̃ʃ]）均为**阳性名词（n.m.）**；gare [ɡaʁ]、heure [œʁ]、pendule [pɑ̃dyl]、place [plas]、classe [klas]、voie [vwa] 均为**阴性名词（n.f.）**；après-midi [apʁɛmidi] 标注为不变名词（n.inv.，复数词形不变）；2）形容词阴性变化：complet [kɔ̃plɛ] → complète [kɔ̃plɛt]（e 变为带开音符的 è，不双写 t，词尾发出 [t] 音）；prochain [pʁɔʃɛ̃] → prochaine [pʁɔʃɛn]（鼻化元音去鼻化）；3）特殊读音：deuxième [døzjɛm] 中字母 x 发浊音 [z]；quand [kɑ̃] 词末 d 不发音（遇元音联诵时才发 [t]，如 quand est-ce que [kɑ̃tɛskə]）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · 巴黎–南特高铁时刻表读表与车站购票问询（Savoir dire & Communiquez 5）",
+      "prompt": "Voici des horaires Paris -> Nantes : TGV 8179 (17 h 00 -> 19 h 13, ven) ; TGV 8965 (18 h 30 -> 20 h 33, tlj) ; TGV 8879 (20 h 00 -> 22 h 09, dim). Vous voulez partir jeudi. Quel train choisir et comment demander au guichet ?",
+      "prompt_zh": "",
+      "options": [
+        "« tlj » signifie tous les jours, « ven » mercredi et « dim » mardi ; jeudi, on peut donc prendre le TGV 8179 à dix-sept heures.",
+        "« ven » = vendredi, « dim » = dimanche et « tlj » = tous les jours ; jeudi, il faut prendre le TGV 8965 (18 h 30 : dix-huit heures trente / six heures et demie de l'après-midi). Au guichet : « Bonjour, je voudrais un aller simple pour Nantes, s'il vous plaît. Le train part à quelle heure ? »",
+        "Jeudi, on peut prendre le TGV 8879 à vingt heures, car « dim » signifie jeudi ; on demande : « Je voudrais une aller pour Nantes. Le train pars à quelle heure ? »",
+        "Le TGV 8965 part de Nantes à 18 h 30 et arrive à Paris à 20 h 33 ; au guichet, on demande : « Vous avez l'heure de train ? – Oui, c'est dix-huit heures trente. »"
+      ],
+      "answer": 1,
+      "explanation": "逐项核对 P.79《交际 5》时刻表与购票对话：1）时刻表缩写解码：tlj = tous les jours（每天），ven = vendredi（周五），dim = dimanche（周日）。周四（jeudi）出行不能搭乘仅周五开行的 TGV 8179 或仅周日开行的 TGV 8879，只能选择 tlj 的 TGV 8965（Paris-Montparnasse 18:30 → Nantes 20:33）；2）时间表述：18:30 官方时间读作 dix-huit heures trente，口语可说 six heures et demie de l'après-midi；3）窗口礼貌问询：结合《Savoir dire》与对话句型，用 je voudrais + un aller simple pour Nantes, s'il vous plaît 提出请求（不可写 *une aller），用 Le train part à quelle heure ?（第三人称单数 part，不可写 *pars）询问发车时间，注意区分 Vous avez l'heure ?（问“现在几点了”）与 Le train part à quelle heure ?（问“火车几点发车”）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音 · 数字与 heure(s) 联诵、数字在词首变音及 [s] / [z] 清浊对立（TIPS & Prononcez A–B）",
+      "prompt": "Concernant la prononciation des nombres, les liaisons et l'opposition [s] / [z], quelle proposition est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "On ne fait pas la liaison dans « trois heures » (*[tʁwa œʁ]) ; le « f » de « neuf ans » reste [f] (*[nœfɑ̃]) ; pas de liaison dans « ils sont chez eux ».",
+        "On prononce le « t » dans « huit photos » (*[ɥit foto]) et le « x » dans « dix sacs » (*[dis sak]) ; « vous savez » et « vous avez » se prononcent pareil.",
+        "Le « s » de « chaise » se prononce [s] (*[ʃɛs]) ; pas de liaison dans « six hommes » (*[si ɔm]) ; « deux » se prononce pareil dans « deux sacs » et « deux objets ».",
+        "On prononce « une heure » [ynœʁ], « deux heures » [døzœʁ], « trois heures » [tʁwazœʁ] ; « neuf pendules » [nœf pɑ̃dyl] mais « neuf ans » [nœvɑ̃] (liaison en [v]) ; « huit photos » [ɥi foto] mais « huit enfants » [ɥitɑ̃fɑ̃] ; [s] dans « vous savez » [vu save] face à [z] dans « vous avez » [vuzave], « une chaise » [yn ʃɛz] et « chez eux » [ʃezø]."
+      ],
+      "answer": 3,
+      "explanation": "逐条核对 P.78 TIPS 与 P.79《Prononcez A–B》核心语音铁律：1）数字 + heure(s) 联诵：une heure [ynœʁ]、deux heures [døzœʁ]、trois heures [tʁwazœʁ]、quatre heures [katʁœʁ]、six heures [sizœʁ]；2）数字在不同语境下的发音变化：① neuf [nœf] 在辅音前读 [f]（neuf pendules [nœf pɑ̃dyl]），但在 ans、heures 前联诵浊化为 [v]（neuf ans [nœvɑ̃]、neuf heures [nœvœʁ]）；② huit [ɥit] 在辅音前词末 t 不发音（huit photos [ɥi foto]），在单读及元音前保留 [t]（ils sont huit [il sɔ̃ ɥit]、huit enfants [ɥitɑ̃fɑ̃]）；③ six、dix 在辅音前末尾辅音不发音（six tables [si tabl]、dix sacs [di sak]），单读时发 [s]（[sis]、[dis]），元音前联诵发 [z]（six hommes [sizɔm]、dix objets [dizɔbʒɛ]）；3）清音 [s] 与浊音 [z] 对立：元音间单个 s（chaise [ʃɛz]）以及 s / x / z 联诵（vous‿avez [vuzave]、deux‿objets [døzɔbʒɛ]、chez‿eux [ʃezø]、ils‿ont [ilzɔ̃]）均发浊辅音 [z]，注意声带振动；而 vous savez [vu save]、six semaines [si səmɛn]、deux sacs [dø sak] 中的 s 发清辅音 [s]。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 数字 six 在句末、辅音前与哑音 h 前的读音变化（055.mp3 · Prononcez A）",
+      "prompt": "Écoutez les trois phrases. Comment se prononce le nombre « six » dans l'ordre ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "055.mp3",
+        "start": 18.15,
+        "end": 23.95
+      },
+      "transcript": "Ils sont six. Il y a six tables. Il est six heures.",
+      "options": [
+        "[si] (en fin de phrase) -> [sis] (devant une consonne) -> [siz] (liaison en [z] devant « heures »)",
+        "[sis] (en fin de phrase) -> [si] (devant une consonne) -> [siz] (liaison en [z] devant « heures »)",
+        "[siz] (en fin de phrase) -> [si] (devant une consonne) -> [sis] (devant « heures »)",
+        "[sis] (en fin de phrase) -> [sis] (devant une consonne) -> [si] (sans liaison devant « heures »)"
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “Ils sont six. Il y a six tables. Il est six heures.”（[il sɔ̃ sis / il j a si tabl / il ɛ sizœʁ]）。数字 six（6）与 dix（10）遵循完全相同的三态变音规律：1）单独读或位于句末时，词尾 x 发清晰清辅音 [s]：Ils sont six [il sɔ̃ sis]；2）位于辅音开头的名词前时，词尾 x 不发音：six tables [si tabl]（同理 dix sacs [di sak]）；3）位于元音或哑音 h 开头的名词前时，词尾 x 联诵浊化为 [z]：six heures [sizœʁ]（同理 dix objets [dizɔbʒɛ]）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 车站广播播报（车次、目的地、发车时刻与站台）（054.mp3 · Communiquez 4）",
+      "prompt": "Écoutez l'annonce à la gare. Quelles informations sont correctes ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "054.mp3",
+        "start": 53.65,
+        "end": 64.6
+      },
+      "transcript": "Le TGV 6 326 à destination de Nice, départ 17 h 42, partira voie 9.",
+      "options": [
+        "TGV 2326 à destination de Nice, départ 17 h 42, voie 9.",
+        "TGV 6326 à destination de Lyon, départ 07 h 42, voie 9.",
+        "TGV 6326 à destination de Nice, départ 17 h 42, voie 9.",
+        "TGV 6346 à destination de Dijon, départ 17 h 42, voie 7."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “Le TGV 6 326 à destination de Nice, départ 17 h 42, partira voie 9.”（开往尼斯的 TGV 6326 次列车，17 点 42 分发车，将从 9 号站台出发）。听力解码要点：1）四位数车次 six mille trois cent vingt-six [si mil tʁwa sɑ̃ vɛ̃t sis]（注意听清开头的 six mille，勿误听成 2326）；2）目的地 à destination de Nice [a dɛstinasjɔ̃ də nis]（区别于前两段广播中的 Lyon [ljɔ̃] 与 Dijon [diʒɔ̃]）；3）24 小时制官方报时 départ 17 h 42 [depaʁ disɛt œʁ kaʁɑ̃t dø]；4）站台信息 partira voie 9 [paʁtiʁa vwa nœf]（voie [vwa] 意为“轨道/站台”）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 火车站购票对话后半段（车次变更、票种舱位与票价）（052.mp3 · Dialogue）",
+      "prompt": "Écoutez le dialogue au guichet de la gare. Quel billet le voyageur achète-t-il finalement ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "052.mp3",
+        "start": 38.15,
+        "end": 64.5
+      },
+      "transcript": "– Le train de 7 h 18, s'il vous plaît. – Ah ! Je suis désolé, monsieur. Ce train est complet. – Et le train de 8 h 46, il est complet aussi ? – Non, il y a de la place. – C'est parfait. – Bon, un aller simple ou un aller-retour ? – Un aller simple, en deuxième classe. – Voilà. – C'est combien ? – Quatre-vingts euros dix.",
+      "options": [
+        "Le train de 7 h 18 est complet ; il prend celui de 8 h 46, un aller simple en deuxième classe à 80,10 euros.",
+        "Il y a de la place dans le train de 7 h 18 ; il achète un aller-retour en deuxième classe à 55 euros.",
+        "Le train de 8 h 46 est complet ; il prend celui de 7 h 18, un aller simple en première classe à 80,10 euros.",
+        "Le train de 7 h 18 est complet ; il prend celui de 8 h 46, un aller-retour en deuxième classe à 80,10 euros."
+      ],
+      "answer": 0,
+      "explanation": "录音逐句解码：1）原定班次满员：“Le train de 7 h 18, s'il vous plaît. – Ah ! Je suis désolé [dezɔle], monsieur. Ce train est complet [kɔ̃plɛ].”（7 点 18 分的列车已满员）；2）改选班次有座：“Et le train de 8 h 46, il est complet aussi ? – Non, il y a de la place [il j a də la plas].”（8 点 46 分的列车还有座位）；3）票种与舱位：“Un aller simple, en deuxième classe.” [œ̃nale sɛ̃pl, ɑ̃ døzjɛm klas]（一张二等座单程票，注意 un‿aller 须联诵读出 [n]，deuxième 中 x 发浊音 [z]）；4）音频末尾报出的实际票价：“– C'est combien ? – Quatre-vingts euros dix.” [katʁəvɛ̃zøʁo dis]（80 欧元 10 分，这正是 P.77《初识 1》SNCF 车票标价 55 euros 的第三处错误）。"
+    }
+  ]
+}

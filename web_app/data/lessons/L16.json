@@ -1,0 +1,986 @@
+{
+  "id": "L16",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 4 · Au rythme du temps",
+  "unit_zh": "跟随时间的节奏",
+  "code": "Leçon 16",
+  "title_fr": "Une journée avec Laure Manaudou",
+  "title_zh": "和洛儿·马纳多共度的一天",
+  "book_pages": [
+    88,
+    91
+  ],
+  "page_images": [
+    {
+      "book_page": 88,
+      "pdf_page": 96,
+      "label": "P.88"
+    },
+    {
+      "book_page": 89,
+      "pdf_page": 97,
+      "label": "P.89"
+    },
+    {
+      "book_page": 90,
+      "pdf_page": 98,
+      "label": "P.90"
+    },
+    {
+      "book_page": 91,
+      "pdf_page": 99,
+      "label": "P.91"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 88,
+      "pdf_page": 96,
+      "label": "P.88 · 课文：和洛儿·马纳多共度的一天",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Une journée avec Laure Manaudou",
+          "audio_file": "Lecon 16.mp3",
+          "lines": [
+            {
+              "id": "L16_D1_1",
+              "fr": "Bravo Laure ! À 22 ans, elle est championne de France, d’Europe et du monde de natation. Mais une vie de championne est difficile !",
+              "zh": "太棒了，洛儿！这个刚满22岁的姑娘就已经获得法国、欧洲和世界等级别游泳比赛的冠军了。但是冠军的生活可不轻松！",
+              "start": 3.26,
+              "end": 12.62
+            },
+            {
+              "id": "L16_D1_2",
+              "fr": "Elle se lève tous les matins vers 6 heures. Elle fait sa toilette. Ensuite, elle s’habille et elle prend son petit déjeuner : fruit, yaourt, céréales et jus d’orange. À 7 heures, elle est à la piscine. Elle s’entraîne jusqu’à 10 heures. Puis elle retourne à son appartement à côté de la piscine. Elle reprend l’entraînement l’après-midi, à 15 heures 30. Elle nage 15 kilomètres par jour ! Sa journée se termine vers 19 heures 30.",
+              "zh": "每天早晨6点左右她就起床了。洗漱过后，穿衣，吃早饭。早饭有水果、酸奶、谷类和橙汁。7点，她就在游泳池里了，一直训练到10点。之后她回到毗邻游泳池的公寓。下午3点半，重新开始训练。她每天要游15公里！当天的训练在晚上7点半左右结束。",
+              "start": 15.77,
+              "end": 56.41
+            },
+            {
+              "id": "L16_D1_3",
+              "fr": "Elle rentre chez elle. Elle mange, elle regarde un peu la télé et elle téléphone à des amis. Elle se couche tôt, vers 22 heures. Elle dort huit heures par nuit.",
+              "zh": "然后，她回到公寓，吃饭，看一会儿电视，和朋友打打电话。她睡得很早，大约10点左右躺下，每天要睡8个小时。",
+              "start": 56.19,
+              "end": 71.88
+            },
+            {
+              "id": "L16_D1_4",
+              "fr": "Le samedi soir, elle est libre. Elle sort, elle va au restaurant ou au cinéma avec des amis. Le dimanche, elle dort jusqu’à midi. Elle passe l’après-midi avec des amis ou avec sa famille.",
+              "zh": "周六晚上，她没有训练，可以出门。她会和朋友们一起去吃饭或者看电影。周日，她一直睡到中午，下午和朋友或家人一起度过。",
+              "start": 71.66,
+              "end": 87.92
+            },
+            {
+              "id": "L16_D1_5",
+              "fr": "Et, le lundi, une nouvelle semaine recommence…",
+              "zh": "然后，周一，新的一个星期又开始了。",
+              "start": 88.84,
+              "end": 92.36
+            },
+            {
+              "id": "L16_D1_6",
+              "fr": "D’après Actuelles, janvier 2008.",
+              "zh": "根据2008年1月《今日女性》的报道改编",
+              "start": 93.06,
+              "end": 95.54
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L16_p088_1.jpg",
+              "caption": "游泳冠军洛儿·马纳多游泳及领奖照片"
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "num": "2",
+          "title": "Pour se détendre… 为了放松……",
+          "audio_file": "Lecon 16.mp3",
+          "lines": [
+            {
+              "id": "L16_D2_1",
+              "fr": "• Elle écoute de la musique.",
+              "zh": "• 她听音乐。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L16_D2_2",
+              "fr": "• Elle joue aux cartes.",
+              "zh": "• 她玩儿牌。",
+              "start": null,
+              "end": null
+            },
+            {
+              "id": "L16_D2_3",
+              "fr": "• Elle dort beaucoup.",
+              "zh": "• 她睡得很多。",
+              "start": 6.02,
+              "end": 6.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 89,
+      "pdf_page": 97,
+      "label": "P.89 · 注释 / 词汇表",
+      "blocks": [
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "faire sa toilette 洗漱",
+              "paragraphs": [
+                "复数形式的les toilettes指洗手间，如："
+              ],
+              "examples": [
+                {
+                  "fr": "aller aux toilettes",
+                  "zh": "去厕所",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "Elle reprend l’entraînement l’après-midi, à 15 heures 30. 下午3点半，她重新开始训练。",
+              "paragraphs": [
+                "reprendre 与下文 une nouvelle semaine recommence… 中的 recommencer 这两个动词，其前缀 re-表示“再，重复，重新”。"
+              ],
+              "examples": []
+            },
+            {
+              "num": "3",
+              "title": "elle regarde un peu la télé 她看一会儿电视。",
+              "paragraphs": [
+                "un peu 意为“一点儿”，例如：",
+                "请注意：",
+                "peu 表示“少，不多；不大，不太”，与un peu恰好相反，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Elle aime un peu l’opéra.",
+                  "zh": "她有点儿喜欢歌剧。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Elle aime peu l’opéra.",
+                  "zh": "她不太喜欢歌剧。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "title": "d’après Actuelles, janvier 2008 根据2008年1月《今日女性》的报道改编",
+              "paragraphs": [
+                "d’après意为“根据；按照，模仿”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "D’après lui, tout va bien.",
+                  "zh": "据他说，一切都顺利。",
+                  "mark": ""
+                },
+                {
+                  "fr": "peindre d’après nature",
+                  "zh": "写生，写实",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 16 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L16_V01",
+              "word": "actuel(le)",
+              "speak": "actuel, actuelle",
+              "pos": "adj.",
+              "zh": "目前的，现实的，当前的",
+              "start": 2.25,
+              "end": 3.19
+            },
+            {
+              "id": "L16_V02",
+              "word": "bravo",
+              "speak": "bravo",
+              "pos": "interj.",
+              "zh": "〈意〉好！妙！（尤用于向演员等喝彩）",
+              "start": 5.35,
+              "end": 6.45
+            },
+            {
+              "id": "L16_V03",
+              "word": "céréales",
+              "speak": "céréales",
+              "pos": "n.f.pl.",
+              "zh": "谷物食品（指麦片、玉米片等）",
+              "start": 7.35,
+              "end": 8.49
+            },
+            {
+              "id": "L16_V04",
+              "word": "champion(ne)",
+              "speak": "champion, championne",
+              "pos": "n.",
+              "zh": "冠军，优胜者，第一名",
+              "start": 9.35,
+              "end": 12.21
+            },
+            {
+              "id": "L16_V05",
+              "word": "coucher(se)",
+              "speak": "se coucher",
+              "pos": "v.pr.",
+              "zh": "躺下；上床，睡觉去",
+              "start": 11.97,
+              "end": 13.97
+            },
+            {
+              "id": "L16_V06",
+              "word": "détendre(se)",
+              "speak": "se détendre",
+              "pos": "v.pr.",
+              "zh": "放松",
+              "start": 14.77,
+              "end": 16.21
+            },
+            {
+              "id": "L16_V07",
+              "word": "difficile",
+              "speak": "difficile",
+              "pos": "adj.",
+              "zh": "困难的",
+              "start": 17.35,
+              "end": 18.33
+            },
+            {
+              "id": "L16_V08",
+              "word": "endormir(s’)",
+              "speak": "s’endormir",
+              "pos": "v.pr.",
+              "zh": "睡着",
+              "start": 19.27,
+              "end": 20.77
+            },
+            {
+              "id": "L16_V09",
+              "word": "entraînement",
+              "speak": "entraînement",
+              "pos": "n.m.",
+              "zh": "训练",
+              "start": 21.35,
+              "end": 22.99
+            },
+            {
+              "id": "L16_V10",
+              "word": "entraîner(s’)",
+              "speak": "s’entraîner",
+              "pos": "v.pr.",
+              "zh": "训练",
+              "start": 23.35,
+              "end": 25.17
+            },
+            {
+              "id": "L16_V11",
+              "word": "éviter",
+              "speak": "éviter",
+              "pos": "v.t.",
+              "zh": "避免",
+              "start": 26.29,
+              "end": 27.23
+            },
+            {
+              "id": "L16_V12",
+              "word": "famille",
+              "speak": "famille",
+              "pos": "n.f.",
+              "zh": "亲属，家人；家庭",
+              "start": 27.99,
+              "end": 29.25
+            },
+            {
+              "id": "L16_V13",
+              "word": "fruit",
+              "speak": "fruit",
+              "pos": "n.m.",
+              "zh": "水果",
+              "start": 29.99,
+              "end": 31.29
+            },
+            {
+              "id": "L16_V14",
+              "word": "habituel(le)",
+              "speak": "habituel, habituelle",
+              "pos": "adj.",
+              "zh": "习惯的",
+              "start": 31.99,
+              "end": 33.55
+            },
+            {
+              "id": "L16_V15",
+              "word": "janvier",
+              "speak": "janvier",
+              "pos": "n.m.",
+              "zh": "一月",
+              "start": 35.27,
+              "end": 36.23
+            },
+            {
+              "id": "L16_V16",
+              "word": "jus",
+              "speak": "jus",
+              "pos": "n.m.",
+              "zh": "果汁",
+              "start": 36.67,
+              "end": 38.23
+            },
+            {
+              "id": "L16_V17",
+              "word": "libre",
+              "speak": "libre",
+              "pos": "adj.",
+              "zh": "空闲的",
+              "start": 38.55,
+              "end": 40.73
+            },
+            {
+              "id": "L16_V18",
+              "word": "long(ue)",
+              "speak": "long, longue",
+              "pos": "adj.",
+              "zh": "长的",
+              "start": 40.49,
+              "end": 43.97
+            },
+            {
+              "id": "L16_V19",
+              "word": "manger",
+              "speak": "manger",
+              "pos": "v.t.",
+              "zh": "吃",
+              "start": 43.73,
+              "end": 45.75
+            },
+            {
+              "id": "L16_V20",
+              "word": "match",
+              "speak": "match",
+              "pos": "n.m.",
+              "zh": "比赛",
+              "start": 45.51,
+              "end": 47.87
+            },
+            {
+              "id": "L16_V21",
+              "word": "musculation",
+              "speak": "musculation",
+              "pos": "n.f.",
+              "zh": "肌肉锻炼",
+              "start": 47.63,
+              "end": 50.35
+            },
+            {
+              "id": "L16_V22",
+              "word": "nager",
+              "speak": "nager",
+              "pos": "v.i.",
+              "zh": "游泳",
+              "start": 50.11,
+              "end": 52.39
+            },
+            {
+              "id": "L16_V23",
+              "word": "nouveau(nouvelle)",
+              "speak": "nouveau, nouvelle",
+              "pos": "adj.",
+              "zh": "新的",
+              "start": 52.15,
+              "end": 55.47
+            },
+            {
+              "id": "L16_V24",
+              "word": "peu",
+              "speak": "peu",
+              "pos": "adv.",
+              "zh": "少，不多；不大，不太",
+              "start": 56.13,
+              "end": 57.37
+            },
+            {
+              "id": "L16_V25",
+              "word": "promener(se)",
+              "speak": "se promener",
+              "pos": "v.pr.",
+              "zh": "散步",
+              "start": 58.13,
+              "end": 59.65
+            },
+            {
+              "id": "L16_V26",
+              "word": "recommencer",
+              "speak": "recommencer",
+              "pos": "v.",
+              "zh": "重新开始",
+              "start": 60.13,
+              "end": 62.11
+            },
+            {
+              "id": "L16_V27",
+              "word": "regarder",
+              "speak": "regarder",
+              "pos": "v.t.",
+              "zh": "看",
+              "start": 61.87,
+              "end": 64.23
+            },
+            {
+              "id": "L16_V28",
+              "word": "reprendre",
+              "speak": "reprendre",
+              "pos": "v.t.",
+              "zh": "重新从事",
+              "start": 63.99,
+              "end": 66.55
+            },
+            {
+              "id": "L16_V29",
+              "word": "retourner",
+              "speak": "retourner",
+              "pos": "v.i.",
+              "zh": "返回",
+              "start": 66.31,
+              "end": 68.87
+            },
+            {
+              "id": "L16_V30",
+              "word": "sortir",
+              "speak": "sortir",
+              "pos": "v.i.",
+              "zh": "出去，出门，出来，外出",
+              "start": 68.63,
+              "end": 70.85
+            },
+            {
+              "id": "L16_V31",
+              "word": "stress",
+              "speak": "stress",
+              "pos": "n.m.",
+              "zh": "压力，紧张",
+              "start": 70.61,
+              "end": 72.37
+            },
+            {
+              "id": "L16_V32",
+              "word": "terminer(se)",
+              "speak": "se terminer",
+              "pos": "v.pr.",
+              "zh": "结束",
+              "start": 72.97,
+              "end": 75.75
+            },
+            {
+              "id": "L16_V33",
+              "word": "toilette",
+              "speak": "toilette",
+              "pos": "n.f.",
+              "zh": "梳洗，盥洗；梳妆，打扮",
+              "start": 75.51,
+              "end": 76.45
+            },
+            {
+              "id": "L16_V34",
+              "word": "yaourt",
+              "speak": "yaourt",
+              "pos": "n.m.",
+              "zh": "酸奶",
+              "start": 78.27,
+              "end": 79.91
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 90,
+      "pdf_page": 98,
+      "label": "P.90 · 初识 / 交际 / 文化一瞥",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "DÉCOUVREZ",
+          "title_zh": "初识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Qui est-ce ?",
+              "zh": "这是谁？",
+              "subitems": [
+                "1 Connaissez-vous Laure Manaudou ? Que fait-elle dans la vie ? 你认识洛儿·马纳多么？她是做什么的？",
+                "2 Dites si c’est vrai, faux ou si on ne sait pas. 下面的表述是否正确，还是文中没有涉及。",
+                "a Laure Manaudou se lève tôt le matin.",
+                "b D’abord, elle prend son petit déjeuner.",
+                "c L’après-midi, elle ne s’entraîne pas.",
+                "d Elle ne s’entraîne pas le dimanche.",
+                "e Tous les mercredis, elle sort avec des amis.",
+                "f Le soir, elle lit.",
+                "g La nuit, elle dort de dix heures du soir à six heures du matin."
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Quand ?",
+              "zh": "什么时候？",
+              "subitems": [
+                "Relevez les indications de temps dans le texte et dites ce que fait Laure Manaudou à ce moment-là. 找出文中的时间标志，说说洛儿在那个时间正在做什么。",
+                "➜ À 6 heures du matin, elle se lève."
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Interview",
+              "zh": "采访报道",
+              "subitems": [
+                "Imaginez les questions de la journaliste. 设想记者会提出哪些问题。",
+                "➜ À quelle heure est-ce que vous vous levez le matin ?..."
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "COMMUNIQUEZ",
+          "title_zh": "交际",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Et vous ?",
+              "zh": "那你呢？",
+              "subitems": [
+                "1 Dites ce que fait Laure Manaudou pour se détendre. 说说洛儿怎么让自己放松。",
+                "2 Et vous, que faites-vous pour vous détendre ? 你呢？你怎么放松自己？"
+              ]
+            },
+            {
+              "num": "5",
+              "fr": "Emploi du temps",
+              "zh": "作息安排",
+              "subitems": [
+                "Posez des questions à votre voisin(e) sur son emploi du temps habituel. Utilisez les questions de la journaliste (activité 3). 问问邻座同学平日的作息安排。使用第三题中记者所提的问题。"
+              ]
+            },
+            {
+              "num": "6",
+              "fr": "Une journée avec…",
+              "zh": "和……共度的一天",
+              "subitems": [
+                "À la manière de l’article (p. 88), racontez la journée de votre voisin(e). Utilisez je. 仿照第88页的课文，叙述邻座同学的一天。（使用第一人称je。）",
+                "➜ Je me lève…"
+              ]
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL",
+          "title_zh": "文化一瞥 · 法国的节假日",
+          "audio_files": [],
+          "paragraphs": [
+            "法国的节假日很多，法国人的休假更是名目繁多。",
+            "法国共有11个法定假日。其中非宗教节日有：元旦（1er janvier, Jour de l’an），五一劳动节（1er mai, fête du Travail），二战停战日（8 mai, Capitulation de l’Allemagne et fin de la Seconde Guerre mondiale en Europe），国庆节（14 juillet, Fête nationale française），一战停战日（11 novembre, Armistice de la Première Guerre mondiale）；宗教节日有：复活节（Lundi de Pâques，大致在每年3月或4月），耶稣升天节（Jeudi de l’Ascension，复活节后的第39天），圣灵降临节（Lundi de Pentecôte，复活节后的第50天），圣母升天节（15 août, Assomption），万圣节（1er novembre，也称la Toussaint）以及圣诞节（25 décembre, le Noël）。",
+            "如果法定假日和周末休息日之间只隔一天，法国人通常会采取“搭桥”的做法（faire le pont），例如5月1日的劳动节若是个周四，那么周五就称为“桥”，可以和周六、周日连在一起休息。",
+            "对法国人而言，假期是神圣不可侵犯的（Les grandes vacances sont sacrées !）。绝大部分人会选择在阳光最充沛的七月和八月去度假，冬季游客主要是热爱滑雪运动的都市人。",
+            "近年来，由于经济危机，法国人的度假预算有所减少，尤其体现在住宿和目的地两方面。在住宿方面，相对于"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 91,
+      "pdf_page": 99,
+      "label": "P.91 · 文化一瞥（续）/ 课文译文 / 视频",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "APERÇU CULTUREL (suite)",
+          "title_zh": "文化一瞥 · 法国的节假日（续）",
+          "audio_files": [],
+          "paragraphs": [
+            "入住旅馆，他们更乐于通过投靠友亲、租房或露营等方式来节约开销。而在度假地点的选择上，他们则倾向于选择较近的目的地，如本土的海滨、乡间、山区或其他城市。然而仍有少数人会去国外旅行，欧洲境内的西班牙、意大利和希腊，非洲的埃及与摩洛哥，亚洲的土耳其和泰国，美洲的加勒比海地区，以及那些如珍珠般点缀在印度洋中的美丽岛屿（如毛里求斯岛、马提尼克岛、留尼旺岛等），都对迷恋异国情调（exotisme）的法国度假者有着难以抗拒的吸引力。",
+            "与家人相聚或走访好友，享受阳光与大海，参加各种文化和体育活动……钟情并擅长娱乐休闲的法国人总能把假期安排得很精彩，所以尽管“财政紧张”，他们也一定会让自己在轻松愉快的气氛中度过一段自由而美妙的时光。"
+          ],
+          "items": [],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L16_p091_1.jpg",
+              "caption": "海滩躺椅度假照片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ANNEXE",
+          "title_fr": "VIDÉO · Reportage > L’Aveyron",
+          "title_zh": "视频 · 专题报道 > 阿韦龙省",
+          "audio_files": [],
+          "paragraphs": [
+            "Reportage > L’Aveyron 阿韦龙省"
+          ],
+          "items": [],
+          "tips": []
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "016.mp3",
+      "label": "016 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 16 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 16 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    },
+    {
+      "file": "Lecon 16.mp3",
+      "label": "本课课文原声",
+      "kind": "课文"
+    }
+  ],
+  "word_audio_map": {
+    "actuel": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 2.25,
+      "end": 3.19,
+      "source": "vocab"
+    },
+    "actuelle": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 2.25,
+      "end": 3.19,
+      "source": "vocab"
+    },
+    "bravo": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 5.35,
+      "end": 6.45,
+      "source": "vocab"
+    },
+    "céréales": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 7.35,
+      "end": 8.49,
+      "source": "vocab"
+    },
+    "championne": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 9.35,
+      "end": 12.21,
+      "source": "vocab"
+    },
+    "champion": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 9.35,
+      "end": 12.21,
+      "source": "vocab"
+    },
+    "se coucher": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 11.97,
+      "end": 13.97,
+      "source": "vocab"
+    },
+    "coucher": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 11.97,
+      "end": 13.97,
+      "source": "vocab"
+    },
+    "coucherse": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 11.97,
+      "end": 13.97,
+      "source": "vocab"
+    },
+    "se détendre": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 14.77,
+      "end": 16.21,
+      "source": "vocab"
+    },
+    "détendre": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 14.77,
+      "end": 16.21,
+      "source": "vocab"
+    },
+    "détendrese": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 14.77,
+      "end": 16.21,
+      "source": "vocab"
+    },
+    "difficile": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 17.35,
+      "end": 18.33,
+      "source": "vocab"
+    },
+    "endormir": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 19.27,
+      "end": 20.77,
+      "source": "vocab"
+    },
+    "s’endormir": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 19.27,
+      "end": 20.77,
+      "source": "vocab"
+    },
+    "entraînement": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 21.35,
+      "end": 22.99,
+      "source": "vocab"
+    },
+    "s’entraîner": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 23.35,
+      "end": 25.17,
+      "source": "vocab"
+    },
+    "entraîner": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 23.35,
+      "end": 25.17,
+      "source": "vocab"
+    },
+    "éviter": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 26.29,
+      "end": 27.23,
+      "source": "vocab"
+    },
+    "famille": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 27.99,
+      "end": 29.25,
+      "source": "vocab"
+    },
+    "fruit": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 29.99,
+      "end": 31.29,
+      "source": "vocab"
+    },
+    "habituelle": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 31.99,
+      "end": 33.55,
+      "source": "vocab"
+    },
+    "habituel": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 31.99,
+      "end": 33.55,
+      "source": "vocab"
+    },
+    "janvier": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 35.27,
+      "end": 36.23,
+      "source": "vocab"
+    },
+    "jus": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 36.67,
+      "end": 38.23,
+      "source": "vocab"
+    },
+    "libre": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 38.55,
+      "end": 40.73,
+      "source": "vocab"
+    },
+    "long": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 40.49,
+      "end": 43.97,
+      "source": "vocab"
+    },
+    "longue": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 40.49,
+      "end": 43.97,
+      "source": "vocab"
+    },
+    "manger": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 43.73,
+      "end": 45.75,
+      "source": "vocab"
+    },
+    "match": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 45.51,
+      "end": 47.87,
+      "source": "vocab"
+    },
+    "musculation": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 47.63,
+      "end": 50.35,
+      "source": "vocab"
+    },
+    "nager": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 50.11,
+      "end": 52.39,
+      "source": "vocab"
+    },
+    "nouveaunouvelle": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 52.15,
+      "end": 55.47,
+      "source": "vocab"
+    },
+    "nouvelle": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 52.15,
+      "end": 55.47,
+      "source": "vocab"
+    },
+    "nouveau": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 52.15,
+      "end": 55.47,
+      "source": "vocab"
+    },
+    "peu": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 56.13,
+      "end": 57.37,
+      "source": "vocab"
+    },
+    "promenerse": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 58.13,
+      "end": 59.65,
+      "source": "vocab"
+    },
+    "se promener": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 58.13,
+      "end": 59.65,
+      "source": "vocab"
+    },
+    "promener": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 58.13,
+      "end": 59.65,
+      "source": "vocab"
+    },
+    "recommencer": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 60.13,
+      "end": 62.11,
+      "source": "vocab"
+    },
+    "regarder": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 61.87,
+      "end": 64.23,
+      "source": "vocab"
+    },
+    "reprendre": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 63.99,
+      "end": 66.55,
+      "source": "vocab"
+    },
+    "retourner": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 66.31,
+      "end": 68.87,
+      "source": "vocab"
+    },
+    "sortir": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 68.63,
+      "end": 70.85,
+      "source": "vocab"
+    },
+    "stress": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 70.61,
+      "end": 72.37,
+      "source": "vocab"
+    },
+    "se terminer": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 72.97,
+      "end": 75.75,
+      "source": "vocab"
+    },
+    "terminerse": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 72.97,
+      "end": 75.75,
+      "source": "vocab"
+    },
+    "terminer": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 72.97,
+      "end": 75.75,
+      "source": "vocab"
+    },
+    "toilette": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 75.51,
+      "end": 76.45,
+      "source": "vocab"
+    },
+    "yaourt": {
+      "track": "Lecon 16 Vocabulaire.mp3",
+      "start": 78.27,
+      "end": 79.91,
+      "source": "vocab"
+    }
+  }
+}

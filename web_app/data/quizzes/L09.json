@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L09",
+  "lesson_code": "Leçon 9",
+  "title_fr": "Appartement à louer",
+  "title_zh": "待租公寓",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与广告 · 邮件房源信息与分类广告缩略词（Dialogue 1 & Document a）",
+      "prompt": "Lisez cette annonce immobilière : « TOURS, près du centre, 2 pièces, 68 m², 3e étg., salon, chbre, cuis., sdb, imm. récent, park. Clair, calme. 550 €/mois. » et la description de l'appartement par l'agence Loca-loisirs. Quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans l'annonce, « chbre » signifie « couloir » et « sdb » signifie « toilettes » ; l'appartement comprend deux chambres.",
+        "« étg. », « chbre », « cuis. », « sdb », « imm. » et « park. » signifient respectivement étage, chambre, cuisine, salle de bains, immeuble et parking ; à gauche de l'entrée se trouve la cuisine, en face les toilettes et la salle de bains avec douche, la chambre est au bout du couloir à droite et le salon à gauche.",
+        "« imm. récent » signifie « immeuble ancien » et « park. » signifie « parc » ; le salon est à gauche de l'entrée et la chambre au bout du couloir à gauche.",
+        "Le message est envoyé par le client Richard Soisson à l'agence ; l'appartement est au 5e étage sans ascenseur."
+      ],
+      "answer": 1,
+      "explanation": "对照 P.56 邮件与 Document a：1）分类广告高频缩略词：étg. = étage [etaʒ]（楼层）、chbre = chambre [ʃɑ̃bʁ]（卧室）、cuis. = cuisine [kɥizin]（厨房）、sdb = salle de bains [sal də bɛ̃]（浴室）、imm. = immeuble [imœbl]（大楼）、park. = parking [paʁkiŋ]（停车场）；2 pièces 表示“两居室（一厅一室）”，68 m² 读作 soixante-huit mètres carrés [mɛtʁ kaʁe]；2）房间布局：进门左侧是厨房（à gauche de l'entrée），厨房对面是卫生间和带淋浴的浴室（en face de la cuisine, les toilettes et une salle de bains avec une douche [duʃ]），走廊尽头右侧是卧室（au bout du couloir, à droite），走廊左侧是客厅（à gauche du couloir），且有两个壁橱（deux placards [plakaʁ]）；3）发件人为 Loca-loisirs 代理处负责人（responsable [ʁɛspɔ̃sabl]）Alain Dauger，公寓有电梯（avec ascenseur [asɑ̃sœʁ]）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释与语法 · 法国楼层表达（Note 3）与介词缩合 au",
+      "prompt": "Un propriétaire français dit : « Mon appartement est au troisième étage, et le bureau de l'agence est au rez-de-chaussée. » Quelle explication est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le rez-de-chaussée correspond au niveau du sol (1er niveau) et le troisième étage est trois niveaux au-dessus ; devant « étage » (masculin), on contracte « à + le » en « au ».",
+        "Le troisième étage correspond au 3e niveau depuis le sol et le rez-de-chaussée au 1er niveau ; on emploie la préposition « dans » (« *dans troisième étage »).",
+        "Le rez-de-chaussée désigne le sous-sol ; « étage » est un nom féminin, donc on peut aussi dire « *à la troisième étage ».",
+        "Le rez-de-chaussée correspond au 2e niveau ; devant « étage », on ne contracte pas la préposition « à » (« *à le troisième étage »)."
+      ],
+      "answer": 0,
+      "explanation": "1）中法楼层差异（Note 3）：法国与英国楼层习惯一致，地面层称为 le rez-de-chaussée [lə ʁɛdʃose]（相当于中国 1 楼），往上依次为 le premier étage（2 楼）、le deuxième étage（3 楼）、le troisième étage [tʁwazjɛmetaʒ]（4 楼）、le quatrième étage（5 楼），顶层为 le dernier étage；2）语法搭配：étage（楼层）虽以 -e 结尾，却是阳性名词（n.m.），表达“在第几层”固定用介词 à 与定冠词 le 缩合而成的 au（au rez-de-chaussée、au premier étage、au troisième étage），绝不能拆写作 *à le。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 · 名词 + à + 不定式、信函敬语与租金频率表达（Notes 1, 6, 7）",
+      "prompt": "Quelle affirmation sur la structure « nom + à + infinitif », la formule « Meilleures salutations. » et l'indication « 550 €/mois » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« nom + à + infinitif » (comme « une maison à vendre ») indique une action déjà terminée ; « 550 €/mois » se lit « cinq cent cinquante euros le mois ».",
+        "« Meilleures salutations. » s'emploie en début de courriel (comme « Bonjour ») ; dans « trois fois par jour », il faut obligatoirement un article après « par ».",
+        "Dans « appartement à louer » ou « un travail à refaire », « à + infinitif » exprime le but ou ce qui reste à faire ; « Meilleures salutations. » se place à la fin d'une lettre avant la signature ; « 550 €/mois » se lit « cinq cent cinquante euros par mois » (sans article après « par »).",
+        "« Meilleures salutations. » sert à dire au revoir au téléphone à un ami ; après « par », le nom de temps prend un article indéfini (« *deux heures par une semaine »)."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对本课 P.56 注释：1）Note 1：“名词 + à + 动词不定式”结构中，à 表示目的或者必须性，意为“待……的，需要……的”，例如 un appartement à louer [lwe]（待租公寓）、une maison à vendre（待出售房屋）、un travail à refaire（需要返工的工作）；2）Note 6：Meilleures salutations. [mɛjœʁ salytasjɔ̃]（致以真挚的敬意）是信函或正式邮件中的固定敬语，位于正文之后、署名之前；3）Note 7：550 €/mois 须读作 cinq cent cinquante euros par mois [paʁ mwa]（mois 词末 s 不发音），“par + 不带冠词的时间单位名词”表示分配或频率，如 trois fois par jour（每日三次）、deux heures par semaine（每周两小时）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法 · 复数重读人称代词 eux（Grammaire 1 & 练习 5）",
+      "prompt": "Complétez avec le pronom tonique pluriel remplaçant « M. et Mme Vidal » : Chez nous, le salon est clair. Et chez M. et Mme Vidal ? – Chez ___, le salon est sombre.",
+      "prompt_zh": "",
+      "placeholder": "例如：nous",
+      "acceptable_answers": [
+        "eux"
+      ],
+      "answer": "eux",
+      "explanation": "本句改编自 P.58 练习 5 例句。复数重读人称代词为 nous（我们）、vous（你们）、eux（他们）、elles（她们）。位于介词 chez [ʃe]（在……家，词末 z 不发音）之后必须使用重读人称代词；M. et Mme Vidal 包含一男一女，合称按阳性复数配合，故填 eux [ø]。发音提醒：chez eux 必须发生联诵，读作 [ʃezø]。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 · 复数重读人称代词 nous / vous / eux / elles 的句法位置与配合（Grammaire 1）",
+      "prompt": "Choisissez la série de phrases contenant des pronoms toniques pluriels toutes grammaticalement correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Ma mère habite avec nous. / Vous travaillez chez vous ? / Ils, ils adorent le football.",
+        "Ma mère habite avec ils. / Vous travaillez chez vous ? / Eux, ils adorent le football.",
+        "Ma mère habite avec nous. / Vous travaillez chez vous ? / Elles, ils adorent la musique.",
+        "Ma mère habite avec nous. / Vous travaillez chez vous ? / Eux, ils adorent le football ; et elles, elles adorent la musique."
+      ],
+      "answer": 3,
+      "explanation": "复数重读人称代词（nous [nu]、vous [vu]、eux [ø]、elles [ɛl]）在本课的两大核心用法：1）置于介词之后作宾语（如 avec nous、chez vous、pour eux），绝不可用主语人称代词 *ils 替代（排除 *avec ils）；2）置于主语人称代词前作同位语以加强对比语气，且须与主语保持性数一致：阳性复数用 Eux, ils...，阴性复数用 Elles, elles...（不可误写作 *Ils, ils... 或阴阳性错配的 *Elles, ils...）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 · 介词 pour 的对象与目的及提问方式 pour qui / pour quoi（Grammaire 2）",
+      "prompt": "Choisissez la série de questions-réponses avec « pour » (destinataire et but) toutes correctes.",
+      "prompt_zh": "",
+      "options": [
+        "– Cette robe, c'est pour quoi ? – C'est pour Alice. / – Vous venez pour qui ? – Pour un rendez-vous.",
+        "– Cette robe, c'est pour qui ? – C'est pour elle. / – Vous venez pour quoi ? – Pour parler avec vous.",
+        "– Cette robe, c'est pour qui ? – C'est pour il. / – Vous venez pour quoi ? – Pour parle avec vous.",
+        "– Cette robe, c'est pour qui ? – C'est pour elle. / – Vous venez pour qui ? – Pour ça."
+      ],
+      "answer": 1,
+      "explanation": "根据 P.58 语法 2：1）“pour + 名词 / 重读人称代词”表示对象（给谁），就对象提问用 pour qui [puʁ ki]，回答如 C'est pour Alice. / C'est pour elle. [puʁ ɛl]（介词后必须用重读人称代词，不可用主语代词 *il）；2）“pour + 事物名词 / 代词 ça / 动词不定式”表示目的（为了什么），就目的提问用 pour quoi [puʁ kwa]，回答如 Pour un rendez-vous. / Pour ça. / Pour parler avec vous.（介词 pour 后接动词必须使用不定式原形 parler，不可变位为 *parle）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 · 复合方位介词、de 与定冠词缩合及 chez 用法（Grammaire 2）",
+      "prompt": "Choisissez la série d'expressions de lieu toutes correctes (« couloir » : masculin ; « cuisine » : féminin ; « agence » : féminin commençant par une voyelle).",
+      "prompt_zh": "",
+      "options": [
+        "en face du cuisine / au bout de le couloir / près de l'agence / à côté de chez vous",
+        "en face de la cuisine / au bout du couloir / près du agence / à côté chez vous",
+        "en face de la cuisine / au bout du couloir / près de l'agence / à côté de chez vous",
+        "en face de la cuisine / au bout de couloir / près de l'agence / à côté de chez de vous"
+      ],
+      "answer": 2,
+      "explanation": "复合方位介词（en face de 在……对面、au bout de 在……尽头、au coin de 在……拐角、près de 在……附近、à côté de 在……旁边）末尾的介词 de 遇定冠词须遵循严格缩合规则：1）de + 阴性单数定冠词 la 保持 de la（en face de la cuisine）；2）de + 阳性单数定冠词 le 必须缩合为 du [dy]（au bout du couloir [o bu dy kulwaʁ]）；3）de + 元音/哑音 h 开头的 l' 保持 de l'（près de l'agence [pʁɛ də laʒɑ̃s]）；4）简单介词 chez 后直接接重读代词（chez vous），本身不加 de，而复合介词 à côté de 后则必须保留 de（à côté de chez vous）。同时复习介词 avec 表“带有、具有”：un immeuble récent avec un parking。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法 · 疑问副词 où（Grammaire 3）",
+      "prompt": "Complétez avec l'adverbe interrogatif de lieu (attention à l'accent) : – Ça se trouve ___, le restaurant japonais ? – À côté de chez moi.",
+      "prompt_zh": "",
+      "placeholder": "例如：comment",
+      "acceptable_answers": [
+        "où"
+      ],
+      "answer": "où",
+      "explanation": "本句出自 P.58 语法 3 例句。疑问副词 où [u] 用来就地点状语提问（“在哪儿，去哪里”），既可位于句首（Où sont les placards ? / Où est l'appartement ?），也可在口语中置于动词之后（Ça se trouve où ? / C'est où, le cinéma ? / Tu vas où maintenant ?）。拼写关键：表示“哪里”的 où 在字母 u 上方必须带开音符（`），无重音符号的 ou [u] 意为连词“或者”。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "词汇与词性 · 本课房屋建筑高频词汇阴阳性与数（Vocabulaire）",
+      "prompt": "Choisissez la série de groupes nominaux tous corrects en genre et en nombre.",
+      "prompt_zh": "",
+      "options": [
+        "un immeuble récent / le premier étage / les toilettes / une entrée claire",
+        "une immeuble récente / la première étage / le toilette / un entrée clair",
+        "un immeuble récent / la première étage / les toilettes / un entrée claire",
+        "une immeuble récent / le premier étage / la toilette / une entrée claire"
+      ],
+      "answer": 0,
+      "explanation": "本课 P.57《词汇表》四大高频易错词性陷阱：1）immeuble [imœbl]（房屋，大楼）与 étage [etaʒ]（楼层）虽均以 -e 结尾，但均为阳性名词（n.m.），须搭配 un / le 及阳性形容词（un immeuble récent [ʁesɑ̃]、le premier étage [lə pʁəmjeʁetaʒ]，注意 premier 单独读作 [pʁəmje]，与元音开头的 étage 连用时联诵读出 [ʁ] 音）；2）toilettes [twalɛt]（卫生间，厕所）表示“厕所”时固定用阴性复数（n.f.pl.，les toilettes）；3）entrée [ɑ̃tʁe]（入口，门厅）为阴性单数名词（n.f.），即使以元音开头，不定冠词仍固定用 une（une entrée claire）。静音词尾提醒：bout [bu]（t 不发音）、placard [plakaʁ]（d 不发音）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "词汇 · 反义形容词配对与阴性变化（Entraînez-vous 4 & Vocabulaire）",
+      "prompt": "Choisissez la série d'adjectifs contraires tous correctement accordés au féminin singulier.",
+      "prompt_zh": "",
+      "options": [
+        "une petite chambre ↔ grande / une rue calme ↔ bruyant / un immeuble récent ↔ ancienne / une pièce claire ↔ sombree",
+        "une petite chambre ↔ grande / une rue calme ↔ bruyante / une maison récente ↔ anciene / une entrée claire ↔ sombre",
+        "une petite chambre ↔ grande / une rue calme ↔ bruyante / une maison récente ↔ ancien / une salle claire ↔ sombres",
+        "une petite chambre ↔ grande / une rue calme ↔ bruyante / une maison récente ↔ ancienne / une entrée claire ↔ sombre"
+      ],
+      "answer": 3,
+      "explanation": "P.58 练习 4 四组反义形容词与阴性变化规律：1）petit(e) [pəti / pətit] ↔ grand(e) [ɡʁɑ̃ / ɡʁɑ̃d]；2）calme [kalm]（词尾自带 -e，男女同形）↔ bruyant(e) [bʁɥijɑ̃ / bʁɥijɑ̃t]（吵闹的，阴性加 -e 读出 [t] 音）；3）récent(e) [ʁesɑ̃ / ʁesɑ̃t]（新近的）↔ ancien(ne) [ɑ̃sjɛ̃ / ɑ̃sjɛn]（旧的，以 -ien 结尾变阴性必须双写 n 再加 e，不可写作 *anciene）；4）clair(e) [klɛʁ]（明亮的）↔ sombre [sɔ̃bʁ]（昏暗的，自身以 -e 结尾，阴性不另加 e）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "knowledge_point": "语法与练习 · 形容词性数配合与反义词转换（Entraînez-vous 5）",
+      "prompt": "Complétez avec le contraire de « sombre » (accordé avec le sujet) : Chez eux, la chambre et le salon sont sombres. Et chez moi ? – Chez moi, la chambre et le salon sont ___.",
+      "prompt_zh": "",
+      "placeholder": "例如：grands",
+      "acceptable_answers": [
+        "clairs"
+      ],
+      "answer": "clairs",
+      "explanation": "本句源自 P.58 练习 5 第 5 题。1）与 sombre（昏暗的）意思相反的形容词是 clair [klɛʁ]（明亮的）；2）主语由阴性单数 la chambre 与阳性单数 le salon 并列构成，法语中一阴一阳合并作主语时，形容词必须取阳性复数形式，即在 clair 后加 -s 写作 clairs [klɛʁ]（不可漏写 -s，也不可误写作阴性复数 claires）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · 询问地点、确认户型与租房场景问答（Savoir dire & Communiquez 6）",
+      "prompt": "Lisez cette annonce immobilière : « Tours centre, 3 P. 50 m², salon, cuisine, 2 chambres, sdb, wc, 6e étg., ascenseur, clair, calme. Imm. ancien. 350 €/mois. » Quel échange à l'agence est entièrement correct et fidèle à l'annonce ?",
+      "prompt_zh": "",
+      "options": [
+        "– Je cherche un appartement à louer. – Il y a un appartement au sixième étage avec ascenseur, à 350 euros le mois ; il est dans un immeuble récent.",
+        "– Où est l'appartement ? – Il est au centre de Tours, au sixième étage avec ascenseur ; il coûte 350 euros par mois et il y a deux chambres.",
+        "– Ou est l'appartement ? – Il est au sixième étage et il n'y a pas d'ascenseur ; la salle de bains est en face du cuisine.",
+        "– Il y a une fenêtre dans la salle de bains ? – Oui, il y a une fenêtre ; l'appartement coûte 50 euros par mois."
+      ],
+      "answer": 1,
+      "explanation": "逐项核对《Savoir dire》句型与 P.59《L'immo》广告细节：1）询问地点用 Où est l'appartement ? [u ɛ lapaʁtəmɑ̃]（où 必须带重音符号，不可写作 *Ou）；2）P.59 广告关键信息：位于图尔市中心（Tours centre），3 居室（3 P. = 3 pièces，含客厅 salon 与 2 间卧室 2 chambres），面积 50 平方米（50 m²），在 6 层（6ᵉ étg. = au sixième étage，即中国 7 楼）且带电梯（avec ascenseur），明亮安静，位于老式大楼（Imm. ancien，而非 récent），月租 350 欧元（350 euros par mois，注意不可将 50 m² 误看作租金，且按 Note 7 须用 par mois）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "语音辨音 · 扁唇元音 [e] 与圆唇元音 [ø] 的对比（040.mp3 · Prononcez）",
+      "prompt": "Écoutez l'audio. Quels sont les deux mots prononcés dans l'ordre ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "040.mp3",
+        "start": 56.35,
+        "end": 60.6
+      },
+      "transcript": "blé, bleu",
+      "options": [
+        "blé [ble] (voyelle [e]), puis bleu [blø] (voyelle [ø])",
+        "bleu [blø] (voyelle [ø]), puis blé [ble] (voyelle [e])",
+        "beau [bo] (voyelle [o]), puis bleu [blø] (voyelle [ø])",
+        "bel [bɛl] (voyelle [ɛ]), puis bœuf [bœf] (voyelle [œ])"
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 “blé, bleu” [ble, blø]。本课语音板块重点训练“扁唇（articulation tirée）”与“圆唇（articulation arrondie）”的精确转换：1）发第一个词 blé [ble] 的核心元音 [e] 时，双唇向两侧扁平拉展；2）保持舌位不变，将双唇向前突出撮成圆形，即发出第二个词 bleu [blø]（蓝色的）中的前圆唇元音 [ø]。注意听清两者词首均带有清晰的边音 [l]（排除不含 [l] 的 beau），且两者为半闭元音 [e] / [ø]（而非带词尾辅音的 bel / bœuf）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 电话确认待租公寓街区位置（039.mp3）",
+      "prompt": "Écoutez la conversation téléphonique. Où se situe l'appartement dont parlent les deux personnes ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "039.mp3",
+        "start": 62.75,
+        "end": 79.0
+      },
+      "transcript": "J'ai votre e-mail devant moi et j'ai deux questions pour l'appartement au coin de la rue Victor-Hugo et de la rue Michelet. – L'appartement près de notre agence, c'est ça ? – Oui, oui, c'est ça, à côté de chez vous.",
+      "options": [
+        "Au bout de la rue Michelet, très loin de l'agence immobilière.",
+        "En face de la rue Victor-Hugo, et l'agence n'a pas encore envoyé d'e-mail au client.",
+        "Au coin de la rue Victor-Hugo et de la rue Michelet, juste à côté de l'agence.",
+        "Au coin de la rue Victor-Hugo et de la rue Michelet, et le client a trois questions."
+      ],
+      "answer": 2,
+      "explanation": "录音逐句解码：1）客户 Richard Soisson 表示面前正看着中介发来的邮件（J'ai votre e-mail devant moi [dəvɑ̃ mwa]），对“维克多·雨果路与米什莱路拐角处的那套公寓”（l'appartement au coin de la rue Victor-Hugo et de la rue Michelet）有两个问题（deux questions）；2）中介负责人确认：“是靠近我们代理处的那套公寓，对吗？”（L'appartement près de notre agence [pʁɛ də nɔtʁ aʒɑ̃s], c'est ça ?）；3）客户肯定回复：“对对，就是那套，就在你们店旁边。”（Oui, oui, c'est ça, à côté de chez vous [a kote də ʃe vu].）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 浴室窗户与壁橱位置确认（039.mp3）",
+      "prompt": "Écoutez la conversation téléphonique. Que dit-on sur la salle de bains et les placards ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "039.mp3",
+        "start": 79.05,
+        "end": 91.8
+      },
+      "transcript": "– Est-ce qu'il y a une fenêtre dans la salle de bains ? – Non. – Bon, et où sont les placards ? – Ils sont dans la chambre et au bout du couloir.",
+      "options": [
+        "Il y a une fenêtre dans la salle de bains ; les placards sont dans la cuisine et à gauche de l'entrée.",
+        "Il n'y a pas de fenêtre dans la salle de bains ; il y a un seul placard au bout du couloir.",
+        "Il y a une fenêtre dans la salle de bains ; les placards sont dans le salon et en face de la salle de bains.",
+        "Il n'y a pas de fenêtre dans la salle de bains ; les placards sont dans la chambre et au bout du couloir."
+      ],
+      "answer": 3,
+      "explanation": "录音逐句解码：1）客户询问“浴室里有窗户吗？”（Est-ce qu'il y a une fenêtre [fənɛtʁ] dans la salle de bains [sal də bɛ̃] ?），中介明确否定回答 Non.（没有窗户）；2）客户接着用疑问词 où 询问壁橱位置（Bon, et où sont les placards [u sɔ̃ le plakaʁ] ?，注意 placard 词末 d 及复数 -s 均不发音）；3）中介回答壁橱在两处位置：“在卧室里和走廊尽头”（Ils sont dans la chambre et au bout du couloir [o bu dy kulwaʁ].）。"
+    }
+  ]
+}

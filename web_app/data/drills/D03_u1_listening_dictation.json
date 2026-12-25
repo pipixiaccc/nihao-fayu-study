@@ -1,0 +1,258 @@
+{
+  "id": "D03_u1_listening_dictation",
+  "order": 3,
+  "category": "listening",
+  "unit": "Unité 1",
+  "title": "课外精听微听写 · 听音辨变位与联诵",
+  "subtitle": "100% 课文外全新法语句 · 盲听抓关键词填空，打通耳脑拼写",
+  "description": "12 句完全脱离课本原句的全新法语音频（男女双声线交替），专练 nous allons / vous avez / ils ont vs ils sont 等高频盲听陷阱。",
+  "lesson_ids": [
+    "L01",
+    "L02",
+    "L03"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening_fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外精听 · aller 变位与联诵 (nous allons)",
+      "prompt": "Nous ___ à Montréal avec mon ami.",
+      "prompt_zh": "听录音，填入你听到的动词变位（注意联诵后面的原词）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q01.mp3"
+      },
+      "transcript": "Nous allons à Montréal avec mon ami.",
+      "acceptable_answers": [
+        "allons"
+      ],
+      "answer": "allons",
+      "explanation": "录音为 “Nous allons à Montréal avec mon ami.”。听到 [nuzalɔ̃] 时，/z/ 是 nous 与 allons 之间的强制联诵，动词本身拼作 allons（aller 的 nous 变位）。"
+    },
+    {
+      "id": "Q02",
+      "type": "listening_fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外精听 · avoir 变位与联诵 (vous avez)",
+      "prompt": "Vous ___ deux enfants très sympas.",
+      "prompt_zh": "听录音，填入你听到的动词变位（区分 vous avez 与 vous allez）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q02.mp3"
+      },
+      "transcript": "Vous avez deux enfants très sympas.",
+      "acceptable_answers": [
+        "avez"
+      ],
+      "answer": "avez",
+      "explanation": "录音为 “Vous avez deux enfants très sympas.”。关键辨音：vous avez [vuzave] 中间是唇齿浊擦音 /v/（有），而 vous allez [vuzale] 中间是边音 /l/（去）。"
+    },
+    {
+      "id": "Q03",
+      "type": "listening_fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外精听 · ils ont [ilzɔ̃] 联诵辨音",
+      "prompt": "Ils ___ une belle maison à Lyon.",
+      "prompt_zh": "听录音，填入你听到的动词（注意区分 ils ont / ils sont / ils vont）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q03.mp3"
+      },
+      "transcript": "Ils ont une belle maison à Lyon.",
+      "acceptable_answers": [
+        "ont"
+      ],
+      "answer": "ont",
+      "explanation": "录音为 “Ils ont une belle maison à Lyon.”。主语 ils 与 ont 之间发出清晰的浊音 /z/ 联诵 [ilzɔ̃]（他们有）；若是 ils sont 则发清音 /s/ [ilsɔ̃]。"
+    },
+    {
+      "id": "Q04",
+      "type": "listening_fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "课外精听 · ils sont [ilsɔ̃] 清音辨音",
+      "prompt": "Ils ___ étudiants à l'université de Paris.",
+      "prompt_zh": "听录音，填入你听到的动词（注意区分 ils sont 与 ils ont）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q04.mp3"
+      },
+      "transcript": "Ils sont étudiants à l'université de Paris.",
+      "acceptable_answers": [
+        "sont"
+      ],
+      "answer": "sont",
+      "explanation": "录音为 “Ils sont étudiants à l'université de Paris.”。这里发出清晰的清辅音 /s/ → [ilsɔ̃]（être 的复数变位 sont）。"
+    },
+    {
+      "id": "Q05",
+      "type": "listening_fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外精听 · aller 复数 (elles vont)",
+      "prompt": "Elles ___ à l'école ensemble.",
+      "prompt_zh": "听录音，填入你听到的动词变位",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q05.mp3"
+      },
+      "transcript": "Elles vont à l'école ensemble.",
+      "acceptable_answers": [
+        "vont"
+      ],
+      "answer": "vont",
+      "explanation": "录音为 “Elles vont à l'école ensemble.”。听到清晰的 /vɔ̃/ → vont（aller 的第三人称复数变位）。"
+    },
+    {
+      "id": "Q06",
+      "type": "listening_fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外精听 · avoir 单数 (j'ai + 年龄)",
+      "prompt": "Bonjour ! ___ vingt-quatre ans.",
+      "prompt_zh": "听录音，填入空白处的“主语+动词”（含省音撇号）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q06.mp3"
+      },
+      "transcript": "Bonjour ! J'ai vingt-quatre ans.",
+      "acceptable_answers": [
+        "J'ai",
+        "j'ai"
+      ],
+      "answer": "J'ai",
+      "explanation": "录音为 “Bonjour ! J'ai vingt-quatre ans.”。年龄表达用 J'ai [ʒe]（= je + ai）。"
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "课外精听 · s'appeler 变位 (vous appelez)",
+      "prompt": "Excusez-moi, vous vous ___ comment ?",
+      "prompt_zh": "听录音，填入动词 s'appeler 的正确变位（注意单 l）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q07.mp3"
+      },
+      "transcript": "Excusez-moi, vous vous appelez comment ?",
+      "acceptable_answers": [
+        "appelez"
+      ],
+      "answer": "appelez",
+      "explanation": "录音为 “Excusez-moi, vous vous appelez comment ?”。听到 [vu vuzaple]，拼写牢记 vous appelez 只写一个 l。"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "课外精听 · 国籍阴阳性尾音 (française)",
+      "prompt": "Ma voisine est ___ et très sympa.",
+      "prompt_zh": "听录音，填入听到的国籍形容词（注意阴阳性词尾）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q08.mp3"
+      },
+      "transcript": "Ma voisine est française et très sympa.",
+      "acceptable_answers": [
+        "française"
+      ],
+      "answer": "française",
+      "explanation": "录音为 “Ma voisine est française et très sympa.”。词尾清晰发出 /z/ 音 [fʁɑ̃sɛz]，说明是阴性 française（别忘了软音符 ç）。"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L01",
+      "lesson_code": "Leçon 1",
+      "knowledge_point": "课外精听 · 国籍阴性词尾 (italienne)",
+      "prompt": "Son amie s'appelle Sofia, elle est ___.",
+      "prompt_zh": "听录音，填入听到的国籍形容词（注意双写 n）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q09.mp3"
+      },
+      "transcript": "Son amie s'appelle Sofia, elle est italienne.",
+      "acceptable_answers": [
+        "italienne"
+      ],
+      "answer": "italienne",
+      "explanation": "录音为 “Son amie s'appelle Sofia, elle est italienne.”。阴性词尾发出清晰的 /ɛn/ 音 [italjɛn]（对比阳性鼻腔元音 italien [italjɛ̃]），拼作 italienne。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "课外精听 · 职业名词阴性 (directrice)",
+      "prompt": "Voici madame Moreau, c'est la ___.",
+      "prompt_zh": "听录音，填入听到的阴性职业名词",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q10.mp3"
+      },
+      "transcript": "Voici madame Moreau, c'est la directrice.",
+      "acceptable_answers": [
+        "directrice"
+      ],
+      "answer": "directrice",
+      "explanation": "录音为 “Voici madame Moreau, c'est la directrice.”。directeur 的阴性形式为 directrice [diʁɛktʁis]。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening_fill",
+      "lesson_id": "L02",
+      "lesson_code": "Leçon 2",
+      "knowledge_point": "课外精听 · 国名介词缩合 (au Japon)",
+      "prompt": "Mon frère habite à Tokyo, ___ Japon.",
+      "prompt_zh": "听录音，填入听到的介词/缩合冠词",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q11.mp3"
+      },
+      "transcript": "Mon frère habite à Tokyo, au Japon.",
+      "acceptable_answers": [
+        "au"
+      ],
+      "answer": "au",
+      "explanation": "录音为 “Mon frère habite à Tokyo, au Japon.”。听到 [o ʒapɔ̃]，阳性辅音开头国名 Japon 前用缩合冠词 au。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening_fill",
+      "lesson_id": "L03",
+      "lesson_code": "Leçon 3",
+      "knowledge_point": "课外精听 · 主有形容词元音前联诵 (mon amie)",
+      "prompt": "Je vous présente ___ amie Claire.",
+      "prompt_zh": "听录音，填入听到的主有形容词（注意阴性元音前变体）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D03_Q12.mp3"
+      },
+      "transcript": "Je vous présente mon amie Claire.",
+      "acceptable_answers": [
+        "mon"
+      ],
+      "answer": "mon",
+      "explanation": "录音为 “Je vous présente mon amie Claire.”。听到联诵 [mɔ̃nami]：因为 amie 以元音开头，主有形容词用 mon 而非 ma。"
+    }
+  ]
+}

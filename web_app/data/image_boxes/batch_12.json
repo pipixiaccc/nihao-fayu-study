@@ -1,0 +1,74 @@
+[
+  {
+    "lesson_id": "L19",
+    "book_page": 102,
+    "pdf_page": 110,
+    "anchor": "Chère Léa...",
+    "caption": "巴塞罗那古埃尔公园马赛克蝾螈喷泉照片（明信片配图）",
+    "box": {"ymin": 82, "xmin": 460, "ymax": 468, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L19",
+    "book_page": 103,
+    "pdf_page": 111,
+    "anchor": "Carte postale",
+    "caption": "巴塞罗那古埃尔公园建筑与阶梯照片",
+    "box": {"ymin": 72, "xmin": 0, "ymax": 505, "xmax": 534}
+  },
+  {
+    "lesson_id": "L20",
+    "book_page": 106,
+    "pdf_page": 114,
+    "anchor": "Les fêtes",
+    "caption": "节日照片 1：雪中圣诞集市（Noël）",
+    "box": {"ymin": 175, "xmin": 68, "ymax": 356, "xmax": 400}
+  },
+  {
+    "lesson_id": "L20",
+    "book_page": 106,
+    "pdf_page": 114,
+    "anchor": "Les fêtes",
+    "caption": "节日照片 2：五一劳动节游行横幅（La fête du Travail）",
+    "box": {"ymin": 356, "xmin": 58, "ymax": 508, "xmax": 382}
+  },
+  {
+    "lesson_id": "L20",
+    "book_page": 106,
+    "pdf_page": 114,
+    "anchor": "Les fêtes",
+    "caption": "节日照片 3：情人节心形叶片与鲜花（La Saint-Valentin）",
+    "box": {"ymin": 368, "xmin": 308, "ymax": 516, "xmax": 486}
+  },
+  {
+    "lesson_id": "L20",
+    "book_page": 106,
+    "pdf_page": 114,
+    "anchor": "Les fêtes",
+    "caption": "节日照片 4：音乐节街头乐队演奏（La fête de la Musique）",
+    "box": {"ymin": 522, "xmin": 65, "ymax": 680, "xmax": 422}
+  },
+  {
+    "lesson_id": "L20",
+    "book_page": 106,
+    "pdf_page": 114,
+    "anchor": "Les fêtes",
+    "caption": "节日照片 5：圣蜡节可丽饼（La Chandeleur）",
+    "box": {"ymin": 570, "xmin": 376, "ymax": 720, "xmax": 566}
+  },
+  {
+    "lesson_id": "L20",
+    "book_page": 106,
+    "pdf_page": 114,
+    "anchor": "Les fêtes",
+    "caption": "节日照片 6：新年倒计时香槟与时钟（Le nouvel an）",
+    "box": {"ymin": 706, "xmin": 95, "ymax": 952, "xmax": 414}
+  },
+  {
+    "lesson_id": "L20",
+    "book_page": 106,
+    "pdf_page": 114,
+    "anchor": "Les fêtes",
+    "caption": "节日照片 7：法国国庆日凯旋门烟花（Le 14 juillet）",
+    "box": {"ymin": 684, "xmin": 656, "ymax": 945, "xmax": 932}
+  }
+]

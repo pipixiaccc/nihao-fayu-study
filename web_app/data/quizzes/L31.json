@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L31",
+  "lesson_code": "Leçon 31",
+  "title_fr": "Ma première histoire d'amour",
+  "title_zh": "我的初恋故事",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.158–159《Ma première histoire d'amour》及《Découvrez 1–2》时间、地点与人物信息核对",
+      "prompt": "D'après les témoignages sur la première histoire d'amour, quelle synthèse est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "L'émission a lieu le 14 février ; la personne 1 a rencontré Tom à 16 ans à Londres et l'a épousé en 2000 ; la personne 2 a rencontré sa femme en 1996 dans un avion vers Bordeaux quand ils avaient tous les deux 22 ans.",
+        "L'émission a lieu le 14 février (la Saint-Valentin) sur le souvenir de la première histoire d'amour ; 1) à 15 ans, en Irlande pour apprendre l'anglais, rencontre de Tom (grand, blond, très beau ; année non précisée) ; 2) en 2000, dans le train Paris-Bordeaux, rencontre de sa future femme (il avait 20 ans, elle 22 ans), premier bébé né cinq ans plus tard ; 3) à 8 ans, amoureuse de son voisin de classe Mathieu de 1994 à 1996, puis il a changé d'école ; 4) à partir de 16 ans, vacances à la mer avec ses copains, rencontre de Lou en été 1985.",
+        "La personne 3 a été amoureuse de Mathieu de 1994 à 1998 avant de partir en Irlande ; la personne 4 a rencontré Lou en hiver 1985 à la montagne.",
+        "Chaque témoin donne toujours l'année, le lieu et l'âge : la personne 1 précise l'année 1994 et le premier bébé de la personne 2 est né cinq ans avant leur rencontre."
+      ],
+      "answer": 1,
+      "explanation": "全面核对 P.158–159 课文与《Découvrez 1–2》细节：1）**引言（`Découvrez 1.1`）**：日期为 2 月 14 日（`le 14 février`），节日为情人节（`la Saint-Valentin, la fête de l'amour`），核心问题为 `Mais est-ce que vous vous souvenez de votre première histoire d'amour ?`；2）**四位受访者（`Découvrez 1.2`）**：① **1 号**：15 岁（`quinze ans [kɛ̃z‿ɑ̃]`）、在爱尔兰度假学英语（`en Irlande pour apprendre l'anglais`）、主角 `Tom`（`grand, blond, très beau`），**未交代具体年份**（题干明注 `on ne peut pas toujours répondre aux questions`）；② **2 号**：`en 2000`、巴黎—波尔多火车上（`dans le train Paris-Bordeaux`）、男 20 岁（`vingt ans [vɛ̃t‿ɑ̃]`）女 22 岁、如今已成妻子、长子五年后出生（`est né cinq ans plus tard [sɛ̃k‿ɑ̃ ply taʁ]`）；③ **3 号**：8 岁（`huit ans [ɥit‿ɑ̃]`）、班里同桌 `Mathieu`（`mon voisin`）、从 94 到 96 年迷恋两年（`de 94 à 96 / jusqu'en 96`），后来他转学；④ **4 号**：16 岁前每年去祖母家度假，从 16 岁起（`à partir de seize ans [sɛz‿ɑ̃]`）和伙伴去海边（`à la mer`），1985 年夏天（`un été... en 85`）遇到 `Lou`。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 1–2（上） · P.158《Notes 1–2》中性代词 le 与本质性代词式动词（se souvenir / s'évanouir）复合过去时配合",
+      "prompt": "Quelle explication sur le pronom neutre « le » et les verbes essentiellement pronominaux au passé composé est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « Aujourd'hui, vous le savez tous, c'est le 14 février, la Saint-Valentin », comme « la Saint-Valentin » est féminin, il faut écrire « vous la savez tous » ; le participe passé de « s'évanouir » ne s'accorde jamais (Elle s'est évanoui).",
+        "Les verbes essentiellement pronominaux se conjuguent avec « avoir » (Hier soir, elle s'a souvenu... / Elle s'a évanoui) et le pronom neutre « le » prend un « s » après « vous » (vous les savez tous).",
+        "Le pronom neutre invariable « le » remplace toute une phrase ou une idée (dans « vous le savez tous », « le » reprend le fait que c'est le 14 février, la Saint-Valentin) ; « se souvenir » et « s'évanouir » sont essentiellement pronominaux, se conjuguent avec « être » et leur participe passé s'accorde toujours avec le sujet (Hier soir, elle s'est souvenue de son grand-père décédé. / Elle s'est évanouie.).",
+        "Dans « elle s'est souvenue de son grand-père », le participe passé ne doit pas prendre de « -e » (elle s'est souvenu), et dans « Nous nous sommes rencontrés », on ne met pas de « -s »."
+      ],
+      "answer": 2,
+      "explanation": "精准落实 P.158 Note 1 与 Note 2（上）两大核心规则：1）**中性代词 `le` `[lə]`（Note 1）**：用于指代前文或后文一整件事（`aujourd'hui c'est le 14 février, la Saint-Valentin`），永远写作单数阳性形 `le`，不可随 `fête` 或 `Saint-Valentin` 改为 `la` 或复数 `les`；另注意 `vous le savez tous` 中作独立代词的 `tous` 须发出词尾 `s` 音，读作 **`[vu lə save tus]`**；2）**本质性代词式动词（`les verbes essentiellement pronominaux`，Note 2）**：如 `se souvenir [sə suvniʁ]`（记得）、`s'évanouir [sevanwiʁ]`（昏倒），其自反代词 `me / te / se / nous / vous` 是动词不可分割的组成部分，无独立宾语功能，因此在复合过去时中一律用 **`être`** 作助动词且过去分词**无条件与主语进行性、数配合**：`elle s'est souvenue [ɛl sɛ suvny]`、`elle s'est évanouie [ɛl sɛt‿evanwi]`；对比课文中相互代词式动词 `Nous nous sommes rencontrés [nu nu sɔm ʁɑ̃kɔ̃tʁe]`（因 `nous` 为 `rencontrer` 的直接宾语，同样加 `-s`）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 2（下） · P.158《Notes 2》se souvenir de qn / qch. 的介词搭配与代词替代（de + 重读代词 vs en）",
+      "prompt": "Choisissez la série où toutes les phrases avec « se souvenir de » et ses pronoms de remplacement sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Je me souviens très bien de cette jeune fille. / Vous vous souvenez de notre rencontre l'année dernière ? / Son premier petit ami, elle se souvient toujours de lui. / Mon enfance, je m'en souviens très bien.",
+        "Je me souviens très bien cette jeune fille. / Son premier petit ami, elle se lui souvient toujours. / Mon enfance, je m'y souviens très bien.",
+        "Vous vous souvenez à notre rencontre l'année dernière ? / Son premier petit ami, elle se souvient toujours d'il. / Mon enfance, je me souviens toujours de lui.",
+        "Son premier petit ami, elle se souvient toujours lui. / Mon enfance, je m'en souviens de très bien. / Elle s'est souvenue à son grand-père."
+      ],
+      "answer": 0,
+      "explanation": "全面掌握 P.158 Note 2（下）`se souvenir de` 的三大句法铁律：1）**固定介词 `de`**：`se souvenir` 为间接及物代词式动词，必须由 **`de`** 引导宾语，绝不可省略 `de` 或改用 `à`（`Je me souviens très bien de cette jeune fille.` / `Vous vous souvenez de notre rencontre l'année dernière ?`）；2）**`de` 后指人 → `de + 重读人称代词`**：当被回忆的对象是**人**时，保留介词 `de` 并后接重读人称代词（`moi / toi / lui / elle / nous / vous / eux / elles`），如 `Son premier petit ami, elle se souvient toujours de lui.`（不可删去 `de`，不可用主语代词 `*d'il`，也不可把 `lui` 塞到动词前写成 `*elle se lui souvient`）；3）**`de` 后指事/物 → 副代词 `en` 置动词前**：当被回忆的对象是**事件或事物**时，用 **`en`** `[ɑ̃]` 替代整个 `de + 名词` 短语，紧贴变位动词前（自反代词 `me/te/se` 之后），如 **`Mon enfance, je m'en souviens très bien.`** `[mɔ̃n‿ɑ̃fɑ̃s | ʒə mɑ̃ suvjɛ̃ tʁɛ bjɛ̃]`（注意 `m'en` 不可再用 `y` 替代，也不可保留多余的 `de`）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "注释 2 主动产出 · 本质性代词式动词 se souvenir 复合过去时配合（souvenue）",
+      "prompt": "Complétez avec le participe passé accordé : Hier soir, elle s'est ___ de son grand-père décédé. (se souvenir)",
+      "prompt_zh": "",
+      "placeholder": "例如：évanouie",
+      "acceptable_answers": [
+        "souvenue"
+      ],
+      "answer": "souvenue",
+      "explanation": "本题出自 P.158 Note 2 原句：`Hier soir, elle s'est souvenue de son grand-père décédé.`（昨晚，她回想起了她已过世的祖父）。动词 `souvenir` 的过去分词为不规则形式 **`souvenu`**（与 `venir → venu` 同构，切勿误作 `*souvené` 或 `*souveni`）；又因 `se souvenir` 是**本质性代词式动词**，其复合过去时中过去分词必须与阴性单数主语 `elle` 配合加 `-e`，写作 **`souvenue`**。整句读作 `[jɛʁ swaʁ | ɛl sɛ suvny də sɔ̃ ɡʁɑ̃pɛʁ desede]`。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "注释 3–4 · P.158《Notes 3–4》过去时间推算（一段时间 + plus tard / après vs dans）与 être amoureux(euse) de",
+      "prompt": "Choisissez la série où les expressions de temps (« plus tard / après / dans ») et « être amoureux(euse) de » sont toutes correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Et notre premier bébé est né dans cinq ans. / Dépêchons-nous ! Les invités vont arriver cinq minutes plus tard. / Il est follement amoureux à Marguerite.",
+        "Et notre premier bébé est né plus tard cinq ans. / L'accident s'est passé à dix heures. La police est arrivée dans cinq minutes. / Elle est amoureux de la photo depuis son enfance.",
+        "L'accident s'est passé à dix heures. La police est arrivée après cinq minutes tard. / Dépêchons-nous ! Les invités vont arriver cinq minutes après. / Il est follement amoureux pour Marguerite.",
+        "Et notre premier bébé est né cinq ans plus tard. / L'accident s'est passé à dix heures. La police est arrivée cinq minutes après. / Dépêchons-nous ! Les invités vont arriver dans cinq minutes. / Il est follement amoureux de Marguerite. / Elle est amoureuse de la photo depuis son enfance."
+      ],
+      "answer": 3,
+      "explanation": "逐一落实 P.158 Notes 3–4 两大核心表达：1）**过去后推 vs 当下后推（Note 3）**：① **`一段时间 + plus tard / après`** 专指以**过去某一时间点**为起算点“一段时间之后”（时间段必须放在 `plus tard / après` **之前**）：`Et notre premier bébé est né cinq ans plus tard.` `[sɛ̃k‿ɑ̃ ply taʁ]`（注意 `plus tard` 中 `s` 不发音）、`L'accident s'est passé à dix heures. La police est arrivée cinq minutes après.` `[sɛ̃ minyt‿apʁɛ]`；② **`dans + 一段时间`** 专指以**说话当下**为起算点“过一段时间后（即将发生）”：`Dépêchons-nous ! Les invités vont arriver dans cinq minutes.` `[dɑ̃ sɛ̃ minyt]`（切勿将两种时间基准互换，也不可把 `plus tard` 放在时间段前面）；2）**`être amoureux(euse) de qn/qch.`（Note 4）**：意为“爱恋某人；热爱某事物”，强调状态，形容词须随主语性数配合（阳性 `amoureux [amuʁø]` / 阴性 `amoureuse [amuʁøz]`），且对象由介词 **`de`** 引出（不可改用 `à` 或 `pour`）：`Il est follement amoureux de Marguerite.`、`Elle est amoureuse de la photo depuis son enfance.`。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 1（上） · P.160《Grammaire 1 · Situer dans le temps》具体时刻表达（à / le / en / au mois de / à partir de）",
+      "prompt": "Choisissez la série où toutes les expressions de moment (heure, date, mois, année, point de départ) sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Aujourd'hui, c'est en 14 juillet. / J'ai rencontré Alice à septembre. / On est le 2012. / J'apprends l'anglais à partir 6 ans.",
+        "Je me lève à 7 heures du matin. / Aujourd'hui, c'est le 14 juillet. / J'ai rencontré Alice en septembre (au mois de septembre). / On est en 2012. / J'apprends l'anglais à partir de 6 ans.",
+        "Je me lève le 7 heures du matin. / Auguste Rodin est né en 12 novembre 1840. / J'ai rencontré Alice dans septembre. / On est à 2012.",
+        "Aujourd'hui, c'est à le 14 juillet. / J'ai rencontré Alice le mois de septembre. / Notre premier bébé est né à cinq ans plus tard. / J'apprends l'anglais partir de 6 ans."
+      ],
+      "answer": 1,
+      "explanation": "全面掌握 P.160 Grammaire 1（上半部分 `Le moment`）五大时间定位结构：1）**钟点前用 `à`**：`Je me lève à 7 heures du matin.`（`[a sɛt‿œʁ]`，不可用 `le`）；2）**具体日期（“几月几日”或“某年某月某日”）前固定用定冠词 `le`**，不加介词 `à` 或 `en`：`Aujourd'hui, c'est le 14 juillet.` / `Auguste Rodin est né le 12 novembre 1840.`；3）**月份前用 `en` 或 `au mois de`**：`en septembre [ɑ̃ sɛptɑ̃bʁ]` / `au mois de septembre [o mwa də sɛptɑ̃bʁ]`（不可用 `à` 或 `dans`）；4）**单独年份前用 `en`**：`On est en 2012.` / `C'était en 2000.`（`[ɑ̃ dø mil]`，绝不可直接用 `*le 2012` 或 `*à 2012`）；5）**“从（某时间/年龄）起”用 `à partir de` `[a paʁtiʁ də]`**：`J'apprends l'anglais à partir de 6 ans.`（不可省略 `à` 或 `de`）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 1（下）与练习 3 · P.160《Situer dans le temps · La durée》及《La vie amoureuse de Rodin》",
+      "prompt": "Choisissez la série où toutes les expressions de durée et les phrases sur la vie d'Auguste Rodin sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Il a travaillé à Paris depuis 2000 à 2010. / J'ai travaillé chez Renault jusqu'à 2008. / Nous sommes restés à Tokyo pendant en 10 jours. / Auguste Rodin est né en 12 novembre 1840.",
+        "Il a travaillé à Paris de 2000 en 2010. / J'ai travaillé chez Renault jusqu'en à 2008. / Nous sommes restés à Tokyo de 10 jours. / Auguste Rodin est né à le 12 novembre 1840.",
+        "Il a travaillé à Paris de 2000 à 2010. / J'ai travaillé chez Renault jusqu'en 2008. / Nous sommes restés à Tokyo pendant 10 jours. / Auguste Rodin est né le 12 novembre 1840 à Paris. En 1864, il a rencontré Rose Beuret et ils ont vécu ensemble de 1864 à 1917 (jusqu'en 1917). Deux ans plus tard, en 1866, ils ont eu un enfant.",
+        "Il a travaillé à Paris pendant 2000 à 2010. / J'ai travaillé chez Renault jusqu'à 2008. / Deux ans dans, en 1866, ils ont eu un enfant. / En 1883, il a rencontré Camille Claudel et ils ont eu une histoire d'amour pendant 1883 à 1898."
+      ],
+      "answer": 2,
+      "explanation": "全面落实 P.160 Grammaire 1（下半部分 `La durée`）与 Ex. 3 罗丹时间轴要点：1）**`de ... à ...`（从……到……）**：标出起止点，`Il a travaillé à Paris de 2000 à 2010.` / `de 1864 à 1917`（绝不可搭配为 `*de... en`、`*depuis... à` 或 `*pendant... à`）；2）**`jusqu'en + 年份`（直到……年为止）**：年份前介词须用 `en` 并与 `jusque` 省音连写为 **`jusqu'en`** `[ʒyskɑ̃]`，如 `J'ai travaillé chez Renault jusqu'en 2008.`、`jusqu'en 1917`、`jusqu'en 96`（单独年份前绝不可写 `*jusqu'à 2008`）；3）**`pendant + 一段时间`（持续了……时间）**：`Nous sommes restés à Tokyo pendant 10 jours.` `[pɑ̃dɑ̃ di ʒuʁ]`（`pendant` 后直接加时长，不插 `en`）；4）**练习 3《罗丹的爱情生活》完整连贯表达**：`Auguste Rodin est né le 12 novembre 1840 à Paris.` → `En 1864, il a rencontré Rose Beuret.` → `Ils ont vécu [veky] ensemble de 1864 à 1917 (jusqu'en 1917).` → `Deux ans plus tard [døz‿ɑ̃ ply taʁ], en 1866, ils ont eu [ɔ̃t‿y] un enfant.` → `En 1883, il a rencontré Camille Claudel et ils ont eu une histoire d'amour de 1883 à 1898 (jusqu'en 1898).`。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "动词变位主动产出 · 本质性代词式动词 se souvenir 直陈式现在时第三人称复数（souviennent）",
+      "prompt": "Conjuguez au présent (sans répéter « se ») : Mes parents se ___ très bien de leur première rencontre dans le train. (se souvenir)",
+      "prompt_zh": "",
+      "placeholder": "例如：souvenez",
+      "acceptable_answers": [
+        "souviennent"
+      ],
+      "answer": "souviennent",
+      "explanation": "动词 `se souvenir` `[sə suvniʁ]` 按 `venir` 规律变位，直陈式现在时全套词形为：`je me souviens [ʒə mə suvjɛ̃]`, `tu te souviens [ty tə suvjɛ̃]`, `il/elle se souvient [il/ɛl sə suvjɛ̃]`, `nous nous souvenons [nu nu suvnɔ̃]`, `vous vous souvenez [vu vu suvne]`, `ils/elles se souviennent [il/ɛl sə suvjɛn]`。主语 `Mes parents` 对应第三人称复数 `ils`，必须将词干中的 `e` 变为 `ie` 并双写 `nn`，写作 **`souviennent`** `[suvjɛn]`（切勿误拼为单 `n` 的 `*souvenent` 或 `*souvienent`）。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "语法 2 与练习 4 · P.160《Grammaire 2 · Exprimer le but》与《Entraînez-vous 4》目的表达",
+      "prompt": "Choisissez la série où toutes les phrases exprimant le but avec « pour » sont correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Il travaille pour de le plaisir. / Je vais à Paris pour apprends le français. / Nous travaillons beaucoup pour à réussir. / – Pourquoi est-ce qu'il va dans une école de langues ? – De apprendre le français.",
+        "Elle lutte à la liberté. / J'étais en vacances en Irlande à apprendre l'anglais. / J'allais chez ma grand-mère pour passais les vacances. / – Pourquoi est-ce que tu vas au supermarché ? – Pour j'achète du pain.",
+        "Elle lutte pour liberté. / Je vais à Paris pour d'apprendre le français. / Nous travaillons beaucoup à réussir. / – Pourquoi est-ce que tu as téléphoné ? – À parler avec mon voisin.",
+        "Il travaille pour le plaisir. / Elle lutte pour la liberté. / Je vais à Paris pour apprendre le français. / Nous travaillons beaucoup pour réussir. / – Pourquoi est-ce qu'elle est partie en Afrique ? – Pour travailler dans un hôpital."
+      ],
+      "answer": 3,
+      "explanation": "全面掌握 P.160 Grammaire 2（`pour` 引导目的状语）及练习 4 运用：1）**`pour + 名词`**：表达追求的目标或动机，`Il travaille pour le plaisir [plɛziʁ].`（为了乐趣而工作）、`Elle lutte pour la liberté [libɛʁte].`（为了自由而斗争——注意名词前须保留所需冠词，且不可用 `à` 或 `pour de`）；2）**`pour + 动词不定式`**：表达动作目的，`Je vais à Paris pour apprendre le français.`、`Nous travaillons beaucoup pour réussir [ʁeysiʁ].`（注意 `pour` 后必须接**动词原形/不定式**，不可使用变位动词 `*pour apprends / *pour passais / *pour j'achète`，也不可在 `pour` 与不定式之间加插 `de` 或 `à`）；3）**练习 4 回答 `Pourquoi est-ce que... ?`**：最地道简练的答法即 **`Pour + 动词不定式`**（如 `Pour travailler dans un hôpital.` / `Pour apprendre le français.` / `Pour acheter des fruits.`，不可用 `De` 或 `À` 替换 `Pour`）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "语法 2 主动产出 · 介词 pour 引导动词不定式表达目的",
+      "prompt": "Complétez avec la préposition qui exprime le but : J'étais en vacances en Irlande ___ apprendre l'anglais.",
+      "prompt_zh": "",
+      "placeholder": "例如：de",
+      "acceptable_answers": [
+        "pour"
+      ],
+      "answer": "pour",
+      "explanation": "本句出自 P.158 课文第 1 段：`j'étais en vacances en Irlande pour apprendre l'anglais.`（我当时在爱尔兰度假是为了学英语）。根据 P.160 语法 2，`pour` `[puʁ]` 既可后接名词（`pour le plaisir`），也可直接引导动词不定式（`pour apprendre`、`pour passer les vacances`、`pour réussir`）以明确说明行为目的。整句发音提醒：`en Irlande pour apprendre l'anglais [ɑ̃n‿iʁlɑ̃d puʁ apʁɑ̃dʁ lɑ̃ɡlɛ]`（注意 `en` 与 `Irlande` 须强制联诵 `[n]`）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "动词变位、学会说与交际 · 本课核心动词（se souvenir / apprendre / naître / rencontrer）及 P.160《Savoir dire》与《Communiquez 6》",
+      "prompt": "Choisissez la proposition où toutes les formes verbales, les auxiliaires et les accords sont corrects.",
+      "prompt_zh": "",
+      "options": [
+        "se souvenir : nous nous souvenons / ils se souviennent ; apprendre : j'apprends, nous apprenons, ils apprennent, participe passé appris ; naître (avec « être ») : Notre premier bébé est né cinq ans plus tard. / Juliette est née en 1980. ; rencontrer (avoir) vs se rencontrer (être) : J'ai rencontré Lou. / Nous nous sommes rencontrés dans le train. ; C'est le 14 février. / C'était en 2000. / J'allais chez ma grand-mère pour passer les vacances. / Racontez votre première histoire d'amour, vos premières vacances, votre premier voyage en train.",
+        "ils se souvenent / ils apprendent / Notre premier bébé a né cinq ans plus tard. / votre premier histoire d'amour / vos premiers vacances.",
+        "nous apprennons / participe passé apprendu / Nous nous avons rencontrés dans le train. / C'est en le 14 février. / C'était le 2000.",
+        "nous nous souviennons / Je suis rencontré Lou à la mer. / votre première voyage en avion / votre première jour d'école."
+      ],
+      "answer": 0,
+      "explanation": "系统整合本课四大核心动词变位与《Savoir dire / Communiquez 6》交际模块：1）**`se souvenir`**：`nous nous souvenons [suvnɔ̃]`（单 `n`）、`ils se souviennent [suvjɛn]`（`ie` + 双 `nn`）；2）**`apprendre` `[apʁɑ̃dʁ]`**（同 `prendre`）：`j'apprends [ʒapʁɑ̃]`, `tu apprends`, `il/elle apprend`, `nous apprenons [nuz‿apʁənɔ̃]`, `vous apprenez`, `ils/elles apprennent [ilz‿apʁɛn]`（`nous/vous` 单 `n` 且 `en` 弱读 `[ə]`，而 `ils/elles` 双 `nn` 发 `[ɛn]`），过去分词 **`appris`** `[apʁi]`；3）**`naître` `[nɛtʁ]`（出生）**：复合过去时须用助动词 **`être`** 且过去分词 `né(e)` `[ne]` 随主语性数配合（`Notre premier bébé est né...` / `Juliette est née...`）；4）**`rencontrer` vs `se rencontrer`**：直接及物 `rencontrer qn` 用 **`avoir`**（`J'ai rencontré Lou.`）；代词式 `se rencontrer` 用 **`être`**（`Nous nous sommes rencontrés...`）；5）**`Savoir dire` 与 `Communiquez 6`**：牢记序数词 `premier [pʁəmje]` / `première [pʁəmjɛʁ]` 性数配合——`histoire`（阴单）→ `votre première histoire d'amour`，`vacances`（阴复）→ `vos premières vacances`，`voyage`（阳单）与 `jour`（阳单）→ `votre premier voyage / votre premier jour d'école`。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · P.159《Vocabulaire》全部新词词义、阴阳性、搭配及标准 IPA 读音（含 tous [tus]/[tu] 对比）",
+      "prompt": "Quelle affirmation sur le genre, la forme et la prononciation (API) de ces mots est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« été » est féminin (une été) ; « histoire » a un « h » aspiré (pas de liaison dans « les histoires ») ; « amour » est féminin au singulier ; « tous » se prononce [tu] dans « vous le savez tous » et [tus] dans « tous les amoureux ».",
+        "« Irlande » est masculin (au Irlande) ; « jupe » est masculin et se prononce [ʒup] ; « voisine » se prononce [vwazɛ̃n] ; « casting » se prononce [kastɛ̃].",
+        "Noms masculins : un amour [amuʁ] (au singulier), un été [ete], un casting [kastiŋ] ; noms féminins : une histoire [istwaʁ] (h muet : les histoires [lez‿istwaʁ]), l'Irlande [iʁlɑ̃d] (en Irlande), une jupe [ʒyp] ; féminins : amoureux/amoureuse [amuʁø / amuʁøz], voisin/voisine [vwazɛ̃ / vwazin] ; verbes et locution : apprendre [apʁɑ̃dʁ], rencontrer (v.t.) vs se rencontrer (v.pr.), se souvenir [sə suvniʁ], à partir de ; prononciation de « tous » : [tus] comme pronom (vous le savez tous) vs [tu] devant un déterminant (tous les amoureux [tu lez‿amuʁø]).",
+        "Le féminin d'« amoureux » est « amoureuxe » ; « apprendre » se prononce [apʁɛ̃dʁ] ; « rencontrer » et « se rencontrer » se conjuguent tous les deux avec « être » (Je suis rencontré Lou)."
+      ],
+      "answer": 2,
+      "explanation": "全面落实 P.159《Vocabulaire》13 个核心词条的性数、多义与 IPA 拼读铁律：1）**易错阳性名词（`n.m.`）**：`amour` `[amuʁ]`（单数为阳性，`mon premier amour`）、`été` `[ete]`（四季均为阳性，虽以通常呈阴性的 `-té` 结尾仍属阳性特例，`un été [œ̃n‿ete]`）、`casting` `[kastiŋ]`（英语借词，词尾 `-ing` 读 `[iŋ]` 不鼻化）；2）**易错阴性名词（`n.f.`）**：`histoire` `[istwaʁ]`（**哑音 `h`**，前面必须省音/联诵：`histoire d'amour [istwaʁ damuʁ]`、`les histoires [lez‿istwaʁ]`）、`Irlande` `[iʁlɑ̃d]`（`-e` 结尾阴性国名，表“在爱尔兰”用 `en Irlande [ɑ̃n‿iʁlɑ̃d]`）、`jupe` `[ʒyp]`（`j=[ʒ]`，`u=[y]`）；3）**形容词与名词阴阳性交替**：`amoureux [amuʁø] → amoureuse [amuʁøz]`（`-eux → -euse`）；`voisin [vwazɛ̃] → voisine [vwazin]`（阳性鼻化 `[ɛ̃]`，阴性加 `-e` 还原 `[in]`，本课兼表“同桌 / 邻座 / 邻居”）；4）**动词与短语**：`apprendre [apʁɑ̃dʁ]`、`rencontrer [ʁɑ̃kɔ̃tʁe]`（直接及物，复合过去时用 `avoir`）、`se rencontrer`（代词式，用 `être`）、`se souvenir [sə suvniʁ]`、`à partir de [a paʁtiʁ də]`；5）**高频词 `tous` 读音分化（P.158 引言实听必考）**：作**独立代词**（`vous le savez tous`）时词末 `s` 必须清晰发出 **`[tus]`**；置于 `les` 等限定词前作**泛指形容词**（`tous les amoureux` / `tous les ans`）时末 `s` 静音，读作 **`[tu]`**（注意 `les amoureux [lez‿amuʁø]`、`tous les ans [tu lez‿ɑ̃]` 须联诵 `[z]`）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.161《Prononcez · Opposer [i], [y] et [u]》三个高元音精准听辨（103.mp3 · 第 2 句）",
+      "prompt": "Écoutez la phrase. Quelle proposition identifie correctement la phrase et les sons [i], [y] et [u] ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "103.mp3",
+        "start": 15.0,
+        "end": 17.05
+      },
+      "transcript": "Elle a mis une jupe rouge.",
+      "options": [
+        "« Elle a mis une jupe rouge. » : « une » et « jupe » contiennent le son [u], et « rouge » contient le son [y].",
+        "« Elle a mis une jupe rouge. » : « mis » contient le son [i], « une » et « jupe » contiennent le son [y], et « rouge » contient le son [u].",
+        "« Il a mis un blouson neuf. » : la phrase contient les trois sons [i], [y] et [u].",
+        "« Elle est partie sur la route. » : « partie » contient [i], « sur » contient [y] et « route » contient [u]."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 P.161《Prononcez》第 2 句：`Elle a mis une jupe rouge.` `[ɛl a mi yn ʒyp ʁuʒ]`（她穿了一条红裙子）。本课发音核心是精准区分法语三大高元音：1）**`[i]`**（前不圆唇，嘴角向两侧拉开）：对应拼写 `i / î / y`，如本句 `mis [mi]`（词末 `s` 静音），以及同组其余句子中的 `il [il]`、`livre [livʁ]`、`partie [paʁti]`；2）**`[y]`**（前圆唇，撮口向前突出、舌位前伸如发 `[i]`）：对应拼写 `u / û`，如本句 `une [yn]`、`jupe [ʒyp]`，以及其余句子中的 `venu [vəny]`、`lu [ly]`、`sur [syʁ]`；3）**`[u]`**（后圆唇，双唇收圆突出、舌位后缩）：对应拼写 `ou / où / oû`，如本句 `rouge [ʁuʒ]`，以及其余句子中的 `vous [vu]`、`route [ʁut]`、`blouson [bluzɔ̃]`（注意第 5 句 `Il a mis un blouson neuf.` 仅含 `[i]` 与 `[u]`，不含 `[y]`）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.160《Communiquez 5 · Le casting》女演员试镜简历与时间轴完整解码（102.mp3）",
+      "prompt": "Écoutez ce casting. Quel parcours correspond exactement à celui de Juliette Henry ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "102.mp3",
+        "start": 10.15,
+        "end": 42.55
+      },
+      "transcript": "– Bonjour, mademoiselle, vous pouvez vous présenter, s'il vous plaît ? – Oui, bonjour, je m'appelle Juliette Henry. Je suis née en 1980, le 16 janvier. J'ai fait du théâtre à Bordeaux de 1996 à 1998. Et puis, à partir de 98, j'ai pris des cours de théâtre, rue Blanche, à Paris. – Combien d'années ? – Deux ans, jusqu'en 2000. Et un an plus tard, j'ai joué dans Astérix et Obélix au cinéma. Voilà.",
+      "options": [
+        "Née le 16 janvier 1986, elle a étudié le théâtre à Paris de 1996 à 1998, puis trois ans à Bordeaux avant de jouer au théâtre en 2001.",
+        "Née le 16 juin 1980, elle a étudié le théâtre à Bordeaux pendant quatre ans jusqu'en 2000, puis a joué dans Astérix et Obélix la même année.",
+        "Née le 16 janvier 1980, elle a pris des cours à Bordeaux de 1998 à 2000, puis a passé un casting rue Blanche à Paris en 2002.",
+        "Née le 16 janvier 1980, elle a fait du théâtre à Bordeaux de 1996 à 1998, puis deux ans de cours rue Blanche à Paris jusqu'en 2000, avant de jouer dans Astérix et Obélix un an plus tard."
+      ],
+      "answer": 3,
+      "explanation": "逐句精听解码 P.160《Communiquez 5》（`102.mp3`）中贯穿本课全部时间定位表达的真实试镜对话：1）**姓名与出生**：`Je m'appelle Juliette Henry. Je suis née en 1980, le 16 janvier.`（注意 `je suis née` 阴性配合，年份用 `en 1980 [ɑ̃ mil nœf sɑ̃ katʁəvɛ̃]`，具体日期用 `le 16 janvier [lə sɛz ʒɑ̃vje]`）；2）**波尔多时期**：`J'ai fait du théâtre à Bordeaux de 1996 à 1998.`（`du théâtre [dy teatʁ]`，1996–1998 年在波尔多学戏剧）；3）**巴黎时期**：`Et puis, à partir de 98, j'ai pris des cours de théâtre, rue Blanche, à Paris. — Combien d'années ? — Deux ans, jusqu'en 2000.`（自 1998 年起在巴黎布朗什街上戏剧课，共两年直至 2000 年；注意 `deux ans [døz‿ɑ̃]` 须联诵 `[z]`、`jusqu'en 2000 [ʒyskɑ̃ dø mil]`）；4）**首次触电**：`Et un an plus tard, j'ai joué dans Astérix et Obélix au cinéma.`（一年后即 2001 年出演电影《高卢英雄历险记》，注意 `un an [œ̃n‿ɑ̃]` 须联诵 `[n]`）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.158《Ma première histoire d'amour》节目引言与第 1、2 段初恋回忆原声解码（101.mp3）",
+      "prompt": "Écoutez cette émission de radio. Quelle information sur la date et les deux histoires d'amour est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "101.mp3",
+        "start": 12.15,
+        "end": 60.15
+      },
+      "transcript": "Aujourd'hui, vous le savez tous, c'est le 14 février, la Saint-Valentin, la fête de l'amour, de tous les amoureux ! Ah ! l'amour ! Mais est-ce que vous vous souvenez de votre première histoire d'amour ? 1. Ma première histoire d'amour ? Oh ! là, là !... Ah ! oui, j'avais quinze ans, j'étais en vacances en Irlande pour apprendre l'anglais. Il s'appelait Tom, il était grand, il était blond... il était très beau ! 2. Ah ! oui, je me souviens très bien. Aujourd'hui, c'est ma femme. Nous nous sommes rencontrés dans le train Paris-Bordeaux. C'était en 2000, j'avais vingt ans. Elle, elle en avait vingt-deux. Et notre premier bébé est né cinq ans plus tard.",
+      "options": [
+        "L'émission a lieu le 14 février ; la première personne a rencontré Tom à 15 ans en Irlande où elle apprenait l'anglais, et la deuxième a rencontré sa femme en 2000 dans le train Paris-Bordeaux (il avait 20 ans, elle 22 ans) avant d'avoir un premier bébé cinq ans plus tard.",
+        "L'émission a lieu le 14 juillet ; la première personne a rencontré un garçon brun en Angleterre, et la deuxième a rencontré sa femme dans le train Londres-Paris quand ils avaient tous les deux 20 ans.",
+        "La première personne est mariée avec Tom qu'elle a rencontré à 16 ans en travaillant, et la deuxième ne se souvient pas de sa première histoire d'amour.",
+        "La première personne est allée en Irlande pour apprendre le français, et la deuxième a rencontré sa femme en 2005 à la gare de Bordeaux quand il avait 22 ans et elle 20 ans."
+      ],
+      "answer": 0,
+      "explanation": "逐段精听解码 P.158（`101.mp3` 前半部分）：1）**节目引言**：`Aujourd'hui, vous le savez tous [vu lə save tus], c'est le 14 février, la Saint-Valentin, la fête de l'amour, de tous les amoureux [tu lez‿amuʁø] !`（2 月 14 日情人节，所有恋人的节日），引出主题问句 `Mais est-ce que vous vous souvenez de votre première histoire d'amour ?`；2）**第 1 位受访者（女声）**：`j'avais quinze ans, j'étais en vacances en Irlande [ɑ̃n‿iʁlɑ̃d] pour apprendre l'anglais.`（注：教材印刷版作 `quinze ans et j'étais...`，录音实读省去了连词 `et`；`quinze ans [kɛ̃z‿ɑ̃]`，15 岁去爱尔兰度假学英语，注意 `pour + 不定式` 表目的）；回忆初恋对象 `Tom`：`il était grand, il était blond [blɔ̃]... il était très beau !`（持续状态/外貌描写用未完成过去时）；3）**第 2 位受访者（男声）**：`je me souviens très bien. Aujourd'hui, c'est ma femme [ma fam].`（注意 `femme` 读 `[fam]`）；`Nous nous sommes rencontrés dans le train Paris-Bordeaux. C'était en 2000, j'avais vingt ans [vɛ̃t‿ɑ̃]. Elle, elle en avait vingt-deux.`（2000 年在巴黎—波尔多列车上相遇，他 20 岁、她 22 岁；注意用副代词 `en` 替代 `ans`）；`Et notre premier bébé est né cinq ans plus tard [sɛ̃k‿ɑ̃ ply taʁ].`（5 年后即 2005 年第一个宝宝出生）。"
+    }
+  ]
+}

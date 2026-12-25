@@ -1,0 +1,172 @@
+{
+  "id": "SF2",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 2 · Portraits",
+  "unit_zh": "画像",
+  "code": "Savoir-faire",
+  "title_fr": "Savoir-faire 2",
+  "title_zh": "学以致用",
+  "book_pages": [
+    54,
+    54
+  ],
+  "page_images": [
+    {
+      "book_page": 54,
+      "pdf_page": 62,
+      "label": "P.54"
+    }
+  ],
+  "audio_refs": [],
+  "pages": [
+    {
+      "book_page": 54,
+      "pdf_page": 62,
+      "label": "P.54 · 学以致用",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "SAVOIR-FAIRE",
+          "title_fr": "Savoir-faire",
+          "title_zh": "学以致用",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "À l'aéroport — Le frère/La sœur d'un(e) ami(e) vient vous chercher ce soir à l'aéroport, à Nice. Il/Elle ne vous connaît pas. Vous lui téléphonez pour vous décrire. Jouez la scène avec votre voisin(e).",
+              "zh": "在机场 —— 一位朋友的哥哥/姐姐今晚来尼斯机场接你，但他/她还不认识你。给他/她打电话描述一下自己的外表。和邻座同学一起表演该场景。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Ma chambre — Chez le frère/la sœur de votre ami(e), vous avez une très jolie chambre. Écrivez un e-mail à une personne de votre famille pour décrire votre chambre.",
+              "zh": "我的卧室 —— 在朋友的哥哥/姐姐家住时，你的卧室非常漂亮。给家人写一封电子邮件，向他们介绍你的卧室。",
+              "subitems": [
+                "Vincent Van Gogh, La chambre de Van Gogh à Arles, 1889"
+              ]
+            },
+            {
+              "num": "3",
+              "fr": "Photo de classe — Regardez la photo. Lisez le message et dites où se trouve la personne.",
+              "zh": "班级合影 —— 观察照片，阅读给出的信息，从照片中找出这个人物。",
+              "subitems": [
+                "05/06/1982 : Je suis entre le garçon brun avec le pull rouge et le garçon avec le tee-shirt vert. Devant moi, il y a un garçon avec un pull bleu et blanc.",
+                "Photo : CE2 C"
+              ]
+            },
+            {
+              "num": "4",
+              "fr": "Commandez en ligne. — Vous achetez des vêtements sur Internet avec un(e) ami(e). Regardez la page Internet et passez votre commande. Jouez la scène avec votre voisin(e).",
+              "zh": "网上购物。—— 你和朋友一起网购衣服。阅读网页信息，提交订单。和邻座同学一起表演该场景。",
+              "subitems": []
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/SF2_p054_1.jpg",
+              "caption": "梵高《阿尔勒的卧室》画作"
+            },
+            {
+              "src": "/assets/crops/SF2_p054_2.jpg",
+              "caption": "手写线索纸条（班级合影位置描述）"
+            },
+            {
+              "src": "/assets/crops/SF2_p054_3.jpg",
+              "caption": "CE2 C 班级合影照片"
+            },
+            {
+              "src": "/assets/crops/SF2_p054_4.jpg",
+              "caption": "网购订单页面截图（BON DE COMMANDE）"
+            },
+            {
+              "src": "/assets/crops/SF2_p054_5.jpg",
+              "caption": "网购服装展示网页截图（女装与男装）"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "BON DE COMMANDE",
+          "color": "orange",
+          "headers": [
+            "NOM",
+            "COULEUR",
+            "TAILLE",
+            "QUANTITÉ",
+            "PRIX"
+          ],
+          "rows": [
+            [
+              "robe",
+              "rouge",
+              "40",
+              "1",
+              "45 euros"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "VÊTEMENTS (mon panier)",
+          "color": "blue",
+          "headers": [
+            "CATÉGORIE",
+            "ARTICLE",
+            "COULEURS",
+            "TAILLES",
+            "PRIX"
+          ],
+          "rows": [
+            [
+              "VÊTEMENTS > FEMMES",
+              "ROBE",
+              "bleu, rouge",
+              "36 à 46",
+              "45 euros"
+            ],
+            [
+              "VÊTEMENTS > FEMMES",
+              "JUPE",
+              "vert, noir",
+              "36 à 48",
+              "37 euros"
+            ],
+            [
+              "VÊTEMENTS > FEMMES",
+              "PULL",
+              "blanc, noir, rouge",
+              "36 à 40",
+              "29 euros"
+            ],
+            [
+              "VÊTEMENTS > HOMMES",
+              "VESTE",
+              "jaune, bleu, noir",
+              "44 à 52",
+              "78 euros"
+            ],
+            [
+              "VÊTEMENTS > HOMMES",
+              "PANTALON",
+              "noir, vert, blanc",
+              "38 à 52",
+              "57 euros"
+            ],
+            [
+              "VÊTEMENTS > HOMMES",
+              "CHEMISE",
+              "blanc, bleu, noir",
+              "38 à 44",
+              "28 euros"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [],
+  "word_audio_map": {}
+}

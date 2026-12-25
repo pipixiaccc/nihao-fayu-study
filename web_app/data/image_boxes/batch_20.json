@@ -1,0 +1,42 @@
+[
+  {
+    "lesson_id": "L33",
+    "book_page": 169,
+    "pdf_page": 177,
+    "anchor": "Quel temps fera-t-il ?",
+    "caption": "法国天气预报地图（气温与晴雨图标）",
+    "box": {"ymin": 115, "xmin": 0, "ymax": 355, "xmax": 410}
+  },
+  {
+    "lesson_id": "L33",
+    "book_page": 170,
+    "pdf_page": 178,
+    "anchor": "6. Bulletin météo",
+    "caption": "雨中户外咖啡座撑伞照片",
+    "box": {"ymin": 762, "xmin": 558, "ymax": 948, "xmax": 902}
+  },
+  {
+    "lesson_id": "L35",
+    "book_page": 176,
+    "pdf_page": 184,
+    "anchor": "Envie de changement",
+    "caption": "课文情景照片：西装男子抬手示意",
+    "box": {"ymin": 0, "xmin": 598, "ymax": 346, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L35",
+    "book_page": 177,
+    "pdf_page": 185,
+    "anchor": "1. Que vont-ils faire ?",
+    "caption": "课文情景照片：男女看房交谈",
+    "box": {"ymin": 0, "xmin": 0, "ymax": 324, "xmax": 456}
+  },
+  {
+    "lesson_id": "L36",
+    "book_page": 180,
+    "pdf_page": 188,
+    "anchor": "Le pain, mangez-en!",
+    "caption": "各类法式面包实景摄影与标语卡片",
+    "box": {"ymin": 122, "xmin": 26, "ymax": 713, "xmax": 1000}
+  }
+]

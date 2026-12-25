@@ -1,0 +1,275 @@
+{
+  "lesson_id": "L27",
+  "lesson_code": "Leçon 27",
+  "title_fr": "Vivement les vacances !",
+  "title_zh": "假期快来吧！",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · P.140–141 对话《Vivement les vacances !》&《Découvrez 1》人物行程、住宿与喜好对比",
+      "prompt": "À propos du dialogue sur les projets de vacances, quelle proposition est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Trois personnes discutent au café ; la première va à l'hôtel à Arcachon, la deuxième adore la plage et veut faire du camping au bord de la mer avec Max, et Virginie va pour la première fois en Sicile chez sa famille.",
+        "Quatre personnes discutent pendant la pause-café : la première femme va à Arcachon dans sa famille (chez son frère) et aime la plage, se baigner, s'amuser, manger des glaces et se reposer ; la deuxième déteste la plage et va faire du camping dans le Cantal avec Max (elle aime le calme, la nature et le camping) ; Virginie va toujours à l'étranger et part deux semaines en Sicile dans un hôtel avec piscine, où elle est déjà allée deux fois.",
+        "Quatre personnes sont en réunion officielle ; la première femme préfère rester seule à la mer, la deuxième déteste le camping et accompagne Virginie en Sicile, et leur collègue leur propose de continuer à discuter.",
+        "La première femme passe un mois chez ses parents à Arcachon, la deuxième trouve qu'il fait trop froid à la plage et Virginie passe toujours ses vacances en France, cette fois dans le Cantal."
+      ],
+      "answer": 1,
+      "explanation": "对照 P.140–141 课文与《Découvrez 1.1–1.3》：1）**人数与场景**：共 **4 人**在茶歇时间（`la pause-café [poz kafe]`）聊假期打算（提问并提醒回去工作的同事 + 三位女士）；2）**第一名女士**：去 **Arcachon**（`à Arcachon`），住在家人处（`dans ma famille`，具体是哥哥夫妇及两个孩子 `mon frère et sa femme, avec leurs deux enfants`），喜欢 `aller à la plage, se baigner, s'amuser, manger des glaces, se reposer`；3）**第二名女士**：讨厌海滩（`Je déteste ça ! Il fait trop chaud... Et je m'ennuie !`），今年与 Max 去 **Cantal** 乡间露营（`faire du camping dans le Cantal, à la campagne`），喜欢安静（`le calme`）、大自然（`la nature`）和露营（`le camping`）；4）**第三名女士 Virginie**：总去国外（`toujours à l'étranger`），今年去西西里岛两周（`deux semaines en Sicile`），住带泳池的酒店（`dans un hôtel avec piscine`），以前已去过两次（`J'y suis allée deux fois.`），觉得很美且玩得很开心（`je me suis bien amusée`）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · P.140 Notes 1, 3, 4（句末 quoi、arrêter de + 不定式、aller 命令式加强语气与感叹用法）",
+      "prompt": "Quelle explication sur « quoi » en fin de phrase, « arrêter de + infinitif » et l'impératif d'« aller » est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « Enfin, bref, les vacances, quoi ! », « quoi » sert à poser une question ; « arrêter » est suivi directement de l'infinitif (*arrêtez rêver) ; « Allons donc ! Tu plaisantes ! » exprime un accord total.",
+        "Devant une voyelle, « de » ne s'élide pas (*Elle a arrêté de écrire.) ; « Va te promener ! » est toujours une invitation polie ; à l'impératif « tu », on écrit *Vas !",
+        "En fin de phrase, « quoi » renforce ou conclut une explication (« C'est un policier, un flic quoi ! / ...tout, quoi. ») ; « arrêter de + infinitif » s'élide devant voyelle ou h muet (« arrêtez de rêver / Elle a arrêté d'écrire. ») ; l'impératif d'« aller » sert d'exclamation pour encourager ou exprimer le doute ou l'impatience (« Allez ! Fais un effort ! / Allons donc ! Tu plaisantes ! / Allez, arrête de pleurer ! / Va te promener ! »).",
+        "« Arrêter de faire quelque chose » signifie « commencer à faire quelque chose » ; dans « Allez, au travail ! », « au » est un pronom à l'impératif."
+      ],
+      "answer": 2,
+      "explanation": "全面核对 P.140 Notes 1, 3, 4：1）**Note 1 `quoi` `[kwa]`**：置于句末不表疑问，而是加强语气或收束解释与列举（“总而言之，就是这样”），如 `Enfin, bref, les vacances, quoi !`、`C'est un policier, un flic quoi !`、`tout, quoi.`；2）**Note 3 `arrêter de + 不定式`** `[aʁɛte də]`：意为“停止做……”，**必须由介词 `de` 引导**，遇元音或哑音 `h` 须省音为 `d'`（`arrêtez de rêver`、`Elle a arrêté d'écrire.` `[dekʁiʁ]`）；3）**Note 4 `aller` 命令式作语气/感叹词**：可用 `Allez !`（`Allez ! Fais un effort !` 来吧！努把力！/`Allez, arrête de pleurer !` 得啦！别哭啦！）、`Allons donc !`（`Allons donc ! Tu plaisantes !` 哪会呢！你开玩笑吧！）或 `Va te promener !`（〈俗〉滚开！；注意 `tu` 命令式去掉 `-s` 写作 `Va`，绝不可写作 `*Vas`）。另注：Note 2 提示天气表达“il fait trop chaud”将在第 33 课详学。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "语法 1（上）· P.141《代词式动词的命令式》肯定与否定形式（位置、连字符、te→toi 与 -er 去 -s）",
+      "prompt": "Dans quelle série tous les verbes pronominaux à l'impératif (affirmatif et négatif) sont-ils corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Impératif affirmatif : Couche-toi tôt. / Repose-toi pendant les vacances. / Levons-nous tôt. / Promenez-vous. / Amusez-vous bien ! ; Impératif négatif : Ne te couche pas très tard. / Ne nous levons pas tard. / Il pleut, ne vous promenez pas. / Ne t'habille pas trop vite ! / Ne t'achète pas trop de glaces ! / Ne vous achetez pas cette voiture !",
+        "Impératif affirmatif : *Couches-toi tôt. / *Reposes-toi pendant les vacances. / *Couche toi tôt. ; Impératif négatif : *Ne toi couche pas très tard.",
+        "Impératif affirmatif : *Te couche tôt. / *Vous promenez. ; Impératif négatif : *Ne couche-toi pas très tard. / *Ne baignez-vous pas dans la piscine de l'hôtel !",
+        "Impératif affirmatif : Amuse-toi bien. / Baignez-vous ! ; Impératif négatif : *Ne te achète pas trop de glaces ! / *Ne t'achètes pas ça ! / *Ne vous promenez-pas ! / *Ne pas nous levons tard."
+      ],
+      "answer": 0,
+      "explanation": "精准掌握 P.141 代词式动词命令式四大铁律：1）**肯定命令式**：自反代词置于动词**后面**，用**连字符 `-`** 连接，且 **`te` 必须改写为 `toi`**（`Couche-toi tôt.` `[kuʃ twa to]`、`Repose-toi...`、`Levons-nous tôt.`、`Promenez-vous.`、`Amusez-vous bien !`）；2）**第一组 `-er` 动词 `tu` 命令式去 `-s`**：即使后面连了 `-toi` 或前接 `t'`，依然按第 10 课规律去掉词尾 `-s`（`Couche-toi` / `Repose-toi` / `Amuse-toi` / `Ne t'achète pas` / `Ne t'habille pas`，绝不可写成 `*Couches-toi` 或 `*t'achètes`）；3）**否定命令式**：自反代词放回动词**前面、`ne` 之后**，**不用连字符**，且 **`te` 保持 `te`（元音或哑音 `h` 前省作 `t'`）**，绝不改为 `toi`（`Ne te couche pas très tard.`、`Ne nous levons pas tard.`、`Ne vous promenez pas.`、`Ne t'habille pas...`）；4）结合 P.142 练习 3 **`s'acheter` 词干音变**：`tu` 否定命令式因词尾 `-e` 不发音，须加开音符 `è` 写作 `Ne t'achète pas trop de glaces !` `[nə taʃɛt pa]`（不可漏省音写作 `*Ne te achète pas`），而 `vous` 式词尾 `-ez` 发 `[e]`，故保留单 `e` 写作 `Ne vous achetez pas cette voiture !` `[nə vuz‿aʃte pa]`。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "语法 1（上）与练习 2 · 代词式动词肯定命令式（se promener：-er 去 -s 与 e→è 音变）",
+      "prompt": "Tu t'ennuies ? Bah, ___-toi sur la plage ! (se promener à l'impératif, « tu »)",
+      "prompt_zh": "",
+      "placeholder": "例如：repose",
+      "acceptable_answers": [
+        "promène"
+      ],
+      "answer": "promène",
+      "explanation": "本题出自 P.142 练习 2 第 4 句：`Tu t'ennuies ? Bah, promène-toi sur la plage.` `[pʁɔmɛn twa]`（你无聊吗？哎呀，去沙滩上散散步吧）。两大关键细节：1）`se promener` 属于第一组 `-er` 动词，对 `tu` 发命令时必须去掉直陈式词尾 `-s`（绝不写 `*promènes`）；2）因词尾 `-e` 不发音，倒数第二个音节由中央元音 `[ə]` 开化为 `[ɛ]`，故必须加**开音符 `è`** 写作 **`promène`**（对照：`promenons-nous` / `promenez-vous` 中保留 `e`）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "语法 1（下）· P.141–142《代词式动词的复合过去时》（être 助动词与 COD/COI 配合辨析）",
+      "prompt": "Quelle règle sur le passé composé des verbes pronominaux (auxiliaire et accord du participe passé) est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Les verbes pronominaux se conjuguent avec « avoir » au passé composé (*Elles s'ont rencontrées à Paris. / *Elle s'a lavée avant le petit-déjeuner.).",
+        "Dans « Elle s'est lavé les mains avant le petit-déjeuner. », il faut écrire *lavée ; dans « Hier, elles se sont parlé longuement. », il faut écrire *parlées.",
+        "Les verbes pronominaux se conjuguent toujours avec « être » ; le participe passé s'accorde avec le sujet quand le pronom réfléchi est COD (« Elles se sont rencontrées à Paris. / Elle s'est lavée avant le petit-déjeuner. »), mais ne s'accorde pas quand le pronom réfléchi est COI (« Hier, elles se sont parlé longuement. / Elle s'est lavé les mains avant le petit-déjeuner. »).",
+        "Dans « Elles se sont rencontrées à Paris. », il faut écrire *rencontré sans accord ; dans « Elle s'est lavé les mains... », il faut accorder avec « les mains » et écrire *lavées."
+      ],
+      "answer": 2,
+      "explanation": "牢记 P.141–142 代词式动词复合过去时两大核心规律：1）**助动词铁律**：所有代词式动词的复合过去时**一律使用 `être`** 作助动词（绝不用 `avoir`）；2）**过去分词配合关键看“自反代词是不是直接宾语（COD）”**：① **`se` 是直接宾语 → 必须与主语性数配合**：`rencontrer qn`（`Elles se sont rencontrées à Paris.` `[ʁɑ̃kɔ̃tʁe]`）、`laver qn`（`Elle s'est lavée avant le petit-déjeuner.` `[lave]`）、`amuser qn`（`je me suis bien amusée`）；② **`se` 是间接宾语（`à qn`）→ 绝不配合**：`parler à qn` 无直接宾语（`Hier, elles se sont parlé longuement.` `[paʁle]`，不可写成 `*parlées`）；若动词后紧跟**身体部位等直接宾语**（`laver les mains à qn`），`les mains` 才是直接宾语、`se` 退居间接宾语，因此 `lavé` **保持阳性单数原形不配合**（`Elle s'est lavé les mains...`，不可写成 `*lavée` 或 `*lavées`）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "knowledge_point": "语法 1（下）· 代词式动词复合过去时配合判断（身体部位直接宾语后置时不配合）",
+      "prompt": "Elle s'est ___ les mains avant le petit-déjeuner. (se laver au passé composé)",
+      "prompt_zh": "",
+      "placeholder": "例如：amusée",
+      "acceptable_answers": [
+        "lavé"
+      ],
+      "answer": "lavé",
+      "explanation": "本题出自 P.142 语法表格例句：`Elle s'est lavé les mains avant le petit-déjeuner.`（早餐前，她洗了手）。虽然主语 `Elle` 是女性且助动词是 `est`，但动词 `laver` 后面已经带有直接宾语 `les mains`（洗什么？洗手），故自反代词 `se` 在本句中相当于间接宾语（`laver les mains à elle`，“给自己洗手”）。根据规则，自反代词作间接宾语时过去分词**不需要性数配合**，必须保持基本形式 **`lavé`** `[lave]`（对比无后续宾语时：`Elle s'est lavée.` 她洗了澡）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 2 与 TIPS · P.142《命令式中的直接宾语人称代词（COD）》及语法 1/2 共通规则（TIPS）",
+      "prompt": "Quelle règle sur les pronoms COD à l'impératif (et le lien avec les verbes pronominaux) est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Impératif affirmatif : *Écoute-me. / *Lève-te ! ; à l'impératif affirmatif comme négatif, le pronom se place toujours après le verbe avec un trait d'union.",
+        "Impératif affirmatif : *Excusez-l' ! ; impératif négatif : *Ne crois-la pas, c'est une menteuse ! / *Ne prends-le pas !",
+        "Impératif affirmatif : *Écoutes-moi. / *Appelles-nous ce soir. ; impératif négatif : *Ne moi écoute pas ! / *Ce billet est à Philippe, ne prends pas le !",
+        "Impératif affirmatif : Écoute-moi. / Appelle-nous ce soir. / Lève-toi à 7 heures demain matin ! / Regardez-vous dans la glace ! / Excusez-le. / Excusez-la. / Suivons-les ! ; Impératif négatif : Ne la crois pas, c'est une menteuse ! / Ce billet est à Philippe, ne le prends pas ! ; Règle commune : à l'impératif affirmatif, le pronom (réfléchi, COD ou COI) se place après le verbe avec un trait d'union (me -> moi, te -> toi) ; à l'impératif négatif, il se place avant le verbe sans trait d'union (me/m', te/t')."
+      ],
+      "answer": 3,
+      "explanation": "全面落实 P.142 Grammaire 2 与 TIPS：1）**肯定命令式中的 COD**：置于动词**后面**，用**连字符“-”**连接，**`me` 改写为 `moi`**、**`te` 改写为 `toi`**，其余 `le / la / nous / vous / les` 词形不变（`Écoute-moi.`、`Appelle-nous ce soir.`、`Lève-toi à 7 heures demain matin !`、`Regardez-vous dans la glace !`、`Excusez-le / la.`、`Suivons-les !`），且 `-er` 动词的 `tu` 形式依然去掉 `-s`（`Écoute-moi`、`Appelle-nous`）；2）**否定命令式中的 COD**：置于动词**前面、`ne` 的后面**，**不用连字符**，所有代词**均无词形变化**（`Ne la crois pas, c'est une menteuse !` `[mɑ̃tøz]`、`Ce billet est à Philippe, ne le prends pas !`，遇元音省音作 `Ne m'écoute pas` / `Ne l'appelle pas`）；3）**P.142 TIPS 共通规则**：本课语法 1（代词式动词命令式）与语法 2（命令式中的 COD）以及第 21 课语法 3（命令式中的 COI），在位置（肯定后置加 `-` vs 否定前置在 `ne` 后）和人称代词变形（肯定 `me→moi / te→toi` vs 否定不变）上规则完全一致。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "动词变位与语音规则 · s'ennuyer（-uyer 变位）及 se lever / se promener / appeler / acheter 词干交替规律",
+      "prompt": "Quelle série présente correctement la conjugaison au présent de « (s')ennuyer » et des verbes à alternance [ə]/[ɛ] (« se lever », « se promener », « appeler », « acheter ») ?",
+      "prompt_zh": "",
+      "options": [
+        "« S'ennuyer » (« y » -> « i » devant terminaison muette, « y » maintenu à « nous/vous ») : je m'ennuie, tu t'ennuies, il/elle s'ennuie, nous nous ennuyons, vous vous ennuyez, ils/elles s'ennuient (avec « ennuyer » non pronominal, liaison [z] dans « ils‿ennuient », « nous‿ennuyons », « vous‿ennuyez ») ; alternance [ə]/[ɛ] : tu te lèves / vous vous levez ; je me promène / nous nous promenons ; elle achète / vous achetez (accent « è ») ; ils appellent / nous appelons (double « ll »).",
+        "« S'ennuyer » garde « y » à toutes les personnes (*je m'ennuye, *ils s'ennuyent) ; « appeler » prend un accent grave (*ils appèlent, *j'appèle).",
+        "« S'ennuyer » change « y » en « i » même à « nous/vous » (*nous nous ennuions, *vous vous ennuiez) ; « se lever » et « acheter » ne prennent pas d'accent (*il se leve, *elle achete).",
+        "« Il ennuie » et « ils ennuient » se prononcent pareil (*[il ɑ̃nɥi], sans liaison) ; « se promener » et « acheter » doublent la consonne (*je me promenne, *elle achette)."
+      ],
+      "answer": 0,
+      "explanation": "系统掌握本课两大动词变位规律：1）**`-uyer` 动词 `ennuyer / s'ennuyer`**（结合 `Lecon 27 Conjugaison.mp3` 原声）：在词尾不发音的 `je, tu, il/elle, ils/elles` 人称中，字母 **`y` 必须改写为 `i`**（`j'ennuie / je m'ennuie [ʒə mɑ̃nɥi], tu t'ennuies, il/elle s'ennuie, ils/elles s'ennuient`）；而在词尾发音的 `nous / vous` 人称中**保留 `y`** 写作 **`nous (nous) ennuyons`** `[ɑ̃nɥijɔ̃]`（切勿误拼成 `*ennuions`）、**`vous (vous) ennuyez`** `[ɑ̃nɥije]`。注意联诵区分：代词式 `ils s'ennuient` `[il sɑ̃nɥi]` 因动词前有辅音开头的 `s'` 而**不与主语联诵**；而《动词变位》原声中的非代词式 `ennuyer` 直接以元音开头，故 `il ennuie` `[il ɑ̃nɥi]` 无联诵，而 `ils‿ennuient` `[ilz‿ɑ̃nɥi]`、`elles‿ennuient` `[ɛlz‿ɑ̃nɥi]`、`nous‿ennuyons` `[nuz‿ɑ̃nɥijɔ̃]` 与 `vous‿ennuyez` `[vuz‿ɑ̃nɥije]` 均必须强制联诵 `[z]`；2）**`[ə]` 与 `[ɛ]` 交替动词（P.143 Prononcez）**：在词尾不发音人称中词干发开元音 `[ɛ]`，其中 **`se lever / se promener / acheter`** 通过加**开音符 `è`** 体现（`lève, promène, achète`），而 **`appeler`** 则通过**双写辅音 `ll`** 体现（`appelle / appellent`，绝不写作 `*appèle`）；在 `nous / vous` 中词干还原单个 `e`（`levons / levez, promenons / promenez, appelons / appelez, achetons / achetez`）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "动词变位 · 核心动词 s'ennuyer 直陈式现在时第三人称复数拼写（y → i）",
+      "prompt": "À la plage, il fait trop chaud : mes amies s'___ beaucoup ! (s'ennuyer au présent)",
+      "prompt_zh": "",
+      "placeholder": "例如：amusent",
+      "acceptable_answers": [
+        "ennuient"
+      ],
+      "answer": "ennuient",
+      "explanation": "主语 `mes amies` 为第三人称复数（`elles`）。以 `-uyer` 结尾的动词 `s'ennuyer` `[sɑ̃nɥije]` 在词尾 `-e / -es / -ent` 不发音的人称中，词干末尾的 `y` 必须变为 **`i`**，故第三人称复数写作 **`ennuient`**（词尾 `-ent` 不发音，切勿误写作 `*ennuyent` 或单数 `*ennuie`）。发音提醒：后半句 `mes amies s'ennuient beaucoup` 读作 `[mez‿ami sɑ̃nɥi boku]`——仅在 `mes` 与元音开头的 `amies` 之间发生强制联诵 `[z]`，而 `s'ennuient` 以辅音 `[s]` 开头，`amies` 与 `s'` 之间**绝不联诵**；完整整句 `À la plage, il fait trop chaud : mes amies s'ennuient beaucoup !` 读作 `[a la plaʒ il fɛ tʁo ʃo | mez‿ami sɑ̃nɥi boku]`。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "练习 4 与地理介词 · P.142《Entraînez-vous 4》复合过去时叙事改写及本课假期地名介词搭配",
+      "prompt": "En supposant que « je » est une femme qui voyage avec Luc, quelle série combine correctement le récit au passé composé et les prépositions de lieu ?",
+      "prompt_zh": "",
+      "options": [
+        "Passé composé : Cette année, en vacances, je me suis levé à 10 heures du matin, je me suis baigné, je me suis reposé. ; Lieux : *je pars en Arcachon / *faire du camping en le Cantal / *je pars à la Sicile.",
+        "Passé composé : *Cette année, en vacances, je m'ai levée à 10 heures, puis avec Luc, nous avons promenés sur la plage. ; Lieux : *je vais toujours à étranger / *à ma famille.",
+        "Passé composé : *Avec Luc, nous nous sommes promenées un peu sur la plage. ; Lieux : *je pars à Sicile / *faire du camping à Cantal.",
+        "Passé composé : Cette année, en vacances, je me suis levée tous les jours à 10 heures du matin. L'après-midi, je me suis baignée, je me suis reposée. Et le soir, avec Luc, nous nous sommes promenés un peu sur la plage. ; Lieux : je pars à Arcachon / dans ma famille / faire du camping dans le Cantal, à la campagne / je pars en Sicile / je vais toujours à l'étranger."
+      ],
+      "answer": 3,
+      "explanation": "全面落实 P.142 练习 4 复合过去时叙事与本课地点介词：1）**复合过去时叙事配合（女性叙事者“我”与男性 Luc 同行）**：① 第一人称单数“我”为女性时，`se lever / se baigner / se reposer` 的自反代词均为直接宾语，须作阴性单数配合：`je me suis levée / baignée / reposée`（注意 `je` 与助动词必须用 `suis`，绝不可用 `*ai`）；② “我”与男性 `Luc` 构成 `nous` 时，法语性数配合遵循“有男从阳”原则，须用阳性复数 **`nous nous sommes promenés`** `[nu nu sɔm pʁɔmne]`（绝不可误作阴性 `*promenées`）；③ **教材原练习后半段改写思路**：原句 “`Ensuite, on va dans un bar ou en boîte, on s'amuse et on se couche tard. Les vacances, quoi !`” 改为复合过去时为 “`Ensuite, on est allé(s) dans un bar ou en boîte, on s'est amusé(s) et on s'est couché(s) tard. Les vacances, quoi !`”——`aller` 与代词式动词 `s'amuser / se coucher` 均须用 **`être`** 作助动词（切勿误用 `avoir`）；当泛指代词 **`on` 在语境中明确指代前文“我和 Luc（`nous`，含男性复数）”**时，常规配合惯例可加 `-s` 写作 `on est allés / on s'est amusés / on s'est couchés`（若视 `on` 为语法三单也可保持单数基本形不加 `-s`，故常标注为 `allé(s) / amusé(s) / couché(s)`）；2）**假期地点介词**：① 城镇前固定用 `à`（`à Arcachon` `[a aʁkaʃɔ̃]`，不可用 `*en`）；② 法国省份 `Cantal`（阳性）用 **`dans le Cantal`**；③ 阴性岛屿/大区 `la Sicile` 用 **`en Sicile`** `[ɑ̃ sisil]`（不带冠词 `la`）；④ 固定搭配：`dans ma famille`（在亲友家）、`à la campagne`、`à l'étranger`（`étranger` 前不可省冠词 `l'`）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "学会说与交际 · P.142《Savoir dire》表达兴趣喜好/提出建议与 P.143《Communiquez 5–6》假期评价句型",
+      "prompt": "Pour exprimer ses goûts, donner des conseils et évaluer ses vacances, quelle série d'expressions est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Goûts : J'adore les vacances avec les enfants ! / Moi, la plage, je déteste ça. / On aime beaucoup la nature. / C'est vraiment beau ! / À la plage, je m'ennuie. ; Conseils : Calmez-vous, les filles, et arrêtez de rêver ! / Amuse-toi bien. ; Appréciation : Qu'est-ce que c'est bien ! / C'est super ! / Ce n'est pas très intéressant. / Ça n'a pas beaucoup d'intérêt.",
+        "Goûts : *Moi, la plage, je déteste en. / *On aime très la nature. ; Conseils : *Calmez-vous, les filles, et arrêtez à rêver ! / *Amuses-toi bien.",
+        "Appréciation : *Qu'est-ce que c'est bien ? (sens négatif) / *Cette ville est supere ! / *Ça n'a pas beaucoup de l'intérêt.",
+        "Goûts : *À la plage, je s'ennuie. / *J'adore les vacances avec ils ! ; Conseils : *Te amuse bien ! / *Calmer-vous, les filles !"
+      ],
+      "answer": 0,
+      "explanation": "全面整合 P.142《Savoir dire》与 P.143《Communiquez 5–6》核心交际句型：1）**表达兴趣与喜好（Exprimer des goûts）**：`J'adore les vacances avec les enfants !`、`Moi, la plage, je déteste ça.`（`ça` 整体指代前文事物，置于动词后；`avec + 重读代词` 用 `eux` 不用 `*ils`）、`On aime beaucoup la nature.`（`aimer` 修饰程度用 `beaucoup`，不可用 `*très`）、`C'est vraiment beau !`、`À la plage, je m'ennuie.`（第一人称自反代词须用 `me/m'`）；2）**提出建议（Donner des conseils）**：`Calmez-vous, les filles, et arrêtez de rêver !`（`arrêter de + 不定式` 须用 `de`）、`Amuse-toi bien.`（`-er` 动词 `tu` 命令式去 `-s`）；3）**正面/负面评价（Communiquez 5–6）**：正面感叹 `Qu'est-ce que c'est bien !`（太棒了！）、`C'est super !`（`super` 为不变形容词，绝无 `*supere`）；负面评价 `Ce n'est pas très intéressant.`、`Ça n'a pas beaucoup d'intérêt.`（`beaucoup d'` 后不加冠词 `l'`）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "词汇与拼读 · P.140《Vocabulaire》全表词性、阴阳性、不变形容词 super 与标准 IPA 读音",
+      "prompt": "Quelle série d'informations sur le genre, l'invariabilité et la prononciation des mots est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Glace » et « pause-café » sont masculins (*un glace, *le pause-café) ; « soleil » se prononce *[sɔlɛl] ; « super » s'accorde (*superes).",
+        "Masculins : camping [kɑ̃piŋ], Cantal [kɑ̃tal], étranger [etʁɑ̃ʒe], soleil [sɔlɛj] ; féminins : glace [ɡlas], habitude [abityd] (h muet), pause [poz], pause-café [poz kafe], la Sicile [la sisil], vacances [vakɑ̃s] (f. pl.) ; adjectif invariable : super [sypɛʁ] ; prononciation : bref [bʁɛf], enfin [ɑ̃fɛ̃], toujours [tuʒuʁ], vivement [vivmɑ̃], vraiment [vʁɛmɑ̃], se baigner [sə bɛɲe], rêver [ʁɛve].",
+        "« Camping » et « soleil » sont féminins (*une camping, *la soleil) ; « bref » se prononce *[bʁɛ], « toujours » *[tuʒuʁs] et « pause » *[pos].",
+        "« Habitude » a un h aspiré (*la habitude) ; « vivement » se prononce *[vivəmɑ̃] ; « se baigner » se prononce *[bɛɡne] ; « fini » et « finie » se prononcent différemment."
+      ],
+      "answer": 1,
+      "explanation": "全面梳理 P.140《Vocabulaire》高错考点：1）**名词阴阳性**：`camping`（`n.m.`，`faire du camping`）、`Cantal`（`n.m.`，`dans le Cantal`）、`étranger`（`n.m.`，`à l'étranger`）、`soleil`（`n.m.`，`le soleil`）均为**阳性**；`glace`（`n.f.`，“冰；冰淇淋”，在 P.142 语法 2 中亦作“镜子”）、`habitude`（`n.f.`，哑音 `h` 须省音作 `l'habitude`）、`pause / pause-café`（`n.f.`，`la pause-café`）、`la Sicile`、`vacances`（`n.f.pl.`，`les vacances`）均为**阴性**；2）**不变形容词 `super`** `[sypɛʁ]`（`adj.inv.`）：无论修饰阴性还是复数名词都不加 `-e` 或 `-s`，且词末 `r` 清晰发音；3）**易错读音**：`bref` `[bʁɛf]` 词末 `f` **必须发音**；`toujours` `[tuʒuʁ]` 末 `s` 不发音而 `r` 发音；`soleil` `[sɔlɛj]` 中 `-eil` 发 `[ɛj]`；`se baigner` `[sə bɛɲe]` 中 `gn` 发 `[ɲ]`；`pause` `[poz]` 中元音间单 `s` 发浊音 `[z]`；`enfin` `[ɑ̃fɛ̃]`；`vivement` `[vivmɑ̃]` 中间 `e` 不发音；`vraiment` `[vʁɛmɑ̃]` 末 `t` 不发音；`fini(e)` `[fini]` 阴阳性同音。"
+    },
+    {
+      "id": "Q13",
+      "type": "choice",
+      "knowledge_point": "词汇与语用 · P.140《Vocabulaire》核心词义、多义辨析（enfin / glace）与语境搭配（vivement / bref / se calmer / se baigner / rêver / habitude / à l'étranger）",
+      "prompt": "Quelle explication sur le sens et l'emploi des mots « enfin », « bref », « vivement », « glace », « se baigner », « se calmer », « rêver », « habitude » et « à l'étranger » est entièrement exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Dans « Oui, enfin, mon frère et sa femme. », « enfin » signifie « finalement après un long effort » ; « glace » signifie uniquement « crème glacée », donc « Regardez-vous dans la glace ! » parle d'une crème glacée.",
+        "« Vivement » modifie seulement un verbe et ne peut pas être suivi d'un nom ; « à l'étranger » indique uniquement un lieu fixe et jamais une destination (*je vais à l'étranger est impossible).",
+        "« Enfin » peut signifier « pour finir / en somme » (« Enfin, bref, les vacances, quoi ! ») ou nuancer ce qu'on vient de dire (« Oui, enfin, mon frère et sa femme. ») ; « bref » signifie « en résumé » ; « vivement + nom » exprime l'impatience (« Vivement les vacances ! ») ; « glace » signifie « crème glacée / glace » (« manger des glaces ») mais aussi « miroir » (« Regardez-vous dans la glace ! ») ; « se baigner », « se calmer », « rêver », « habitude » et « à l'étranger » (lieu ou destination) s'emploient dans ces contextes.",
+        "« Se baigner » ne s'utilise jamais pour la mer ; « se calmer » signifie « s'ennuyer » ; « habitude » signifie « logement » ; « bref » signifie « très long »."
+      ],
+      "answer": 2,
+      "explanation": "逐项落实 P.140《Vocabulaire》高频词义与多义辨析：1）**`enfin` `[ɑ̃fɛ̃]`**：除常见的“最后，终于；总之”（`Enfin, bref, les vacances, quoi !`）外，在口语中常用来**更正或缩小前面说过的话**，意为“其实，至少，不过”（如上句刚说 `dans ma famille`，紧接着更正范围 `Oui, enfin, mon frère et sa femme.`）；2）**`vivement` `[vivmɑ̃]`**：用作感叹词时直接加名词或名词短语，表示迫切愿望“快，赶快”（`Vivement les vacances !` 假期快来吧！）；3）**`bref` `[bʁɛf]`**：副词“总而言之，简而言之”（词末 `f` 必发）；4）**`glace` `[ɡlas]` 双义**：在词汇表与课文 `on mange des glaces` 中意为“冰；冰淇淋”，而在 P.142 语法 2 例句 `Regardez-vous dans la glace !` 中意为“**镜子**”（“照照镜子吧！”）；5）**其他核心词义与搭配**：`se baigner` `[sə bɛɲe]`（游泳；洗澡，沐浴）、`se calmer` `[sə kalme]`（冷静下来，镇定下来）、`rêver` `[ʁɛve]`（做梦）、`habitude` `[abityd]`（习惯）、`à l'étranger` `[a letʁɑ̃ʒe]`（兼表“去国外；在国外”，如 `je vais toujours à l'étranger`）。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "knowledge_point": "语法 2 主动产出 · P.142《命令式中的直接宾语人称代词（COD）》肯定形式（位置、连字符与 me→moi）",
+      "prompt": "Tu as une minute ? Alors ___, s'il te plaît ! (écouter + me, à l'impératif « tu »)",
+      "prompt_zh": "",
+      "placeholder": "例如：appelle-nous",
+      "acceptable_answers": [
+        "écoute-moi",
+        "Écoute-moi"
+      ],
+      "answer": "écoute-moi",
+      "explanation": "本题直接考查 P.142 语法 2《命令式中的直接宾语人称代词（COD）》主动产出：1）**肯定命令式语序与连字符**：直接宾语人称代词必须放在变位动词**后面**，用**连字符“-”**连接，且 **`me` 改写为 `moi`**、**`te` 改写为 `toi`**（其余 `le / la / nous / vous / les` 词形不变，如 `Appelle-nous ce soir.`、`Excusez-le / la.`、`Suivons-les !`）；2）**动词词尾去 `-s`**：第一组 `-er` 动词 `écouter` 在 `tu` 命令式中须去掉直陈式词尾 `-s`，故整组写作 **`écoute-moi`** `[ekut mwa]`（切勿写作 `*écoutes-moi` 或 `*écoute-me`）；3）**对比否定命令式**：在否定命令式中，COD 须放回动词**前面、`ne` 的后面**，**不用连字符**且保持原形（`me/m'`、`te/t'`、`le/la/l'` 等不变为 `moi/toi`），如 `Ne m'écoute pas !`、`Ne la crois pas, c'est une menteuse !`、`Ce billet est à Philippe, ne le prends pas !`。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · P.143《Prononcez》词干 [ɛ] 与 [ə] 交替听辨（091.mp3 · a 组）",
+      "prompt": "Écoutez l'audio. Quelles phrases entendez-vous et quelle règle de prononciation est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "091.mp3",
+        "start": 9.45,
+        "end": 12.85
+      },
+      "transcript": "Tu te lèves. Vous vous levez.",
+      "options": [
+        "« Tu te lèves. Vous vous levez. » : on prononce [ɛ] dans « lèves » et [ə] dans « levez ».",
+        "« Tu te lèves. Vous vous levez. » : on prononce le même son [ɛ] dans les deux verbes.",
+        "« Tu te lèves. Vous vous levez. » : on prononce [ə] dans « lèves » et [ɛ] dans « levez ».",
+        "« Il se lève. Nous nous levons. » : on prononce [ɛ] dans « lève » et [ə] dans « levons »."
+      ],
+      "answer": 0,
+      "explanation": "录音原文为 P.143《Prononcez》a 组：`Tu te lèves.` `[ty tə lɛv]` / `Vous vous levez.` `[vu vu ləve]`。这是第 27 课核心语音规则——**词干 `[ɛ]` 与 `[ə]` 的交替**：1）在 `tu te lèves`（以及 `je me lève / il se lève / ils se lèvent`）中，因词尾 `-e / -es / -ent` 不发音，动词词干成为重读音节，中央元音 `[ə]` 必须打开为 **`[ɛ]`**，拼写加开音符 **`è`**；2）在 `vous vous levez`（以及 `nous nous levons`）中，词尾 `-ez [e] / -ons [ɔ̃]` 清晰发音，重音后移，词干保持不带重音符的 `e`，读作 **`[ə]`**（`[ləve]` / `[ləvɔ̃]`）。对照本录音第 2 题设问：在 `Tu te lèves. / Je me promène. / Ils appellent. / Elle achète. / Il se lève.` 中均能听到清晰的 `[ɛ]`。"
+    },
+    {
+      "id": "Q16",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.143《Communiquez 5 · Alors, ces vacances ?》正面与负面假期评价原声解码（090.mp3）",
+      "prompt": "Écoutez les six témoignages sur les vacances. Quelle proposition résume correctement les opinions positives et négatives ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "090.mp3",
+        "start": 8.45,
+        "end": 57.2
+      },
+      "transcript": "1. – Oui, je suis allé deux semaines en Bretagne. – Oh là, qu'est-ce que c'est bien ! 2. – Hier, nous avons visité le musée d'Art moderne. – Oui... ce n'est pas très intéressant. 3. J'ai passé tout le week-end à La Rochelle, c'est vraiment beau. 4. Oui, eh bien, Lille, madame, ça n'a pas beaucoup d'intérêt. 5. Je suis partie à la campagne cette année, je me suis ennuyée ! 6. La plage, le soleil, tout ça... J'adore, c'est super !",
+      "options": [
+        "Les témoignages 1 et 2 sont positifs, les témoignages 3 et 4 sont négatifs, et la personne 5 s'est beaucoup amusée à la campagne.",
+        "Les témoignages 1 (Bretagne), 3 (La Rochelle) et 6 (plage et soleil) sont positifs ; les témoignages 2 (musée), 4 (Lille) et 5 (campagne) sont négatifs.",
+        "Seul le témoignage 6 est positif ; les personnes 1 et 3 n'ont pas aimé leurs vacances, tandis que la personne 4 adore Lille.",
+        "La personne 2 trouve le musée très intéressant, la personne 5 s'est ennuyée à la mer et la personne 6 déteste la plage et le soleil."
+      ],
+      "answer": 1,
+      "explanation": "逐段解码 P.143《Communiquez 5》6 条原声评价：1）**第 1 段（正面）**：`je suis allé deux semaines en Bretagne [bʁətaɲ]. — Oh là, qu'est-ce que c'est bien !`（去布列塔尼两周，“太棒了！”）；2）**第 2 段（负面）**：`nous avons visité le musée d'Art moderne [myze daʁ mɔdɛʁn]. — Oui... ce n'est pas très intéressant [ɛ̃teʁesɑ̃].`（参观现代艺术博物馆，“不太有趣”）；3）**第 3 段（正面）**：`J'ai passé tout le week-end à La Rochelle [la ʁɔʃɛl], c'est vraiment beau.`（在拉罗谢尔过周末，“真的很美”）；4）**第 4 段（负面）**：`Lille, madame, ça n'a pas beaucoup d'intérêt [ɛ̃teʁɛ].`（里尔“没什么意思/吸引力”）；5）**第 5 段（负面）**：女声说 `Je suis partie à la campagne cette année, je me suis ennuyée !` `[ɑ̃nɥije]`（今年去乡下，注意此处是本课核心动词 `s'ennuyer` 的复合过去时阴性配合 `partie` / `ennuyée`）；6）**第 6 段（正面）**：`La plage, le soleil, tout ça... J'adore, c'est super !`（海滩、阳光，“我超喜欢，棒极了！”）。"
+    },
+    {
+      "id": "Q17",
+      "type": "listening",
+      "knowledge_point": "听力理解 · P.140–141《Vivement les vacances !》完整原声对话细节全解码（089.mp3）",
+      "prompt": "Écoutez le dialogue entre collègues. Quelle information sur leurs projets de vacances est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "089.mp3",
+        "start": 10.15,
+        "end": 77.1
+      },
+      "transcript": "– Alors, dites-moi, les filles, vous allez où pendant les vacances ? – Ah ! moi, je pars à Arcachon dans ma famille. – Ah bon ? Ta famille habite là-bas ? – Oui, enfin, mon frère et sa femme. Avec leurs deux enfants... Ah ! mais j'adore les vacances avec eux ! On va à la plage, on se baigne, on s'amuse, on mange des glaces, on se repose... Enfin, bref, les vacances, quoi ! – Eh bien, amuse-toi bien ! Mais moi, la plage, je ne peux pas. Je déteste ça ! Il fait trop chaud... Et je m'ennuie ! – Ah bon ? Tu vas faire quoi, alors ? – Cette année, avec Max, nous allons faire du camping dans le Cantal, à la campagne. Tu sais, nous, on aime beaucoup le calme, la nature... et le camping. On adore ça ! – Ah ! oui, oui... Et toi, alors, Virginie, tu fais quoi ? – Moi, je vais toujours à l'étranger. Cette année, je pars deux semaines en Sicile, dans un hôtel avec piscine. J'y suis allée deux fois. C'est vraiment beau et je me suis bien amusée. – Bon, eh bien, les filles, calmez-vous maintenant, et arrêtez de rêver, parce que la pause-café, c'est fini. Allez, au travail ! – Oh ! là, là ! Vivement les vacances !",
+      "options": [
+        "La première femme va à l'hôtel à Arcachon, la deuxième aime la plage, Virginie fait du camping dans le Cantal et leur collègue leur propose de continuer la pause-café.",
+        "La première femme reste dormir chez ses parents à Arcachon, la deuxième trouve la campagne trop bruyante et Virginie part pour la première fois à l'étranger, un mois en Sicile.",
+        "Deux femmes seulement discutent et décident de partir ensemble en Sicile pendant leur voyage en train.",
+        "La première femme part chez son frère à Arcachon pour profiter de la plage, la deuxième fait du camping dans le Cantal avec Max, Virginie part deux semaines en Sicile dans un hôtel avec piscine, et un collègue leur rappelle que la pause-café est finie."
+      ],
+      "answer": 3,
+      "explanation": "录音逐段解码：1）开场提问：`Alors, dites-moi, les filles, vous allez où pendant les vacances ?`；2）第一名女士：`je pars à Arcachon dans ma famille`（实指哥哥和嫂子及两个孩子），喜爱 `On va à la plage, on se baigne, on s'amuse, on mange des glaces, on se repose... Enfin, bref, les vacances, quoi !`；3）第二名女士：祝福对方 `Eh bien, amuse-toi bien !`，直言 `Mais moi, la plage, je ne peux pas. Je déteste ça ! Il fait trop chaud... Et je m'ennuie !`，表示今年和 Max 去康塔尔省乡下露营（`Cette année, avec Max, nous allons faire du camping dans le Cantal, à la campagne.`），因为喜欢 `le calme, la nature... et le camping`；4）Virginie：`Moi, je vais toujours à l'étranger. Cette année, je pars deux semaines en Sicile, dans un hôtel avec piscine. J'y suis allée deux fois. C'est vraiment beau et je me suis bien amusée.`；5）结尾收束：男同事用代词式动词与 `arrêter de` 的命令式劝阻 `Bon, eh bien, les filles, calmez-vous maintenant, et arrêtez de rêver, parce que la pause-café, c'est fini. Allez, au travail !`，女士们感叹 `Oh ! là, là ! Vivement les vacances !`。"
+    }
+  ]
+}

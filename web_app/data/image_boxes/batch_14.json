@@ -1,0 +1,42 @@
+[
+  {
+    "lesson_id": "L22",
+    "book_page": 119,
+    "pdf_page": 127,
+    "anchor": "6. Un entretien",
+    "caption": "餐厅招聘启事卡片（LA BONNE ASSIETTE）",
+    "box": {"ymin": 173, "xmin": 70, "ymax": 361, "xmax": 454}
+  },
+  {
+    "lesson_id": "L23",
+    "book_page": 120,
+    "pdf_page": 128,
+    "anchor": "Qu'est-ce qu'on lui offre ?",
+    "caption": "同事欢送即将退休的Colette场景照片",
+    "box": {"ymin": 130, "xmin": 495, "ymax": 468, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L23",
+    "book_page": 121,
+    "pdf_page": 129,
+    "anchor": "Dialogue",
+    "caption": "挑选礼物场景照片",
+    "box": {"ymin": 110, "xmin": 0, "ymax": 462, "xmax": 416}
+  },
+  {
+    "lesson_id": "L24",
+    "book_page": 124,
+    "pdf_page": 132,
+    "anchor": "COMMENT RÉUSSIR UN ENTRETIEN ?",
+    "caption": "求职者正面肖像照片",
+    "box": {"ymin": 332, "xmin": 600, "ymax": 512, "xmax": 830}
+  },
+  {
+    "lesson_id": "L24",
+    "book_page": 124,
+    "pdf_page": 132,
+    "anchor": "Avant l'entretien",
+    "caption": "求职者在ANPE查询企业信息照片",
+    "box": {"ymin": 608, "xmin": 44, "ymax": 918, "xmax": 610}
+  }
+]

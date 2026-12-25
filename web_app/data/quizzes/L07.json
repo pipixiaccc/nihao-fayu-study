@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L07",
+  "lesson_code": "Leçon 7",
+  "title_fr": "Shopping",
+  "title_zh": "购物",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "对话与注释 · 年龄表达（avoir + 年龄 + ans）与 Quel âge ont-ils ?",
+      "prompt": "Quel dialogue est tout à fait correct pour demander et dire l'âge des enfants (fille : 16 ans ; fils : 14 ans) ?",
+      "prompt_zh": "",
+      "options": [
+        "– Quel âge sont-ils ? – Ma fille est 16 ans et mon fils est 14.",
+        "– Quel âge ont-ils ? – Ma fille a 16 ans et mon fils 14.",
+        "– Quelle âge ont-ils ? – Ma fille a 16 ans et mon fils 14.",
+        "– Quel âge avez-ils ? – Ma fille a 16 ans et mon fils 14."
+      ],
+      "answer": 1,
+      "explanation": "1）根据 Note 1：法语表达年龄时固定使用动词 avoir（“avoir + 年龄数 + ans”，如 J'ai 10 ans. / Ma fille a 16 ans et mon fils 14.），询问年龄用 quel âge，动词同样用 avoir（Quel âge as-tu ? / Quel âge ont-ils ?），绝不能受英语（How old are you ? / I'm ten.）影响误用 être；2）âge [aʒ] 为阳性单数名词，故搭配阳性单数 quel [kɛl]（不可写作 quelle），且第三人称复数 ils 对应的 avoir 变位为 ont（倒装 ont-ils 须联诵读出 [t] 音：[kɛl aʒ ɔ̃til]）。高频易错发音提醒：fils（儿子）中 l 不发音、s 发清辅音 [s]，读作 [fis]；fille（女儿）读作 [fij]。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释与语法 · trouver 评价结构、疑问词 comment 与 est-ce que 语序",
+      "prompt": "Quel dialogue est grammaticalement correct pour demander et donner une opinion avec le verbe « trouver » ?",
+      "prompt_zh": "",
+      "options": [
+        "– Comment est-ce que trouves-tu ce pantalon ? – Je trouve ce pantalon est très joli.",
+        "– Comment est-ce qu'il trouve Marie ? – Il trouve Marie est très belle et très intelligente.",
+        "– Combien est-ce que tu trouves ce pantalon ? – Je trouve ce pantalon très joli.",
+        "– Comment est-ce que tu trouves ce pantalon ? – Je trouve ce pantalon très joli."
+      ],
+      "answer": 3,
+      "explanation": "1）根据 Note 2：“trouver [tʁuve] + 人/事物 + 形容词（组）”表示“觉得某人或某物……”（如 Il trouve Marie très belle et très intelligente. / Je trouve ce pantalon [pɑ̃talɔ̃] très joli [ʒɔli].），形容词直接跟在宾语后作补语，中间不加 être（不可说 *trouve Marie est très belle）。2）结构“疑问词 + est-ce que + 主语 + 谓语”中，est-ce que 后必须保持正常陈述语序（不可再倒装为 *trouves-tu）。3）根据 Grammaire 2，询问方式、状态或评价看法用疑问副词 comment [kɔmɑ̃]（如 Comment est-ce que tu trouves ce pantalon ? 或 Elle est comment, ton amie Christine ?），而 combien [kɔ̃bjɛ̃] 主要用于就数量、价格等提问。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释与交际 · 购物实用句式（ce type de... / Vous avez... / s'il vous plaît / Voilà.）",
+      "prompt": "Quelle affirmation sur les expressions utiles pour faire du shopping est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "Après « ce type de », on doit toujours ajouter un article défini (ex. : ce type du pantalon).",
+        "« Vous avez... ? » sert uniquement à demander l'âge ; pour demander une taille, on dit « Vous êtes le gris en taille 38 ? »",
+        "« Vous avez le gris en taille 38 ? » sert à demander si le modèle gris existe en taille 38 ; on dit « Voilà. » en tendant un objet ou de l'argent.",
+        "« S'il vous plaît » signifie « merci » et s'utilise pour remercier le vendeur en partant."
+      ],
+      "answer": 2,
+      "explanation": "1）根据 Note 4：Vous avez ... ? 在购物场景中非常高频，用于询问商品的款式、颜色、规格与尺码（如 Vous avez quelles couleurs, s'il vous plaît ? / Vous avez le gris en taille 38 ?），其中 taille [taj]（尺码）为阴性名词（如练习 3 示例问句 Quelle est la taille de ce pantalon, s'il vous plaît ?），s'il vous plaît [silvuplɛ]（请，劳驾）相当于英语 please（道谢用 merci）。2）根据 Note 9：递钱或把对方需要、等待的东西递给对方时可说 Voilà. [vwala]（给您）。3）根据 Note 3：ce type de ... [sə tip də]（这种……，这类……）后直接接无冠词名词（ce type de pantalon、ce type de sport），不可多加定冠词。同时注意对话中 pour [puʁ] 表“对于，适合于”（Des vêtements pour ma fille et mon fils. / Pour les filles, c'est sur les étagères à gauche.）。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "注释与学会说 · 价格询问（coûter / Quel est le prix de... ?）与加法计算（faire）",
+      "prompt": "Quelle série est tout à fait correcte pour demander un prix et faire une addition ?",
+      "prompt_zh": "",
+      "options": [
+        "– Quel est le prix de ce pull ? – Il coûte 30 euros. / Deux et deux font quatre.",
+        "– Combien est le prix de ce pull ? – Il coûte 30 euros. / Deux et deux fait quatre.",
+        "– Quelle est le prix de ce pull ? – Il coûte 30 euros. / 35 et 59, ça font 94 euros.",
+        "– Comment est le prix de ce pull ? – Il coûte 30 euros. / Deux et deux sont quatre."
+      ],
+      "answer": 0,
+      "explanation": "1）询问价格核心句型：可用动词 coûter [kute] + combien（Il coûte combien ? / Combien ça coûte ? / Combien coûte cette robe ?），也可用阳性名词 le prix [lə pʁi]（词末 x 不发音）搭配 Quel est le prix de ... ?（不可写作 *Quelle est le prix 或 *Combien est le prix）。2）表述价格：Il/Elle coûte + 价格 或 cela / ça fait + 价格（ça 为第三人称单数代词，动词 faire 必须变位为 fait [fɛ]，不可用 *ça font）。3）根据 Note 5，“et [e]（加）+ 数词 + faire + 数词”表示加法“等于”，主语 Deux et deux 为复数概念，故动词 faire 须用第三人称复数 font [fɔ̃]，即 Deux et deux font quatre.。发音提醒：pull [pyl]（u 发 [y]）、euro [øʁo]（30 euros 发生辅音连音，读作 [tʁɑ̃tøʁo]）。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "注释 · 形容词 chère（表语配合）与副词 cher（修饰 coûter 不变）辨析",
+      "prompt": "Quelle paire de phrases accorde correctement « cher » (adjectif attribut variable avec « être », adverbe invariable avec « coûter ») ?",
+      "prompt_zh": "",
+      "options": [
+        "Cette robe n'est pas très cher. / Cette robe ne coûte pas très chère.",
+        "100 euros pour un tee-shirt, c'est chère ! / Elle ne coûte pas très cher.",
+        "Elle n'est pas très chère ! / Elle ne coûte pas très cher !",
+        "Elle n'est pas très chère ! / Elle ne coûte pas très chère !"
+      ],
+      "answer": 2,
+      "explanation": "根据 Note 6 规则辨析 cher / chère（两者读音相同，均读作 [ʃɛʁ]）：1）在 C'est cher ! 中，cher 作单数阳性指示代词 ce 的表语，用阳性单数形式 cher；2）在 Elle n'est pas très chère ! 中，chère 作阴性主语 elle（如 cette robe [sɛt ʁɔb]）的表语形容词，必须进行性数配合写作 chère；3）在 Elle ne coûte pas très cher ! 中，cher 为副词修饰动词 coûter，没有性数变化，固定写作 cher（注：P.48 语法例句中的 coûte très chère 为早年习惯写法，现行标准以 Note 6 规则为准）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "注释、词汇与学会说 · 交际语气词（Pas du tout / Ah bon / *hum）与喜好表达",
+      "prompt": "Quelle affirmation sur les expressions « Pas du tout », « Ah bon », « Hum » et « aimer » est exacte ?",
+      "prompt_zh": "",
+      "options": [
+        "« Pas du tout. » exprime un refus total ; « Ah bon ! » marque la compréhension et « Ah bon ? » la surprise ; « Hum » marque le doute ou la réserve.",
+        "« Pas du tout. » signifie « beaucoup » ; « Ah bon ! » sert toujours à contredire son interlocuteur.",
+        "« Hum » sert à féliciter le vendeur ; pour dire qu'on adore un pull, on dit « J'aime très ce pull. »",
+        "« J'aime bien ce pull. » signifie qu'on ne l'aime pas ; l'adverbe « très » peut modifier directement le verbe « aimer »."
+      ],
+      "answer": 0,
+      "explanation": "1）根据 Note 7：pas du tout [pa dy tu]（省略形式 du tout）表示“完全不，一点儿也不”（对话：– Cette robe verte, tu aimes ? – Oh, non ! Pas du tout.）。2）根据 Note 8：ah bon [a bɔ̃] 用在感叹句中表示明白过来了（Ah bon ! très bien, je comprends. 哦！好！我懂了），用在疑问句中表示追问或惊讶（Ah bon ? il n'aime pas la musique classique ? 啊？）；此外词汇表 bon [bɔ̃] 也可单独作过渡感叹词，如对话结账前的 Bon, alors... [bɔ̃ alɔʁ]（好的，那么……）。3）词汇表 *hum [œm]（星号表示嘘音 h）是表示怀疑、不耐烦或持保留意见的感叹词（对话中店员说 59 欧元后，同伴说 Hum, hum. Pas très cher... 表示并非真觉得便宜）。4）修饰动词 aimer 表示喜爱程度要用 bien [bjɛ̃] 或 beaucoup [boku]（如 J'aime bien... / J'aime beaucoup...），而 très [tʁɛ] 只能修饰形容词或副词（très joli、très cher），绝不能直接修饰动词 aimer。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "语法 · 疑问形容词 quel 的复数形式（quels / quelles）",
+      "prompt": "Complétez avec l'adjectif interrogatif qui convient (quel / quelle / quels / quelles) : – Vous avez ___ couleurs, s'il vous plaît ? – Il y a bleu, gris ou noir.",
+      "prompt_zh": "",
+      "placeholder": "例如：quel",
+      "acceptable_answers": [
+        "quelles"
+      ],
+      "answer": "quelles",
+      "explanation": "根据 Grammaire 1：疑问形容词 quel 有四种词形——阳性单数 quel、阴性单数 quelle、阳性复数 quels（如 Quels vêtements est-ce qu'il porte ? / Quels sont vos romans ?）、阴性复数 quelles。由于 couleur [kulœʁ]（颜色）为阴性名词（第 6 课），此处为复数 couleurs，因此必须配合写作 quelles。四者单独均读作 [kɛl]，但复数 quels / quelles 遇到以元音或哑音 h 开头的词时须联诵读出 [z] 音（如 quels amis [kɛlzami]）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法与学会说 · 价格疑问副词 combien",
+      "prompt": "Complétez avec le mot interrogatif qui sert à demander le prix : – Il coûte ___, ce pull ? – 35 euros.",
+      "prompt_zh": "",
+      "placeholder": "例如：comment",
+      "acceptable_answers": [
+        "combien"
+      ],
+      "answer": "combien",
+      "explanation": "根据 Grammaire 2 与《Savoir dire》：疑问副词 combien [kɔ̃bjɛ̃] 用于就数量或价格提问，意为“多少”。询问价格时既可置于动词之后（Il coûte combien ? / Elle coûte combien, cette robe ?），也可置于句首（Combien ça coûte ? / Combien coûte cette robe ?）。注意不要与询问方式、状态或评价的 comment [kɔmɑ̃] 混淆。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "knowledge_point": "语法 · 指示形容词阳性元音前变形 cet",
+      "prompt": "Complétez avec l'adjectif démonstratif qui convient (ce / cet / cette / ces ; « objet » est masculin singulier) : – Comment est-ce que tu trouves ___ objet ? – Il est très beau !",
+      "prompt_zh": "",
+      "placeholder": "例如：ce",
+      "acceptable_answers": [
+        "cet"
+      ],
+      "answer": "cet",
+      "explanation": "根据 Grammaire 3《指示形容词》：在以元音字母或哑音 h 开头的阳性单数名词前，ce 必须变成 cet [sɛt]，写作 cet objet [sɛtɔbʒɛ]（再如 cet étudiant [sɛtetydjɑ̃]、cet hôtel [sɛtotɛl]），词末的 t 与后面的元音连读成一个音节；在辅音或嘘音 h 开头的阳性单数名词前则用 ce [sə]（如 ce pantalon、ce garçon）。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "语法与练习 · 指示形容词性数配合（含阴性元音前 cette）与限定词词序",
+      "prompt": "Les noms « hôtel » (h muet) et « livre » sont masculins ; « étagère » et « année » sont féminins. Choisissez la série d'adjectifs démonstratifs tout à fait correcte.",
+      "prompt_zh": "",
+      "options": [
+        "cet hôtel / cet étagère / cette année / deux ces livres",
+        "ce hôtel / cette étagère / cet année / ces deux livres",
+        "cet hôtel / cette étagère / cette année / ces deux livre",
+        "cet hôtel / cette étagère / cette année / ces deux livres"
+      ],
+      "answer": 3,
+      "explanation": "指示形容词四项关键规则：1）阳性单数在元音或哑音 h 前用 cet（cet hôtel [sɛtotɛl]）；2）阴性单数无论后面名词是辅音还是元音/哑音 h 开头，一律用 cette [sɛt]，切忌把阴性元音前误写成 *cet（应为 cette étagère [sɛtetaʒɛʁ]、cette année [sɛtane]、cette affiche [sɛtafiʃ]）；3）复数不分阴阳性一律用 ces [se]（如 ces chaussures、ces lunettes，在元音前联诵读出 [z] 音，如 ces étudiants [sezetydjɑ̃]）；4）名词前若有数词或品质形容词等限定成分，指示形容词必须位于它们之前（ces deux livres，绝不可说 *deux ces livres），且 ce (cet)/cette 兼表 this/that，ces 兼表 these/those。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "词汇与性数配合 · 衣物与颜色词配合（pull / robe / gris(e) / joli(e)）",
+      "prompt": "Choisissez la série où tous les vêtements et adjectifs de couleur sont correctement accordés.",
+      "prompt_zh": "",
+      "options": [
+        "un pull bleu / une robe verte / des pantalons gris / une chemise grise",
+        "une pull bleue / une robe vert / des pantalons grises / une chemise jolie",
+        "un pull bleue / une robe verte / des pantalons gris / une chemise gris",
+        "un pull bleu / un robe verte / des pantalons grises / une chemise grise"
+      ],
+      "answer": 0,
+      "explanation": "1）pull [pyl]（羊毛套衫）与 pantalon [pɑ̃talɔ̃]（长裤）均为阳性名词（n.m.），搭配阳性形容词 bleu [blø] 和 gris [ɡʁi]；2）颜色形容词 gris（灰色的）本身以 -s 结尾，变为阳性复数时单复数同形，仍写作 des pantalons gris（读音为 [de pɑ̃talɔ̃ ɡʁi]，不可误加 -es）；3）robe [ʁɔb]（连衣裙）与 chemise [ʃəmiz]（男式衬衫）均为阴性名词（n.f.），搭配阴性形容词 verte [vɛʁt] 与 grise [ɡʁiz]（词末发出清晰的 [z] 音）。另外注意本课新增词汇 shopping [ʃɔpiŋ]（n.m. 在商店购物）与 type [tip]（n.m. 类型）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "练习 · 法语数字 70–1 000 的构成与拼写规则（De 70 à 1 000）",
+      "prompt": "Choisissez la série où tous les nombres sont correctement orthographiés en français.",
+      "prompt_zh": "",
+      "options": [
+        "71 : soixante-onze / 80 : quatre-vingt / 91 : quatre-vingt et onze / 200 : deux cents",
+        "71 : soixante et onze / 80 : quatre-vingts / 91 : quatre-vingt-onze / 200 : deux cents",
+        "71 : soixante et onze / 80 : quatre-vingts / 91 : quatre-vingt-onze / 1 000 : milles",
+        "71 : soixante et onze / 80 : quatre-vingt / 94 : quatre-vingt-quatorze / 200 : deux cent"
+      ],
+      "answer": 1,
+      "explanation": "法语 70–1 000 数字核心规则：1）70–79 为“60 + 10–19”结构，70 写作 soixante-dix [swasɑ̃tdis]，唯独 71 用 et 连接且不加连字符，写作 soixante et onze [swasɑ̃teɔ̃z]；2）80 为四个二十（quatre-vingts [katʁəvɛ̃]），单独作结尾时 vingt 后必须加 -s；但一旦后面还有其他数字（如 81 quatre-vingt-un [katʁəvɛ̃œ̃]、90 quatre-vingt-dix [katʁəvɛ̃dis]、91 quatre-vingt-onze [katʁəvɛ̃ɔ̃z]、94 quatre-vingt-quatorze [katʁəvɛ̃katɔʁz]），vingt 末尾不再加 -s，且 81 与 91 均不用 et 而直接用连字符；3）整百 200（deux cents [dø sɑ̃]）末尾加 -s，若后面紧跟其他数字则去掉 -s（如 260 deux cent soixante）；4）mille [mil]（千）在任何情况下都不加 -s（如 2 000 仍写作 deux mille）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 词与词之间的连音（038.mp3 · Les liens entre les mots）",
+      "prompt": "Écoutez la phrase. Combien d'enchaînements ou de liaisons entendez-vous, et où se trouvent-ils ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "038.mp3",
+        "start": 37.75,
+        "end": 40.25
+      },
+      "transcript": "Elle a un petit ami.",
+      "options": [
+        "1 seul : uniquement dans « Elle_a » ([l]), le « t » de « petit » ne se prononce pas.",
+        "1 seul : uniquement dans « petit_ami » ([t]), il y a une pause entre « Elle » et « a ».",
+        "2 au total : « Elle_a » (enchaînement en [l]) et « petit_ami » (liaison en [t]).",
+        "3 au total : « Elle_a », « a_un » et « petit_ami »."
+      ],
+      "answer": 2,
+      "explanation": "录音原文为 “Elle a un petit ami.” [ɛ.la.œ̃.pə.ti.ta.mi]（她有一个男朋友）。句中共出现 2 处词间连音：1）Elle_a [ɛla] 属于辅音连音（enchaînement），elle 词末原本发音的 [l] 与后面的元音动词 a 拼成一个音节 [la]；2）petit_ami [pətitami] 属于联诵（liaison），形容词 petit 词末原本不发音的 -t 遇到元音开头的名词 ami 时读出清辅音 [t] 并拼成 [ta]。而动词 a 与不定冠词 un 之间均为元音相接，un 与辅音开头的 petit 之间也无连音。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 服装店购物对话（喜好取舍、单价与 94 欧元总价结算 · 035.mp3）",
+      "prompt": "Écoutez le dialogue dans un magasin de vêtements. Quelle information est correcte ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "035.mp3",
+        "start": 50.45,
+        "end": 75.95
+      },
+      "transcript": "– Cette robe verte, tu aimes ? – Oh, non ! Pas du tout. – Ah bon ! Et ce pull ? Il est joli, non ? – Oui, le bleu et blanc, j'aime bien. – Combien ça coûte ? – 35 euros. – Bon, alors... Ce pull et ce pantalon, ça fait combien, s'il vous plaît ? – 35 et 59... ça fait 94 euros, madame. – Voilà.",
+      "options": [
+        "Elles aiment beaucoup la robe verte et l'achètent avec le pantalon pour 94 euros.",
+        "Elles n'aiment pas du tout la robe verte ; elles aiment le pull bleu et blanc (35 euros), qui fait 94 euros avec le pantalon.",
+        "Elles n'aiment pas du tout le pull bleu et blanc et achètent seulement le pantalon à 59 euros.",
+        "Le pull bleu et blanc coûte 59 euros, et le total avec le pantalon est de 84 euros."
+      ],
+      "answer": 1,
+      "explanation": "对话逐句解码：1）对绿色连衣裙（Cette robe verte, tu aimes ?）同伴坚决否定，回答 Oh, non ! Pas du tout.（一点儿也不）；2）随后对羊毛套衫（ce pull）评价“蓝白相间的我很喜欢”（Oui, le bleu et blanc, j'aime bien.），单价为 35 euros（trente-cinq euros）；3）最后将这件套衫与前面选好的裤子一起结账（Ce pull et ce pantalon, ça fait combien, s'il vous plaît ?），店员算出 35 et 59... ça fait 94 euros（quatre-vingt-quatorze euros [katʁəvɛ̃katɔʁzøʁo]），注意分辨 94（quatre-vingt-quatorze）与干扰项 84（quatre-vingt-quatre）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力解码 · 购物网站电话价格与口误自我纠正（037.mp3）",
+      "prompt": "Écoutez l'extrait audio. Quel est le prix exact du téléphone à gauche ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "037.mp3",
+        "start": 28.0,
+        "end": 36.15
+      },
+      "transcript": "Le téléphone ici, à gauche ? Il est à 260 €. Ah ! non, pardon, 276 €.",
+      "options": [
+        "260 euros",
+        "266 euros",
+        "286 euros",
+        "276 euros"
+      ],
+      "answer": 3,
+      "explanation": "录音原文为 “Le téléphone ici, à gauche ? Il est à 260 €. Ah ! non, pardon, 276 €.”。这是 TCF 听力高频陷阱“口误后自我纠正”：说话人先误报成 260 欧元（deux cent soixante euros [dø sɑ̃ swasɑ̃tøʁo]），随即用 Ah ! non, pardon 纠正为 276 欧元（deux cent soixante-seize euros [dø sɑ̃ swasɑ̃tsɛzøʁo]）。听力务必抓准 soixante-seize（76）而非 soixante（60）或 soixante-six（66）。"
+    }
+  ]
+}

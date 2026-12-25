@@ -1,0 +1,246 @@
+{
+  "lesson_id": "L12",
+  "lesson_code": "Leçon 12",
+  "title_fr": "Marseille",
+  "title_zh": "马赛",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · 马赛旅游指南、交通距离与周边游览（Marseille & Découvrez 2）",
+      "prompt": "À propos de l'accès à Marseille, des distances et des visites en ville ou aux alentours, quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Marseille est à 430 km de Paris, et il n'existe que des vols directs sans train direct entre Paris et Marseille.",
+        "En TGV Méditerranée depuis Paris, il faut 3 heures pour arriver à la gare Marseille Saint-Charles (200 trains par jour) ; par la route, Marseille est à 430 km de Genève, 790 km de Paris et 250 km de Nice ; en ville on peut visiter le Vieux-Port et l'Hôtel de ville, et aux alentours le château d'If et les calanques en bateau.",
+        "Dans la ville, on peut visiter le Vieux-Port et le palais du Pharo, mais l'Hôtel de ville et le château d'If sont fermés au public, et on ne peut aller au château d'If qu'en voiture.",
+        "Notre-Dame-de-la-Garde et l'aéroport Marseille-Provence sont situés sur des îles, et la Cité radieuse de Le Corbusier n'est accessible qu'en bateau."
+      ],
+      "answer": 1,
+      "explanation": "逐项核对 P.68 旅游指南与 P.69《Vrai ou faux ?》6 题正误：1）距离与铁路（对应 2.1 与 2.6）：巴黎出发自驾为 790 公里（sept cent quatre-vingt-dix kilomètres [kilɔmɛtʁ]），430 公里是从日内瓦（Genève）出发，250 公里是从尼斯（Nice）出发；铁路方面巴黎乘 TGV Méditerranée [teʒeve mediteʁane] 仅需 3 小时即可直达马赛圣-查理火车站，每日 200 车次；2）城内参观（对应 2.3）：DANS LA VILLE 明确列出 Le Vieux-Port、L'Hôtel de ville [lotɛl də vil]、Le vieux quartier du Panier [kaʁtje]、Notre-Dame-de-la-Garde、Le palais du Pharo 与 La Cité radieuse de Le Corbusier；3）周边游览（对应 2.5）：Autour de Marseille — Visites en bateau [ɑ̃ bato] 包含乘船游览囚禁基督山伯爵的伊夫堡（le château d'If [lə ʃato dif]）与小海湾（les calanques）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "课文与初识 · 马赛四大博物馆门票与学生优惠对比（LES MUSÉES & Découvrez 2.4）",
+      "prompt": "À propos des tarifs et des réductions étudiants des quatre musées de Marseille, quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Le Musée d'histoire de Marseille est gratuit ; le Musée Cantini (peinture, sculpture) coûte 2,50 € pour tous (sans tarif étudiant particulier) ; le MAC coûte 3 € (1,50 € pour les étudiants) ; le Musée d'archéologie méditerranéenne coûte 3 € et est gratuit pour les étudiants.",
+        "Le Musée Cantini coûte 3 € en plein tarif et 2,50 € uniquement pour les étudiants.",
+        "Le Musée d'histoire de Marseille est gratuit seulement pour les étudiants (3 € en plein tarif), tandis que le MAC est gratuit pour tous.",
+        "Le Musée d'archéologie méditerranéenne se situe au 4, La Canebière et son entrée coûte 2,50 € pour tous."
+      ],
+      "answer": 0,
+      "explanation": "对照 P.68 四座博物馆信息与 P.69 练习 2.4（L'entrée du musée Cantini est de 2,50 € pour un étudiant. → Vrai，因该馆未单列学生优惠，学生同样按通用票价 2,50 € 购票）：1）Musée d'histoire de Marseille：Entrée : gratuite.（对所有人免费）；2）Musée Cantini（peinture, sculpture）：位于 19, rue Grignan，Entrée : 2,50 €（2,50 € 为通用票价，学生入场同样支付 2,50 €，故 2.4 为 Vrai）；3）Musée d'art contemporain (MAC)：普通门票 Entrée : 3 €.，学生票 Étudiants : 1,50 €.；4）Musée d'archéologie méditerranéenne：位于 Centre de la Vieille-Charité, 2, rue de la Charité，普通门票 Entrée : 3 €.，学生票 Étudiants : gratuit.（4, La Canebière 是马赛旅游咨询中心 Office de tourisme 的地址）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "注释 · autour de 介词搭配与缩合及 Office de tourisme 功能区分（Notes 1–2）",
+      "prompt": "Quelle affirmation sur la locution « autour de » et le rôle d'un Office de tourisme en France est entièrement correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« autour de » ne se contracte pas devant « le » (« *autour de le Soleil »), et l'Office de tourisme a un but lucratif tout comme une agence de voyages.",
+        "L'Office de tourisme est signalé par la lettre « T » ; il vend uniquement des plans payants et ne renseigne pas sur les spectacles ni sur les réservations d'hôtels.",
+        "« autour de » se contracte en « autour du » devant « le » (« La Terre tourne autour du Soleil. ») ; l'Office de tourisme, signalé par la lettre « i » (souvent dans les aéroports ou près des gares), est un organisme sans but lucratif qui fournit gratuitement des plans et des brochures et aide à réserver hôtels ou billets, contrairement à une agence de voyages.",
+        "« autour de » ne se contracte pas devant « les » (« *autour de les îles »), et l'Office de tourisme est la compagnie nationale des trains à grande vitesse."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.69 Notes 1–2：1）Note 1：autour de [otuʁ də]（在……四周，在……周围）末尾的介词 de 遇定冠词 le / les 必须缩合为 du / des（La Terre tourne autour du Soleil [otuʁ dy sɔlɛj]. / autour des îles）；遇物主形容词或阴性/省音定冠词时不缩合（Elle met un foulard autour de son cou. / autour de la ville）；2）Note 2：法国各城市均设有不以盈利为目的的 Office de tourisme [ɔfis də tuʁism]（旅游咨询中心，以小写 i 为标志，常设于机场内或火车站附近），提供免费地图、餐馆/展览/演出小册子及代订机票宾馆等服务，不同于盈利性的旅行社（Agence de voyages / Agence touristique）。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "knowledge_point": "注释与语法 · autour de 介词短语及缩合冠词 du（Note 1）",
+      "prompt": "Complétez avec « autour de » contracté devant « le Soleil » (2 mots) : La Terre tourne ___ Soleil.",
+      "prompt_zh": "",
+      "placeholder": "例如：autour de",
+      "acceptable_answers": [
+        "autour du"
+      ],
+      "answer": "autour du",
+      "explanation": "本句出自 P.69 Note 1 例句：“La Terre tourne autour du Soleil.” [la tɛʁ tuʁn otuʁ dy sɔlɛj]（地球绕着太阳转）。介词短语 autour de（在……周围）中的 de 与阳性单数定冠词 le（le Soleil [lə sɔlɛj]）相遇时，必须缩合为 du，即 autour du，不可拆写作 *autour de le。"
+    },
+    {
+      "id": "Q05",
+      "type": "choice",
+      "knowledge_point": "词汇与词性 · 本课高频名词阴阳性与缩略语词性（Vocabulaire）",
+      "prompt": "Choisissez la série de groupes nominaux et de sigles tous corrects en genre.",
+      "prompt_zh": "",
+      "options": [
+        "une centre très intéressante / un destination / le SNCF / la TGV",
+        "un centre très intéressant / une office de tourisme / un prison ancienne / la SNCF",
+        "un centre très intéressant / un office de tourisme / une prison ancienne / la SNCF et le TGV",
+        "un kilomètre / une tourisme / une château vieux / le prison"
+      ],
+      "answer": 2,
+      "explanation": "本课 P.69《词汇表》高频阴阳性陷阱汇总：1）虽以 -e 结尾但仍为**阳性名词（n.m.）**的词：centre [sɑ̃tʁ]（中心）、kilomètre [kilɔmɛtʁ]（千米）、office [ɔfis]（事务所）、tourisme [tuʁism]（旅游业），加之 château [ʃato]（城堡）、palais [palɛ]（宫殿）、port [pɔʁ]（港口）、quai [kɛ]（站台/堤岸）、quartier [kaʁtje]（街区）均为阳性；2）**阴性名词（n.f.）**：destination [dɛstinasjɔ̃]（目的地）、prison [pʁizɔ̃]（监狱）、carte [kaʁt]（明信片）、vitesse [vitɛs]（速度）、archéologie [aʁkeɔlɔʒi]（考古学）；3）缩写词性随核心词：SNCF 为 Société（n.f. 公司）缩写，故为阴性 la SNCF；TGV 为 Train（n.m. 列车）缩写，故为阳性 le TGV。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "词汇与词法 · 本课形容词阴阳性变化与特殊形 vieux / vieille（Vocabulaire）",
+      "prompt": "Choisissez la série de groupes nominaux où tous les adjectifs sont correctement accordés (« quartier », « art » : masc. ; « ville », « entrée », « archéologie », « carte » : fém.).",
+      "prompt_zh": "",
+      "options": [
+        "le vieille quartier / la vieux ville / une entrée gratuit / l'art contemporain et l'archéologie méditerranéenne / une carte postale",
+        "le vieux quartier / la vieille ville / une entrée gratuite / l'art contemporain et l'archéologie méditerranéene / une carte postal",
+        "le vieux quartier / la vieille ville / une entrée gratuite / l'art contemporaine et l'archéologie méditerranéen / une carte postale",
+        "le vieux quartier / la vieille ville / une entrée gratuite / l'art contemporain et l'archéologie méditerranéenne / une carte postale"
+      ],
+      "answer": 3,
+      "explanation": "逐项核对本课核心形容词阴阳性变化：1）**vieux (vieille)** 为特殊不规则变化：阳性用 vieux [vjø]（如 le vieux quartier [vjø kaʁtje]、Le Vieux-Port，词末 x 不发音；提示：遇元音或哑音 h 开头的阳性单数名词时变作 vieil [vjɛj]，如 un vieil hôtel），阴性写作 vieille [vjɛj]（如 la vieille ville、la Vieille-Charité）；2）**gratuit(e)** [ɡʁatɥi / ɡʁatɥit]：阴性 entrée 后须加 -e 作 une entrée gratuite；3）**contemporain(e)** [kɔ̃tɑ̃pɔʁɛ̃ / kɔ̃tɑ̃pɔʁɛn]：l'art 为阳性故用 contemporain，若变为阴性直接加 -e（contemporaine，**不双写 n**）；4）**méditerranéen(enne)** [mediteʁaneɛ̃ / mediteʁaneɛn]：以 -en 结尾变阴性须**双写 n 再加 e**，写作 l'archéologie méditerranéenne（不可漏写一个 n）；5）**postal(e)** [pɔstal]：carte 为阴性，故固定作 une carte postale [yn kaʁt pɔstal]。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "knowledge_point": "词汇与词法 · 形容词 gratuit 的阴性变化（gratuit → gratuite）",
+      "prompt": "Accordez l'adjectif « gratuit » avec le sujet : L'entrée du Musée d'histoire de Marseille est ___.",
+      "prompt_zh": "",
+      "placeholder": "例如：jolie",
+      "acceptable_answers": [
+        "gratuite"
+      ],
+      "answer": "gratuite",
+      "explanation": "主语 L'entrée [lɑ̃tʁe]（入口，门票）为阴性单数名词（n.f.，P.68 教材原文作 Entrée : gratuite.），因此表语形容词 gratuit [ɡʁatɥi] 须遵循一般规则在词尾加 -e，写作 gratuite [ɡʁatɥit]，且阳性不发音的词末字母 t 在阴性形式中必须清晰发出 [t] 音。对比 P.70 明信片例句：un Musée d'art moderne [...] gratuit pour les étudiants（musée 为阳性，故用 gratuit）。"
+    },
+    {
+      "id": "Q08",
+      "type": "choice",
+      "knowledge_point": "语音与词汇 · 本课高频易错读音与缩写全称（Vocabulaire）",
+      "prompt": "Quelle affirmation sur la prononciation de ces mots et la signification du sigle TGV est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "« aquarium » se prononce [akwaʁjɔm] ; « ch » dans « archéologie » se prononce [k] ([aʁkeɔlɔʒi]) ; « billet » se prononce [bijɛ] (« -ill- » = [j], « t » final muet) ; TGV signifie « Train à grande vitesse ».",
+        "« aquarium » se prononce [akaʁyɔm] ; « ch » dans « archéologie » se prononce [ʃ] ; le « t » final de « billet » se prononce ([bijɛt]).",
+        "« quai » se prononce [kwɛ] ; le « x » final de « vieux » se prononce ([vjəks]) ; TGV signifie « Train à grande voiture ».",
+        "« -ill- » dans « billet » se prononce [il] comme dans « ville » ; « Marseille » se prononce [maʁsɛl] ; SNCF est un synonyme de TGV."
+      ],
+      "answer": 0,
+      "explanation": "本课《词汇表》五大高频拼读与缩写考点：1）aquarium [akwaʁjɔm]（水族馆）：字母组合 qu 在此保留半元音读作 [kw]，词尾 -um 读作 [ɔm]；2）archéologie [aʁkeɔlɔʒi]（考古学）：希腊词根中的 ch 发清辅音 [k] 而非 [ʃ]；3）billet [bijɛ]（票）：-ill- 发 [j] 音，词末 t 不发音；4）quai [kɛ] / [ke]（站台；堤岸）中 qu 发纯 [k] 音（非 [kw]）；Marseille [maʁsɛj] 中 -eille 发 [ɛj] 音；vieux [vjø] 词末 x 不发音；5）两大缩写全称：TGV（n.m.）= Train à grande vitesse [tʁɛ̃ a ɡʁɑ̃d vitɛs]；SNCF（n.f.）= Société nationale des chemins de fer français。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "交际与阅读 · 奥德蕾的明信片内容与明信片书信礼仪（COMMUNIQUEZ 4 · Carte postale）",
+      "prompt": "À propos de la carte postale d'Audrey à Pauline et des usages de la carte postale en français, quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "Audrey habite à Marseille dans un appartement d'une seule chambre, et l'entrée du musée d'art moderne coûte 3 € même pour les étudiants.",
+        "Audrey prévoit d'aller à Paris en voiture ce week-end ; sur une carte postale, on écrit toujours « Cher » quel que soit le destinataire, et « bise » est un nom masculin.",
+        "Audrey emploie « *à le nord de la France » pour situer Lille et dit qu'elle habite en banlieue.",
+        "Audrey habite dans le centre de Lille (dans le nord de la France) avec son amie espagnole Idoia dans un appartement de 50 m² avec deux chambres, et elles vont à Paris en train ce week-end ; pour une amie, on commence par « Chère Pauline, » et on termine souvent par « À bientôt. Bises, »."
+      ],
+      "answer": 3,
+      "explanation": "逐句核对 P.70 奥德蕾手写明信片原文：1）居住地与合租细节：“Je suis à Lille [lil], dans le nord de la France... J'habite dans le centre avec Idoia, une amie espagnole : elle va aussi à l'Institut avec moi. Nous avons un appartement de 50 m², avec deux chambres”（位于法国北部里尔市中心，带两间卧室，去同一所学院）；2）休闲与出行：“Il y a un Musée d'art moderne très intéressant et gratuit pour les étudiants ! Ce week-end, nous allons à Paris en train.”（现代艺术博物馆对学生免费，周末乘火车去巴黎）；3）明信片格式与称呼：对女性朋友用阴性形容词 Chère [ʃɛʁ]（Chère Pauline,），对男性则用阳性 Cher [ʃɛʁ]；结尾道别语 À bientôt. Bises, [a bjɛ̃to, biz] 中 bise [biz]（吻）为阴性名词，常以复数形式用于亲友书信落款前。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "knowledge_point": "语法与词汇 · 交通方式介词 en（乘船 / 乘火车 / 乘飞机 / 自驾）",
+      "prompt": "Complétez avec la préposition de moyen de transport (1 mot) : On va au château d'If ___ bateau.",
+      "prompt_zh": "",
+      "placeholder": "例如：à",
+      "acceptable_answers": [
+        "en"
+      ],
+      "answer": "en",
+      "explanation": "本句源自 P.69《DÉCOUVREZ 2》第 5 句：“On va au château d'If en bateau.”（人们乘船去伊夫堡）。本课 P.68 集中复现了乘载式交通工具（不加冠词）固定使用介词 en 的规则：en avion [ɑ̃navjɔ̃]（乘飞机，须联诵 [n]）、en voiture [ɑ̃ vwatyʁ]（乘汽车/自驾）、en train [ɑ̃ tʁɛ̃]（乘火车）、en bateau [ɑ̃ bato]（乘船），绝不能混用为 *à bateau（步行 à pied、骑车 à vélo 才用 à）。"
+    },
+    {
+      "id": "Q11",
+      "type": "choice",
+      "knowledge_point": "语法整合 · 地理位置表达、代词 on 变位与否定句 ne... pas de（Découvrez & Carte postale）",
+      "prompt": "Choisissez la série de phrases toutes grammaticalement correctes.",
+      "prompt_zh": "",
+      "options": [
+        "Marseille est à le sud de la France, au bord du mer. / On visitons aussi des musées. / Il n'y a pas des trains.",
+        "Marseille est dans le sud de la France, au bord de la mer. / On visite aussi des musées. / Il n'y a pas de musée gratuit ici.",
+        "Marseille est dans sud de la France, au bord de la mer. / On visite aussi à des musées. / Il n'y a pas un musée gratuit ici.",
+        "Marseille est dans le sud de France, dans le bord de la mer. / On vont au château d'If à bateau. / Il n'y a pas de un train."
+      ],
+      "answer": 1,
+      "explanation": "逐句排查第 3 单元在本课落地的四大语法铁律：1）区域内部方位：dans le sud / nord de la France（不可漏掉冠词 le 或 la，也不可拆写作 *à le sud）；海滨固定用 au bord de la mer（mer [mɛʁ] 为阴性，不可作 *du mer）；2）泛指代词 on：即便语意指“我们（nous）”，谓语动词必须用**第三人称单数**变位（On visite...，绝不可写作 *On visitons 或 *On vont）；3）visiter 为直接及物动词，直接接景点名词（On visite des musées，不可加 à）；4）否定句 Il n'y a pas de + 名词：在否定句中替代不定冠词 un / une / des 一律用介词 de（Il n'y a pas de musée gratuit ici.，不可保留 *des / *un）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "文化一瞥 · 法国铁路优惠、巴黎机场火车站与地铁 RER 系统（Aperçu culturel）",
+      "prompt": "À propos des transports en France (SNCF, aéroports parisiens, métro et RER), quelle affirmation est correcte ?",
+      "prompt_zh": "",
+      "options": [
+        "À la SNCF, la période blanche est la moins chère et la période bleue n'offre aucune réduction ; seuls les moins de 18 ans ont des tarifs réduits ; l'aéroport Charles-de-Gaulle est au sud de Paris et Orly au nord.",
+        "Le métro parisien est exploité par la SNCF et compte 5 lignes à lettres (A-E) jusqu'en zone 6, tandis que le RER compte 16 lignes numérotées limitées aux zones 1-2.",
+        "La SNCF distingue la période blanche (peu ou pas de réduction) et la période bleue (tarifs plus avantageux), avec des réductions pour les moins de 26 ans et les plus de 60 ans ; à Paris, le métro (RATP) compte 16 lignes numérotées en zones 1-2, le RER compte 5 lignes (A à E) au-delà de la zone 2, et un lot de dix tickets s'appelle « un carnet ».",
+        "Paris ne possède que deux grandes gares (Nord et Lyon) ; « un carnet » désigne un abonnement annuel et la « Carte orange » est un billet touristique d'une journée vendu à l'aéroport."
+      ],
+      "answer": 2,
+      "explanation": "逐条核对 P.70–71《文化一瞥》关键事实：1）铁路优惠：26 周岁以下与 60 周岁以上乘客享有优惠；SNCF 将 24 小时分为“白色时段（Période blanche，一般无折/折扣低）”与“蓝色时段（Période bleue，票价较便宜）”；TGV 于 2007 年 4 月 3 日创下 574.8 km/h 轮轨列车纪录；2）巴黎航空与铁路枢纽：北部戴高乐机场（CDG）、南部奥利机场（ORY）与六大火车站（北站、东站、圣拉扎尔站、蒙帕纳斯站、奥斯特里茨站、里昂站）；3）城市轨道交通（RATP 运营）：le métro（1900 年开通，运行在 Zones 1–2，共 16 条数字线路：1–14 号线及 3bis、7bis 线）、RER（超出 2 圈，共 5 条字母线路 A–E）；4）车票类型：十张本票为 un carnet [œ̃ kaʁnɛ]（词末 t 不发音），月票为 Carte orange，观光票为 Paris Visite，一至五日票为 Mobilis。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 形容词鼻化元音去鼻化变化（Lecon 12 Vocabulaire.mp3）",
+      "prompt": "Écoutez l'audio. Quelle proposition correspond exactement aux mots entendus et à leur prononciation ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "Lecon 12 Vocabulaire.mp3",
+        "start": 27.45,
+        "end": 30.1
+      },
+      "transcript": "contemporain, contemporaine",
+      "options": [
+        "contemporain / contemporaine : le « n » final du masculin se prononce [n] ([kɔ̃tɑ̃pɔʁɛn]) et le « e » final du féminin est accentué.",
+        "contemporain / contemporaine : le masculin se prononce avec une voyelle nasale [kɔ̃tɑ̃pɔʁɛ̃] et le féminin perd la nasalisation avec un [n] final prononcé [kɔ̃tɑ̃pɔʁɛn].",
+        "contemporain / contemporainne : le féminin prend obligatoirement deux « n » avant le « e ».",
+        "gratuit / gratuite : le « t » final est muet au masculin et se prononce [t] au féminin."
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “contemporain, contemporaine” [kɔ̃tɑ̃pɔʁɛ̃, kɔ̃tɑ̃pɔʁɛn]（当代的，同时代的）。重点掌握两大规律：1）发音对比：阳性词尾 -ain 发鼻化元音 [ɛ̃]，字母 n 不单独发音；变为阴性加 -e 后发生去鼻化，[ɛ̃] 变为清晰的元音 [ɛ] + 辅音 [n]，读作 [kɔ̃tɑ̃pɔʁɛn]（同时注意词中字母组合 em 在 p 前发鼻化元音 [ɑ̃]）；2）拼写规则：以 -ain 结尾的形容词变阴性时直接加 -e（contemporaine），**不双写 n**（对比以 -en 结尾需双写 n 的 méditerranéen → méditerranéenne）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 马赛街头指路对话（一）路线与目的地位置（049.mp3 · Découvrez 3.1）",
+      "prompt": "Écoutez les indications d'itinéraire. Quel chemin faut-il suivre et où se trouve la destination ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "049.mp3",
+        "start": 34.65,
+        "end": 55.1
+      },
+      "transcript": "Bon, alors, vous prenez à droite la rue Paradis jusqu'à la Canebière. Et vous tournez à gauche. Vous allez jusqu'au Vieux-Port et vous prenez à droite le quai du Port jusqu'au bout. Il est à l'entrée du port.",
+      "options": [
+        "Prendre à droite la rue Paradis jusqu'à la Canebière, tourner à gauche, aller jusqu'au Vieux-Port, puis prendre à droite le quai du Port jusqu'au bout ; c'est à l'entrée du port.",
+        "Prendre à gauche la rue Paradis jusqu'au bout, tourner à droite dans la Canebière, puis traverser le Vieux-Port en bateau jusqu'à l'entrée du port.",
+        "Prendre à droite la rue Paradis jusqu'à la Canebière, puis continuer toujours tout droit ; c'est juste en face de la mairie.",
+        "Prendre à droite le quai du Port jusqu'à la Canebière, puis tourner à gauche dans la rue Paradis ; c'est au milieu du Vieux-Port."
+      ],
+      "answer": 0,
+      "explanation": "录音逐句空间解码：1）第一步：“vous prenez à droite la rue Paradis jusqu'à la Canebière.”（向右走上帕拉迪街直达坎内比耶尔大道，注意 jusqu'à [ʒyska] 表示“直到”）；2）第二步：“Et vous tournez à gauche.”（然后向左转）；3）第三步：“Vous allez jusqu'au Vieux-Port et vous prenez à droite le quai du Port jusqu'au bout.”（走到旧港，再向右沿港口堤岸 [lə kɛ dy pɔʁ] 走到尽头 [ʒysko bu]）；4）终点位置：“Il est à l'entrée du port.”（它在海港入口处，对应 P.68 地图上的圣让堡 Fort Saint-Jean）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 马赛街头指路对话（二）交通前提与多步转向指令（049.mp3 · Découvrez 3.2）",
+      "prompt": "Écoutez les indications d'itinéraire. Quelle proposition résume correctement la situation et le chemin à suivre ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "049.mp3",
+        "start": 96.45,
+        "end": 127.35
+      },
+      "transcript": "Ah, c'est un peu loin. Vous n'avez pas de voiture. Eh bien, prenez à droite et suivez la rue Paradis jusqu'au bout. Tournez à gauche dans la Canebière, puis prenez la rue de la République à droite. Ensuite, voyons, une, deux, trois... Prenez la 4e rue à droite. Il est juste en face de vous.",
+      "options": [
+        "C'est très près et la personne a une voiture : il suffit de tourner à gauche dans la Canebière, puis de prendre la première rue à droite.",
+        "C'est un peu loin mais il y a un bus direct : prendre la rue de la République à droite, puis la troisième rue à gauche.",
+        "C'est un peu loin et la personne n'a pas de voiture : prendre à droite la rue Paradis jusqu'au bout, tourner à gauche dans la Canebière, puis à droite dans la rue de la République et prendre la 4e rue à droite ; c'est juste en face.",
+        "La personne n'a pas de voiture : prendre à gauche la rue Paradis, tourner à droite dans la Canebière, puis prendre la 4e rue à gauche ; c'est à l'entrée du port."
+      ],
+      "answer": 2,
+      "explanation": "录音逐句解码：1）前提确认：“Ah, c'est un peu loin. Vous n'avez pas de voiture.”（有点儿远，您没有车，注意 un peu loin [œ̃ pø lwɛ̃] 与否定 pas de voiture [pa də vwatyʁ]）；2）第一步与第二步：“prenez à droite et suivez la rue Paradis jusqu'au bout. Tournez à gauche dans la Canebière”（向右转并沿帕拉迪街走到头，左转进入坎内比耶尔大道）；3）第三步：“puis prenez la rue de la République à droite.”（然后向右转上共和国街）；4）第四步与终点：“Ensuite, voyons, une, deux, trois... Prenez la 4e rue à droite. Il est juste en face de vous.”（注意指路人计数街道时用阴性数词 une, deux, trois，因为 rue 为阴性；在第四条街 la quatrième rue [katʁijɛm ʁy] 右转，目的地就在您正对面 en face de vous）。"
+    }
+  ]
+}

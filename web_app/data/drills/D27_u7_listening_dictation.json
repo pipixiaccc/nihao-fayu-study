@@ -1,0 +1,282 @@
+{
+  "id": "D27_u7_listening_dictation",
+  "order": 27,
+  "category": "listening",
+  "unit": "Unité 7",
+  "title": "课外精听微听写 · 词干变音 / 副代词 en / tout 尾音与代动词配合",
+  "subtitle": "100% 课文外全新法语句 · 盲听抓关键词填空，打通耳脑拼写",
+  "description": "12 句完全脱离课本原句的全新法语音频（男女双声线交替），专练 préfèrent 词尾辅音、j'en lis 鼻化音、ne... plus 静音 [ply]、vivent 词末 [v]、代词 tous [tus] 清音 [s] vs toute [tut]、bruyante 阴性尾音 [t]、s'ennuie 变位、repose-toi 命令式、promenées 阴性复数听辨、août 特殊读音与 sportive 浊擦音 [v]。",
+  "lesson_ids": [
+    "L25",
+    "L26",
+    "L27",
+    "L28"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "listening_fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "课外精听 · préférer 第三人称复数开音 [ɛ] 辨听 (préfèrent)",
+      "tts_voice": "F",
+      "prompt": "Pour le dîner de samedi, mes collègues ___ aller dans un restaurant italien.",
+      "prompt_zh": "听录音，填入你听到的动词 préférer（更喜欢）配合复数主语的变位（注意两个重音符号）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q01.mp3"
+      },
+      "transcript": "Pour le dîner de samedi, mes collègues préfèrent aller dans un restaurant italien.",
+      "acceptable_answers": [
+        "préfèrent",
+        "Préfèrent"
+      ],
+      "answer": "préfèrent",
+      "explanation": "录音为 “Pour le dîner de samedi, mes collègues préfèrent aller dans un restaurant italien.”。听到第二个音节发开元音 [ɛ] 且收尾在 [ʁ] 的 [pʁefɛʁ]（区别于不定式 préférer [pʁefeʁe] 词尾的 [e]），结合复数主语 mes collègues，必须拼作 préfèrent（先 é 后 è，词尾加 -ent）。"
+    },
+    {
+      "id": "Q02",
+      "type": "listening_fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "课外精听 · 副代词 en 的鼻化元音 [ɑ̃] 辨听 (j'en lis)",
+      "tts_voice": "M",
+      "prompt": "Des magazines sur le cinéma ? Oui, j'___ lis beaucoup le week-end.",
+      "prompt_zh": "听录音，填入代替“des magazines sur le cinéma”的副代词（1 个词）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q02.mp3"
+      },
+      "transcript": "Des magazines sur le cinéma ? Oui, j'en lis beaucoup le week-end.",
+      "acceptable_answers": [
+        "en",
+        "En"
+      ],
+      "answer": "en",
+      "explanation": "录音为 “Des magazines sur le cinéma ? Oui, j'en lis beaucoup le week-end.”。听到 [ʒɑ̃ li boku] 中的鼻化元音 [ɑ̃]，正是替代“des magazines”并置于动词 lis 前面的副代词 en。"
+    },
+    {
+      "id": "Q03",
+      "type": "listening_fill",
+      "lesson_id": "L25",
+      "lesson_code": "Leçon 25",
+      "knowledge_point": "课外精听 · 否定结构 ne... plus 句末发音 [ply]（s 不发音）",
+      "tts_voice": "F",
+      "prompt": "J'ai fait beaucoup de tennis avant, mais aujourd'hui je n'en fais ___.",
+      "prompt_zh": "听录音，填入构成“不再……”的否定副词（注意句末字母 s 不发音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q03.mp3"
+      },
+      "transcript": "J'ai fait beaucoup de tennis avant, mais aujourd'hui je n'en fais plus.",
+      "acceptable_answers": [
+        "plus",
+        "Plus"
+      ],
+      "answer": "plus",
+      "explanation": "录音为 “J'ai fait beaucoup de tennis avant, mais aujourd'hui je n'en fais plus.”。在表示“不再……”的否定结构 ne... plus 处于句末时，plus 词末的 s 不发音，读作 [ply]（[ʒə nɑ̃ fɛ ply]）。"
+    },
+    {
+      "id": "Q04",
+      "type": "listening_fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "课外精听 · vivre 第三人称复数尾音 [v] 辨听 (vivent)",
+      "tts_voice": "M",
+      "prompt": "Depuis leur mariage, Claire et Julien ___ à la campagne près d'Albi.",
+      "prompt_zh": "听录音，填入动词 vivre（生活）的复数变位（注意听出词末的 [v] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q04.mp3"
+      },
+      "transcript": "Depuis leur mariage, Claire et Julien vivent à la campagne près d'Albi.",
+      "acceptable_answers": [
+        "vivent",
+        "Vivent"
+      ],
+      "answer": "vivent",
+      "explanation": "录音为 “Depuis leur mariage, Claire et Julien vivent à la campagne près d'Albi.”。单数 il vit 读 [vi]，而此处清晰听到词尾浊擦音 [v]（[viv]），结合复数主语 Claire et Julien，须拼作 vivent（两个 v）。"
+    },
+    {
+      "id": "Q05",
+      "type": "listening_fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "课外精听 · 泛指代词 tous 词尾清音 [s] 辨听 ([tus])",
+      "tts_voice": "F",
+      "prompt": "J'adore ces trois restaurants italiens : je les connais ___ !",
+      "prompt_zh": "听录音，填入句末听到的泛指代词（注意听出词尾的清音 [s]）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q05.mp3"
+      },
+      "transcript": "J'adore ces trois restaurants italiens : je les connais tous !",
+      "acceptable_answers": [
+        "tous",
+        "Tous"
+      ],
+      "answer": "tous",
+      "explanation": "录音为 “J'adore ces trois restaurants italiens : je les connais tous !”。听到清晰的 [tus]（带词末清擦音 [s]），正是用作泛指代词（指代阳性复数 restaurants）的 tous（区别于作形容词置于名词前时读作 [tu]）。"
+    },
+    {
+      "id": "Q06",
+      "type": "listening_fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "课外精听 · 泛指形容词 toute 阴性词尾 [t] 辨听",
+      "tts_voice": "M",
+      "prompt": "Il y a trop de bruit dans cette avenue ___ la journée.",
+      "prompt_zh": "听录音，填入修饰阴性名词 la journée 的泛指形容词（注意听出词尾的 [t] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q06.mp3"
+      },
+      "transcript": "Il y a trop de bruit dans cette avenue toute la journée.",
+      "acceptable_answers": [
+        "toute",
+        "Toute"
+      ],
+      "answer": "toute",
+      "explanation": "录音为 “Il y a trop de bruit dans cette avenue toute la journée.”。听到清晰的词尾清塞音 [t]（[tut]），结合阴性单数名词 la journée（一整天），须拼作 toute（切勿漏写词末 e 误作阳性 tout [tu]）。"
+    },
+    {
+      "id": "Q07",
+      "type": "listening_fill",
+      "lesson_id": "L26",
+      "lesson_code": "Leçon 26",
+      "knowledge_point": "课外精听 · bruyant vs bruyante 阴性词尾 [t] 辨听",
+      "tts_voice": "F",
+      "prompt": "Nous quittons cet appartement parce que la rue est vraiment trop ___.",
+      "prompt_zh": "听录音，填入形容词 bruyant（嘈杂的）的正确形式（注意听出词尾的 [t] 音）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q07.mp3"
+      },
+      "transcript": "Nous quittons cet appartement parce que la rue est vraiment trop bruyante.",
+      "acceptable_answers": [
+        "bruyante",
+        "Bruyante"
+      ],
+      "answer": "bruyante",
+      "explanation": "录音为 “Nous quittons cet appartement parce que la rue est vraiment trop bruyante.”。阳性 bruyant [bʁɥijɑ̃] 词末 t 不发音，而此处配合阴性主语 la rue 清晰读出词尾 [t]，写作 bruyante [bʁɥijɑ̃t]。"
+    },
+    {
+      "id": "Q08",
+      "type": "listening_fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "课外精听 · 代动词 s'ennuyer 变位听写 (il s'ennuie，y → i)",
+      "tts_voice": "M",
+      "prompt": "Sans ses amis et sans Internet, mon frère ___ beaucoup à la campagne.",
+      "prompt_zh": "听录音，填入第 27 课代动词 s'ennuyer 的完整变位形式（含自反代词 s'，注意字母 y 变为 i）",
+      "placeholder": "例如：s'...",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q08.mp3"
+      },
+      "transcript": "Sans ses amis et sans Internet, mon frère s'ennuie beaucoup à la campagne.",
+      "acceptable_answers": [
+        "s'ennuie",
+        "S'ennuie"
+      ],
+      "answer": "s'ennuie",
+      "explanation": "录音为 “Sans ses amis et sans Internet, mon frère s'ennuie beaucoup à la campagne.”。听到 [sɑ̃nɥi]（鼻化元音 [ɑ̃] 后接 [nɥi]），即 -uyer 动词 s'ennuyer 第三人称单数变位 s'ennuie（去掉 y 改作 i 加哑音 e）。另外注意 ses‿amis [sez‿ami] 必须联诵，而 et [e] 后不联诵。"
+    },
+    {
+      "id": "Q09",
+      "type": "listening_fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "课外精听 · 代词式动词肯定命令式 (repose-toi，去 -s)",
+      "tts_voice": "F",
+      "prompt": "Tu es très fatigué après ce long voyage : ___ bien !",
+      "prompt_zh": "听录音，填入代动词 se reposer 对 tu 的肯定命令式（含连字符与重读代词 toi，注意去掉 -s）",
+      "placeholder": "例如：repose-...",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q09.mp3"
+      },
+      "transcript": "Tu es très fatigué après ce long voyage : repose-toi bien !",
+      "acceptable_answers": [
+        "repose-toi",
+        "Repose-toi"
+      ],
+      "answer": "repose-toi",
+      "explanation": "录音为 “Tu es très fatigué après ce long voyage : repose-toi bien !”。听到 [ʁəpoz twa]，注意肯定命令式中 -er 动词配合 tu 必须去掉词尾 -s，并用连字符连接重读代词 toi，写作 repose-toi。"
+    },
+    {
+      "id": "Q10",
+      "type": "listening_fill",
+      "lesson_id": "L27",
+      "lesson_code": "Leçon 27",
+      "knowledge_point": "课外精听 · 代词式动词复合过去时与阴性复数配合 (promenées)",
+      "tts_voice": "M",
+      "prompt": "Hier après-midi, Sophie et Alice se sont ___ au bord de la mer.",
+      "prompt_zh": "听录音，填入代动词 se promener（散步）的过去分词（结合主语阴性复数判断词尾配合）",
+      "placeholder": "听录音后输入带配合的过去分词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q10.mp3"
+      },
+      "transcript": "Hier après-midi, Sophie et Alice se sont promenées au bord de la mer.",
+      "acceptable_answers": [
+        "promenées",
+        "Promenées"
+      ],
+      "answer": "promenées",
+      "explanation": "录音为 “Hier après-midi, Sophie et Alice se sont promenées au bord de la mer.”。虽然词尾 -ées 与 -é 同音，均读作 [pʁɔmne]，但结合听到的纯女性复数主语 Sophie et Alice 以及直接宾语性质的自反代词 se，必须拼写阴性复数配合词尾 -ées，写作 promenées。"
+    },
+    {
+      "id": "Q11",
+      "type": "listening_fill",
+      "lesson_id": "L28",
+      "lesson_code": "Leçon 28",
+      "knowledge_point": "课外精听 · 月份词 août 的特殊拼读辨听 ([u(t)])",
+      "tts_voice": "F",
+      "prompt": "Cette année, mes parents partent deux semaines en Sicile en ___.",
+      "prompt_zh": "听录音，填入你听到的表示月份的法语名词（注意拼写与字母 û 上的长音符）",
+      "placeholder": "听录音后输入法语月份单词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q11.mp3"
+      },
+      "transcript": "Cette année, mes parents partent deux semaines en Sicile en août.",
+      "acceptable_answers": [
+        "août",
+        "Août"
+      ],
+      "answer": "août",
+      "explanation": "录音为 “Cette année, mes parents partent deux semaines en Sicile en août.”。Leçon 28 词汇表重点标音词 août 读作 [u]（部分口音也读出词尾 t 作 [ut]），其中的字母 a 完全不发音，且字母 u 上方必须带长音符 ^（en août 读作 [ɑ̃n‿u(t)]）。"
+    },
+    {
+      "id": "Q12",
+      "type": "listening_fill",
+      "lesson_id": "L28",
+      "lesson_code": "Leçon 28",
+      "knowledge_point": "课外精听 · sportif vs sportive 阴性浊音 [v] 辨听",
+      "tts_voice": "M",
+      "prompt": "Ma voisine fait de la natation tous les jours : elle est très ___ !",
+      "prompt_zh": "听录音，填入形容词 sportif（爱运动的）的正确阴性形式（注意听出词尾浊音 [v]）",
+      "placeholder": "听录音后输入法语单词",
+      "audio": {
+        "source": "drill",
+        "file": "D27_Q12.mp3"
+      },
+      "transcript": "Ma voisine fait de la natation tous les jours : elle est très sportive !",
+      "acceptable_answers": [
+        "sportive",
+        "Sportive"
+      ],
+      "answer": "sportive",
+      "explanation": "录音为 “Ma voisine fait de la natation tous les jours : elle est très sportive !”。阳性 sportif [spɔʁtif] 结尾为清擦音 [f]；配合阴性主语 ma voisine / elle 时，词尾 -f 变为 -ve，发音随之浊化为 [v]，读作 sportive [spɔʁtiv]。"
+    }
+  ]
+}

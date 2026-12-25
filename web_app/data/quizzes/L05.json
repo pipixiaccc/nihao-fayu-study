@@ -1,0 +1,244 @@
+{
+  "lesson_id": "L05",
+  "lesson_code": "Leçon 5",
+  "title_fr": "Trouvez l'objet",
+  "title_zh": "找出物品",
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "choice",
+      "knowledge_point": "对话与注释 · 口语指代词 ça 与感叹语 Oh ! là, là !",
+      "prompt": "Dans le dialogue : « – Son chapeau et son blouson, c'est ça ? » et « – Non ! L'étagère contre le mur, à droite de la fenêtre... sous les affiches ! Oh ! là, là ! », que signifient « ça » et « Oh ! là, là ! » ?",
+      "prompt_zh": "",
+      "options": [
+        "« ça » reprend l'idée de chercher le chapeau et le blouson ; « Oh ! là, là ! » exprime l'impatience de la femme.",
+        "« ça » désigne uniquement la chambre de Mélanie ; « Oh ! là, là ! » exprime l'admiration devant une chambre bien rangée.",
+        "« ça » est un mot interrogatif signifiant « où » ; « Oh ! là, là ! » sert à dire au revoir au téléphone.",
+        "« ça » désigne le mur et la fenêtre ; « Oh ! là, là ! » exprime la joie d'avoir trouvé les objets."
+      ],
+      "answer": 0,
+      "explanation": "1）根据 Note 1：ça [sa] 在口语中很常用，可指代一物、一事或一种状态；在“Son chapeau et son blouson, c'est ça ?”中，ça 指代前文“要找她的帽子和夹克衫”这件事（相当于“是这样吧？”）。2）根据 Note 3：Oh ! là, là ! [o la la] 在此表达不耐烦的语气，暗含“怎么这么笨，找这点儿东西都这么费劲”；而找对时女方回应的是 Voilà ! C'est ça ! [vwala sɛ sa]（对了！就是这些！）。"
+    },
+    {
+      "id": "Q02",
+      "type": "choice",
+      "knowledge_point": "注释 · 方位短语 à côté (de) / à gauche (de) / à droite (de) 的介词搭配",
+      "prompt": "Quelle paire de phrases emploie correctement « à côté » et « à côté de » ?",
+      "prompt_zh": "",
+      "options": [
+        "Il habite à côté de. / À côté la table, il y a une chaise.",
+        "Il habite à côté. / À côté de la table, il y a une chaise.",
+        "Il habite à côté de. / À côté de la table, il y a une chaise.",
+        "Il habite à côté. / À côté la table, il y a une chaise."
+      ],
+      "answer": 1,
+      "explanation": "根据 Note 2 规则：1）单独表示“在旁边 / 在左边 / 在右边”且后面不接参照对象时，不加 de（如 Il habite à côté. [il abit a kote]、tourner à droite [a dʁwat]、rouler à gauche [a ɡoʃ]）；2）后面需要接具体参照物表示“在……的旁边 / 左边 / 右边”时，必须带上介词 de（如 À côté de la table, il y a une chaise. [a kote də la tabl]、à gauche de la fenêtre [a ɡoʃ də la fənɛtʁ]；若后面是阳性单数定冠词 le，则 de + le 缩合为 du，如 à droite du cinéma [a dʁwat dy sinema]）。"
+    },
+    {
+      "id": "Q03",
+      "type": "choice",
+      "knowledge_point": "词汇与图示 · 方位介词与立体方位词辨析（含 au-dessus 与 au-dessous）",
+      "prompt": "Quelle série décrit correctement le sens de ces expressions de lieu ?",
+      "prompt_zh": "",
+      "options": [
+        "contre le mur (appuyé sur le mur) / entre le fauteuil et la table (au milieu des deux) / au-dessus (en bas) / au-dessous (en haut)",
+        "contre le mur (appuyé sur le mur) / entre le fauteuil et la table (au milieu des deux) / au-dessus (en haut) / au-dessous (en bas)",
+        "contre le mur (à l'intérieur du mur) / devant la table (en arrière de la table) / au-dessus (en haut) / au-dessous (en bas)",
+        "sous l'étagère (sur l'étagère) / derrière la chaise (en face de la chaise) / au-dessus (en bas) / au-dessous (en haut)"
+      ],
+      "answer": 1,
+      "explanation": "本课核心方位词须精准区分拼写与读音：1）au-dessus [odsy]（含字母 u，表“在上面/上方”）与 au-dessous [odsu]（含字母组合 ou，表“在下面/下方”）切勿混淆；2）contre [kɔ̃tʁ] 表“靠，挨”（contre le mur 靠墙）；3）entre [ɑ̃tʁ] 表“在……之间”；4）devant [dəvɑ̃]（在前面）与 derrière [dɛʁjɛʁ]（在后面）相对；5）sur [syʁ]（在表面上，接触）与 sous [su]（在……下面）相对；dans [dɑ̃] 表“在……里面”。"
+    },
+    {
+      "id": "Q04",
+      "type": "choice",
+      "knowledge_point": "词汇 · 房间物品名词阴阳性搭配（un / une）与发音",
+      "prompt": "Choisissez la série où tous les articles indéfinis (un / une) correspondent au bon genre grammatical.",
+      "prompt_zh": "",
+      "options": [
+        "un fauteuil / un ordinateur / un étagère / une assiette",
+        "un fauteuil / un ordinateur / une étagère / une assiette",
+        "une fauteuil / un ordinateur / une étagère / un assiette",
+        "un lit / une chaise / une blouson / un fenêtre"
+      ],
+      "answer": 1,
+      "explanation": "本课高频物品词阴阳性核对：1）阳性名词（n.m.）搭配 un：un fauteuil [œ̃ fotœj]（扶手椅）、un ordinateur [œ̃nɔʁdinatœʁ]（电脑，联诵读出 [n]）、un lit [œ̃ li]（床，词末 t 不发音）、un blouson [œ̃ bluzɔ̃]（夹克衫）、un livre [œ̃ livʁ]（书）、un sac [œ̃ sak]（包，词末 c 发 [k]）；2）阴性名词（n.f.）搭配 une：une étagère [ynetaʒɛʁ]（架子，une 词尾 [n] 与元音 é 连音，不可用阳性冠词 un）、une assiette [ynasjɛt]（盘子）、une chaise [yn ʃɛz]（椅子）、une fenêtre [yn fənɛtʁ]（窗户）。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "knowledge_point": "语法与学会说 · 复数不定冠词 des（Nommer des objets）",
+      "prompt": "Complétez avec l'article indéfini pluriel : – Qu'est-ce que c'est ? – Ce sont ___ photos.",
+      "prompt_zh": "",
+      "placeholder": "例如：un",
+      "acceptable_answers": [
+        "des"
+      ],
+      "answer": "des",
+      "explanation": "根据本课 Grammaire 2 与 P.40《Savoir dire》：不定冠词单数 un（阳性）与 une（阴性）变为复数时一律写作 des [de]（不分阴阳性），且指示句须由 C'est un(e) ... 变为 Ce sont des ...（Ce sont des photos. [sə sɔ̃ de foto] 这些是一些照片）。"
+    },
+    {
+      "id": "Q06",
+      "type": "choice",
+      "knowledge_point": "语法 · 单复数定冠词与不定冠词的用法、省音及所属关系 de",
+      "prompt": "Quel dialogue utilise correctement les articles définis, indéfinis, l'élision et l'accord du pluriel ?",
+      "prompt_zh": "",
+      "options": [
+        "– Qu'est-ce qu'il y a sur la étagère ? – Ce sont des livres. Ce sont les livres de Pierre.",
+        "– Qu'est-ce qu'il y a sur l'étagère ? – Ce sont des livres. Ce sont les livres de Pierre.",
+        "– Qu'est-ce qu'il y a sur l'étagère ? – Ce sont des livre. Ce sont les livre de Pierre.",
+        "– Qu'est-ce qu'il y a sur l'étagère ? – Ce sont d'affiches. Ce sont l'affiches de Pierre."
+      ],
+      "answer": 1,
+      "explanation": "1）单数定冠词 le / la 遇到元音或哑音 h 开头的名词必须省音为 l'，故“在架子上”写作 sur l'étagère [syʁ letaʒɛʁ]；2）但复数定冠词 les 与复数不定冠词 des 在元音开头名词前绝不省音，而是直接联诵读出 [z] 音（如 des affiches [dezafiʃ]、les affiches [lezafiʃ]、les étudiants [lezetydjɑ̃]）；3）功能对比：泛指或初次提及某些物品用不定冠词（Ce sont des livres.），随后用介词 de（表示所属、所有）限定属于某人时改用特指的定冠词（Ce sont les livres de Pierre.）。"
+    },
+    {
+      "id": "Q07",
+      "type": "choice",
+      "knowledge_point": "语法 · 名词的复数变化规则（Le pluriel des noms）",
+      "prompt": "Choisissez la série où tous les noms sont correctement mis au pluriel.",
+      "prompt_zh": "",
+      "options": [
+        "un livre → des livres / un fils → des filss / un chapeau → des chapeaux / un cheval → des chevaux",
+        "un livre → des livres / un fils → des fils / un chapeau → des chapeaus / un cheval → des chevals",
+        "un livre → des livres / un fils → des fils / un chapeau → des chapeaux / un cheval → des chevaux",
+        "un noyau → des noyaus / un nez → des nezs / un feu → des feux / un cheval → des chevaux"
+      ],
+      "answer": 2,
+      "explanation": "本课名词变复数四条核心规则：1）一般规则在词尾加 -s（livre → livres、homme → hommes）；2）以 -s、-x、-z 结尾的名词单复数同形（fils → fils [fis]、Chinois → Chinois、nez → nez [ne]）；3）以 -au、-eau、-eu 结尾的名词在词尾加 -x（noyau → noyaux [nwajo]、chapeau → chapeaux [ʃapo]、feu → feux [fø]）；4）以 -al 结尾的名词改 -al 为 -aux（cheval [ʃəval] → chevaux [ʃəvo]）。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "knowledge_point": "语法 · 名词复数特殊拼写（-eau → -eaux）",
+      "prompt": "Complétez avec le pluriel de « chapeau » : Sur la chaise, il y a deux ___.",
+      "prompt_zh": "",
+      "placeholder": "例如：livres",
+      "acceptable_answers": [
+        "chapeaux"
+      ],
+      "answer": "chapeaux",
+      "explanation": "以 -au、-eau、-eu 结尾的名词变复数时词尾加 -x，因此 chapeau 的复数写作 chapeaux。根据 P.39 TIPS，词末的 -x 不发音，所以 chapeau 与 chapeaux 均读作 [ʃapo]，听觉上靠前面的冠词或数词（如 un chapeau [œ̃ ʃapo] 与 deux chapeaux [dø ʃapo]）来区分单复数。"
+    },
+    {
+      "id": "Q09",
+      "type": "choice",
+      "knowledge_point": "语法 · 无人称结构 Il y a 的不变性",
+      "prompt": "Quelle phrase utilise correctement la tournure impersonnelle « il y a » au pluriel ?",
+      "prompt_zh": "",
+      "options": [
+        "Il y ont des livres et deux chaises dans la chambre.",
+        "Ils y a des livres et deux chaises dans la chambre.",
+        "Il y a des livres et deux chaises dans la chambre.",
+        "Ils y ont des livres et deux chaises dans la chambre."
+      ],
+      "answer": 2,
+      "explanation": "il y a [il j a]（口语常略连作 [ija]）是法语无人称固定结构，与英语的 there is / there are 不同，无论后面存在物是单数还是复数，主语 il 与动词 a 永远保持单数第三人称形式 il y a 不变（如 Il y a un livre sur la chaise. / Il y a des livres sur la chaise. / Il y a un lit, une table et deux chaises.），绝不能变为 *ils y a 或 *il y ont。"
+    },
+    {
+      "id": "Q10",
+      "type": "choice",
+      "knowledge_point": "语法与 TIPS · 疑问词 que、qu'est-ce que 与重读形式 quoi 的语序",
+      "prompt": "Parmi ces questions avec « que », « qu'est-ce que » ou « quoi », laquelle est grammaticalement incorrecte ?",
+      "prompt_zh": "",
+      "options": [
+        "Qu'est-ce que vous faites dans la vie ?",
+        "Que faites-vous dans la vie ?",
+        "Qu'est-ce qu'y a-t-il dans la chambre ?",
+        "Il y a quoi dans la chambre ?"
+      ],
+      "answer": 2,
+      "explanation": "1）qu'est-ce que 后面必须接“主语 + 谓语”的陈述句语序（如 Qu'est-ce que c'est ? [kɛs kə sɛ]、Qu'est-ce que vous faites dans la vie ?、Qu'est-ce qu'il y a dans la chambre ?），不能再进行主谓倒装，故 *Qu'est-ce qu'y a-t-il... 语序叠加错误；2）疑问词 que 置于句首时后面多需主谓倒装（如 Que faites-vous dans la vie ? [kə fɛt vu dɑ̃ la vi]、Qu'y a-t-il dans la chambre ?）；3）quoi [kwa] 是 que 的重读形式，在口语中多置于谓语之后（如 C'est quoi ?、Vous faites quoi dans la vie ?、Il y a quoi dans la chambre ?）。"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "knowledge_point": "语法与 TIPS · 疑问句主谓倒装的增音字母 -t-",
+      "prompt": "Complétez avec la lettre euphonique nécessaire dans cette question inversée : Qu'y a-___-il dans la chambre ?",
+      "prompt_zh": "",
+      "placeholder": "例如：s",
+      "acceptable_answers": [
+        "t"
+      ],
+      "answer": "t",
+      "explanation": "根据 P.40 TIPS：在疑问句的主谓倒装结构中，如果动词以元音字母结尾，而后面的主语人称代词为 il 或 elle，出于发音考虑须在动词和代词之间用连字符添加不具任何意义的字母 t，写作 Qu'y a-t-il dans la chambre ? [kjatil dɑ̃ la ʃɑ̃bʁ]。同课补充例句：Comment s'appelle-t-il ? [kɔmɑ̃ sapɛltil]（他叫什么名字？）、Aime-t-elle cette robe ? [ɛmtɛl sɛt ʁɔb]（她喜欢这条连衣裙吗？）。"
+    },
+    {
+      "id": "Q12",
+      "type": "choice",
+      "knowledge_point": "语音与 TIPS · 名词单复数的听觉辨别依据（Singulier ou pluriel ?）",
+      "prompt": "À l'oral, lorsqu'on passe de « Le livre est sur la table. » à « Les livres sont sur les tables. », qu'est-ce qui permet surtout d'entendre le pluriel ?",
+      "prompt_zh": "",
+      "options": [
+        "Le « s » final de « livres » et de « tables » se prononce [s].",
+        "Le « s » final des noms est muet ; on entend surtout le changement d'article (les [le] au lieu de le [lə] / la [la]) et de verbe (sont [sɔ̃] au lieu de est [ɛ]).",
+        "Le « e » final des noms au pluriel est accentué, tandis que « les » et « le » se prononcent pareil.",
+        "L'article « les » s'élide devant les noms qui commencent par une consonne."
+      ],
+      "answer": 1,
+      "explanation": "根据 P.39 TIPS 与 P.41 语音板块：法语名词词末用于标记复数的字母 s 和 x 一般不发音（如 livre / livres 均读 [livʁ]，chapeau / chapeaux 均读 [ʃapo]），因此听觉上无法从名词本身分辨单复数，而必须依靠名词前面的冠词读音（le [lə] / la [la] → les [le]；un [œ̃] / une [yn] → des [de]）以及相应的动词变位（est [ɛ] → sont [sɔ̃]）来识别。若名词以元音或哑音 h 开头，复数冠词 les / des 还会与名词产生明显的 [z] 音联诵（如 une affiche [ynafiʃ] → des affiches [dezafiʃ]）。"
+    },
+    {
+      "id": "Q13",
+      "type": "listening",
+      "knowledge_point": "听力辨音 · 名词与冠词的单复数听辨（031.mp3）",
+      "prompt": "Écoutez l'audio. Les objets mentionnés (chaise et mur) sont-ils au singulier ou au pluriel ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "031.mp3",
+        "start": 35.0,
+        "end": 37.55
+      },
+      "transcript": "Il y a des chaises contre les murs.",
+      "options": [
+        "Au singulier (une chaise / le mur)",
+        "Au pluriel (des chaises / les murs)"
+      ],
+      "answer": 1,
+      "explanation": "录音原文为 “Il y a des chaises contre les murs.”（靠墙有一些椅子）。由于名词词末的 s 不发音，chaises [ʃɛz] 与 murs [myʁ] 本身和单数读音完全相同，且无人称结构 il y a [il j a] 单复数形式不变；听辨的关键在于两个清晰的复数冠词读音：des [de]（而非单数 une [yn]）和 les [le]（而非单数 le [lə]）。"
+    },
+    {
+      "id": "Q14",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 课文对话物体位置排查与纠正（027.mp3）",
+      "prompt": "Écoutez le dialogue. Où se trouve l'étagère dont parle la femme ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "027.mp3",
+        "start": 46.95,
+        "end": 66.55
+      },
+      "transcript": "– Ils sont dans la chambre de Mélanie, sous l'étagère à côté de la fenêtre. – L'étagère avec des livres ? À gauche de la fenêtre ? – Non ! L'étagère contre le mur, à droite de la fenêtre. Sous les affiches, oh là là !",
+      "options": [
+        "À gauche de la fenêtre, avec des livres.",
+        "À droite de la fenêtre, contre le mur, sous les affiches.",
+        "À droite de la fenêtre, au-dessus des affiches.",
+        "À gauche de la fenêtre, contre le mur, sous les affiches."
+      ],
+      "answer": 1,
+      "explanation": "录音中女士先指出帽子和夹克衫（ils）在“梅拉妮房间里、窗户旁边的架子底下”（sous l'étagère à côté de la fenêtre）；男士误以为是“窗户左边放着书的架子”（L'étagère avec des livres ? À gauche de la fenêtre ?，注意介词 avec [avɛk] 在此意为“带有”），女士立刻用 Non ! 纠正为“在窗户右边、靠着墙、海报下面”（L'étagère contre le mur, à droite de la fenêtre. Sous les affiches, oh là là !）。重点读音：étagère [etaʒɛʁ]、fenêtre [fənɛtʁ]、affiches [afiʃ]（les affiches 联诵作 [lezafiʃ]）。"
+    },
+    {
+      "id": "Q15",
+      "type": "listening",
+      "knowledge_point": "听力理解 · 餐馆订座人数与餐桌方位（028.mp3）",
+      "prompt": "Écoutez le dialogue au restaurant. Combien y a-t-il de clients et où se trouve leur table ?",
+      "prompt_zh": "",
+      "audio": {
+        "file": "028.mp3",
+        "start": 10.35,
+        "end": 22.45
+      },
+      "transcript": "– Bonjour, vous êtes deux personnes ? – Non, nous sommes trois. – Trois personnes ? Trois personnes. La table à gauche, à côté du fauteuil ? – Ah, très bien, merci.",
+      "options": [
+        "Il y a 2 clients et la table est à droite, à côté du fauteuil.",
+        "Il y a 3 clients et la table est à gauche, à côté du fauteuil.",
+        "Il y a 3 clients et la table est à droite, à côté de la fenêtre.",
+        "Il y a 2 clients et la table est à gauche, à côté du fauteuil."
+      ],
+      "answer": 1,
+      "explanation": "服务员先询问“两位吗？”（Vous êtes deux personnes ?），客人纠正回答“不，我们是三位”（Non, nous sommes trois. [nu sɔm tʁwa]）。随后服务员指明餐桌位置：“左边、扶手椅旁边的那张桌子”（La table à gauche, à côté du fauteuil ? [la tabl a ɡoʃ, a kote dy fotœj]），客人表示满意并致谢。听力切勿被服务员开头的试探提问 deux personnes 误导。"
+    }
+  ]
+}

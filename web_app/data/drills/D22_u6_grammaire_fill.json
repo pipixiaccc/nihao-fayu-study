@@ -1,0 +1,312 @@
+{
+  "id": "D22_u6_grammaire_fill",
+  "order": 22,
+  "category": "grammar",
+  "unit": "Unité 6",
+  "title": "易混语法纯填空营 · COI / COD / 命令式代词 / 无人称与方式状语",
+  "subtitle": "直击 Unité 6 高频失分点 · 告别 lui/leur/le/la 混用、命令式位置错乱与冠词错漏",
+  "description": "专攻 Unité 6 核心难点：il est interdit de、否定命令式零数量 de、间接宾语代词（COI：lui/leur/moi/me）、直接宾语代词（COD：le/la/l'/les）及在最近将来时中的定位、chez + 职业人物、ne pas savoir quoi + 不定式、sur（关于）、œil → yeux 不规则复数、avec 方式状语及 faire attention à ne pas。",
+  "lesson_ids": [
+    "L21",
+    "L22",
+    "L23",
+    "L24"
+  ],
+  "pass_score": 80,
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "注释 3 · 无人称禁令句型 il est interdit de + 动词不定式",
+      "prompt": "Dans ce restaurant, il est interdit ___ fumer.",
+      "prompt_zh": "请填入无人称禁止句型“il est interdit ... + 动词不定式”所需的介词（1 个词）",
+      "placeholder": "de / à / pour",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Dans ce restaurant, il est interdit de fumer.",
+      "explanation": "根据 Leçon 21 注释 3，无人称句型“il est interdit de + 动词不定式”表示“禁止做某事”（il 为不代表任何人的形式主语），介词固定用 de（遇元音或哑音 h 开头的动词时须省音为 d'，如 Il est interdit d'entrer.），绝不可用 *à 或省略介词。"
+    },
+    {
+      "id": "Q02",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "语法 2 · 否定命令式与不可数名词零数量替代规则 (ne ... pas de)",
+      "prompt": "Ne fais pas ___ bruit, le bébé dort dans sa chambre !",
+      "prompt_zh": "请填入否定命令式中替代部分冠词 du 的介词（表零数量，1 个词）",
+      "placeholder": "du / de / le",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Ne fais pas de bruit, le bébé dort dans sa chambre !",
+      "explanation": "根据 Leçon 21 语法 2，命令式的否定形式用 ne ... pas 夹住变位动词；当后面直接宾语在肯定句中带有部分冠词 du bruit（出声/制造噪音）时，否定句表示零数量必须改为介词 de，即 Ne fais pas de bruit [nə fɛ pa də bʁɥi]（切忌误用 *du bruit）。"
+    },
+    {
+      "id": "Q03",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "语法 3 · 复合过去时中的单数 COI 代词 (lui)",
+      "prompt": "Ma sœur habite à Nice ; je ___ ai téléphoné hier matin.",
+      "prompt_zh": "请填入代替“à ma sœur（给她）”的间接宾语人称代词 COI（1 个词）",
+      "placeholder": "lui / la / l'",
+      "acceptable_answers": [
+        "lui"
+      ],
+      "answer": "lui",
+      "speak_text": "Ma sœur habite à Nice ; je lui ai téléphoné hier matin.",
+      "explanation": "téléphoner à quelqu'un 需用间接宾语人称代词（COI），指代阴性或阳性单数第三人称均用 lui [lɥi]。三大铁律：① 复合过去时中 COI 置于助动词（ai）之前；② lui 永不省音（绝不可写作 *l'ai téléphoné）；③ COI 绝不引起过去分词性数配合，故仍写作 téléphoné（不加 -e）。另外注意 lui 与 ai 之间不发生联诵，读作 [ʒə lɥi e telefɔne]。"
+    },
+    {
+      "id": "Q04",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "语法 3 · 复数间接宾语人称代词 COI (leur，永不加 -s)",
+      "prompt": "Mes deux collègues cherchent un hôtel ; je ___ donne cette adresse.",
+      "prompt_zh": "请填入代替“à mes deux collègues（给他们）”的间接宾语人称代词 COI（注意是否加 -s，1 个词）",
+      "placeholder": "leur / leurs / les",
+      "acceptable_answers": [
+        "leur"
+      ],
+      "answer": "leur",
+      "speak_text": "Mes deux collègues cherchent un hôtel ; je leur donne cette adresse.",
+      "explanation": "donner quelque chose à quelqu'un（给某人某物）中的“à + 复数人称对象（à mes deux collègues）”必须由间接宾语人称代词（COI）leur [lœʁ] 代替，置于动词 donne 之前。牢记：作人称代词的 leur 永远不变、绝不加 -s（切勿与后面修饰复数名词的主有形容词 leurs 混淆，也不可误用 COD 代词 les）。"
+    },
+    {
+      "id": "Q05",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "语法 3 · 肯定命令式中的第一人称 COI 词形变化 (-moi)",
+      "prompt": "Tu as une bonne idée de cadeau ? Raconte-___ tout ça !",
+      "prompt_zh": "请用指代“我”的间接宾语人称代词填空，构成肯定命令式“给我讲讲”（注意连字符后的词形，1 个词）",
+      "placeholder": "me / moi",
+      "acceptable_answers": [
+        "moi"
+      ],
+      "answer": "moi",
+      "speak_text": "Tu as une bonne idée de cadeau ? Raconte-moi tout ça !",
+      "explanation": "根据 Leçon 21 语法《命令式中的间接宾语人称代词》：在肯定形式的命令式中，COI 位于动词之后并用连字符连接，此时第一人称 me 必须改为重读词形 moi（第二人称 te 改为 toi），即 Raconte-moi [ʁakɔ̃t mwa]（切忌误写为 *Raconte-me）。"
+    },
+    {
+      "id": "Q06",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "语法 3 · 否定命令式中的第一人称 COI 词形与位置 (ne me ... pas)",
+      "prompt": "Je suis au travail, ne ___ téléphone pas maintenant !",
+      "prompt_zh": "请用指代“我”的间接宾语人称代词填空，构成否定命令式“别给我打电话”（注意否定句中的词形，1 个词）",
+      "placeholder": "me / moi",
+      "acceptable_answers": [
+        "me"
+      ],
+      "answer": "me",
+      "speak_text": "Je suis au travail, ne me téléphone pas maintenant !",
+      "explanation": "在否定命令式中，COI 放回变位动词之前、否定词 ne 之后（不加连字符），且第一、二人称代词保持基本词形 me / te，绝不变为 moi / toi。因此“别给我打电话”写作 ne me téléphone pas [nə mə telefɔn pa]（切忌误作 *ne moi téléphone pas）。"
+    },
+    {
+      "id": "Q07",
+      "type": "fill",
+      "lesson_id": "L21",
+      "lesson_code": "Leçon 21",
+      "knowledge_point": "交际 6 · 看医生等职业人物前的地点介词 (chez)",
+      "prompt": "Paul a un problème avec son cholestérol : il va ___ son médecin.",
+      "prompt_zh": "请填入“去看医生（指人/职业）”前必须使用的法语介词（1 个词）",
+      "placeholder": "à / au / chez",
+      "acceptable_answers": [
+        "chez"
+      ],
+      "answer": "chez",
+      "speak_text": "Paul a un problème avec son cholestérol : il va chez son médecin.",
+      "explanation": "根据 Leçon 21 交际 6《Au régime》，表示前往某人处（包括医生 médecin、老师、朋友等指人职业/称谓）必须使用介词 chez [ʃe]（aller chez son médecin / chez le médecin），绝不能照搬地点名词说 *aller à son médecin 或 *aller au médecin。语音提醒：cholestérol 中的 ch 发清塞音 [k]，读作 [kɔlɛsteʁɔl]。"
+    },
+    {
+      "id": "Q08",
+      "type": "fill",
+      "lesson_id": "L22",
+      "lesson_code": "Leçon 22",
+      "knowledge_point": "语法 3 Tip · 最近将来时中副代词 y 的定位（位于不定式前）",
+      "prompt": "– Vous allez souvent à Nice ? – Non, mais nous allons ___ aller l'année prochaine.",
+      "prompt_zh": "请填入代替上文地点“à Nice（去尼斯）”的副代词，置于最近将来时的不定式前（1 个词）",
+      "placeholder": "y / lui / le",
+      "acceptable_answers": [
+        "y"
+      ],
+      "answer": "y",
+      "speak_text": "– Vous allez souvent à Nice ? – Non, mais nous allons y aller l'année prochaine.",
+      "explanation": "根据 Leçon 22 语法 3《请注意》：副代词 y [i] 用于代替前文已提过的地点状语（à Nice）。在最近将来时（aller 现在时 + 动词不定式）中，与不定式 aller 逻辑直接相关的 y 必须放在不定式 aller 的前面，写作 nous allons y aller [nuz‿alɔ̃ i ale]（切勿放到 allons 前面）。"
+    },
+    {
+      "id": "Q09",
+      "type": "fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "语法 2 · 直接宾语人称代词 COD 的省音规则 (le 不省音于辅音开头动词前)",
+      "prompt": "– Tu prends ton agenda avec toi ? – Non, je ne ___ prends pas aujourd'hui.",
+      "prompt_zh": "请填入代替阳性单数名词“ton agenda”的直接宾语人称代词 COD（注意后接辅音开头动词时是否省音，1 个词）",
+      "placeholder": "le / l' / lui",
+      "acceptable_answers": [
+        "le"
+      ],
+      "answer": "le",
+      "speak_text": "– Tu prends ton agenda avec toi ? – Non, je ne le prends pas aujourd'hui.",
+      "explanation": "高频省音陷阱！代词 le / la 是否省音为 l'，只看紧跟其后的动词词首音素，与原名词 agenda 是否以元音开头毫无关系！因为后面的动词 prends 以辅音 p 开头，且否定词 ne 须置于 COD 前面，故必须完整写作 je ne le prends pas [ʒə nə lə pʁɑ̃ pa]（绝不可写成 *je ne l'prends pas）。"
+    },
+    {
+      "id": "Q10",
+      "type": "fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "语法 2 · 复数 COD 代词 les（永不省音且必联诵 [z]）",
+      "prompt": "– Tu achètes ces jolies fleurs pour Colette ? – Oui, je ___ achète maintenant.",
+      "prompt_zh": "请填入代替复数名词“ces jolies fleurs”的直接宾语人称代词 COD（1 个词）",
+      "placeholder": "les / leur / l'",
+      "acceptable_answers": [
+        "les"
+      ],
+      "answer": "les",
+      "speak_text": "– Tu achètes ces jolies fleurs pour Colette ? – Oui, je les achète maintenant.",
+      "explanation": "fleurs 是直接及物动词 acheter 的复数直接宾语，需用复数 COD 代词 les（既可指人也可指物，绝不用指人的 COI 代词 leur）。牢记：复数 les 遇到元音开头的 achète 时**永不省音**（不可写 *l'achète），并且 les 与 achète 之间必须强制联诵读出 [z]，即 je les‿achète [ʒə lez‿aʃɛt]！"
+    },
+    {
+      "id": "Q11",
+      "type": "fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "语法 2 推理 · COD 在最近将来时中的位置（结合第 22 课规则）",
+      "prompt": "– Tu prépares la salade maintenant ? – Non, je vais ___ préparer ce soir.",
+      "prompt_zh": "请填入代替阴性单数名词“la salade”的直接宾语人称代词 COD，放在最近将来时的不定式前（1 个词）",
+      "placeholder": "la / le / lui",
+      "acceptable_answers": [
+        "la"
+      ],
+      "answer": "la",
+      "speak_text": "– Tu prépares la salade maintenant ? – Non, je vais la préparer ce soir.",
+      "explanation": "本题直接落实 Leçon 23 语法 2 的推理题：la salade（阴性单数）为动词 préparer 的直接宾语，对应 COD 代词 la；在最近将来时（vais + préparer）结构中，代词必须置于相关不定式 préparer 的前面，写作 je vais la préparer [ʒə vɛ la pʁepaʁe]（绝不能放到 vais 前面作 *je la vais préparer）。"
+    },
+    {
+      "id": "Q12",
+      "type": "fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "注释 4 · 疑问代词 quoi 置于不定式前 (ne pas savoir quoi + 不定式)",
+      "prompt": "C'est le départ de notre collègue, mais nous ne savons pas ___ lui offrir.",
+      "prompt_zh": "请填入表示“不知道送她什么好”所需的疑问代词（用于不定式前指物，1 个词）",
+      "placeholder": "que / quoi / qui",
+      "acceptable_answers": [
+        "quoi"
+      ],
+      "answer": "quoi",
+      "speak_text": "C'est le départ de notre collègue, mais nous ne savons pas quoi lui offrir.",
+      "explanation": "根据 Leçon 23 注释 4，在“ne pas savoir + 动词不定式”结构中，充当不定式直接宾语、表示“什么（指物）”的疑问代词必须用 quoi [kwa]，且位于不定式之前（如 On ne sait pas quoi acheter. / Je ne sais plus quoi dire.）。注意此结构中绝不能用 que 或把 quoi 放到不定式后面。"
+    },
+    {
+      "id": "Q13",
+      "type": "fill",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "注释 6 · 介词 sur 表示内容主题“关于，对于”",
+      "prompt": "Je lui offre un beau livre d'art ___ la peinture française.",
+      "prompt_zh": "请填入表示“关于（某一主题/内容）”的介词，表达“一本关于法国绘画的艺术书”（1 个词）",
+      "placeholder": "de / sur / pour",
+      "acceptable_answers": [
+        "sur"
+      ],
+      "answer": "sur",
+      "speak_text": "Je lui offre un beau livre d'art sur la peinture française.",
+      "explanation": "根据 Leçon 23 注释 6，介词 sur [syʁ] 除了表示空间方位“在……上面”，在书刊、电影、讨论等语境中常用于引出主题内容，意为“关于，对于”（如 un livre d'art sur la photo ou sur la peinture、un film sur la vie de Pavarotti）。"
+    },
+    {
+      "id": "Q14",
+      "type": "fill",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "词汇词法 · 名词 œil 的不规则复数 (yeux) 与强制联诵",
+      "prompt": "Pendant un entretien, regardez dans les ___ la personne en face de vous.",
+      "prompt_zh": "请填入名词 œil（眼睛）的不规则复数形式（1 个词）",
+      "placeholder": "输入 œil 的复数形式",
+      "acceptable_answers": [
+        "yeux"
+      ],
+      "answer": "yeux",
+      "speak_text": "Pendant un entretien, regardez dans les yeux la personne en face de vous.",
+      "explanation": "Leçon 24 词汇表重点不规则复数：单数 un œil [œj]（眼睛，阳性），常规复数必须改拼为 yeux [jø]（绝不能写作 *œils）。必考联诵：尽管 yeux 以半元音 [j] 开头，在 les / des 等复数限定词后仍必须强制联诵 [z]，即 les‿yeux [lez‿jø]。"
+    },
+    {
+      "id": "Q15",
+      "type": "fill",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "课文语法 · 否定命令式中的复数不定冠词降格 (des → de)",
+      "prompt": "Parlez correctement pendant l'entretien : n'utilisez pas ___ mots familiers !",
+      "prompt_zh": "请填入否定命令式中替代复数不定冠词 des 所需的介词（1 个词）",
+      "placeholder": "des / de / les",
+      "acceptable_answers": [
+        "de"
+      ],
+      "answer": "de",
+      "speak_text": "Parlez correctement pendant l'entretien : n'utilisez pas de mots familiers !",
+      "explanation": "出自 Leçon 24 课文原句：肯定句 Utilisez des mots... 转为否定句 n'utilisez pas 时，作为直接宾语前的复数不定冠词 des 必须降格为介词 de，写作 n'utilisez pas de mots familiers [nytilize pa də mo familje]（切勿保留 *des mots familiers）。另注意 utiliser 单 s 发浊音 [z]，mots 末 ts 与 familiers 末 rs 均不发音。"
+    },
+    {
+      "id": "Q16",
+      "type": "choice",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "语法辨析 · COD (le/la/l'/les) vs COI (lui/leur) 与及物性陷阱 (connaître / quitter / contacter)",
+      "prompt": "Quelle phrase emploie correctement les pronoms COD/COI et la construction des verbes ?",
+      "prompt_zh": "",
+      "options": [
+        "Tu connais bien à Colette ? – Oui, je lui connais bien et je l'offre des fleurs.",
+        "Elle quitte de l'agence cette semaine ; contactez à Madame Davoust et achetez-la un cadeau !",
+        "Tu connais bien Colette ? – Oui, je la connais bien ; on lui offre des fleurs, et on contacte le directeur ce matin.",
+        "Nous offrons un livre à nos collègues : nous les achetons des livres d'art et nous leurs téléphonons demain."
+      ],
+      "answer": 2,
+      "speak_text": "Tu connais bien Colette ? Oui, je la connais bien ; on lui offre des fleurs, et on contacte le directeur ce matin.",
+      "explanation": "逐一排查五大代词与及物性陷阱：① connaître（认识）、quitter（离开）、contacter（联系）均为**直接及物动词**，后直接接宾语不加介词 à 或 de（排除 *connais à Colette、*quitte de l'agence、*contactez à Madame），因此代替 Colette 用 COD **la**（je la connais，非 *je lui connais）；② offrir qch à qn、acheter qch à/pour qn、téléphoner à qn 均含介词 à/pour 引出受事人，须用 COI **lui**（单数，永不省音为 *l'offre）或 **leur**（复数，永不加 -s 写作 *leurs），绝不可误用 COD 代词 la/les。"
+    },
+    {
+      "id": "Q17",
+      "type": "choice",
+      "lesson_id": "L24",
+      "lesson_code": "Leçon 24",
+      "knowledge_point": "注释辨析 · faire attention à + ne pas + 不定式、répondre à 与“avec + 名词”方式状语冠词规则",
+      "prompt": "Quelle phrase emploie correctement « faire attention à », « répondre à » et « avec + nom » ?",
+      "prompt_zh": "",
+      "options": [
+        "Je fais toujours attention de ne déranger pas les autres, et j'écoute avec l'attention.",
+        "Je fais toujours attention à ne pas déranger les autres ; j'écoute avec attention et je réponds à la question avec des phrases courtes.",
+        "Fais attention de Paul ! Réponds la question avec une patience et avec phrases courtes.",
+        "Faites attention à votre présentation, répondez la lettre avec patience et posez des questions à les horaires."
+      ],
+      "answer": 1,
+      "speak_text": "Je fais toujours attention à ne pas déranger les autres ; j'écoute avec attention et je réponds à la question avec des phrases courtes.",
+      "explanation": "精准把握 Leçon 24 注释 2–3 三大细节：① faire attention 固定搭配介词 **à**（Fais attention à Paul，非 *de），后接否定不定式时 **ne pas** 必须作为一个整体置于不定式之前（à ne pas déranger les autres，非 *ne déranger pas）；② répondre 表示“回答/答复”为间接及物动词，固定接介词 **à**（répondre à la question / à une lettre，不可省去 à）；③ “avec + 名词”作方式状语：接**不可数名词**时不带任何冠词（avec attention / avec patience，非 *avec l'attention / *avec une patience），接**可数名词**时则必须带冠词等限定成分（avec des phrases courtes，非 *avec phrases courtes）。另注意提问主题用介词 sur（sur les horaires）。"
+    },
+    {
+      "id": "Q18",
+      "type": "choice",
+      "lesson_id": "L23",
+      "lesson_code": "Leçon 23",
+      "knowledge_point": "综合辨析 · 阴阳性陷阱 (problème / anniversaire / idée)、pourquoi pas、退休动作与状态及 à l'heure",
+      "prompt": "Dans quelle série les expressions courantes et le genre des noms sont-ils tous corrects ?",
+      "prompt_zh": "",
+      "options": [
+        "Vous ne faut pas fumer dans la salle. / Pourquoi pas de lui acheter un CD ? / C'est sa anniversaire samedi.",
+        "Il n'y a pas de problème. / Elle va partir à la retraite dans un mois, mais sa collègue est déjà à la retraite depuis un an. / Il faut arriver à l'heure à l'entretien.",
+        "Elle est partie à la retraite depuis un an. / C'est un bon idée d'aller en mon entreprise. / Pourquoi pas à un livre sur la photo ?",
+        "Il ne faut pas de fumer ici. / Mon problème est importante. / Tu vas prendre ton retraite dans deux ans."
+      ],
+      "answer": 1,
+      "speak_text": "Il n'y a pas de problème. Elle va partir à la retraite dans un mois, mais sa collègue est déjà à la retraite depuis un an. Il faut arriver à l'heure à l'entretien.",
+      "explanation": "全面梳理四大高频语法与词性陷阱：① 阴阳性必背：problème（m.，形容词用阳性 important）与 anniversaire（m.，用 son anniversaire，非 *sa anniversaire）虽以 -e 结尾仍为阳性；idée（f.，une bonne idée）与 retraite（f.，prendre sa retraite）为阴性；② 动作 vs 状态（L23 Note 3）：partir à la retraite / prendre sa retraite 表示“步入退休”的动作（配 dans un mois），être à la retraite 表示“处在退休状态”（配 depuis un an）；③ pourquoi pas 直接接名词或不定式，中间绝不加 de 或 à（Pourquoi pas lui acheter... / Pourquoi pas un livre）；④ il faut 为无人称结构（绝非 *vous faut），后接不定式直接连用（不加 de）；表达“准时到达”固定用 arriver à l'heure [a lœʁ]。"
+    }
+  ]
+}

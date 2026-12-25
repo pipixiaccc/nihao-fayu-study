@@ -1,0 +1,614 @@
+{
+  "id": "L0-4",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 0 · Phonétique",
+  "unit_zh": "语音",
+  "code": "Leçon 0-4",
+  "title_fr": "Phonétique 0-4",
+  "title_zh": "语音 0-4",
+  "book_pages": [
+    16,
+    18
+  ],
+  "page_images": [
+    {
+      "book_page": 16,
+      "pdf_page": 24,
+      "label": "P.16"
+    },
+    {
+      "book_page": 17,
+      "pdf_page": 25,
+      "label": "P.17"
+    },
+    {
+      "book_page": 18,
+      "pdf_page": 26,
+      "label": "P.18"
+    }
+  ],
+  "audio_refs": [
+    "007",
+    "008"
+  ],
+  "pages": [
+    {
+      "book_page": 16,
+      "pdf_page": 24,
+      "label": "P.16 · 语音知识 / 语音规则 / 语音练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "NOTIONS À SAVOIR",
+          "title_zh": "语音知识",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "辅音群",
+              "zh": "由两个或多个辅音连缀构成，不能分开，中间不能加入[ə]音，仅占用一个辅音的时长。辅音群在单词中或词首时，和后面的元音构成一个音节，在词末则自成一个音节，例如：place [plas], apprendre [a-prɑ̃:dr]。法语最常见的辅音群有十三个：[pl], [bl], [kl], [gl], [fl], [pr], [br], [tr], [dr], [kr], [gr], [fr], [vr]。",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "联诵与连音",
+              "zh": "在法语中，位于单词末尾的辅音字母一般不发音，但是当后一个单词以元音开头时，该词末不发音的辅音字母要与后面单词的词首元音合成一个音节，这种现象叫做“联诵”（liaison），例如：un étudiant [œ̃netydjɑ̃]。法语中有些情况下必须联诵（例如冠词与其所限定的名词之间必须联诵），有时则可联可不联，还有些情况下禁止联诵，在学习中要注意相关规则的注解。“连音”（enchaînement）是指前一个单词词末就发音的辅音音素与后一个以元音开头的单词的第一个音节在语流中自然形成的连读，例如：une étudiante [ynetydjɑ̃t]。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "RÈGLES À SAVOIR",
+          "title_zh": "语音规则",
+          "audio_files": [
+            "007.mp3"
+          ],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "字母 x",
+          "color": "red",
+          "headers": [
+            "字母",
+            "发音规则",
+            "例词"
+          ],
+          "rows": [
+            [
+              "字母 x",
+              "在一般情况下读 [ks]",
+              "taxi [taksi], lynx [lɛ̃ks], xénon [ksenɔ̃], texte [tɛkst], expression [ɛksprɛsjɔ̃]"
+            ],
+            [
+              "字母 x",
+              "在词首后接字母a时\n在词首作为组合ex-且后接元音时读 [gz]",
+              "Xavier [gzavje], xanthine [gzɑ̃tin]\nexercice [ɛgzɛrsis], examen [ɛgzamɛ̃]"
+            ],
+            [
+              "字母 x",
+              "少数情况下读 [s]",
+              "six [sis], dix [dis]"
+            ],
+            [
+              "字母 x",
+              "在词末时多数情况下不发音",
+              "paix [pɛ], vieux [vjø]"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "EXERCICES DE PHONÉTIQUE · Comment ça se prononce ?",
+          "title_zh": "语音练习 · 这个读什么？",
+          "audio_files": [
+            "008.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Lisez horizontalement, puis verticalement, les mots dans ce tableau.",
+              "zh": "请分别按横向和纵向朗读下表中的单词。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "辅音群与元音拼读表",
+          "color": "teal",
+          "headers": [
+            "",
+            "[e-ɛ]",
+            "[o-ɔ]",
+            "[y-u]",
+            "[ø-œ]",
+            "[ɛ̃-ɑ̃-ɔ̃]"
+          ],
+          "rows": [
+            [
+              "[pl]-[bl]",
+              "plégie – plaider\nbléser – blessé",
+              "explose – explore\nblot – bloc",
+              "plume – plouf\nbluter – blouser",
+              "pleut – pleure\nsableux – sableur",
+              "plainte – plante – plonge\nblindé – blanche – blonde"
+            ],
+            [
+              "[pr]-[br]",
+              "pré – près\ntimbré – libraire",
+              "prose – propre\nbraunite – brossage",
+              "Prusse – Proust\nbrute – brousse",
+              "preux – preuve\nhébreu – Ébreuil",
+              "prince – prendre – prompte\nbrinde – branche – bronche"
+            ],
+            [
+              "[tr]-[dr]",
+              "entré – entrait\nAndré – drainer",
+              "métro – pétrole\ndrôle – drogue",
+              "truc – trouble\ndrupe – drouille",
+              "neutre – meurtre\nDreux – Seudre",
+              "train – tranche – tronçon\ndrain – cadran – goudron"
+            ],
+            [
+              "[kl]-[gl]",
+              "clé – claire\ncinglé – anglais",
+              "clos – clore\ngloser – gloria",
+              "inclure – enclouer\nglu – glouglou",
+              "",
+              "clin – clan – oncle\ncingle – angle – ongle"
+            ],
+            [
+              "[kr]-[gr]",
+              "créer – crève\ndegré – grève",
+              "micro – microbe\ngrosse – grotte",
+              "cruche – croule\ngrue – groupe",
+              "creux – ocre\naigreur – ogre",
+              "crainte – crampe – encre\ngrain – grande – gronder"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 17,
+      "pdf_page": 25,
+      "label": "P.17 · 语音练习（续）",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "辅音群与元音拼读表（续表）",
+          "color": "teal",
+          "headers": [
+            "",
+            "[e-ɛ]",
+            "[o-ɔ]",
+            "[y-u]",
+            "[ø-œ]",
+            "[ɛ̃-ɑ̃-ɔ̃]"
+          ],
+          "rows": [
+            [
+              "[fr]-[vr]",
+              "chiffré – fraîche\nlivré – ivresse",
+              "fraude – frotter\nnévrose – névrome",
+              "fruité – souffre\nsuivre – Louvre",
+              "affreux – œuvre",
+              "frein – franche – fronde"
+            ],
+            [
+              "[fl]",
+              "fléchi – flèche",
+              "flot – flotter",
+              "fluide – flouve",
+              "souffleuse – souffleur",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "EXERCICES DE PHONÉTIQUE",
+          "title_zh": "语音练习",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "2",
+              "fr": "Lisez les mots dans chaque colonne et donnez la prononciation de la lettre x.",
+              "zh": "按纵列读下列单词，说出每列单词中字母x的发音。",
+              "subitems": []
+            }
+          ],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "字母 x 发音分类练习",
+          "color": "red",
+          "headers": [
+            "x:[ ]",
+            "x:[ ]",
+            "x:[ ]",
+            "x:[ ]"
+          ],
+          "rows": [
+            [
+              "luxe",
+              "paix",
+              "exemple",
+              "dix"
+            ],
+            [
+              "textile",
+              "toux",
+              "exister",
+              "six"
+            ],
+            [
+              "fixation",
+              "mieux",
+              "hexagone",
+              ""
+            ],
+            [
+              "extrême",
+              "bateaux",
+              "inexacte",
+              ""
+            ],
+            [
+              "maximum",
+              "animaux",
+              "inexhaustible",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "Qu'est-ce que c'est ?",
+          "title_zh": "这是什么？",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "3",
+              "fr": "Regardez les images, lisez les mots et écrivez leur prononciation.",
+              "zh": "看图，读单词并写出音标。",
+              "subitems": [
+                "un arbre [ ]",
+                "un crabe [ ]",
+                "un tigre [ ]",
+                "une agrafeuse [ ]",
+                "une flèche [ ]",
+                "un bras [ ]",
+                "un professeur [ ]",
+                "un blouson [ ]",
+                "un dragon [ ]",
+                "une règle [ ]"
+              ]
+            }
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "/assets/crops/L0-4_p017_1.jpg",
+              "caption": "看图读单词（10张插图：un arbre, un crabe, un tigre, une agrafeuse, une flèche, un bras, un professeur, un blouson, un dragon, une règle）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "Je parle français.",
+          "title_zh": "我来说法语。",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "4",
+              "fr": "Écoutez et répétez les phrases suivantes.",
+              "zh": "听录音并重复下列短句。",
+              "subitems": [
+                "– Ce sont de grands arbres. 这是些高大的树。",
+                "– Il y a trois crabes ici. 这边有三只螃蟹。",
+                "– Il y a quatre grues là-bas. 那边有四只鹤。",
+                "– S'il vous plaît, madame. 劳驾，夫人。",
+                "– Autre temps, autres mœurs. 〈谚〉时代不同，风俗也不同。"
+              ]
+            }
+          ],
+          "tips": []
+        }
+      ]
+    },
+    {
+      "book_page": 18,
+      "pdf_page": 26,
+      "label": "P.18 · 数字",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "PHONÉTIQUE",
+          "title_fr": "Les nombres",
+          "title_zh": "数字",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [],
+          "tips": []
+        },
+        {
+          "type": "table",
+          "title": "Les nombres 数字（1–16）",
+          "color": "teal",
+          "headers": [
+            "数字",
+            "法语",
+            "音标"
+          ],
+          "rows": [
+            [
+              "1",
+              "un",
+              "[œ̃]"
+            ],
+            [
+              "2",
+              "deux",
+              "[dø]"
+            ],
+            [
+              "3",
+              "trois",
+              "[trwa]"
+            ],
+            [
+              "4",
+              "quatre",
+              "[katr]"
+            ],
+            [
+              "5",
+              "cinq",
+              "[sɛ̃k]"
+            ],
+            [
+              "6",
+              "six",
+              "[sis]"
+            ],
+            [
+              "7",
+              "sept",
+              "[sɛt]"
+            ],
+            [
+              "8",
+              "huit",
+              "[ɥit]"
+            ],
+            [
+              "9",
+              "neuf",
+              "[nœf]"
+            ],
+            [
+              "10",
+              "dix",
+              "[dis]"
+            ],
+            [
+              "11",
+              "onze",
+              "[ɔ̃:z]"
+            ],
+            [
+              "12",
+              "douze",
+              "[du:z]"
+            ],
+            [
+              "13",
+              "treize",
+              "[trɛ:z]"
+            ],
+            [
+              "14",
+              "quatorze",
+              "[katɔrz]"
+            ],
+            [
+              "15",
+              "quinze",
+              "[kɛ̃:z]"
+            ],
+            [
+              "16",
+              "seize",
+              "[sɛ:z]"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Les nombres 数字（17–99 及大数）",
+          "color": "teal",
+          "headers": [
+            "数字",
+            "法语",
+            "音标"
+          ],
+          "rows": [
+            [
+              "17",
+              "dix-sept",
+              "[disɛt]"
+            ],
+            [
+              "18",
+              "dix-huit",
+              "[dizɥit]"
+            ],
+            [
+              "19",
+              "dix-neuf",
+              "[diznœf]"
+            ],
+            [
+              "20",
+              "vingt",
+              "[vɛ̃]"
+            ],
+            [
+              "21",
+              "vingt et un/une",
+              "[vɛ̃teœ̃/vɛ̃teyn]"
+            ],
+            [
+              "22",
+              "vingt-deux",
+              "[vɛ̃tdø]"
+            ],
+            [
+              "30",
+              "trente",
+              "[trɑ̃t]"
+            ],
+            [
+              "31",
+              "trente et un/une",
+              "[trɑ̃teœ̃/trɑ̃teyn]"
+            ],
+            [
+              "32",
+              "trente-deux",
+              "[trɑ̃tdø]"
+            ],
+            [
+              "40",
+              "quarante",
+              "[karɑ̃t]"
+            ],
+            [
+              "50",
+              "cinquante",
+              "[sɛ̃kɑ̃t]"
+            ],
+            [
+              "60",
+              "soixante",
+              "[swasɑ̃t]"
+            ],
+            [
+              "70",
+              "soixante-dix",
+              "[swasɑ̃tdis]"
+            ],
+            [
+              "71",
+              "soixante et onze",
+              "[swasɑ̃teɔ̃:z]"
+            ],
+            [
+              "72",
+              "soixante-douze",
+              "[swasɑ̃tdu:z]"
+            ],
+            [
+              "80",
+              "quatre-vingts",
+              "[katrvɛ̃]"
+            ],
+            [
+              "81",
+              "quatre-vingt-un",
+              "[katrvɛ̃œ̃]"
+            ],
+            [
+              "90",
+              "quatre-vingt-dix",
+              "[katrvɛ̃dis]"
+            ],
+            [
+              "91",
+              "quatre-vingt-onze",
+              "[katrvɛ̃ɔ̃:z]"
+            ],
+            [
+              "99",
+              "quatre-vingt-dix-neuf",
+              "[katrvɛ̃diznœf]"
+            ],
+            [
+              "百 / 100",
+              "cent",
+              "[sɑ̃]"
+            ],
+            [
+              "千 / 1000",
+              "mille",
+              "[mil]"
+            ],
+            [
+              "万 / 10 000",
+              "dix mille",
+              "[dimil]"
+            ],
+            [
+              "十万 / 100 000",
+              "cent mille",
+              "[sɑ̃mil]"
+            ],
+            [
+              "百万 / 1 000 000",
+              "un million (de)",
+              "[œ̃miljɔ̃]"
+            ],
+            [
+              "千万 / 10 000 000",
+              "dix millions (de)",
+              "[dimiljɔ̃]"
+            ],
+            [
+              "一亿 / 100 000 000",
+              "cent millions (de)",
+              "[sɑ̃miljɔ̃]"
+            ],
+            [
+              "十亿 / 1 000 000 000",
+              "un milliard (de)",
+              "[œ̃miljar]"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "007.mp3",
+      "label": "007 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "008.mp3",
+      "label": "008 · 教材录音",
+      "kind": "numbered"
+    }
+  ],
+  "word_audio_map": {}
+}

@@ -1,0 +1,717 @@
+{
+  "s'appeler": {
+    "example_fr": "Le bébé va s'appeler Léo.",
+    "example_zh": "这个宝宝将叫莱奥。",
+    "blank_form": "s'appeler"
+  },
+  "sur rendez-vous": {
+    "example_fr": "Ce médecin reçoit uniquement sur rendez-vous.",
+    "example_zh": "这位医生只接待预约就诊的病人。",
+    "blank_form": "sur rendez-vous"
+  },
+  "parler": {
+    "example_fr": "Je sais parler français et anglais.",
+    "example_zh": "我会讲法语和英语。",
+    "blank_form": "parler"
+  },
+  "au-dessous": {
+    "example_fr": "Signez juste au-dessous.",
+    "example_zh": "请在正下方签名。",
+    "blank_form": "au-dessous"
+  },
+  "au-dessus": {
+    "example_fr": "La lampe est accrochée juste au-dessus.",
+    "example_zh": "灯就挂在正上方。",
+    "blank_form": "au-dessus"
+  },
+  "que": {
+    "example_fr": "Qu'est-ce que c'est ?",
+    "example_zh": "这是什么？",
+    "blank_form": "que"
+  },
+  "sur": {
+    "example_fr": "Les livres sont sur la table.",
+    "example_zh": "书在桌子上。",
+    "blank_form": "sur"
+  },
+  "trouver": {
+    "example_fr": "Je dois trouver mes clés avant de partir.",
+    "example_zh": "我出发前必须找到我的钥匙。",
+    "blank_form": "trouver"
+  },
+  "blond": {
+    "example_fr": "Ce petit garçon est blond.",
+    "example_zh": "这个小男孩是金发的。",
+    "blank_form": "blond"
+  },
+  "brun": {
+    "example_fr": "Son mari est grand et brun.",
+    "example_zh": "她丈夫高大且是棕色头发。",
+    "blank_form": "brun"
+  },
+  "lui": {
+    "example_fr": "Ce sac est à lui.",
+    "example_zh": "这个包是他的。",
+    "blank_form": "lui"
+  },
+  "ne... pas": {
+    "example_fr": "Il vaut mieux ne pas fumer ici.",
+    "example_zh": "最好不要在这里抽烟。",
+    "blank_form": "ne pas"
+  },
+  "noir": {
+    "example_fr": "Il porte un manteau noir aujourd'hui.",
+    "example_zh": "他今天穿着一件黑色大衣。",
+    "blank_form": "noir"
+  },
+  "porter": {
+    "example_fr": "Elle aime porter une robe rouge en été.",
+    "example_zh": "她喜欢在夏天穿红裙子。",
+    "blank_form": "porter"
+  },
+  "rouge": {
+    "example_fr": "À qui est le pull rouge ?",
+    "example_zh": "这件红色毛衣是谁的？",
+    "blank_form": "rouge"
+  },
+  "coûter": {
+    "example_fr": "Ce voyage va coûter très cher.",
+    "example_zh": "这次旅行会花很多钱。",
+    "blank_form": "coûter"
+  },
+  "hum": {
+    "example_fr": "Hum, je ne suis pas sûr de cette idée.",
+    "example_zh": "嗯，我对这个主意不太确定。",
+    "blank_form": "hum"
+  },
+  "drapeaux": {
+    "example_fr": "Il y a beaucoup de drapeaux devant la mairie.",
+    "example_zh": "市政厅前有很多旗帜。",
+    "blank_form": "drapeaux"
+  },
+  "agence immobilière": {
+    "example_fr": "Nous cherchons un appartement dans une agence immobilière.",
+    "example_zh": "我们在一家房产代理公司找公寓。",
+    "blank_form": "agence immobilière"
+  },
+  "petite annonce": {
+    "example_fr": "J'ai trouvé ce vélo grâce à une petite annonce.",
+    "example_zh": "我通过一则分类广告找到了这辆自行车。",
+    "blank_form": "petite annonce"
+  },
+  "clair": {
+    "example_fr": "Cet appartement est très grand et clair.",
+    "example_zh": "这套公寓又大又明亮。",
+    "blank_form": "clair"
+  },
+  "immobilier": {
+    "example_fr": "Mon oncle travaille dans le secteur immobilier.",
+    "example_zh": "我叔叔在房地产行业工作。",
+    "blank_form": "immobilier"
+  },
+  "louer": {
+    "example_fr": "Nous voulons louer un studio près de la gare.",
+    "example_zh": "我们想在火车站附近租一间单间公寓。",
+    "blank_form": "louer"
+  },
+  "mètre carré": {
+    "example_fr": "Dans ce quartier, le mètre carré est très cher.",
+    "example_zh": "在这个街区，每平方米的价格非常贵。",
+    "blank_form": "mètre carré"
+  },
+  "où": {
+    "example_fr": "Où est l'appartement ?",
+    "example_zh": "公寓在哪里？",
+    "blank_form": "où"
+  },
+  "récent": {
+    "example_fr": "Ils habitent dans un immeuble très récent.",
+    "example_zh": "他们住在一栋很新的大楼里。",
+    "blank_form": "récent"
+  },
+  "salle de bains": {
+    "example_fr": "La salle de bains est en face de la cuisine.",
+    "example_zh": "浴室在厨房对面。",
+    "blank_form": "salle de bains"
+  },
+  "sombre": {
+    "example_fr": "Ce couloir est un peu sombre le soir.",
+    "example_zh": "这条走廊晚上有点昏暗。",
+    "blank_form": "sombre"
+  },
+  "continuer": {
+    "example_fr": "Il faut continuer tout droit jusqu'au feu.",
+    "example_zh": "需要一直往前走，直到红绿灯。",
+    "blank_form": "continuer"
+  },
+  "entrer": {
+    "example_fr": "Vous pouvez entrer dans la salle maintenant.",
+    "example_zh": "您现在可以进入房间了。",
+    "blank_form": "entrer"
+  },
+  "jusque": {
+    "example_fr": "Il marche jusque dans le centre-ville.",
+    "example_zh": "他一直走到市中心。",
+    "blank_form": "jusque"
+  },
+  "passer": {
+    "example_fr": "Le bus va passer dans cinq minutes.",
+    "example_zh": "公交车五分钟后会经过这里。",
+    "blank_form": "passer"
+  },
+  "traverser": {
+    "example_fr": "Il faut traverser le pont pour aller à la poste.",
+    "example_zh": "去邮局需要穿过这座桥。",
+    "blank_form": "traverser"
+  },
+  "air conditionné": {
+    "example_fr": "Notre chambre d'hôtel a l'air conditionné.",
+    "example_zh": "我们的酒店房间有空调。",
+    "blank_form": "air conditionné"
+  },
+  "conditionné": {
+    "example_fr": "L'accès est conditionné par l'âge.",
+    "example_zh": "进入是受年龄条件限制的。",
+    "blank_form": "conditionné"
+  },
+  "puis": {
+    "example_fr": "Je prends mon petit-déjeuner, puis je pars au travail.",
+    "example_zh": "我吃早饭，然后去上班。",
+    "blank_form": "puis"
+  },
+  "agence de voyages": {
+    "example_fr": "Elle a réservé ses billets dans une agence de voyages.",
+    "example_zh": "她在一家旅行社预订了机票。",
+    "blank_form": "agence de voyages"
+  },
+  "contemporain": {
+    "example_fr": "J'aime beaucoup visiter le musée d'art contemporain.",
+    "example_zh": "我非常喜欢参观当代艺术博物馆。",
+    "blank_form": "contemporain"
+  },
+  "hôtel de ville": {
+    "example_fr": "L'hôtel de ville se trouve sur la grande place.",
+    "example_zh": "市政府大楼位于大广场上。",
+    "blank_form": "hôtel de ville"
+  },
+  "méditerranéen": {
+    "example_fr": "J'adore le climat méditerranéen en été.",
+    "example_zh": "我非常喜欢夏天的地中海气候。",
+    "blank_form": "méditerranéen"
+  },
+  "ben": {
+    "example_fr": "Ben, je ne sais pas encore quoi faire ce soir.",
+    "example_zh": "嗯，我还不知道今晚做什么。",
+    "blank_form": "ben"
+  },
+  "commencer": {
+    "example_fr": "Le cours de français va commencer à neuf heures.",
+    "example_zh": "法语课将在九点开始。",
+    "blank_form": "commencer"
+  },
+  "donc": {
+    "example_fr": "Il pleut beaucoup, donc je prends mon parapluie.",
+    "example_zh": "雨下得很大，所以我带上雨伞。",
+    "blank_form": "donc"
+  },
+  "rentrer": {
+    "example_fr": "Je dois rentrer à la maison avant vingt heures.",
+    "example_zh": "我必须在晚上八点前回家。",
+    "blank_form": "rentrer"
+  },
+  "faire des courses": {
+    "example_fr": "Je vais au supermarché pour faire des courses.",
+    "example_zh": "我去超市买东西。",
+    "blank_form": "faire des courses"
+  },
+  "dormir": {
+    "example_fr": "Je suis très fatigué, je veux dormir tôt ce soir.",
+    "example_zh": "我非常累，今晚想早点睡觉。",
+    "blank_form": "dormir"
+  },
+  "écouter": {
+    "example_fr": "Elle aime écouter de la musique dans le métro.",
+    "example_zh": "她喜欢在地铁里听音乐。",
+    "blank_form": "écouter"
+  },
+  "écrire": {
+    "example_fr": "Je dois écrire une lettre à mes parents.",
+    "example_zh": "我得给父母写一封信。",
+    "blank_form": "écrire"
+  },
+  "s'habiller": {
+    "example_fr": "Elle va s'habiller avant de sortir.",
+    "example_zh": "她出门前要穿衣服。",
+    "blank_form": "s'habiller"
+  },
+  "jouer": {
+    "example_fr": "Les enfants veulent jouer dans le jardin.",
+    "example_zh": "孩子们想在花园里玩。",
+    "blank_form": "jouer"
+  },
+  "se laver": {
+    "example_fr": "Il doit se laver les mains avant le repas.",
+    "example_zh": "他饭前必须洗手。",
+    "blank_form": "se laver"
+  },
+  "se lever": {
+    "example_fr": "On doit se lever tôt demain matin.",
+    "example_zh": "明天早上我们得早起。",
+    "blank_form": "se lever"
+  },
+  "lire": {
+    "example_fr": "J'aime lire un bon roman avant de dormir.",
+    "example_zh": "我喜欢在睡前读一本好小说。",
+    "blank_form": "lire"
+  },
+  "faire le ménage": {
+    "example_fr": "Je dois faire le ménage samedi matin.",
+    "example_zh": "我周六早上必须打扫屋子。",
+    "blank_form": "faire le ménage"
+  },
+  "préparer": {
+    "example_fr": "Je vais préparer le dîner pour toute la famille.",
+    "example_zh": "我要为全家人准备晚饭。",
+    "blank_form": "préparer"
+  },
+  "actuel": {
+    "example_fr": "Son travail actuel est très intéressant.",
+    "example_zh": "他目前的工作非常有趣。",
+    "blank_form": "actuel"
+  },
+  "se coucher": {
+    "example_fr": "Les enfants doivent se coucher à vingt et une heures.",
+    "example_zh": "孩子们必须在晚上九点上床睡觉。",
+    "blank_form": "se coucher"
+  },
+  "se détendre": {
+    "example_fr": "Il aime se détendre au bord de la mer le week-end.",
+    "example_zh": "他喜欢周末在海边放松。",
+    "blank_form": "se détendre"
+  },
+  "s'endormir": {
+    "example_fr": "Le bébé va s'endormir rapidement ce soir.",
+    "example_zh": "宝宝今晚很快就会睡着。",
+    "blank_form": "s'endormir"
+  },
+  "s'entraîner": {
+    "example_fr": "Il doit s'entraîner tous les jours pour le match.",
+    "example_zh": "他为了比赛必须每天训练。",
+    "blank_form": "s'entraîner"
+  },
+  "habituel": {
+    "example_fr": "Il arrive toujours à son café habituel à huit heures.",
+    "example_zh": "他总是在八点到达他常去的那家咖啡馆。",
+    "blank_form": "habituel"
+  },
+  "nager": {
+    "example_fr": "Elle aime nager à la piscine le dimanche.",
+    "example_zh": "她喜欢周日在游泳池游泳。",
+    "blank_form": "nager"
+  },
+  "se promener": {
+    "example_fr": "Ils aiment se promener dans le parc après le dîner.",
+    "example_zh": "他们喜欢晚饭后在公园里散步。",
+    "blank_form": "se promener"
+  },
+  "recommencer": {
+    "example_fr": "Nous devons recommencer cet exercice depuis le début.",
+    "example_zh": "我们必须从头重新开始这个练习。",
+    "blank_form": "recommencer"
+  },
+  "reprendre": {
+    "example_fr": "Elle va reprendre son travail lundi prochain.",
+    "example_zh": "她下周一将重新开始工作。",
+    "blank_form": "reprendre"
+  },
+  "retourner": {
+    "example_fr": "Je veux retourner à Paris l'année prochaine.",
+    "example_zh": "我明年想再回巴黎。",
+    "blank_form": "retourner"
+  },
+  "sortir": {
+    "example_fr": "Tu veux sortir avec nous ce soir ?",
+    "example_zh": "你今晚想和我们一起出去吗？",
+    "blank_form": "sortir"
+  },
+  "se terminer": {
+    "example_fr": "Le film va se terminer dans dix minutes.",
+    "example_zh": "电影将在十分钟后结束。",
+    "blank_form": "se terminer"
+  },
+  "boire": {
+    "example_fr": "Je voudrais boire un verre d'eau fraîche.",
+    "example_zh": "我想喝一杯凉水。",
+    "blank_form": "boire"
+  },
+  "inviter": {
+    "example_fr": "Je veux inviter mes amis à mon anniversaire.",
+    "example_zh": "我想邀请朋友们来参加我的生日。",
+    "blank_form": "inviter"
+  },
+  "minéral": {
+    "example_fr": "Prends une bouteille d'eau minérale.",
+    "example_zh": "拿一瓶矿泉水吧。",
+    "blank_form": "minérale"
+  },
+  "eau minérale": {
+    "example_fr": "Je voudrais une bouteille d'eau minérale, s'il vous plaît.",
+    "example_zh": "请给我一瓶矿泉水。",
+    "blank_form": "eau minérale"
+  },
+  "pomme de terre": {
+    "example_fr": "J'ajoute une pomme de terre dans la soupe.",
+    "example_zh": "我在汤里加了一个土豆。",
+    "blank_form": "pomme de terre"
+  },
+  "téléphoner à qn": {
+    "example_fr": "Je dois téléphoner à mon ami ce soir.",
+    "example_zh": "我今晚得给朋友打电话。",
+    "blank_form": "téléphoner à"
+  },
+  "chaud": {
+    "example_fr": "Je bois un chocolat chaud en hiver.",
+    "example_zh": "我冬天喝热巧克力。",
+    "blank_form": "chaud"
+  },
+  "inspecteur de police": {
+    "example_fr": "Cet homme est inspecteur de police à Lyon.",
+    "example_zh": "这个男人是里昂的一名便衣警察。",
+    "blank_form": "inspecteur de police"
+  },
+  "ouais": {
+    "example_fr": "Ouais, c'est une très bonne idée !",
+    "example_zh": "哦，这真是个好主意！",
+    "blank_form": "ouais"
+  },
+  "bordeaux": {
+    "example_fr": "Nous allons visiter Bordeaux cet été.",
+    "example_zh": "我们今年夏天要去游览波尔多。",
+    "blank_form": "Bordeaux"
+  },
+  "descendre": {
+    "example_fr": "Il faut descendre à la prochaine station.",
+    "example_zh": "必须在下一站下车。",
+    "blank_form": "descendre"
+  },
+  "monter": {
+    "example_fr": "Je vais monter au deuxième étage.",
+    "example_zh": "我要上二楼。",
+    "blank_form": "monter"
+  },
+  "revenir": {
+    "example_fr": "Elle va revenir à Paris la semaine prochaine.",
+    "example_zh": "她下周将回到巴黎。",
+    "blank_form": "revenir"
+  },
+  "tomber": {
+    "example_fr": "Fais attention, ton téléphone va tomber !",
+    "example_zh": "小心，你的手机要掉下去了！",
+    "blank_form": "tomber"
+  },
+  "arc de triomphe": {
+    "example_fr": "Les touristes prennent des photos devant l'arc de triomphe.",
+    "example_zh": "游客们在凯旋门前拍照。",
+    "blank_form": "arc de triomphe"
+  },
+  "dernier": {
+    "example_fr": "C'est le dernier train pour Marseille ce soir.",
+    "example_zh": "这是今晚开往马赛的最后一班火车。",
+    "blank_form": "dernier"
+  },
+  "exister": {
+    "example_fr": "Ce petit café va exister encore longtemps.",
+    "example_zh": "这家小咖啡馆还会存在很长时间。",
+    "blank_form": "exister"
+  },
+  "fêter": {
+    "example_fr": "Nous allons fêter son anniversaire samedi soir.",
+    "example_zh": "我们周六晚上要庆祝他的生日。",
+    "blank_form": "fêter"
+  },
+  "feu d'artifice": {
+    "example_fr": "Le 14 juillet, nous avons regardé un beau feu d'artifice.",
+    "example_zh": "7月14日那天，我们看了一场美丽的焰火。",
+    "blank_form": "feu d'artifice"
+  },
+  "nouvel an": {
+    "example_fr": "Je passe le nouvel an avec ma famille.",
+    "example_zh": "我和家人一起过新年。",
+    "blank_form": "nouvel an"
+  },
+  "petit ami": {
+    "example_fr": "Son petit ami habite dans le même quartier.",
+    "example_zh": "她的男朋友住在同一个街区。",
+    "blank_form": "petit ami"
+  },
+  "romantique": {
+    "example_fr": "Nous avons dîné dans un restaurant romantique.",
+    "example_zh": "我们在一家浪漫的餐厅吃了晚饭。",
+    "blank_form": "romantique"
+  },
+  "vienne": {
+    "example_fr": "Vienne est une ville célèbre pour sa musique.",
+    "example_zh": "维也纳是一座以音乐闻名的城市。",
+    "blank_form": "Vienne"
+  },
+  "viennois": {
+    "example_fr": "J'adore boire un café viennois l'après-midi.",
+    "example_zh": "我非常喜欢下午喝一杯维也纳咖啡。",
+    "blank_form": "viennois"
+  },
+  "donner": {
+    "example_fr": "Tu peux donner ce livre à Paul ?",
+    "example_zh": "你能把这本书给保罗吗？",
+    "blank_form": "donner"
+  },
+  "excuser": {
+    "example_fr": "Il faut excuser son retard aujourd'hui.",
+    "example_zh": "今天必须原谅他的迟到。",
+    "blank_form": "excuser"
+  },
+  "permis": {
+    "example_fr": "Il est permis de prendre des photos dans ce parc.",
+    "example_zh": "在这个公园里是允许拍照的。",
+    "blank_form": "permis"
+  },
+  "pouvoir": {
+    "example_fr": "J'espère pouvoir venir à ta fête demain.",
+    "example_zh": "我希望明天能来参加你的派对。",
+    "blank_form": "pouvoir"
+  },
+  "contacter": {
+    "example_fr": "Vous pouvez contacter notre bureau par e-mail.",
+    "example_zh": "您可以通过电子邮件联系我们的办公室。",
+    "blank_form": "contacter"
+  },
+  "dire": {
+    "example_fr": "Je veux dire merci à tous mes amis.",
+    "example_zh": "我想对所有朋友说声谢谢。",
+    "blank_form": "dire"
+  },
+  "dynamique": {
+    "example_fr": "Marc est un étudiant très dynamique.",
+    "example_zh": "马克是一位非常有活力的学生。",
+    "blank_form": "dynamique"
+  },
+  "étranger": {
+    "example_fr": "J'aime découvrir un pays étranger pendant mes vacances.",
+    "example_zh": "我喜欢在假期里探索一个外国。",
+    "blank_form": "étranger"
+  },
+  "nice": {
+    "example_fr": "Il fait souvent très beau à Nice.",
+    "example_zh": "尼斯的天气经常很好。",
+    "blank_form": "Nice"
+  },
+  "privé": {
+    "example_fr": "Ils ont un grand jardin privé derrière la maison.",
+    "example_zh": "他们房子后面有一个大私人花园。",
+    "blank_form": "privé"
+  },
+  "réserver": {
+    "example_fr": "Je dois réserver une chambre d'hôtel pour vendredi.",
+    "example_zh": "我得预订周五的酒店房间。",
+    "blank_form": "réserver"
+  },
+  "vouloir": {
+    "example_fr": "C'est normal de vouloir réussir cet examen.",
+    "example_zh": "想要通过这次考试是很正常的。",
+    "blank_form": "vouloir"
+  },
+  "choisir": {
+    "example_fr": "Tu dois choisir un plat sur le menu.",
+    "example_zh": "你得在菜单上选一道菜。",
+    "blank_form": "choisir"
+  },
+  "connaître": {
+    "example_fr": "Je veux connaître la culture française.",
+    "example_zh": "我想了解法国文化。",
+    "blank_form": "connaître"
+  },
+  "laisser": {
+    "example_fr": "Tu peux laisser ton manteau sur la chaise.",
+    "example_zh": "你可以把外套放在椅子上。",
+    "blank_form": "laisser"
+  },
+  "quelque chose": {
+    "example_fr": "Tu veux manger quelque chose avant de partir ?",
+    "example_zh": "你出发前想吃点什么吗？",
+    "blank_form": "quelque chose"
+  },
+  "quitter": {
+    "example_fr": "Je vais quitter le bureau à dix-huit heures.",
+    "example_zh": "我下午六点离开办公室。",
+    "blank_form": "quitter"
+  },
+  "tenir": {
+    "example_fr": "Peux-tu tenir mon sac une minute ?",
+    "example_zh": "你能帮我拿一分钟包吗？",
+    "blank_form": "tenir"
+  },
+  "faire attention à": {
+    "example_fr": "Il faut faire attention à la circulation ici.",
+    "example_zh": "在这里必须注意交通。",
+    "blank_form": "faire attention à"
+  },
+  "correctement": {
+    "example_fr": "Elle prononce tous les mots français correctement.",
+    "example_zh": "她把所有法语单词都读得很正确。",
+    "blank_form": "correctement"
+  },
+  "exactement": {
+    "example_fr": "Je ne sais pas exactement où il habite.",
+    "example_zh": "我不太清楚他确切住在哪里。",
+    "blank_form": "exactement"
+  },
+  "familier": {
+    "example_fr": "Ce mot appartient au langage familier.",
+    "example_zh": "这个词属于通俗用语。",
+    "blank_form": "familier"
+  },
+  "idéal": {
+    "example_fr": "C'est le moment idéal pour apprendre le français.",
+    "example_zh": "现在是学习法语的理想时机。",
+    "blank_form": "idéal"
+  },
+  "imaginer": {
+    "example_fr": "Tu peux imaginer la vie dans cinquante ans ?",
+    "example_zh": "你能想象五十年后的生活吗？",
+    "blank_form": "imaginer"
+  },
+  "raconter": {
+    "example_fr": "Il aime raconter des histoires à ses enfants.",
+    "example_zh": "他喜欢给孩子们讲故事。",
+    "blank_form": "raconter"
+  },
+  "rechercher": {
+    "example_fr": "Je vais rechercher des informations sur ce sujet.",
+    "example_zh": "我要去查找关于这个主题的信息。",
+    "blank_form": "rechercher"
+  },
+  "répondre à": {
+    "example_fr": "Je dois répondre à ce message tout de suite.",
+    "example_zh": "我必须马上回复这条消息。",
+    "blank_form": "répondre à"
+  },
+  "vendre": {
+    "example_fr": "Il veut vendre sa vieille voiture.",
+    "example_zh": "他想卖掉他的旧车。",
+    "blank_form": "vendre"
+  },
+  "adorer": {
+    "example_fr": "Je crois que tu vas adorer ce film.",
+    "example_zh": "我想你会非常喜欢这部电影。",
+    "blank_form": "adorer"
+  },
+  "détester": {
+    "example_fr": "Comment peut-on détester le chocolat ?",
+    "example_zh": "怎么会有人讨厌巧克力呢？",
+    "blank_form": "détester"
+  },
+  "préférer": {
+    "example_fr": "Tu vas sûrement préférer ce restaurant.",
+    "example_zh": "你肯定会更喜欢这家餐厅。",
+    "blank_form": "préférer"
+  },
+  "attendre": {
+    "example_fr": "Je dois attendre le bus pendant dix minutes.",
+    "example_zh": "我得等十分钟公交车。",
+    "blank_form": "attendre"
+  },
+  "comprendre": {
+    "example_fr": "Il est facile de comprendre cette règle.",
+    "example_zh": "理解这条规则很容易。",
+    "blank_form": "comprendre"
+  },
+  "espace vert": {
+    "example_fr": "Il y a un grand espace vert près de chez moi.",
+    "example_zh": "我家附近有一片很大的绿地。",
+    "blank_form": "espace vert"
+  },
+  "se marier": {
+    "example_fr": "Ils vont se marier au mois de juin.",
+    "example_zh": "他们将在六月结婚。",
+    "blank_form": "se marier"
+  },
+  "penser": {
+    "example_fr": "Je ne sais pas quoi penser de cette nouvelle.",
+    "example_zh": "我不知道该怎么看待这个消息。",
+    "blank_form": "penser"
+  },
+  "avoir raison": {
+    "example_fr": "Je pense qu'il va avoir raison finalement.",
+    "example_zh": "我觉得他最终会是对的。",
+    "blank_form": "avoir raison"
+  },
+  "vivre": {
+    "example_fr": "Elle rêve de vivre au Canada.",
+    "example_zh": "她梦想着在加拿大生活。",
+    "blank_form": "vivre"
+  },
+  "s'amuser": {
+    "example_fr": "Les enfants vont bien s'amuser au parc.",
+    "example_zh": "孩子们会在公园里玩得很开心。",
+    "blank_form": "s'amuser"
+  },
+  "arrêter": {
+    "example_fr": "Il faut arrêter la voiture devant le feu rouge.",
+    "example_zh": "必须在红灯前停车。",
+    "blank_form": "arrêter"
+  },
+  "arrêter de faire qch.": {
+    "example_fr": "Il veut arrêter de faire du bruit.",
+    "example_zh": "他想停止制造噪音。",
+    "blank_form": "arrêter de faire"
+  },
+  "se baigner": {
+    "example_fr": "Ils aiment se baigner dans la mer en été.",
+    "example_zh": "他们喜欢夏天在海里游泳。",
+    "blank_form": "se baigner"
+  },
+  "bref": {
+    "example_fr": "Bref, nous avons passé un excellent week-end.",
+    "example_zh": "总之，我们度过了一个非常愉快的周末。",
+    "blank_form": "bref"
+  },
+  "se calmer": {
+    "example_fr": "Il doit se calmer avant de parler.",
+    "example_zh": "他在说话前必须冷静下来。",
+    "blank_form": "se calmer"
+  },
+  "enfin": {
+    "example_fr": "Le train est enfin arrivé à la gare.",
+    "example_zh": "火车终于到站了。",
+    "blank_form": "enfin"
+  },
+  "s'ennuyer": {
+    "example_fr": "Sans livres, il va vite s'ennuyer pendant le voyage.",
+    "example_zh": "没有书的话，他在旅途中很快就会感到无聊。",
+    "blank_form": "s'ennuyer"
+  },
+  "à l'étranger": {
+    "example_fr": "Mon frère travaille à l'étranger depuis deux ans.",
+    "example_zh": "我哥哥在国外工作两年了。",
+    "blank_form": "à l'étranger"
+  },
+  "super": {
+    "example_fr": "Nous avons vu un film super hier soir.",
+    "example_zh": "我们昨晚看了一部超级棒的电影。",
+    "blank_form": "super"
+  },
+  "vraiment": {
+    "example_fr": "Ce gâteau au chocolat est vraiment délicieux !",
+    "example_zh": "这个巧克力蛋糕真的很好吃！",
+    "blank_form": "vraiment"
+  },
+  "ancien": {
+    "example_fr": "C'est un quartier très ancien.",
+    "example_zh": "这是一个非常古老的街区。",
+    "blank_form": "ancien"
+  },
+  "peu": {
+    "example_fr": "Il parle un peu français.",
+    "example_zh": "他会说一点法语。",
+    "blank_form": "peu"
+  }
+}

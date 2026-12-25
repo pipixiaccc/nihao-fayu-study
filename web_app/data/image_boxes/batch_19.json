@@ -1,0 +1,74 @@
+[
+  {
+    "lesson_id": "L32",
+    "book_page": 162,
+    "pdf_page": 170,
+    "anchor": "...et autres symboles !",
+    "caption": "法国象征标志组图（1-6：羊角面包、高卢雄鸡、玛丽安娜、香槟酒塞、高定服装、埃菲尔铁塔纪念品）",
+    "box": {"ymin": 480, "xmin": 65, "ymax": 642, "xmax": 995}
+  },
+  {
+    "lesson_id": "L32",
+    "book_page": 163,
+    "pdf_page": 171,
+    "anchor": "La 2CV",
+    "caption": "雪铁龙两马力车（2CV）家庭出游老照片",
+    "box": {"ymin": 135, "xmin": 0, "ymax": 482, "xmax": 595}
+  },
+  {
+    "lesson_id": "L32",
+    "book_page": 163,
+    "pdf_page": 171,
+    "anchor": "...et autres symboles !",
+    "caption": "法国象征标志组图（7-10：环法自行车赛、法棍面包、卡芒贝尔奶酪、TGV高铁）",
+    "box": {"ymin": 485, "xmin": 15, "ymax": 605, "xmax": 880}
+  },
+  {
+    "lesson_id": "L32",
+    "book_page": 164,
+    "pdf_page": 172,
+    "anchor": "Moi, la tour Eiffel.",
+    "caption": "埃菲尔铁塔信息卡（照片与建造数据）",
+    "box": {"ymin": 512, "xmin": 568, "ymax": 670, "xmax": 938}
+  },
+  {
+    "lesson_id": "L32",
+    "book_page": 164,
+    "pdf_page": 172,
+    "anchor": "APERÇU CULTUREL",
+    "caption": "卢米埃尔兄弟（Les frères Lumière）历史照片",
+    "box": {"ymin": 762, "xmin": 72, "ymax": 902, "xmax": 253}
+  },
+  {
+    "lesson_id": "SF8",
+    "book_page": 166,
+    "pdf_page": 174,
+    "anchor": "1. Blog",
+    "caption": "家庭博客网页截图（Mon mariage 婚礼照片）",
+    "box": {"ymin": 265, "xmin": 85, "ymax": 472, "xmax": 770}
+  },
+  {
+    "lesson_id": "SF8",
+    "book_page": 166,
+    "pdf_page": 174,
+    "anchor": "2. Amis d'enfance",
+    "caption": "老同学聚会网站 TROMBI.COM 网页截图与班级合影",
+    "box": {"ymin": 688, "xmin": 48, "ymax": 952, "xmax": 480}
+  },
+  {
+    "lesson_id": "SF8",
+    "book_page": 166,
+    "pdf_page": 174,
+    "anchor": "4. Fête du cinéma",
+    "caption": "Ciné Cinéma 电影节征文广告胶片宣传单",
+    "box": {"ymin": 628, "xmin": 530, "ymax": 836, "xmax": 932}
+  },
+  {
+    "lesson_id": "L33",
+    "book_page": 168,
+    "pdf_page": 176,
+    "anchor": "Beau fixe",
+    "caption": "法国明日天气预报地图与气象播报员插图",
+    "box": {"ymin": 195, "xmin": 525, "ymax": 545, "xmax": 1000}
+  }
+]

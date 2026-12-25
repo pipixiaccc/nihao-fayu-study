@@ -1,0 +1,1133 @@
+{
+  "id": "L30",
+  "schema_version": 2,
+  "reflowed": true,
+  "unit_fr": "Unité 8 · Tout le monde en parle...",
+  "unit_zh": "大家都在说这事儿",
+  "code": "Leçon 30",
+  "title_fr": "Fait divers",
+  "title_zh": "社会杂闻",
+  "book_pages": [
+    154,
+    157
+  ],
+  "page_images": [
+    {
+      "book_page": 154,
+      "pdf_page": 162,
+      "label": "P.154"
+    },
+    {
+      "book_page": 155,
+      "pdf_page": 163,
+      "label": "P.155"
+    },
+    {
+      "book_page": 156,
+      "pdf_page": 164,
+      "label": "P.156"
+    },
+    {
+      "book_page": 157,
+      "pdf_page": 165,
+      "label": "P.157"
+    }
+  ],
+  "audio_refs": [
+    "097",
+    "098",
+    "099",
+    "100"
+  ],
+  "pages": [
+    {
+      "book_page": 154,
+      "pdf_page": 162,
+      "label": "P.154 · 对话 / 注释",
+      "blocks": [
+        {
+          "type": "dialogue",
+          "num": "1",
+          "title": "Dialogue 1",
+          "audio_file": "097.mp3",
+          "lines": [
+            {
+              "id": "L30_D1_1",
+              "fr": "– Sud Radio... Il est midi. Les nouvelles du jour. Michel Rebourd.",
+              "zh": "– 这里是南方电台……中午12点。当日新闻。有请米歇尔·勒布尔。",
+              "start": 8.82,
+              "end": 12.28
+            },
+            {
+              "id": "L30_D1_2",
+              "fr": "– Bonjour. Un terrible accident vient de se passer sur l'autoroute A9, à côté de Nîmes, entre un camion et cinq voitures : il y a onze blessés. Sur place, notre journaliste, Jérôme Duchamp...",
+              "zh": "– 中午好。尼姆附近A9高速公路上刚刚发生了一起重大交通事故。一辆卡车和五辆小汽车连环相撞，有11人受伤。我们的记者热罗姆·杜尚正在事故现场……",
+              "start": 15.68,
+              "end": 26.1
+            },
+            {
+              "id": "L30_D1_3",
+              "fr": "– Oui, bonjour, Michel. Alors voilà, je viens d'arriver sur l'autoroute A9, sur les lieux de l'accident et j'ai devant moi Aline Besson. Quand l'accident est arrivé, Mme Besson traversait, à vélo, un pont au-dessus de l'autoroute. Et elle a tout vu. Alors, madame, qu'est-ce qui s'est passé exactement ?",
+              "zh": "– 是的，中午好，米歇尔。好的，我刚刚到达A9高速公路的事故现场，站在我面前的是阿琳·贝松女士。事故发生时，她正骑自行车从高速公路上方的桥上经过，目睹了事发的全过程。那么，女士，当时究竟发生了什么？",
+              "start": 26.42,
+              "end": 43.28
+            },
+            {
+              "id": "L30_D1_4",
+              "fr": "– Eh bien... Comme tous les matins, je traversais le pont et alors... j'ai vu un camion se coucher sur la route. Des voitures suivaient le camion. Elles ont voulu s'arrêter mais elles roulaient trop vite, je pense. Et, en plus, il venait de pleuvoir, la route était glissante... Une première voiture a heurté le camion, et puis une deuxième, une troisième... J'étais terrifiée. Vraiment !",
+              "zh": "– 嗯，每天早上我都从桥上穿过，今天过桥的时候，我看到一辆卡车侧翻在了公路上。几辆小轿车跟在卡车后面。它们试图停下来，但是我觉得车速太快了。而且，刚刚下过雨，路上很滑。第一辆车撞上了卡车，然后第二辆，第三辆……我吓坏了。真的！",
+              "start": 43.7,
+              "end": 66.2
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L30_p154_1.jpg",
+              "caption": "社会杂闻对话插画（南方电台记者采访目击高速公路卡车侧翻事故的骑车女士）"
+            }
+          ]
+        },
+        {
+          "type": "notes",
+          "title": "Notes 注释",
+          "items": [
+            {
+              "num": "1",
+              "title": "sur les lieux de l'accident 在事故现场",
+              "paragraphs": [
+                "sur les lieux de意为“在……现场”，例如："
+              ],
+              "examples": [
+                {
+                  "fr": "La police est sur les lieux de l'attentat.",
+                  "zh": "警察在凶杀事件的现场。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "2",
+              "title": "quand l'accident est arrivé 事故发生时",
+              "paragraphs": [
+                "■ 不及物动词arriver表示“发生”，由事件作为它的主语，用法类似于下文的se passer。例如：",
+                "■ 如果表示某个事件发生在某人身上，则用到arriver à qn。这里，à qn是间接宾语，可以用间接宾语人称代词来替代。例如："
+              ],
+              "examples": [
+                {
+                  "fr": "Un malheur n'arrive jamais seul.",
+                  "zh": "祸不单行。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Cela ne m'est jamais arrivé.",
+                  "zh": "这事我从来没有遇到过。",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "3",
+              "title": "qu'est-ce qui s'est passé exactement ? 究竟发生了什么？",
+              "paragraphs": [
+                "qu'est-ce qui做主语，提问的是“什么东西，什么事情”，例如：",
+                "请注意：提问“什么人”用疑问词qui。"
+              ],
+              "examples": [
+                {
+                  "fr": "Qu'est-ce qui fait ce bruit ?",
+                  "zh": "什么东西发出这声音？",
+                  "mark": ""
+                },
+                {
+                  "fr": "Qu'est-ce qui vous êtes arrivé ?",
+                  "zh": "您出什么事儿了？",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "4",
+              "title": "Comme tous les matins, je traversais le pont et alors... j'ai vu un camion se coucher sur la route. 每天早上我都从桥上穿过，今天过桥的时候，我看到一辆卡车侧翻在了公路上。",
+              "paragraphs": [
+                "■ 连词comme表示比较，例如：",
+                "■ j'ai vu un camion se coucher sur la route这一句中，un camion既是谓语动词voir的直接宾语，同时又是不定式动词se coucher的逻辑主语。"
+              ],
+              "examples": [
+                {
+                  "fr": "comme tous les matins",
+                  "zh": "和每天早上一样",
+                  "mark": ""
+                },
+                {
+                  "fr": "comme d'habitude",
+                  "zh": "像平常一样",
+                  "mark": ""
+                },
+                {
+                  "fr": "rapide comme l'éclair",
+                  "zh": "如闪电般迅速",
+                  "mark": ""
+                },
+                {
+                  "fr": "comme prévu",
+                  "zh": "跟预期的一样",
+                  "mark": ""
+                }
+              ]
+            },
+            {
+              "num": "5",
+              "title": "et, en plus, il venait de pleuvoir 而且，刚刚下过雨。",
+              "paragraphs": [
+                "■ en plus表示对前面内容的补充或者意义上更进一层，前面常常加一个et，例如：",
+                "■ “venir de+动词不定式”表示相对于现在，刚刚发生的事情；本句中venir用的是未完成过去时，表示在目击者目睹车祸发生的那个时间之前刚刚发生的事情。",
+                "■ pleuvoir是个无人称动词，在句中只能以中性代词il为主语，pleuvoir按照单数第三人称进行变位。"
+              ],
+              "examples": [
+                {
+                  "fr": "La montagne était haute, et en plus, escarpée.",
+                  "zh": "山很高，而且很陡。",
+                  "mark": ""
+                },
+                {
+                  "fr": "Il est stupide, en plus, prétentieux.",
+                  "zh": "他傻头傻脑又自命不凡。",
+                  "mark": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 155,
+      "pdf_page": 163,
+      "label": "P.155 · 词汇表 / 初识",
+      "blocks": [
+        {
+          "type": "vocab",
+          "title": "Vocabulaire 词汇表",
+          "audio_file": "Lecon 30 Vocabulaire.mp3",
+          "items": [
+            {
+              "id": "L30_V01",
+              "word": "accident",
+              "speak": "accident",
+              "pos": "n.m.",
+              "zh": "事故",
+              "start": 1.73,
+              "end": 2.77
+            },
+            {
+              "id": "L30_V02",
+              "word": "arriver",
+              "speak": "arriver",
+              "pos": "v.i.",
+              "zh": "到达，抵达；来临，来到；发生",
+              "start": 3.67,
+              "end": 5.01
+            },
+            {
+              "id": "L30_V03",
+              "word": "au-dessus de",
+              "speak": "au-dessus de",
+              "pos": "loc.prép.",
+              "zh": "在……的上面，在……之上",
+              "start": 6.31,
+              "end": 7.09
+            },
+            {
+              "id": "L30_V04",
+              "word": "autoroute",
+              "speak": "autoroute",
+              "pos": "n.f.",
+              "zh": "高速公路",
+              "start": 8.41,
+              "end": 9.35
+            },
+            {
+              "id": "L30_V05",
+              "word": "blessé(e)",
+              "speak": "blessé, blessée",
+              "pos": "adj. / n.",
+              "zh": "受伤的；伤者",
+              "start": 10.91,
+              "end": 11.53
+            },
+            {
+              "id": "L30_V06",
+              "word": "camion",
+              "speak": "camion",
+              "pos": "n.m.",
+              "zh": "卡车",
+              "start": 13.81,
+              "end": 14.43
+            },
+            {
+              "id": "L30_V07",
+              "word": "circonstance",
+              "speak": "circonstance",
+              "pos": "n.f.",
+              "zh": "情形，环境",
+              "start": 14.19,
+              "end": 16.83
+            },
+            {
+              "id": "L30_V08",
+              "word": "du jour",
+              "speak": "du jour",
+              "pos": "",
+              "zh": "当天的，当日的",
+              "start": 17.27,
+              "end": 18.97
+            },
+            {
+              "id": "L30_V09",
+              "word": "en plus [plys]",
+              "speak": "en plus",
+              "pos": "loc.adv.",
+              "zh": "并且，而且",
+              "start": 20.25,
+              "end": 20.97
+            },
+            {
+              "id": "L30_V10",
+              "word": "fait",
+              "speak": "fait",
+              "pos": "n.m.",
+              "zh": "事情，事件，情况，轶闻",
+              "start": 21.89,
+              "end": 22.95
+            },
+            {
+              "id": "L30_V11",
+              "word": "fait divers",
+              "speak": "fait divers",
+              "pos": "",
+              "zh": "杂闻，社会新闻",
+              "start": 23.79,
+              "end": 24.77
+            },
+            {
+              "id": "L30_V12",
+              "word": "glissant(e)",
+              "speak": "glissant, glissante",
+              "pos": "adj.",
+              "zh": "滑的",
+              "start": 26.79,
+              "end": 28.63
+            },
+            {
+              "id": "L30_V13",
+              "word": "*heurter",
+              "speak": "heurter",
+              "pos": "v.t.",
+              "zh": "碰撞",
+              "start": 30.01,
+              "end": 30.65
+            },
+            {
+              "id": "L30_V14",
+              "word": "journaliste",
+              "speak": "journaliste",
+              "pos": "n.",
+              "zh": "新闻工作者，新闻记者",
+              "start": 31.41,
+              "end": 33.01
+            },
+            {
+              "id": "L30_V15",
+              "word": "midi",
+              "speak": "midi",
+              "pos": "n.m.",
+              "zh": "中午，正午",
+              "start": 33.09,
+              "end": 34.97
+            },
+            {
+              "id": "L30_V16",
+              "word": "Nîmes",
+              "speak": "Nîmes",
+              "pos": "",
+              "zh": "尼姆（法国）",
+              "start": 36.19,
+              "end": 36.95
+            },
+            {
+              "id": "L30_V17",
+              "word": "nouvelle",
+              "speak": "nouvelle",
+              "pos": "n.f.",
+              "zh": "新闻，消息",
+              "start": 38.33,
+              "end": 38.89
+            },
+            {
+              "id": "L30_V18",
+              "word": "passer(se)",
+              "speak": "se passer",
+              "pos": "v.pr.",
+              "zh": "发生，经过（主语多为事件）",
+              "start": 40.37,
+              "end": 41.21
+            },
+            {
+              "id": "L30_V19",
+              "word": "pleuvoir",
+              "speak": "pleuvoir",
+              "pos": "v.impers.",
+              "zh": "下雨",
+              "start": 42.51,
+              "end": 43.31
+            },
+            {
+              "id": "L30_V20",
+              "word": "radio",
+              "speak": "radio",
+              "pos": "n.f.",
+              "zh": "无线电广播；无线电广播电台",
+              "start": 44.51,
+              "end": 45.29
+            },
+            {
+              "id": "L30_V21",
+              "word": "reportage",
+              "speak": "reportage",
+              "pos": "n.m.",
+              "zh": "报道",
+              "start": 46.69,
+              "end": 47.63
+            },
+            {
+              "id": "L30_V22",
+              "word": "rouler",
+              "speak": "rouler",
+              "pos": "v.i.",
+              "zh": "（车辆等）行驶",
+              "start": 49.13,
+              "end": 49.67
+            },
+            {
+              "id": "L30_V23",
+              "word": "route",
+              "speak": "route",
+              "pos": "n.f.",
+              "zh": "道路，公路，大路",
+              "start": 49.43,
+              "end": 51.71
+            },
+            {
+              "id": "L30_V24",
+              "word": "suivre",
+              "speak": "suivre",
+              "pos": "v.t.",
+              "zh": "跟随",
+              "start": 52.11,
+              "end": 54.07
+            },
+            {
+              "id": "L30_V25",
+              "word": "sur place",
+              "speak": "sur place",
+              "pos": "",
+              "zh": "就地，原地，现场",
+              "start": 55.41,
+              "end": 56.37
+            },
+            {
+              "id": "L30_V26",
+              "word": "terrible",
+              "speak": "terrible",
+              "pos": "adj.",
+              "zh": "可怕的，骇人的",
+              "start": 57.05,
+              "end": 58.41
+            },
+            {
+              "id": "L30_V27",
+              "word": "terrifié(e)",
+              "speak": "terrifié, terrifiée",
+              "pos": "adj.",
+              "zh": "吓坏了的",
+              "start": 59.87,
+              "end": 60.87
+            },
+            {
+              "id": "L30_V28",
+              "word": "vite",
+              "speak": "vite",
+              "pos": "adv.",
+              "zh": "快速地",
+              "start": 63.05,
+              "end": 63.77
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "1. Qu'est-ce qui s'est passé ?",
+          "title_zh": "发生了什么？",
+          "audio_files": [
+            "097.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Quels sont les faits ? Écoutez le reportage radio et répondez aux questions.",
+              "zh": "发生了什么事？听广播录音回答问题。",
+              "subitems": [
+                "a Où l'accident s'est-il passé ?",
+                "b Il y a eu combien de blessés ?",
+                "c Qu'est-ce qui est arrivé au camion ?",
+                "d Qu'est-ce que les voitures ont voulu faire ?",
+                "e Et qu'est-ce qu'elles ont fait ?"
+              ]
+            },
+            {
+              "num": "2",
+              "fr": "Quelles sont les circonstances de l'accident ? Écoutez à nouveau le reportage et répondez aux questions.",
+              "zh": "事故发生时有哪些情况？再听一遍广播录音，回答问题。",
+              "subitems": [
+                "a Pourquoi est-ce que les voitures n'ont pas pu s'arrêter ?",
+                "b Pourquoi est-ce que Mme Besson a vu l'accident ?"
+              ]
+            }
+          ],
+          "images": [
+            {
+              "src": "/assets/crops/L30_p155_1.jpg",
+              "caption": "高速公路车流与拥堵实景照片"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "DÉCOUVREZ",
+          "title_fr": "2. Passé composé ou imparfait ?",
+          "title_zh": "是复合过去时还是未完成过去时？",
+          "audio_files": [],
+          "paragraphs": [
+            "Quand vous répondez aux questions de l'activité 1, quels temps utilisez-vous pour décrire les faits et pour décrire les circonstances ?",
+            "当你回答上面的问题时，讲述事件和描述背景情况分别用哪个时态？"
+          ],
+          "items": []
+        }
+      ]
+    },
+    {
+      "book_page": 156,
+      "pdf_page": 164,
+      "label": "P.156 · 语法 / 学会说 / 练习",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "1. Les emplois de l'imparfait",
+          "title_zh": "未完成过去时的用法",
+          "audio_files": [],
+          "paragraphs": [
+            "■ 表示在过去某个起止点不明确的时间段内延续的动作或者持续的状态，这种动作或状态不知何时开始，也不知何时结束。",
+            "■ 由于未完成过去时具有“延续性”，因此常用来解释故事的环境、背景，描写动作发生时的氛围，刻画人物的思想及精神状态。如：",
+            "■ 未完成过去时还常用来描写过去经常性或反复发生的动作以及习惯性的活动，如："
+          ],
+          "items": [
+            {
+              "num": "•",
+              "fr": "La route était très glissante.",
+              "zh": "（当时）路很滑。",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Elle portait une robe bleue.",
+              "zh": "她穿着一条蓝裙子。",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Il faisait très froid, elle a mis un manteau.",
+              "zh": "天很冷，她穿了一件大衣。",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Le camion a voulu s'arrêter mais il roulait trop vite.",
+              "zh": "卡车试图停下来，但它速度太快了。",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "À ce moment-là, j'étais terrifiée !",
+              "zh": "那一刻，我吓坏了！",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Hier soir, elle était bien triste.",
+              "zh": "昨晚，她非常伤心。",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Ce jour-là, comme d'habitude, je traversais le pont.",
+              "zh": "那天，和平常一样，我从桥上穿过。",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Avant, je prenais un café tous les matins.",
+              "zh": "以前，我每天早晨都喝一杯咖啡。",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Quand j'étais petit, je me levais toujours très tôt.",
+              "zh": "我小时候总是起得很早。",
+              "subitems": []
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "2. Le passé composé et l'imparfait 复合过去时与未完成过去时",
+          "color": "orange",
+          "headers": [
+            "复合过去时",
+            "未完成过去时"
+          ],
+          "rows": [
+            [
+              "动作已经完成，有确切的时间状语。",
+              "动作没有完成，强调本身的状态或延续性，没有明确的起止时间。"
+            ],
+            [
+              "在叙事中用于交代在特定的时间内一次性发生并且已经完成的各个动作及事件。",
+              "在叙事中用来描述或解释该动作发生的背景，描述人物的外表和内心世界。"
+            ]
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "GRAMMAIRE",
+          "title_fr": "2. Le passé composé et l'imparfait (Exemples)",
+          "title_zh": "复合过去时与未完成过去时（例句）",
+          "audio_files": [],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "•",
+              "fr": "Elle traversait le pont quand l'accident est arrivé.",
+              "zh": "事故发生的时候，她正从桥上穿过。",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Il a pris un parapluie parce qu'il pleuvait.",
+              "zh": "他拿了一把伞，因为天在下雨。",
+              "subitems": []
+            },
+            {
+              "num": "•",
+              "fr": "Elle avait 20 ans quand elle s'est mariée avec Pierre.",
+              "zh": "她和皮埃尔结婚时20岁。",
+              "subitems": []
+            }
+          ]
+        },
+        {
+          "type": "savoir_dire",
+          "title": "Savoir dire 学会说",
+          "audio_file": "Lecon 30 Savoir dire.mp3",
+          "groups": [
+            {
+              "heading_fr": "Rapporter des événements passés",
+              "heading_zh": "讲述一件过去发生的事件",
+              "lines": [
+                {
+                  "fr": "J'ai vu un camion se coucher sur la route.",
+                  "zh": "",
+                  "start": 6.41,
+                  "end": 9.09
+                }
+              ]
+            },
+            {
+              "heading_fr": "Décrire les circonstances de l'action",
+              "heading_zh": "描述一个行为的背景情况",
+              "lines": [
+                {
+                  "fr": "Quand l'accident est arrivé, la route était glissante.",
+                  "zh": "",
+                  "start": 14.49,
+                  "end": 17.65
+                }
+              ]
+            },
+            {
+              "heading_fr": "Rapporter des états passés",
+              "heading_zh": "描述过去的状态",
+              "lines": [
+                {
+                  "fr": "J'étais terrifiée.",
+                  "zh": "",
+                  "start": 22.7,
+                  "end": 24.08
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "3. Mais pourquoi ?",
+          "title_zh": "但是为什么呢？",
+          "audio_files": [],
+          "paragraphs": [
+            "Associez les phrases. 找出两组句子中相对应的组合。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "La voiture n'a pas pu s'arrêter ;",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Il n'a pas pris son chien avec lui ;",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Ils n'ont pas pu entrer dans la salle ;",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Elle a acheté un appartement ;",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "5",
+              "fr": "J'ai retrouvé son sac ;",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "a",
+              "fr": "l'autre était trop petit.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "b",
+              "fr": "c'était interdit dans l'hôtel.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "c",
+              "fr": "la route était glissante.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "d",
+              "fr": "il était chez moi.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "e",
+              "fr": "ils n'avaient pas leurs billets.",
+              "zh": "",
+              "subitems": []
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "4. Passé composé ou imparfait ?",
+          "title_zh": "是复合过去时还是未完成过去时？",
+          "audio_files": [],
+          "paragraphs": [
+            "Conjuguez les verbes au passé composé ou à l'imparfait. 把动词变为复合过去时或未完成过去时的变位形式。"
+          ],
+          "items": [
+            {
+              "num": "1",
+              "fr": "Hier soir ? Non, je ... (ne pas aller) au cinéma avec elles, j'... (avoir) trop de travail.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "2",
+              "fr": "Nous ... (faire) un footing toutes les semaines et, un jour, nous ... (arrêter).",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "3",
+              "fr": "Quand tu ... (téléphoner), j'... (être) sous la douche.",
+              "zh": "",
+              "subitems": []
+            },
+            {
+              "num": "4",
+              "fr": "Nous ... (rentrer) très tôt ce matin et vous ... (dormir).",
+              "zh": "",
+              "subitems": []
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "ENTRAÎNEZ-VOUS",
+          "title_fr": "5. Avant...",
+          "title_zh": "以前……",
+          "audio_files": [],
+          "paragraphs": [
+            "Proposez quatre phrases sur le modèle suivant. 按照以下示例，造四个句子。"
+          ],
+          "items": [
+            {
+              "num": "→",
+              "fr": "Avant, j'habitais à Paris. Et un jour, j'ai trouvé un travail à Montréal. Avant, ... Et un jour, ...",
+              "zh": "",
+              "subitems": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "book_page": 157,
+      "pdf_page": 165,
+      "label": "P.157 · 交际 / 发音 / 课文译文",
+      "blocks": [
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "6. Pas tous d'accord !",
+          "title_zh": "他们的话不一致！",
+          "audio_files": [
+            "098.mp3"
+          ],
+          "paragraphs": [
+            "Écoutez les trois témoignages et regardez le dessin. Quel témoignage est correct ?",
+            "听三个证人的证词，然后看图，判断哪一段证词是准确的。"
+          ],
+          "items": [],
+          "images": [
+            {
+              "src": "/assets/crops/L30_p157_1.jpg",
+              "caption": "看图听证词练习插画（男子钻入蓝色轿车，旁立一名手持电话的女子）"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "badge": "COMMUNIQUEZ",
+          "title_fr": "7. Au voleur !",
+          "title_zh": "抓小偷！",
+          "audio_files": [],
+          "paragraphs": [
+            "On vous a volé votre sac/votre voiture... Racontez à votre voisin(e) ce qui s'est passé et les circonstances du vol. Votre voisin(e) vous pose des questions.",
+            "你的包/车被偷了。向邻座同学讲述事件经过和事发时的场景。由邻座同学向你提问题。"
+          ],
+          "items": []
+        },
+        {
+          "type": "section",
+          "badge": "PRONONCEZ",
+          "title_fr": "PRONONCEZ",
+          "title_zh": "发音",
+          "audio_files": [
+            "099.mp3",
+            "100.mp3"
+          ],
+          "paragraphs": [],
+          "items": [
+            {
+              "num": "A",
+              "fr": "Opposer [f] et [v] — Écoutez et dites si vous entendez [f] ou [v]. Puis répétez les deux phrases.",
+              "zh": "区分[f]和[v] — 听录音，说出你听到的是[f]还是[v]。然后重复每组里的两句话。",
+              "subitems": []
+            },
+            {
+              "num": "B",
+              "fr": "Opposer [ʃ] et [ʒ] — Écoutez et dites si vous entendez [ʃ] ou [ʒ]. Puis répétez les phrases.",
+              "zh": "区分[ʃ]和[ʒ] — 听录音，说出你听到的是[ʃ]还是[ʒ]。然后重复。",
+              "subitems": []
+            }
+          ],
+          "tips": [
+            "DVD-Rom: ▶ AUDIO piste 47 / ▶ ACTIVITÉS 46 et 47"
+          ]
+        }
+      ]
+    }
+  ],
+  "audio_tracks": [
+    {
+      "file": "030.mp3",
+      "label": "030 · 教材录音",
+      "kind": "numbered"
+    },
+    {
+      "file": "097.mp3",
+      "label": "097 · 发生了什么？",
+      "kind": "numbered"
+    },
+    {
+      "file": "098.mp3",
+      "label": "098 · 他们的话不一致！",
+      "kind": "numbered"
+    },
+    {
+      "file": "099.mp3",
+      "label": "099 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "100.mp3",
+      "label": "100 · 发音",
+      "kind": "numbered"
+    },
+    {
+      "file": "Lecon 30 Conjugaison.mp3",
+      "label": "动词变位原声",
+      "kind": "conjugaison"
+    },
+    {
+      "file": "Lecon 30 Savoir dire.mp3",
+      "label": "学会说原声",
+      "kind": "savoir_dire"
+    },
+    {
+      "file": "Lecon 30 Vocabulaire.mp3",
+      "label": "词汇表原声",
+      "kind": "vocabulaire"
+    }
+  ],
+  "word_audio_map": {
+    "accident": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 1.73,
+      "end": 2.77,
+      "source": "vocab"
+    },
+    "arriver": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 3.67,
+      "end": 5.01,
+      "source": "vocab"
+    },
+    "au-dessus de": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 6.31,
+      "end": 7.09,
+      "source": "vocab"
+    },
+    "autoroute": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 8.41,
+      "end": 9.35,
+      "source": "vocab"
+    },
+    "blessé": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 10.91,
+      "end": 11.53,
+      "source": "vocab"
+    },
+    "blessée": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 10.91,
+      "end": 11.53,
+      "source": "vocab"
+    },
+    "camion": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 13.81,
+      "end": 14.43,
+      "source": "vocab"
+    },
+    "circonstance": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 14.19,
+      "end": 16.83,
+      "source": "vocab"
+    },
+    "du jour": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 17.27,
+      "end": 18.97,
+      "source": "vocab"
+    },
+    "en plus [plys]": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 20.25,
+      "end": 20.97,
+      "source": "vocab"
+    },
+    "en plus": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 20.25,
+      "end": 20.97,
+      "source": "vocab"
+    },
+    "fait": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 21.89,
+      "end": 22.95,
+      "source": "vocab"
+    },
+    "fait divers": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 23.79,
+      "end": 24.77,
+      "source": "vocab"
+    },
+    "glissant": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 26.79,
+      "end": 28.63,
+      "source": "vocab"
+    },
+    "glissante": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 26.79,
+      "end": 28.63,
+      "source": "vocab"
+    },
+    "*heurter": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 30.01,
+      "end": 30.65,
+      "source": "vocab"
+    },
+    "heurter": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 30.01,
+      "end": 30.65,
+      "source": "vocab"
+    },
+    "journaliste": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 31.41,
+      "end": 33.01,
+      "source": "vocab"
+    },
+    "midi": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 33.09,
+      "end": 34.97,
+      "source": "vocab"
+    },
+    "nîmes": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 36.19,
+      "end": 36.95,
+      "source": "vocab"
+    },
+    "nouvelle": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 38.33,
+      "end": 38.89,
+      "source": "vocab"
+    },
+    "passer": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 40.37,
+      "end": 41.21,
+      "source": "vocab"
+    },
+    "passerse": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 40.37,
+      "end": 41.21,
+      "source": "vocab"
+    },
+    "se passer": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 40.37,
+      "end": 41.21,
+      "source": "vocab"
+    },
+    "pleuvoir": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 42.51,
+      "end": 43.31,
+      "source": "vocab"
+    },
+    "radio": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 44.51,
+      "end": 45.29,
+      "source": "vocab"
+    },
+    "reportage": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 46.69,
+      "end": 47.63,
+      "source": "vocab"
+    },
+    "rouler": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 49.13,
+      "end": 49.67,
+      "source": "vocab"
+    },
+    "route": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 49.43,
+      "end": 51.71,
+      "source": "vocab"
+    },
+    "suivre": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 52.11,
+      "end": 54.07,
+      "source": "vocab"
+    },
+    "sur place": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 55.41,
+      "end": 56.37,
+      "source": "vocab"
+    },
+    "terrible": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 57.05,
+      "end": 58.41,
+      "source": "vocab"
+    },
+    "terrifiée": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 59.87,
+      "end": 60.87,
+      "source": "vocab"
+    },
+    "terrifié": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 59.87,
+      "end": 60.87,
+      "source": "vocab"
+    },
+    "vite": {
+      "track": "Lecon 30 Vocabulaire.mp3",
+      "start": 63.05,
+      "end": 63.77,
+      "source": "vocab"
+    }
+  }
+}

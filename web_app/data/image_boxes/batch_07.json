@@ -1,0 +1,80 @@
+[
+  {
+    "lesson_id": "L09",
+    "book_page": 59,
+    "pdf_page": 67,
+    "anchor": "6. À vous !",
+    "caption": "租房广告与房屋平面图",
+    "box": {
+      "ymin": 284,
+      "xmin": 88,
+      "ymax": 470,
+      "xmax": 468
+    }
+  },
+  {
+    "lesson_id": "L10",
+    "book_page": 61,
+    "pdf_page": 69,
+    "anchor": "Plan de Paris",
+    "caption": "巴黎卢浮宫至歌剧院街区地图",
+    "box": {
+      "ymin": 28,
+      "xmin": 42,
+      "ymax": 365,
+      "xmax": 952
+    }
+  },
+  {
+    "lesson_id": "L10",
+    "book_page": 63,
+    "pdf_page": 71,
+    "anchor": "5. Quel est le moyen de transport ?",
+    "caption": "交通方式插图（步行、骑摩托车、滑轮滑、骑自行车、乘公交、乘小汽车、乘出租车）",
+    "box": {
+      "ymin": 342,
+      "xmin": 52,
+      "ymax": 556,
+      "xmax": 472
+    }
+  },
+  {
+    "lesson_id": "L11",
+    "book_page": 64,
+    "pdf_page": 72,
+    "anchor": "Bon voyage !",
+    "caption": "马提尼克岛地图与海滨度假村实景图",
+    "box": {
+      "ymin": 3,
+      "xmin": 647,
+      "ymax": 348,
+      "xmax": 1000
+    }
+  },
+  {
+    "lesson_id": "L11",
+    "book_page": 65,
+    "pdf_page": 73,
+    "anchor": "DÉCOUVREZ",
+    "caption": "海滨酒店泳池与大海风景照片",
+    "box": {
+      "ymin": 8,
+      "xmin": 0,
+      "ymax": 348,
+      "xmax": 508
+    }
+  },
+  {
+    "lesson_id": "L11",
+    "book_page": 66,
+    "pdf_page": 74,
+    "anchor": "5. Quel hôtel choisir ?",
+    "caption": "酒店设施词汇插图（10张插图）",
+    "box": {
+      "ymin": 544,
+      "xmin": 538,
+      "ymax": 860,
+      "xmax": 938
+    }
+  }
+]

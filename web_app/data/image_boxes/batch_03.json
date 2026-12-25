@@ -1,0 +1,50 @@
+[
+  {
+    "lesson_id": "L02",
+    "book_page": 25,
+    "pdf_page": 33,
+    "anchor": "À l'institut",
+    "caption": "胸卡（Giulia Valli）",
+    "box": {"ymin": 360, "xmin": 120, "ymax": 498, "xmax": 460}
+  },
+  {
+    "lesson_id": "L02",
+    "book_page": 27,
+    "pdf_page": 35,
+    "anchor": "Cartes de visite",
+    "caption": "三张名片（a / b / c）",
+    "box": {"ymin": 153, "xmin": 40, "ymax": 355, "xmax": 458}
+  },
+  {
+    "lesson_id": "L03",
+    "book_page": 28,
+    "pdf_page": 36,
+    "anchor": "Ça va bien ?",
+    "caption": "蒙特利尔城市风光照片",
+    "box": {"ymin": 0, "xmin": 585, "ymax": 352, "xmax": 1000}
+  },
+  {
+    "lesson_id": "L03",
+    "book_page": 29,
+    "pdf_page": 37,
+    "anchor": "DÉCOUVREZ",
+    "caption": "蒙特利尔城市风光照片",
+    "box": {"ymin": 42, "xmin": 0, "ymax": 402, "xmax": 470}
+  },
+  {
+    "lesson_id": "L03",
+    "book_page": 30,
+    "pdf_page": 38,
+    "anchor": "Bingo !",
+    "caption": "Bingo数字宾果卡",
+    "box": {"ymin": 866, "xmin": 595, "ymax": 985, "xmax": 886}
+  },
+  {
+    "lesson_id": "L04",
+    "book_page": 32,
+    "pdf_page": 40,
+    "anchor": "Correspondants",
+    "caption": "寻友网站网页插图（correspond@nce.com）",
+    "box": {"ymin": 124, "xmin": 22, "ymax": 678, "xmax": 992}
+  }
+]
